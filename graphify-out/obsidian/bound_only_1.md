@@ -1,12 +1,12 @@
 ---
-source_file: "src/feature/check.cpp"
+source_file: "tests/edit_test.cpp"
 type: "code"
-community: "Community 258"
-location: "L66"
+community: "Community 173"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_173
 ---
 
 # bound_only
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.cpp]] · [src/feature/check.cpp:66](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:66)
+in [[edit_test.cpp]] · [tests/edit_test.cpp:122](vscode://file/C:/Users/3agamawy/fieldgeom/tests/edit_test.cpp:122)
 
 ```cpp
-  std::uint32_t bound_only = 0;
+  std::uint64_t certified_wrong =
+      0;  // labelled certified, and farther from the truth than its bound
+  std::uint64_t bound_only = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tally_1]] - `defines` [EXTRACTED]
+- [[Held]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_258
+#graphify/code #graphify/EXTRACTED #community/Community_173

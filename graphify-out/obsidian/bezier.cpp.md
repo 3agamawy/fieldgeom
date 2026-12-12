@@ -18,6 +18,7 @@ File [src/brep/bezier.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/be
 
 Recent commits:
 
+- 2026-12-11 · `0749edafe` · Linux: the build runs on GitHub and passes, with the engine's own length of (x, y)
 - 2026-12-07 · `7026b5db9` · bezier: an ellipse as rational pieces, and short arcs with a proven distance from the curve
 - 2026-12-06 · `1f6297236` · brep: count crossings with curve edges piece by piece
 - 2026-12-06 · `725fee9c4` · brep: an edge whose curve is missing or of another kind says both
@@ -854,7 +855,7 @@ Opening comment:
 >   }
 >   const double across =
 >       (e + h * h) / (o.radius + std::sqrt(std::max(0.0, o.radius * o.radius - e - h * h)));
->   o.off = std::hypot(across, h) * (1.0 + 1e-9) + 1e-15 * (norm(o.centre) + o.radius);
+>   o.off = hypot2(across, h) * (1.0 + 1e-9) + 1e-15 * (norm(o.centre) + o.radius);
 >   return o;
 > }
 >
@@ -1061,9 +1062,9 @@ Opening comment:
 - [[bezier.h]] - `imports` [EXTRACTED]
 - [[box_lower()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[crossings()_1]] - `contains` [EXTRACTED]
+- [[crossings()_2]] - `contains` [EXTRACTED]
 - [[divide()]] - `contains` [EXTRACTED]
-- [[end_of()_1]] - `contains` [EXTRACTED]
+- [[end_of()_2]] - `contains` [EXTRACTED]
 - [[hull_of()]] - `contains` [EXTRACTED]
 - [[inside_its_points()]] - `contains` [EXTRACTED]
 - [[isolate()]] - `contains` [EXTRACTED]
@@ -1072,15 +1073,15 @@ Opening comment:
 - [[nearest_on()_2]] - `contains` [EXTRACTED]
 - [[pieces_of()]] - `contains` [EXTRACTED]
 - [[point_at()_4]] - `contains` [EXTRACTED]
-- [[refuse()]] - `contains` [EXTRACTED]
+- [[refuse()_2]] - `contains` [EXTRACTED]
 - [[restricted()]] - `contains` [EXTRACTED]
 - [[short_arc()]] - `contains` [EXTRACTED]
-- [[sign_of()]] - `contains` [EXTRACTED]
+- [[sign_of()_1]] - `contains` [EXTRACTED]
 - [[split()]] - `contains` [EXTRACTED]
 - [[start_of()_1]] - `contains` [EXTRACTED]
 - [[stationary()]] - `contains` [EXTRACTED]
 - [[travel_at()]] - `contains` [EXTRACTED]
-- [[value()]] - `contains` [EXTRACTED]
+- [[value()_1]] - `contains` [EXTRACTED]
 - [[way_at()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

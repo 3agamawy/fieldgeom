@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/curves.cpp"
+source_file: "src/brep/fingerprint_text.cpp"
 type: "code"
-community: "Community 74"
-location: "L478"
+community: "Community 243"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_243
 ---
 
 # place()
@@ -14,29 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curves.cpp]] · [src/boundary/curves.cpp:478](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.cpp:478)
+in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:64](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint_text.cpp:64)
 
 ```cpp
-// ----------------------------------------------------------------------------- the basics
-std::string place(const Vec3& p) {
-  char text[96];
-  std::snprintf(text, sizeof text, "(%.4f, %.4f, %.4f)", p.x, p.y, p.z);
-  return text;
-}
+std::string place(Vec3 p) { return "(" + mm(p.x) + ", " + mm(p.y) + ", " + mm(p.z) + ")"; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-hold_against_the_formula()]] - `calls` [INFERRED]
-- [[dot-join()_2]] - `calls` [INFERRED]
-- [[dot-stretch()]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[curves.cpp]] - `contains` [EXTRACTED]
-- [[follow()_1]] - `calls` [EXTRACTED]
-- [[followed()]] - `calls` [EXTRACTED]
-- [[meet()_1]] - `calls` [EXTRACTED]
-- [[pipe_and_bend()]] - `calls` [EXTRACTED]
-- [[plane_cylinder()]] - `calls` [EXTRACTED]
-- [[string_110]] - `references` [EXTRACTED]
+- [[edge_text()]] - `calls` [EXTRACTED]
+- [[equation_text()]] - `calls` [EXTRACTED]
+- [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
+- [[mm()]] - `calls` [EXTRACTED]
+- [[string_65]] - `references` [EXTRACTED]
+- [[surface_text()]] - `calls` [EXTRACTED]
+- [[swept_text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_243

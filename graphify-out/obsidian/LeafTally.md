@@ -27,11 +27,11 @@ struct LeafTally {
 ## Connections
 - [[dot-sampled_leaf()]] - `references` [EXTRACTED]
 - [[Checker]] - `references` [EXTRACTED]
-- [[Tally_1]] - `references` [EXTRACTED]
-- [[faces_13]] - `defines` [EXTRACTED]
+- [[Tally_2]] - `references` [EXTRACTED]
+- [[faces_14]] - `defines` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
 - [[sample_leaf()]] - `references` [EXTRACTED]
 - [[sampled]] - `defines` [EXTRACTED]
-- [[vector_86]] - `references` [EXTRACTED]
+- [[vector_102]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_334

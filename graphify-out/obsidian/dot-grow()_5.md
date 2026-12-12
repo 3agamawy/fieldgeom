@@ -48,10 +48,10 @@ tags:
 - [[dot-check()]] - `calls` [INFERRED]
 - [[dot-give_back()_1]] - `calls` [INFERRED]
 - [[dot-ok()_1]] - `calls` [INFERRED]
-- [[dot-open()]] - `calls` [INFERRED]
+- [[dot-open()_1]] - `calls` [INFERRED]
 - [[dot-stretch()_1]] - `calls` [EXTRACTED]
-- [[dot-take()_4]] - `calls` [EXTRACTED]
+- [[dot-take()_5]] - `calls` [EXTRACTED]
 - [[Array]] - `method` [EXTRACTED]
-- [[size_t_57]] - `references` [EXTRACTED]
+- [[size_t_65]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

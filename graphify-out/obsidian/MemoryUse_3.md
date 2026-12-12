@@ -17,6 +17,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[dot-memory()_2]] - `references` [EXTRACTED]
+- [[dot-memory()_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_142

@@ -70,7 +70,7 @@ bool face_json(const api::Scene& scene, const eval::PatchId& patch, JsonWriter& 
 - [[dot-face()_6]] - `calls` [INFERRED]
 - [[JsonWriter]] - `references` [EXTRACTED]
 - [[PatchId]] - `references` [EXTRACTED]
-- [[Scene_23]] - `references` [EXTRACTED]
+- [[Scene_35]] - `references` [EXTRACTED]
 - [[edge_json()]] - `calls` [EXTRACTED]
 - [[face.cpp]] - `contains` [EXTRACTED]
 - [[surface_json()]] - `calls` [EXTRACTED]

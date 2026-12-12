@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/probe.cpp"
+source_file: "tests/scene_support.h"
 type: "code"
-community: "Community 206"
-location: "L107"
+community: "Community 178"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_206
+  - community/Community_178
 ---
 
 # node
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:107](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:107)
+in [[scene_support.h]] · [tests/scene_support.h:102](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:102)
 
 ```cpp
-  const graph::Node* node = nullptr;  // the primitive, where the surface is not an imported one
+  NodeId node;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Named]] - `defines` [EXTRACTED]
+- [[Placed_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_206
+#graphify/code #graphify/EXTRACTED #community/Community_178

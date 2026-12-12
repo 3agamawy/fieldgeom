@@ -17,16 +17,11 @@ tags:
 **Why:** A model with a few unsupported faces loads and says unknown only near them
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.4 Sign
-> **Fallback and independent check.** Counting boundary crossings along straight rays from `p`. The
-> kernel already has what it needs for that (ray against plane, cylinder, cone, sphere and torus,
-> followed by the in-trim test). It is used in three places: at the marked features, as a
-> second opinion in the tests, and in the P6 report on real files. If real files show gaps that ray
-> counting cannot tolerate, the generalized winding number is the replacement (Jacobson 2013;
-> Spainhour and Weiss 2025 for curved faces). It is not the primary method because it is global,
-> approximate and slow: one accelerated example in Spainhour 2026 takes about two seconds for 125,000
-> points on 14 CPU threads.
+> Where the rule cannot decide: an edge or vertex where two faces fold back onto each other, so that
+> their normals cancel. Such features are found at import and marked. For a closest point on one of
+> them the leaf uses the fallback.
 
-Open in VS Code: [docs/ARCHITECTURE.md:453](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:453)
+Open in VS Code: [docs/ARCHITECTURE.md:454](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:454)
 <!-- context:end -->
 
 ## Connections

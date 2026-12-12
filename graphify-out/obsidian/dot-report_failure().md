@@ -28,7 +28,7 @@ in [[part21.cpp]] · [src/step/part21.cpp:211](vscode://file/C:/Users/3agamawy/f
 - [[dot-run()]] - `calls` [EXTRACTED]
 - [[Parser_1]] - `method` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_18]] - `references` [EXTRACTED]
-- [[uint64_t_14]] - `references` [EXTRACTED]
+- [[uint32_t_34]] - `references` [EXTRACTED]
+- [[uint64_t_58]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_187

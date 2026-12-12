@@ -31,9 +31,9 @@ in [[table.cpp]] · [src/boundary/table.cpp:267](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[dot-inside()_1]] - `calls` [EXTRACTED]
 - [[Builder_1]] - `method` [EXTRACTED]
-- [[Piece_3]] - `references` [EXTRACTED]
+- [[Piece_4]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[holds()]] - `calls` [EXTRACTED]
-- [[value()_1]] - `calls` [INFERRED]
+- [[holds()_1]] - `calls` [EXTRACTED]
+- [[value()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

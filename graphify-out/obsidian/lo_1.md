@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch.cpp"
+source_file: "include/fieldgeom/core/interval_math.h"
 type: "code"
-community: "Community 153"
-location: "L670"
+community: "Community 136"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_136
 ---
 
 # lo
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.cpp]] · [src/brep/patch.cpp:670](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:670)
+in [[interval_math.h]] · [include/fieldgeom/core/interval_math.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval_math.h:42)
 
 ```cpp
-    double lo;
+  R lo;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Found]] - `defines` [EXTRACTED]
+- [[Bounds]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_136

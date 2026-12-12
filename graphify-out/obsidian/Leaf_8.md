@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 210"
+community: "Community 224"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_210
+  - community/Community_224
 ---
 
 # Leaf
@@ -13,10 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[graphfingerprint.cpp]] · [src/graph/fingerprint.cpp:20](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/fingerprint.cpp:20)
+
+```cpp
+// The graph as a tree, with every transform and scale carried down into the primitives.
+enum class Op : std::uint8_t { Leaf, Min, Max, Negate, Grow };
+```
 <!-- context:end -->
 
 ## Connections
-- [[dot-cut()]] - `references` [EXTRACTED]
+- [[Op]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_210
+#graphify/code #graphify/EXTRACTED #community/Community_224

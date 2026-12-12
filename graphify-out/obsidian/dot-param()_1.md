@@ -33,8 +33,8 @@ in [[shapes.py]] · [python/fieldgeom/shapes.py:129](vscode://file/C:/Users/3aga
 - [[Param_1]] - `calls` [EXTRACTED]
 - [[ShapeError]] - `calls` [EXTRACTED]
 - [[_plain()]] - `calls` [EXTRACTED]
+- [[build()_1]] - `calls` [INFERRED]
 - [[build()_2]] - `calls` [INFERRED]
-- [[build()_3]] - `calls` [INFERRED]
 - [[rebuilt()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_47

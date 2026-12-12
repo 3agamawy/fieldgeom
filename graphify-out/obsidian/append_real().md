@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 239"
+community: "Community 152"
 location: "L1210"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_239
+  - community/Community_152
 ---
 
 # append_real()
@@ -31,6 +31,6 @@ void append_real(std::string& out, double d) {
 ## Connections
 - [[append_value()]] - `calls` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
-- [[string_60]] - `references` [EXTRACTED]
+- [[string_28]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_239
+#graphify/code #graphify/EXTRACTED #community/Community_152

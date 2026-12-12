@@ -63,12 +63,12 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:834](vscode://file/C:/
 - [[dot-is_finite()]] - `calls` [INFERRED]
 - [[dot-run()_4]] - `calls` [EXTRACTED]
 - [[Builder_2]] - `method` [EXTRACTED]
-- [[Face_5]] - `references` [EXTRACTED]
+- [[Face_7]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
-- [[hull()]] - `calls` [INFERRED]
+- [[is_finite()]] - `calls` [INFERRED]
 - [[point_on()]] - `calls` [INFERRED]
 - [[steps_along()]] - `calls` [INFERRED]
-- [[string_26]] - `references` [EXTRACTED]
-- [[vector_27]] - `references` [EXTRACTED]
+- [[string_27]] - `references` [EXTRACTED]
+- [[vector_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

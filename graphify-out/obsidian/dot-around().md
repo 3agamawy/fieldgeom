@@ -39,7 +39,7 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:628](vscode://file/C:
     }
     const double dr = t.r - s.r;
     const double dz = t.z - s.z;
-    const double far = std::hypot(dr, dz);
+    const double far = hypot2(dr, dz);
     if (far < kTouch || far > s.radius + t.radius - kTouch ||
         far < std::fabs(s.radius - t.radius) + kTouch) {
       return;
@@ -60,5 +60,6 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:628](vscode://file/C:
 - [[Finder]] - `method` [EXTRACTED]
 - [[Surface_1]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[hypot2()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

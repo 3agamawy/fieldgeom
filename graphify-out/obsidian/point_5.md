@@ -1,12 +1,12 @@
 ---
-source_file: "tests/brep_support.h"
+source_file: "src/view/witness.cpp"
 type: "code"
-community: "Community 175"
-location: "L302"
+community: "Community 14"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_175
+  - community/Community_14
 ---
 
 # point
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brep_support.h]] · [tests/brep_support.h:302](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:302)
+in [[witness.cpp]] · [src/view/witness.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/witness.cpp:26)
 
 ```cpp
-  Vec3 point;
+  Vec3 at;           // where the field is asked next
+  Vec3 point;        // the candidate
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FacePoint]] - `defines` [EXTRACTED]
+- [[Seeker]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_175
+#graphify/code #graphify/EXTRACTED #community/Community_14

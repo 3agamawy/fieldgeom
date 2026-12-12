@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 96"
-location: "L983"
+community: "Community 44"
+location: "L982"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_96
+  - community/Community_44
 ---
 
 # Bricks::view()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::Bricks::view` · in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:983](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:983)
+`fg::brep::Bricks::view` · in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:982](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:982)
 
 ```cpp
 brick::View Bricks::view() const {
@@ -33,8 +33,8 @@ brick::View Bricks::view() const {
 ## Connections
 - [[dot-data()]] - `calls` [EXTRACTED]
 - [[Bricks]] - `method` [EXTRACTED]
-- [[View_18]] - `references` [EXTRACTED]
+- [[View_16]] - `references` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[patches_of()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/EXTRACTED #community/Community_44

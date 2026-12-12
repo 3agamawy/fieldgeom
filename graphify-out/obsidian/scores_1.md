@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/simulate.h"
+source_file: "bench/speed_check.cpp"
 type: "code"
-community: "Community 194"
-location: "L64"
+community: "Community 82"
+location: "L210"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_194
+  - community/Community_82
 ---
 
 # scores
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/simulate.h:64)
+in [[speed_check.cpp]] · [bench/speed_check.cpp:210](vscode://file/C:/Users/3agamawy/fieldgeom/bench/speed_check.cpp:210)
 
 ```cpp
-  // All motions of the first version, then those of the next.
-  std::vector<MotionScore> scores;
+  std::vector<brick::Score> scores;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SimulationResult]] - `defines` [EXTRACTED]
+- [[Runs]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_194
+#graphify/code #graphify/EXTRACTED #community/Community_82

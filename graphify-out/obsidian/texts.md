@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/build.mjs"
 type: "code"
-community: "Community 93"
+community: "Community 437"
 location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_437
 ---
 
 # texts
@@ -28,4 +28,4 @@ const texts = packages.map((p) => {
 ## Connections
 - [[build.mjs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Community_437

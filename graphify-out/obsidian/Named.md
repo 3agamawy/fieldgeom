@@ -2,7 +2,7 @@
 source_file: "apps/fg/probe.cpp"
 type: "code"
 community: "Community 206"
-location: "L101"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:101](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:101)
+in [[probe.cpp]] · [apps/fg/probe.cpp:105](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:105)
 
 ```cpp
 // What a sample's patch is, in the words of the file.
@@ -32,22 +32,22 @@ struct Named {
 <!-- context:end -->
 
 ## Connections
-- [[Face_13]] - `references` [EXTRACTED]
+- [[Face_11]] - `references` [EXTRACTED]
 - [[Feature]] - `references` [EXTRACTED]
-- [[Node_8]] - `references` [EXTRACTED]
+- [[Node_11]] - `references` [EXTRACTED]
 - [[Owner]] - `references` [EXTRACTED]
-- [[Part_7]] - `references` [EXTRACTED]
+- [[Part_10]] - `references` [EXTRACTED]
 - [[PatchInfo]] - `references` [EXTRACTED]
-- [[face_14]] - `defines` [EXTRACTED]
-- [[feature_2]] - `defines` [EXTRACTED]
+- [[face_12]] - `defines` [EXTRACTED]
+- [[feature_3]] - `defines` [EXTRACTED]
 - [[info_1]] - `defines` [EXTRACTED]
 - [[name()]] - `references` [EXTRACTED]
-- [[node_9]] - `defines` [EXTRACTED]
+- [[node_12]] - `defines` [EXTRACTED]
 - [[occurrence_1]] - `defines` [EXTRACTED]
-- [[owner_1]] - `defines` [EXTRACTED]
-- [[part_8]] - `defines` [EXTRACTED]
+- [[owner_2]] - `defines` [EXTRACTED]
+- [[part_11]] - `defines` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
-- [[string_16]] - `references` [EXTRACTED]
-- [[surface_12]] - `defines` [EXTRACTED]
+- [[string_15]] - `references` [EXTRACTED]
+- [[surface_10]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_206

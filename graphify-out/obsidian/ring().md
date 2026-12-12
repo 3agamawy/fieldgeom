@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 74"
+community: "Community 20"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_20
 ---
 
 # ring()
@@ -24,12 +24,12 @@ double ring(const Vec3& l) { return std::sqrt(l.x * l.x + l.y * l.y); }
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
-- [[meet()_1]] - `calls` [EXTRACTED]
+- [[meet()]] - `calls` [EXTRACTED]
 - [[normal()]] - `calls` [EXTRACTED]
 - [[outline()_1]] - `calls` [EXTRACTED]
 - [[pipe_and_bend()]] - `calls` [EXTRACTED]
 - [[roundness()]] - `calls` [EXTRACTED]
-- [[same()_3]] - `calls` [EXTRACTED]
-- [[value()_1]] - `calls` [EXTRACTED]
+- [[same()_2]] - `calls` [EXTRACTED]
+- [[value()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_20

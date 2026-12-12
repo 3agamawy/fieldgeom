@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "src/feature/recognise.cpp"
 type: "code"
-community: "Community 39"
-location: "L153"
+community: "Community 343"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_343
 ---
 
 # exact
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:153](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:153)
+in [[recognise.cpp]] · [src/feature/recognise.cpp:75](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/recognise.cpp:75)
 
 ```cpp
-  PartsT<double> exact;
+  bool exact = true;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Batch]] - `defines` [EXTRACTED]
+- [[Wall_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_343

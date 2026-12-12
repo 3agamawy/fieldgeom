@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 294"
+community: "Community 185"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_294
+  - community/Community_185
 ---
 
 # evaluator.h
@@ -167,14 +167,27 @@ Opening comment:
 - [[api_test.cpp]] - `imports` [EXTRACTED]
 - [[assembly_test.cpp]] - `imports` [EXTRACTED]
 - [[boundary_test.cpp]] - `imports` [EXTRACTED]
+- [[cells.h]] - `imports` [EXTRACTED]
+- [[checks.h]] - `imports` [EXTRACTED]
+- [[cli_test.cpp]] - `imports` [EXTRACTED]
+- [[compare.h]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
+- [[curvature_test.cpp]] - `imports` [EXTRACTED]
 - [[curve_edges_test.cpp]] - `imports` [EXTRACTED]
+- [[dfm.h]] - `imports` [EXTRACTED]
+- [[dfm_test.cpp]] - `imports` [EXTRACTED]
+- [[direct.h]] - `imports` [EXTRACTED]
+- [[edit.cpp]] - `imports` [EXTRACTED]
+- [[edit_test.cpp]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[eval_test.cpp]] - `imports` [EXTRACTED]
+- [[export.h]] - `imports` [EXTRACTED]
+- [[export_test.cpp]] - `imports` [EXTRACTED]
 - [[face_set_test.cpp]] - `imports` [EXTRACTED]
 - [[faces.h]] - `imports` [EXTRACTED]
 - [[far_from_origin_test.cpp]] - `imports` [EXTRACTED]
 - [[featurecheck.cpp]] - `imports` [EXTRACTED]
+- [[fgchecks.cpp]] - `imports` [EXTRACTED]
 - [[field_apart_test.cpp]] - `imports` [EXTRACTED]
 - [[formula_gaps.cpp]] - `imports` [EXTRACTED]
 - [[gpu_evaluator.h]] - `imports` [EXTRACTED]
@@ -185,17 +198,22 @@ Opening comment:
 - [[probe.h]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
+- [[querycurvature.h]] - `imports` [EXTRACTED]
 - [[reference.cpp]] - `imports` [EXTRACTED]
+- [[scan_test.cpp]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[seam_free_test.cpp]] - `imports` [EXTRACTED]
 - [[service_test.cpp]] - `imports` [EXTRACTED]
 - [[shape_fingerprint_test.cpp]] - `imports` [EXTRACTED]
 - [[shape_test.cpp]] - `imports` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
-- [[span_37]] - `imports` [EXTRACTED]
+- [[span_45]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
-- [[to_string()]] - `contains` [EXTRACTED]
+- [[surface_paths.cpp]] - `imports` [EXTRACTED]
+- [[to_string()_4]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
+- [[view_test.cpp]] - `imports` [EXTRACTED]
+- [[witness.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_294
+#graphify/code #graphify/EXTRACTED #community/Community_185

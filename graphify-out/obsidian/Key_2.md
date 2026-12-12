@@ -1,12 +1,11 @@
 ---
-source_file: "src/core/own_frame.cpp"
+source_file: ""
 type: "code"
-community: "Community 344"
-location: "L16"
+community: "Community 145"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_344
+  - community/Community_145
 ---
 
 # Key
@@ -14,14 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[own_frame.cpp]] · [src/core/own_frame.cpp:16](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/own_frame.cpp:16)
-
-```cpp
-using Key = std::array<std::int64_t, 3>;
-```
+A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
 <!-- context:end -->
 
 ## Connections
-- [[own_frame.cpp]] - `contains` [EXTRACTED]
+- [[dot-key()_2]] - `references` [EXTRACTED]
+- [[Cutter]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_344
+#graphify/code #graphify/EXTRACTED #community/Community_145

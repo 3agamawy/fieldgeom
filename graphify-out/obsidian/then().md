@@ -32,7 +32,7 @@ inline IAffine then(const IAffine& a, const IAffine& b) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-linear()_1]] - `calls` [INFERRED]
+- [[dot-linear()_2]] - `calls` [INFERRED]
 - [[dot-lower()]] - `calls` [INFERRED]
 - [[IAffine]] - `references` [EXTRACTED]
 - [[ivec.h]] - `contains` [EXTRACTED]

@@ -104,15 +104,15 @@ std::string to_json(const BuildInfo& build, const Options& options,
 ## Connections
 - [[BuildInfo]] - `references` [EXTRACTED]
 - [[Options]] - `references` [EXTRACTED]
-- [[Result_4]] - `references` [EXTRACTED]
+- [[Result_3]] - `references` [EXTRACTED]
 - [[append_key()]] - `calls` [EXTRACTED]
 - [[append_number()]] - `calls` [EXTRACTED]
 - [[append_string()_1]] - `calls` [EXTRACTED]
 - [[harness.cpp]] - `contains` [EXTRACTED]
-- [[int64_t_5]] - `references` [EXTRACTED]
+- [[int64_t_4]] - `references` [EXTRACTED]
 - [[run()_3]] - `calls` [EXTRACTED]
-- [[string_70]] - `references` [EXTRACTED]
-- [[uint64_t_27]] - `references` [EXTRACTED]
-- [[vector_72]] - `references` [EXTRACTED]
+- [[string_76]] - `references` [EXTRACTED]
+- [[uint64_t_37]] - `references` [EXTRACTED]
+- [[vector_85]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_276

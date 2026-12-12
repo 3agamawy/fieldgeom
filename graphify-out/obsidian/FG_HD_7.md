@@ -17,7 +17,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[dot-operator()()_7]] - `references` [EXTRACTED]
+- [[dot-operator()()_8]] - `references` [EXTRACTED]
 - [[along()_2]] - `references` [EXTRACTED]
 - [[evaluate()_5]] - `references` [EXTRACTED]
 - [[finish_radial()]] - `references` [EXTRACTED]
@@ -30,7 +30,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[radial()_1]] - `references` [EXTRACTED]
 - [[settle_side()]] - `references` [EXTRACTED]
 - [[side_of()_1]] - `references` [EXTRACTED]
-- [[size_of()_1]] - `references` [EXTRACTED]
+- [[size_of()_2]] - `references` [EXTRACTED]
 - [[size_of_face()]] - `references` [EXTRACTED]
 - [[stduint32_t cell_at()]] - `references` [EXTRACTED]
 - [[stduint32_t cell_of()]] - `references` [EXTRACTED]

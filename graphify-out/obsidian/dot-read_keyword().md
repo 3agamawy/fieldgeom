@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 152"
+community: "Community 187"
 location: "L191"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Community_187
 ---
 
 # .read_keyword()
@@ -36,6 +36,6 @@ in [[part21.cpp]] · [src/step/part21.cpp:191](vscode://file/C:/Users/3agamawy/f
 - [[is_lower()]] - `calls` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
 - [[to_upper()]] - `calls` [EXTRACTED]
-- [[uint32_t_18]] - `references` [EXTRACTED]
+- [[uint32_t_34]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/Community_187

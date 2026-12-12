@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 54"
-location: "L187"
+location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Job::Core::finish` · in [[engine.cpp]] · [src/api/engine.cpp:187](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:187)
+`fg::api::Job::Core::finish` · in [[engine.cpp]] · [src/api/engine.cpp:188](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:188)
 
 ```cpp
   void finish(JobState state) {
@@ -31,6 +31,6 @@ tags:
 - [[dot-start()_1]] - `calls` [EXTRACTED]
 - [[JobCore]] - `method` [EXTRACTED]
 - [[JobState]] - `references` [EXTRACTED]
-- [[to_string()_3]] - `calls` [EXTRACTED]
+- [[to_string()_8]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_54

@@ -31,7 +31,7 @@ tags:
 ## Connections
 - [[dot-invalid()_1]] - `calls` [EXTRACTED]
 - [[dot-larger()]] - `calls` [EXTRACTED]
-- [[B_10]] - `references` [EXTRACTED]
+- [[B_16]] - `references` [EXTRACTED]
 - [[FG_IM]] - `references` [EXTRACTED]
 - [[IntervalMath]] - `method` [EXTRACTED]
 - [[sqrt_down()]] - `calls` [EXTRACTED]

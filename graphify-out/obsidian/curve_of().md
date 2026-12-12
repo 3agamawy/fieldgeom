@@ -24,9 +24,9 @@ const brep::Curve* curve_of(const brep::Model& m, const brep::Edge& e) {
 <!-- context:end -->
 
 ## Connections
-- [[Curve_15]] - `references` [EXTRACTED]
-- [[Edge_16]] - `references` [EXTRACTED]
-- [[Model_24]] - `references` [EXTRACTED]
+- [[Curve_16]] - `references` [EXTRACTED]
+- [[Edge_14]] - `references` [EXTRACTED]
+- [[Model_23]] - `references` [EXTRACTED]
 - [[cone_ends()]] - `calls` [EXTRACTED]
 - [[edge_json()]] - `calls` [EXTRACTED]
 - [[face.cpp]] - `contains` [EXTRACTED]

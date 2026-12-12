@@ -102,7 +102,7 @@ class Solid:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_4]] - `method` [EXTRACTED]
+- [[dot-__init__()_5]] - `method` [EXTRACTED]
 - [[dot-_c()]] - `method` [EXTRACTED]
 - [[dot-_s()]] - `method` [EXTRACTED]
 - [[dot-all_shells()]] - `method` [EXTRACTED]
@@ -111,7 +111,7 @@ class Solid:
 - [[dot-cyl()]] - `method` [EXTRACTED]
 - [[dot-e()]] - `method` [EXTRACTED]
 - [[dot-ellipse()]] - `method` [EXTRACTED]
-- [[dot-ends()]] - `method` [EXTRACTED]
+- [[dot-ends()_1]] - `method` [EXTRACTED]
 - [[dot-f()]] - `method` [EXTRACTED]
 - [[dot-hyperbola()]] - `method` [EXTRACTED]
 - [[dot-line()_2]] - `method` [EXTRACTED]

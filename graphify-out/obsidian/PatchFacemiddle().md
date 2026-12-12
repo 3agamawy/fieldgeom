@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 190"
-location: "L596"
+community: "Community 116"
+location: "L595"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_116
 ---
 
 # PatchFace::middle()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchFace::middle` · in [[patch.cpp]] · [src/brep/patch.cpp:596](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:596)
+`fg::brep::PatchFace::middle` · in [[patch.cpp]] · [src/brep/patch.cpp:595](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:595)
 
 ```cpp
 bool PatchFace::middle(std::size_t leaf, Vec3& at, Vec3& normal) const {
@@ -37,8 +37,10 @@ bool PatchFace::middle(std::size_t leaf, Vec3& at, Vec3& normal) const {
 - [[dot-inside()]] - `calls` [EXTRACTED]
 - [[PatchFace]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[cross()_4]] - `calls` [INFERRED]
+- [[norm()_2]] - `calls` [INFERRED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
 - [[point_at()]] - `calls` [EXTRACTED]
-- [[size_t_17]] - `references` [EXTRACTED]
+- [[size_t_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_116

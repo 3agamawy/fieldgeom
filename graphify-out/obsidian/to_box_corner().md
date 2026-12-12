@@ -1,0 +1,33 @@
+---
+source_file: "tests/export_test.cpp"
+type: "code"
+community: "Community 28"
+location: "L64"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_28
+---
+
+# to_box_corner()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[export_test.cpp]] · [tests/export_test.cpp:64](vscode://file/C:/Users/3agamawy/fieldgeom/tests/export_test.cpp:64)
+
+```cpp
+double to_box_corner(const Vec3& q, const Vec3& c, const Vec3& h) {
+  const double d[3] = {std::abs(q.x - c.x) - h.x, std::abs(q.y - c.y) - h.y,
+                       std::abs(q.z - c.z) - h.z};
+  return std::sqrt(d[0] * d[0] + d[1] * d[1] + d[2] * d[2]);
+}
+```
+<!-- context:end -->
+
+## Connections
+- [[TEST()_22]] - `calls` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[export_test.cpp]] - `contains` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_28

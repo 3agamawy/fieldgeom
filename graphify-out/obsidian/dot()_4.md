@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 23"
-location: "L46"
+community: "Community 277"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_277
 ---
 
 # dot()
@@ -14,23 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:46](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:46)
+in [[freeform_trial.cu]] · [bench/freeform_trial.cu:36](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:36)
 
-```python
-def dot(a, b):
-    return a[0] * b[0] + a[1] * b[1] + a[2] * b[2]
+```text
+__device__ float dot(float3 a, float3 b) { return a.x * b.x + a.y * b.y + a.z * b.z; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[curve_param()]] - `calls` [EXTRACTED]
-- [[cut_cone_solid()]] - `calls` [EXTRACTED]
-- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[inverse()_1]] - `calls` [EXTRACTED]
-- [[make_frame()_1]] - `calls` [EXTRACTED]
-- [[norm()_3]] - `calls` [EXTRACTED]
-- [[point_line_distance()]] - `calls` [EXTRACTED]
-- [[surf_project()]] - `calls` [EXTRACTED]
-- [[tw()]] - `calls` [EXTRACTED]
+- [[dot-across()_1]] - `calls` [INFERRED]
+- [[dot-product()_2]] - `calls` [INFERRED]
+- [[float3]] - `references` [EXTRACTED]
+- [[freeform_trial.cu]] - `contains` [EXTRACTED]
+- [[look()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_277

@@ -47,7 +47,7 @@ void Reader::resolve_usage(Inst usage) {
 - [[dot-diag()]] - `calls` [EXTRACTED]
 - [[dot-follow()]] - `calls` [EXTRACTED]
 - [[dot-is()]] - `calls` [EXTRACTED]
-- [[dot-label()]] - `calls` [EXTRACTED]
+- [[dot-label()_1]] - `calls` [EXTRACTED]
 - [[dot-reported()]] - `calls` [EXTRACTED]
 - [[dot-unusable()]] - `calls` [EXTRACTED]
 - [[dot-use()_7]] - `calls` [EXTRACTED]

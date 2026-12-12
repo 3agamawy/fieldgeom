@@ -29,6 +29,7 @@ tags:
 - [[face_set_build.cpp]] - `imports` [EXTRACTED]
 - [[face_work.cpp]] - `imports` [EXTRACTED]
 - [[far_from_origin_test.cpp]] - `imports` [EXTRACTED]
+- [[fgchecks.cpp]] - `imports` [EXTRACTED]
 - [[fgmain.cpp]] - `imports` [EXTRACTED]
 - [[formula_gaps.cpp]] - `imports` [EXTRACTED]
 - [[freeform_trial.cpp]] - `imports` [EXTRACTED]
@@ -39,6 +40,7 @@ tags:
 - [[part21_test.cpp]] - `imports` [EXTRACTED]
 - [[patch_test.cpp]] - `imports` [EXTRACTED]
 - [[primitive.cpp]] - `imports` [EXTRACTED]
+- [[probe.cpp]] - `imports` [EXTRACTED]
 - [[reader_fuzz_test.cpp]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[report.cpp]] - `imports` [EXTRACTED]
@@ -50,5 +52,6 @@ tags:
 - [[source.cpp]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
 - [[spline_test.cpp]] - `imports` [EXTRACTED]
+- [[surface_paths.cpp]] - `imports` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Community_92

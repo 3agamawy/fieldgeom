@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/tessellate.h"
+source_file: "include/fieldgeom/brep/fingerprint.h"
 type: "code"
-community: "Community 363"
-location: "L55"
+community: "Community 432"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_363
+  - community/Community_432
 ---
 
 # frame
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.h]] · [include/fieldgeom/brep/tessellate.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/tessellate.h:55)
+in [[brepfingerprint.h]] · [include/fieldgeom/brep/fingerprint.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/fingerprint.h:25)
 
 ```cpp
-  struct Arc {  // an edge on a circle or an ellipse: frame.origin + a cos t x + b sin t y
-    Frame3 frame;
+  std::string missing;    // what, when it is not complete
+  std::string equation;   // the text, with the code in it
+  Frame3 frame;           // the part's own frame, in the coordinates of the model
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Arc]] - `defines` [EXTRACTED]
+- [[Fingerprint]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_363
+#graphify/code #graphify/EXTRACTED #community/Community_432

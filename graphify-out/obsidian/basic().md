@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/face.cpp"
 type: "code"
-community: "Community 324"
+community: "Community 57"
 location: "L288"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_324
+  - community/Community_57
 ---
 
 # basic()
@@ -24,9 +24,9 @@ bool basic(graph::Kind kind) {
 <!-- context:end -->
 
 ## Connections
-- [[Kind_25]] - `references` [EXTRACTED]
+- [[Kind_40]] - `references` [EXTRACTED]
 - [[design_face_json()]] - `calls` [EXTRACTED]
 - [[face.cpp]] - `contains` [EXTRACTED]
 - [[side_name()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_324
+#graphify/code #graphify/EXTRACTED #community/Community_57

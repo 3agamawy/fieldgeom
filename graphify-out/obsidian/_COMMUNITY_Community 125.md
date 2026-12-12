@@ -21,7 +21,7 @@ Where its members come from:
 - [[XLoop]] - code - tests/reader_test.cpp
 - [[coedges]] - code - tests/reader_test.cpp
 - [[edge_4]] - code - tests/reader_test.cpp
-- [[id_2]] - code - tests/reader_test.cpp
+- [[id_1]] - code - tests/reader_test.cpp
 - [[loops]] - code - tests/reader_test.cpp
 - [[reversed]] - code - tests/reader_test.cpp
 - [[same]] - code - tests/reader_test.cpp
@@ -38,7 +38,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 344]]
+- 4 edges to [[_COMMUNITY_Community 80]]
 - 3 edges to [[_COMMUNITY_Community 197]]
 - 2 edges to [[_COMMUNITY_Community 126]]
 - 2 edges to [[_COMMUNITY_Community 287]]

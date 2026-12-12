@@ -27,15 +27,24 @@ export function mm(v: number | null | undefined, digits = 6): string {
 <!-- context:end -->
 
 ## Connections
+- [[DocumentPanel()]] - `calls` [EXTRACTED]
 - [[Readout()_1]] - `calls` [EXTRACTED]
 - [[Report()]] - `calls` [EXTRACTED]
 - [[Workspace()]] - `calls` [EXTRACTED]
+- [[dfmLines()]] - `calls` [EXTRACTED]
+- [[doc.ts]] - `imports` [EXTRACTED]
+- [[document.tsx]] - `imports` [EXTRACTED]
 - [[faceLines()]] - `calls` [EXTRACTED]
 - [[len()]] - `calls` [EXTRACTED]
 - [[look.test.ts]] - `imports` [EXTRACTED]
 - [[look.ts]] - `contains` [EXTRACTED]
+- [[one()]] - `calls` [EXTRACTED]
 - [[panels.tsx]] - `imports` [EXTRACTED]
 - [[point()_2]] - `calls` [EXTRACTED]
+- [[pointsLine()]] - `calls` [EXTRACTED]
+- [[readOutLines()]] - `calls` [EXTRACTED]
+- [[roundLine()]] - `calls` [EXTRACTED]
+- [[roundNow()]] - `calls` [EXTRACTED]
 - [[sizeLines()]] - `calls` [EXTRACTED]
 - [[workspace.tsx]] - `imports` [EXTRACTED]
 

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 10
+members: 21
 ---
 
 # Community 313
 
-**Members:** 10 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,16 +14,27 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Reference()]] - code - src/eval/reference.cpp
-- [[dot-eval()_5]] - code - src/eval/reference.cpp
-- [[Reference]] - code - src/eval/reference.cpp
-- [[Sample_22]] - code
-- [[make_reference_evaluator()]] - code - src/eval/reference.cpp
-- [[program_]] - code - src/eval/reference.cpp
-- [[shared_ptr_24]] - code
-- [[span_26]] - code
-- [[threads__4]] - code - src/eval/reference.cpp
+- [[dot-memory()_1]] - code - bench/surface_paths.cpp
+- [[Bench]] - code - bench/surface_paths.cpp
+- [[Direct]] - code - bench/surface_paths.cpp
+- [[Engine_13]] - code
+- [[Mesh]] - code - bench/surface_paths.cpp
+- [[Points_1]] - code - bench/surface_paths.cpp
+- [[Scene_23]] - code
+- [[engine_12]] - code - bench/surface_paths.cpp
+- [[failed_1]] - code - bench/surface_paths.cpp
+- [[job_1]] - code - bench/surface_paths.cpp
+- [[job_2]] - code - bench/surface_paths.cpp
+- [[job_3]] - code - bench/surface_paths.cpp
+- [[rows]] - code - bench/surface_paths.cpp
+- [[seconds_3]] - code - bench/surface_paths.cpp
+- [[seconds_4]] - code - bench/surface_paths.cpp
+- [[seconds_5]] - code - bench/surface_paths.cpp
+- [[shared_ptr_25]] - code
+- [[threads_4]] - code - bench/surface_paths.cpp
+- [[uint32_t_68]] - code
 - [[unique_ptr_9]] - code
+- [[with_plate]] - code - bench/surface_paths.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,16 +44,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 90]]
-- 3 edges to [[_COMMUNITY_Community 51]]
-- 2 edges to [[_COMMUNITY_Community 211]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 221]]
+- 6 edges to [[_COMMUNITY_Community 398]]
+- 3 edges to [[_COMMUNITY_Community 374]]
+- 2 edges to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 386]]
+- 1 edge to [[_COMMUNITY_Community 138]]
+- 1 edge to [[_COMMUNITY_Community 384]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 - 1 edge to [[_COMMUNITY_Community 246]]
 
 ## Top bridge nodes
-- [[Reference]] - degree 9, connects to 4 communities
-- [[dot-eval()_5]] - degree 6, connects to 3 communities
-- [[make_reference_evaluator()]] - degree 5, connects to 3 communities
-- [[dot-Reference()]] - degree 3, connects to 1 community
-- [[span_26]] - degree 2, connects to 1 community
+- [[Bench]] - degree 17, connects to 4 communities
+- [[Direct]] - degree 10, connects to 4 communities
+- [[Points_1]] - degree 9, connects to 3 communities
+- [[Mesh]] - degree 8, connects to 2 communities
+- [[Scene_23]] - degree 4, connects to 1 community

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/boundary/table.h"
+source_file: "include/fieldgeom/feature/edit.h"
 type: "code"
-community: "Community 139"
-location: "L28"
+community: "Community 141"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_139
+  - community/Community_141
 ---
 
 # solid
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.h]] · [include/fieldgeom/boundary/table.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/boundary/table.h:28)
+in [[edit.h]] · [include/fieldgeom/feature/edit.h:57](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/edit.h:57)
 
 ```cpp
-  std::shared_ptr<const compile::Program> program;  // the design as one solid. Null: no table
-  std::shared_ptr<const brep::Model> model;         // its faces, edges and corners
-  std::shared_ptr<const brep::FaceSet> solid;       // the same, prepared for distances
+  graph::NodeId solid;             // the node of the imported solid
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Table]] - `defines` [EXTRACTED]
+- [[EditedRound]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_139
+#graphify/code #graphify/EXTRACTED #community/Community_141

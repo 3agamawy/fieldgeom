@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "include/fieldgeom/view/witness.h"
 type: "code"
-community: "Community 235"
-location: "L1069"
+community: "Community 14"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_235
+  - community/Community_14
 ---
 
 # pieces
@@ -14,15 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:1069](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:1069)
+in [[witness.h]] · [include/fieldgeom/view/witness.h:93](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/witness.h:93)
 
 ```cpp
-  // The freeform faces (brick_patch.h).
-  std::vector<Piece> pieces;
+  // Find where the piece of each point ends (Witness::ends), and let a witness on an edge take
+  // the face of one side. false: the points as the field names them, without ends, for a caller
+  // that counts or measures with the points and does not draw them: the field is asked less.
+  // A cache is filled again with the value it was made with.
+  bool pieces = true;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tables]] - `defines` [EXTRACTED]
+- [[WitnessOptions]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_235
+#graphify/code #graphify/EXTRACTED #community/Community_14

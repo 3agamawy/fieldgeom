@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "include/fieldgeom/io/source.h"
 type: "code"
-community: "Community 56"
-location: "L56"
+community: "Community 212"
+location: "L22"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_56
+  - community/Community_212
 ---
 
 # .size()
@@ -14,20 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchSurface::size` · in [[patch.h]] · [include/fieldgeom/brep/patch.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:56)
+`fg::io::ByteSource::size` · in [[source.h]] · [include/fieldgeom/io/source.h:22](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/source.h:22)
 
 ```cpp
-  int size() const { return (du + 1) * (dv + 1); }
+  // Total size in bytes.
+  virtual std::uint64_t size() const = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-leaves()]] - `calls` [EXTRACTED]
-- [[dot-patches()]] - `calls` [EXTRACTED]
-- [[PatchFacecut_into_leaves()]] - `calls` [INFERRED]
-- [[PatchFacefinish()]] - `calls` [INFERRED]
-- [[PatchFacegrow()]] - `calls` [INFERRED]
-- [[PatchSurface]] - `method` [EXTRACTED]
-- [[point_at()]] - `calls` [INFERRED]
+- [[dot-import()_3]] - `calls` [INFERRED]
+- [[dot-import()_2]] - `calls` [INFERRED]
+- [[ByteSource]] - `method` [EXTRACTED]
+- [[Engineload()]] - `calls` [INFERRED]
+- [[read_all()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_56
+#graphify/code #graphify/INFERRED #community/Community_212

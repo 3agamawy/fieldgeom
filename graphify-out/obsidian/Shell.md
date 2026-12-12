@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/model.h"
 type: "code"
-community: "Community 117"
+community: "Community 21"
 location: "L176"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_117
+  - community/Community_21
 ---
 
 # Shell
@@ -35,13 +35,13 @@ struct Shell {
 - [[any_same_way()]] - `references` [EXTRACTED]
 - [[brepmodel.h]] - `contains` [EXTRACTED]
 - [[check_shell()]] - `references` [EXTRACTED]
-- [[closed]] - `defines` [EXTRACTED]
-- [[faces_3]] - `defines` [EXTRACTED]
-- [[is_void]] - `defines` [EXTRACTED]
-- [[source]] - `defines` [EXTRACTED]
+- [[closed_2]] - `defines` [EXTRACTED]
+- [[faces_6]] - `defines` [EXTRACTED]
+- [[is_void_1]] - `defines` [EXTRACTED]
+- [[source_8]] - `defines` [EXTRACTED]
 - [[turn_loops()]] - `references` [EXTRACTED]
-- [[uint32_t_36]] - `references` [EXTRACTED]
-- [[vector_50]] - `references` [EXTRACTED]
+- [[uint32_t_37]] - `references` [EXTRACTED]
+- [[vector_53]] - `references` [EXTRACTED]
 - [[write_shell()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_117
+#graphify/code #graphify/EXTRACTED #community/Community_21

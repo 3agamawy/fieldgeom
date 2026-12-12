@@ -26,8 +26,8 @@ inline NodeId moved(Graph& g, NodeId n, Vec3 by) {
 ## Connections
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[TEST()_9]] - `calls` [INFERRED]
-- [[TEST()_32]] - `calls` [INFERRED]
+- [[TEST()_8]] - `calls` [INFERRED]
+- [[TEST()_36]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[box_between()]] - `calls` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]

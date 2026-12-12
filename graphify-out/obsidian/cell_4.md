@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "include/fieldgeom/view/witness.h"
 type: "code"
-community: "Community 39"
-location: "L168"
+community: "Community 138"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_39
+  - community/Community_138
 ---
 
 # cell
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:168](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:168)
+in [[witness.h]] · [include/fieldgeom/view/witness.h:66](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/witness.h:66)
 
 ```cpp
-  CellSum* cell;
+  eval::Status status = eval::Status::Unknown;  // of the field's answer at the point
+  double footprint = 0.0;  // every point of the surface in its cell is within this of it, mm
+  Cell cell;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Batch]] - `defines` [EXTRACTED]
+- [[Witness]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_39
+#graphify/code #graphify/EXTRACTED #community/Community_138

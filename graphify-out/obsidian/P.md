@@ -35,7 +35,7 @@ struct P {
 - [[dot-use_stays()]] - `references` [EXTRACTED]
 - [[Anchors]] - `references` [EXTRACTED]
 - [[Axial]] - `references` [EXTRACTED]
-- [[Corners]] - `references` [EXTRACTED]
+- [[Corners_1]] - `references` [EXTRACTED]
 - [[CurveT]] - `references` [EXTRACTED]
 - [[FaceSum]] - `references` [EXTRACTED]
 - [[FaceT]] - `references` [EXTRACTED]

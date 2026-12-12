@@ -14,7 +14,7 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Curve_18]] - code
+- [[Curve_19]] - code
 - [[Edge_19]] - code
 - [[conic_polyline()]] - code - src/brep/tessellate.cpp
 - [[cut()]] - code - src/brep/tessellate.cpp
@@ -30,8 +30,8 @@ Where its members come from:
 - [[steps_along()]] - code - src/brep/tessellate.cpp
 - [[stretch()]] - code - src/brep/tessellate.cpp
 - [[tessellate.cpp]] - code - src/brep/tessellate.cpp
-- [[usable()]] - code - src/brep/tessellate.cpp
-- [[vector_105]] - code
+- [[usable()_1]] - code - src/brep/tessellate.cpp
+- [[vector_134]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,15 +43,15 @@ SORT file.name ASC
 ## Connections to other communities
 - 10 edges to [[_COMMUNITY_Community 83]]
 - 8 edges to [[_COMMUNITY_Community 70]]
-- 8 edges to [[_COMMUNITY_Community 246]]
+- 8 edges to [[_COMMUNITY_Community 28]]
 - 4 edges to [[_COMMUNITY_Community 117]]
 - 3 edges to [[_COMMUNITY_Community 225]]
 - 2 edges to [[_COMMUNITY_Community 151]]
-- 2 edges to [[_COMMUNITY_Community 190]]
+- 2 edges to [[_COMMUNITY_Community 116]]
 - 2 edges to [[_COMMUNITY_Community 41]]
 - 1 edge to [[_COMMUNITY_Community 354]]
-- 1 edge to [[_COMMUNITY_Community 344]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 184]]
 - 1 edge to [[_COMMUNITY_Community 368]]
 
 ## Top bridge nodes

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/fingerprint.h"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 233"
-location: "L28"
+community: "Community 143"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_233
+  - community/Community_143
 ---
 
 # place
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.h]] · [include/fieldgeom/graph/fingerprint.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/fingerprint.h:28)
+in [[program.h]] · [include/fieldgeom/compile/program.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:65)
 
 ```cpp
-  std::string place;  // where a Transform at the root puts the part. Empty: nowhere else
+  Placement place;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Fingerprint_1]] - `defines` [EXTRACTED]
+- [[Leaf]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_233
+#graphify/code #graphify/EXTRACTED #community/Community_143

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 27"
-location: "L47"
+community: "Community 143"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_143
 ---
 
 # Placement
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::compile::Placement` · in [[program.h]] · [include/fieldgeom/compile/program.h:47](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:47)
+`fg::compile::Placement` · in [[program.h]] · [include/fieldgeom/compile/program.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:48)
 
 ```cpp
 // How a leaf sits in the world. The map from world coordinates to the leaf's own frame is the
@@ -37,10 +37,10 @@ struct Placement {
 - [[Interval]] - `references` [EXTRACTED]
 - [[Leaf]] - `references` [EXTRACTED]
 - [[back]] - `defines` [EXTRACTED]
-- [[g_3]] - `defines` [EXTRACTED]
+- [[g_2]] - `defines` [EXTRACTED]
 - [[identity]] - `defines` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
 - [[stretch_2]] - `defines` [EXTRACTED]
 - [[to_local]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_143

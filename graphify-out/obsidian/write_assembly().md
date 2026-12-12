@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 199"
-location: "L1777"
+community: "Community 317"
+location: "L1915"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_199
+  - community/Community_317
 ---
 
 # write_assembly()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1777](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1777)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1915](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1915)
 
 ```python
 # ------------------------------------------------------------------------------------ assemblies
@@ -98,7 +98,7 @@ def write_assembly(out, fname, mechanism, swapped=False, cycle=False):
         occurrences.append((path, shape.name if shape.solids else '', to_root))
         for (name, child, t) in tree.get(shape.name, []):
 ```
-*… 7 more lines: [tools/gen_step_fixtures.py:1776-1862](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1776)*
+*… 7 more lines: [tools/gen_step_fixtures.py:1914-2000](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1914)*
 <!-- context:end -->
 
 ## Connections
@@ -112,9 +112,9 @@ def write_assembly(out, fname, mechanism, swapped=False, cycle=False):
 - [[expand()]] - `contains` [EXTRACTED]
 - [[frustum_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[main()_8]] - `calls` [EXTRACTED]
+- [[main()_6]] - `calls` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]
 - [[neg()]] - `calls` [EXTRACTED]
 - [[place()_4]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_199
+#graphify/code #graphify/EXTRACTED #community/Community_317

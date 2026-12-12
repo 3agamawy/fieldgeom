@@ -33,9 +33,9 @@ struct FootT {
 - [[P]] - `references` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
 - [[dist_2]] - `defines` [EXTRACTED]
-- [[ok_2]] - `defines` [EXTRACTED]
+- [[ok_3]] - `defines` [EXTRACTED]
 - [[q_2]] - `defines` [EXTRACTED]
-- [[rho_1]] - `defines` [EXTRACTED]
+- [[rho]] - `defines` [EXTRACTED]
 - [[stretch_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_318

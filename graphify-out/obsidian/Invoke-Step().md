@@ -1,12 +1,12 @@
 ---
 source_file: "tools/build.ps1"
 type: "code"
-community: "Community 73"
-location: "L63"
+community: "Community 9"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_9
 ---
 
 # Invoke-Step()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[toolsbuild.ps1]] · [tools/build.ps1:63](vscode://file/C:/Users/3agamawy/fieldgeom/tools/build.ps1:63)
+in [[toolsbuild.ps1]] · [tools/build.ps1:69](vscode://file/C:/Users/3agamawy/fieldgeom/tools/build.ps1:69)
 
 ```powershell
 function Invoke-Step([string]$Name, [scriptblock]$Body) {
@@ -28,4 +28,4 @@ function Invoke-Step([string]$Name, [scriptblock]$Body) {
 ## Connections
 - [[toolsbuild.ps1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_73
+#graphify/code #graphify/EXTRACTED #community/Community_9

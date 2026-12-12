@@ -28,8 +28,8 @@ std::shared_ptr<const brep::Model> DesignFaces::model() const {
 ## Connections
 - [[dot-get()_2]] - `calls` [EXTRACTED]
 - [[DesignFaces]] - `method` [EXTRACTED]
-- [[Model_18]] - `references` [EXTRACTED]
+- [[Model_15]] - `references` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_14]] - `references` [EXTRACTED]
+- [[shared_ptr_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_183

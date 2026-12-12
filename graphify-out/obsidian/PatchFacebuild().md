@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch_trim.cpp"
 type: "code"
-community: "Community 56"
+community: "Community 155"
 location: "L567"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_155
 ---
 
 # PatchFace::build()
@@ -78,9 +78,9 @@ const char* PatchFace::build(PatchSurface surface, double sense, std::span<const
 - [[BoundaryRun]] - `references` [EXTRACTED]
 - [[PatchFace]] - `method` [EXTRACTED]
 - [[PatchSurface]] - `references` [EXTRACTED]
-- [[box_of()_1]] - `calls` [EXTRACTED]
+- [[box_of()]] - `calls` [EXTRACTED]
+- [[dot()_5]] - `calls` [INFERRED]
 - [[patch_trim.cpp]] - `contains` [EXTRACTED]
-- [[point_at()_2]] - `calls` [INFERRED]
-- [[span_4]] - `references` [EXTRACTED]
+- [[span_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_155

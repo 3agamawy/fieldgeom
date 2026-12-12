@@ -5,7 +5,7 @@ community: "Community 150"
 location: "L94"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
+  - graphify/INFERRED
   - community/Community_150
 ---
 
@@ -44,14 +44,16 @@ Model load_model(api::Engine& engine, const std::string& file, const std::vector
 - [[Engine_8]] - `references` [EXTRACTED]
 - [[Engine_1]] - `references` [INFERRED]
 - [[LoadJob]] - `references` [INFERRED]
-- [[Model_8]] - `references` [EXTRACTED]
+- [[Model_6]] - `references` [EXTRACTED]
+- [[dfm()_1]] - `calls` [INFERRED]
 - [[edited()]] - `calls` [EXTRACTED]
 - [[features()]] - `calls` [INFERRED]
 - [[fgmodel.cpp]] - `contains` [EXTRACTED]
-- [[fingerprint()_2]] - `calls` [INFERRED]
+- [[fingerprint()_1]] - `calls` [INFERRED]
+- [[mesh()]] - `calls` [INFERRED]
 - [[probe()_1]] - `calls` [INFERRED]
 - [[simulate()_1]] - `calls` [INFERRED]
-- [[string_25]] - `references` [EXTRACTED]
-- [[vector_26]] - `references` [EXTRACTED]
+- [[string_26]] - `references` [EXTRACTED]
+- [[vector_27]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/INFERRED #community/Community_150

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/look.ts"
 type: "code"
-community: "Community 4"
+community: "Community 270"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_270
 ---
 
 # BOUND
@@ -23,9 +23,10 @@ export const BOUND: [Rgb, Rgb] = [hex('123a40'), hex('b5f2ea')];
 <!-- context:end -->
 
 ## Connections
+- [[doc.ts]] - `imports` [EXTRACTED]
 - [[look.test.ts]] - `imports` [EXTRACTED]
 - [[look.ts]] - `contains` [EXTRACTED]
 - [[viewport.ts]] - `imports` [EXTRACTED]
 - [[workspace.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_270

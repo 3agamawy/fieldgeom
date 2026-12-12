@@ -40,7 +40,7 @@ void read_conic(Line& line, Curve& c, bool circle_x) {
 <!-- context:end -->
 
 ## Connections
-- [[Curve_12]] - `references` [EXTRACTED]
+- [[Curve_15]] - `references` [EXTRACTED]
 - [[Line]] - `references` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[read_edge()]] - `calls` [EXTRACTED]

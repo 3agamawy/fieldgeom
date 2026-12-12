@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/gpu_evaluator.cpp"
+source_file: "tests/seam_free_test.cpp"
 type: "code"
-community: "Community 325"
-location: "L49"
+community: "Community 301"
+location: "L216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_325
+  - community/Community_301
 ---
 
 # card
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:49](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:49)
+in [[seam_free_test.cpp]] · [tests/seam_free_test.cpp:216](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:216)
 
 ```cpp
-  mutable std::unique_ptr<gpu::BrickEngine> card;
+  std::shared_ptr<fg::api::Engine> card;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[impl__1]] - `defines` [EXTRACTED]
+- [[Engines_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_325
+#graphify/code #graphify/EXTRACTED #community/Community_301

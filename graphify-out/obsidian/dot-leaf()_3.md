@@ -103,11 +103,13 @@ tags:
 ## Connections
 - [[dot-look()]] - `calls` [INFERRED]
 - [[dot-room()_1]] - `calls` [EXTRACTED]
-- [[dot-run()_13]] - `calls` [EXTRACTED]
-- [[Leaf_5]] - `references` [EXTRACTED]
+- [[dot-run()_17]] - `calls` [EXTRACTED]
+- [[Leaf_4]] - `references` [EXTRACTED]
 - [[PatchCrossing]] - `references` [EXTRACTED]
 - [[PatchFace]] - `references` [INFERRED]
 - [[PatchRay]] - `method` [EXTRACTED]
-- [[vector_32]] - `references` [EXTRACTED]
+- [[dot()_5]] - `calls` [INFERRED]
+- [[norm()_2]] - `calls` [INFERRED]
+- [[vector_34]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_158

@@ -47,10 +47,10 @@ double farthest_true_point(const Drawn& d, std::size_t count) {
 
 ## Connections
 - [[Drawn]] - `references` [EXTRACTED]
-- [[TEST()_33]] - `calls` [EXTRACTED]
-- [[distance_to_triangle()]] - `calls` [EXTRACTED]
+- [[TEST()_39]] - `calls` [EXTRACTED]
+- [[distance_to_triangle()_1]] - `calls` [EXTRACTED]
 - [[mesh_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_46]] - `references` [EXTRACTED]
+- [[size_t_56]] - `references` [EXTRACTED]
 - [[triangle()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_46

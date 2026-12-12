@@ -1,12 +1,12 @@
 ---
 source_file: "tests/prim_support.h"
 type: "code"
-community: "Community 14"
+community: "Community 178"
 location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_178
 ---
 
 # patches()
@@ -70,7 +70,7 @@ inline std::vector<Patch> patches(const Case& c) {
 - [[rect()]] - `calls` [EXTRACTED]
 - [[sample_surface()]] - `calls` [EXTRACTED]
 - [[surface_cloud()]] - `calls` [INFERRED]
-- [[turned()]] - `calls` [EXTRACTED]
-- [[vector_20]] - `references` [EXTRACTED]
+- [[turned()_1]] - `calls` [EXTRACTED]
+- [[vector_42]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_178

@@ -76,14 +76,14 @@ const char* pieces_of(const Model& m, const Edge& e, PieceCurve& out) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-undo()]] - `calls` [INFERRED]
+- [[dot-edge()_4]] - `calls` [INFERRED]
 - [[Edge_20]] - `references` [EXTRACTED]
-- [[Model_34]] - `references` [EXTRACTED]
+- [[Model_35]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[add_hyperbola()]] - `calls` [EXTRACTED]
 - [[add_parabola()]] - `calls` [EXTRACTED]
 - [[append()]] - `calls` [EXTRACTED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
-- [[refuse()]] - `calls` [EXTRACTED]
+- [[refuse()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

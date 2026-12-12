@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 25"
+community: "Community 342"
 location: "L350"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_342
 ---
 
 # .Maker()
@@ -27,10 +27,10 @@ in [[formula.cpp]] · [src/compile/formula.cpp:350](vscode://file/C:/Users/3agam
 <!-- context:end -->
 
 ## Connections
-- [[Formula_7]] - `references` [EXTRACTED]
+- [[Formula_11]] - `references` [EXTRACTED]
 - [[Maker]] - `method` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[make_formula()]] - `calls` [EXTRACTED]
-- [[string_65]] - `references` [EXTRACTED]
+- [[string_97]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_342

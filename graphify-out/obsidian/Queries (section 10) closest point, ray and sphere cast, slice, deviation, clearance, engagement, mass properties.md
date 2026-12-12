@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 33"
+community: "Community 3"
 location: "L921"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_3
 ---
 
 # Queries (section 10): closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties
@@ -14,12 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 2. Layers and modules
-> | Layer | Module | Namespace | Contents | Depends on |
-> |---|---|---|---|---|
-> | kernel | cache | `fg::cache` | spatial index interface and implementations | eval |
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 7. Spatial cache › 7.1 Interface
+> Queries see only this interface. The first implementation is an octree on the CPU. A hash grid of
+> bricks and a NanoVDB index grid are the candidates for the GPU. NanoVDB can now change its tree on
+> the GPU (Sifakis 2026), which a growing stock needs, and we would use it as an index and not as the
+> field itself. Its licence was checked as the brief asks: the OpenVDB repository, which contains
+> NanoVDB, carries the Apache License 2.0 (read from the repository on 2026-12-03). Nothing is built
+> on it before you say so, and gate G1 compares it with the hash grid.
 
-Open in VS Code: [docs/ARCHITECTURE.md:99](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:99)
+Open in VS Code: [docs/ARCHITECTURE.md:921](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:921)
 <!-- context:end -->
 
 ## Connections
@@ -38,4 +41,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:99](vscode://file/C:/Users/3agamawy/field
 - [[The witness check a bound becomes a certified distance when the siblings are tested at the closest point]] - `references` [EXTRACTED]
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_33
+#graphify/concept #graphify/EXTRACTED #community/Community_3

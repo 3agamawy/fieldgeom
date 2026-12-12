@@ -2,7 +2,7 @@
 source_file: "apps/web/src/panels.tsx"
 type: "code"
 community: "Community 107"
-location: "L11"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[panels.tsx]] · [apps/web/src/panels.tsx:11](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/panels.tsx:11)
+in [[panels.tsx]] · [apps/web/src/panels.tsx:12](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/panels.tsx:12)
 
 ```text
 function Fold({ title, open = false, children, className }: { title: ReactNode; open?: boolean; children: () => ReactNode; className?: string }) {
@@ -27,6 +27,7 @@ function Fold({ title, open = false, children, className }: { title: ReactNode; 
 ## Connections
 - [[Places()]] - `calls` [EXTRACTED]
 - [[Print()]] - `calls` [EXTRACTED]
+- [[Prints()]] - `calls` [EXTRACTED]
 - [[Report()]] - `calls` [EXTRACTED]
 - [[Tree()_1]] - `calls` [EXTRACTED]
 - [[panels.tsx]] - `contains` [EXTRACTED]

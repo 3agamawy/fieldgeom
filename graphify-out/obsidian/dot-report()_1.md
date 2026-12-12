@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 88"
-location: "L159"
+community: "Community 167"
+location: "L282"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_167
 ---
 
 # .report()
@@ -14,25 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:159](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:159)
+`fg::api::DfmJob::report` · in [[engine.h]] · [include/fieldgeom/api/engine.h:282](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:282)
 
 ```cpp
-  // What was used since.
-  void report(GpuUse& use) const {
-    if (card == nullptr) return;
-    use = card->use();
-    use.preparing = before.points == 0 ? use.preparing : 0.0;
-    use.points -= before.points;
-    use.left -= before.left;
-    use.left_by -= before.left_by;
-    use.asking -= before.asking;
-  }
+  const DfmReport& report() const;  // after wait(). One without an answer says why in its note
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Chosen]] - `method` [EXTRACTED]
-- [[GpuUse_6]] - `references` [EXTRACTED]
-- [[use_6]] - `calls` [EXTRACTED]
+- [[DfmJob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_167

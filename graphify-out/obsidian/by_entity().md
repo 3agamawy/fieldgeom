@@ -29,10 +29,10 @@ std::map<std::uint64_t, std::uint32_t> by_entity(const std::vector<T>& items) {
 ## Connections
 - [[expect_geometry()]] - `calls` [EXTRACTED]
 - [[expect_part()]] - `calls` [EXTRACTED]
-- [[map_9]] - `references` [EXTRACTED]
+- [[map_10]] - `references` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_58]] - `references` [EXTRACTED]
+- [[uint32_t_65]] - `references` [EXTRACTED]
 - [[uint64_t_8]] - `references` [EXTRACTED]
-- [[vector_47]] - `references` [EXTRACTED]
+- [[vector_49]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_287

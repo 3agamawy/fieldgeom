@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 88"
-location: "L435"
+location: "L701"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::ImporterRegistry::add` · in [[engine.cpp]] · [src/api/engine.cpp:435](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:435)
+`fg::api::ImporterRegistry::add` · in [[engine.cpp]] · [src/api/engine.cpp:701](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:701)
 
 ```cpp
 // ---------------------------------------------------------------------------- importers
@@ -28,6 +28,6 @@ void ImporterRegistry::add(std::unique_ptr<io::Importer> importer) {
 - [[Importer]] - `references` [EXTRACTED]
 - [[ImporterRegistry]] - `method` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[unique_ptr_19]] - `references` [EXTRACTED]
+- [[unique_ptr_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_88

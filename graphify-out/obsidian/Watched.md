@@ -32,12 +32,12 @@ struct Watched final : fg::JobContext {
 
 ## Connections
 - [[dot-cancelled()_1]] - `method` [EXTRACTED]
-- [[dot-report()_2]] - `method` [EXTRACTED]
+- [[dot-report()_4]] - `method` [EXTRACTED]
 - [[JobContext]] - `inherits` [EXTRACTED]
 - [[mesh_test.cpp]] - `contains` [EXTRACTED]
 - [[pair_8]] - `references` [EXTRACTED]
 - [[said_1]] - `defines` [EXTRACTED]
-- [[string_96]] - `references` [EXTRACTED]
-- [[vector_98]] - `references` [EXTRACTED]
+- [[string_116]] - `references` [EXTRACTED]
+- [[vector_126]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_46

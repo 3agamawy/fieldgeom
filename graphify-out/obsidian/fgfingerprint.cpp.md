@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/fingerprint.cpp"
 type: "code"
-community: "Community 344"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_344
+  - community/Community_225
 ---
 
 # fg/fingerprint.cpp
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/fingerprint.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/fingerprint.cpp) · 195 lines
+File [apps/fg/fingerprint.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/fingerprint.cpp) · 197 lines
 
 Recent commits:
 
+- 2026-12-11 · `e7fd5d6b8` · Phase 1.5: three surface paths, scan read-outs, curvature, making checks, round features and their edits
 - 2026-12-07 · `a98fbe217` · fg fingerprint and fg view: the formula of a shape file
 - 2026-12-07 · `8a876e348` · fg fingerprint
 
-> [!abstract]- Full source (195 lines)
+> [!abstract]- Full source (197 lines)
 > ```cpp
 > #include "fingerprint.h"
 >
@@ -136,6 +137,36 @@ Recent commits:
 >
 > }  // namespace
 >
+> int fingerprint_lines(const api::Scene& scene, bool equation, bool checking, std::string& out) {
+>   if (scene.import.file.format == "fieldgeom shape") return shape(scene, equation, checking, out);
+>   int code = 0;
+>   for (const api::SceneSolid& s : scene.solids) {
+>     const io::Part& part = scene.import.parts[s.part];
+>     const brep::Fingerprint print = brep::fingerprint(part.model, s.solid);
+>     out += "  " + print.code + "  " + (part.name.empty() ? "(no name)" : part.name);
+>     if (part.model.solids.size() > 1) out += ", solid " + std::to_string(s.solid + 1);
+>     if (!print.complete) {
+>       out += "  INCOMPLETE: " + print.missing;
+>       code = code == 0 ? 2 : code;
+>     }
+>     if (checking) {
+>       double worst = 0.0;
+>       const std::string bad = check(part.model, s.solid, *s.set, print, worst);
+>       if (!bad.empty()) {
+>         out += "  FAILED: " + bad;
+>       } else if (print.complete) {
+>         out += "  checked, " + short_number(worst) + " mm";
+>       } else {
+>         out += "  moves checked, the equation not";
+>       }
+>       code = bad.empty() ? code : 1;
+>     }
+>     out += "\n";
+>     if (equation) out += "\n" + print.equation + "\n";
+>   }
+>   return code;
+> }
+>
 > int fingerprint(const std::vector<std::string>& args, std::string& out, std::string& err) {
 >   std::vector<std::string> files;
 >   std::vector<std::string> sets;
@@ -183,36 +214,8 @@ Recent commits:
 >       continue;
 >     }
 >     out += file + "\n";
->     for (const std::string& edit : model.edits) out += "  " + edit + "\n";
->     if (is_shape) {
->       const int got = shape(*model.scene, equation, checking, out);
->       code = got == 1 || code == 0 ? got : code;
->       continue;
->     }
->     for (const api::SceneSolid& s : model.scene->solids) {
->       const io::Part& part = model.scene->import.parts[s.part];
->       const brep::Fingerprint print = brep::fingerprint(part.model, s.solid);
->       out += "  " + print.code + "  " + (part.name.empty() ? "(no name)" : part.name);
->       if (part.model.solids.size() > 1) out += ", solid " + std::to_string(s.solid + 1);
->       if (!print.complete) {
->         out += "  INCOMPLETE: " + print.missing;
->         code = code == 0 ? 2 : code;
->       }
->       if (checking) {
->         double worst = 0.0;
->         const std::string bad = check(part.model, s.solid, *s.set, print, worst);
->         if (!bad.empty()) {
->           out += "  FAILED: " + bad;
->         } else if (print.complete) {
->           out += "  checked, " + short_number(worst) + " mm";
->         } else {
->           out += "  moves checked, the equation not";
->         }
->         code = bad.empty() ? code : 1;
->       }
->       out += "\n";
->       if (equation) out += "\n" + print.equation + "\n";
->     }
+>     const int got = fingerprint_lines(*model.scene, equation, checking, out);
+>     code = got == 1 || code == 0 ? got : code;
 >   }
 >   return code;
 > }
@@ -222,22 +225,22 @@ Recent commits:
 <!-- context:end -->
 
 ## Connections
+- [[Fingerprint_3]] - `imports` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[any_place()]] - `contains` [EXTRACTED]
-- [[brepcheck.h]] - `imports` [EXTRACTED]
-- [[brepfingerprint.h]] - `imports` [EXTRACTED]
+- [[any_place()_1]] - `contains` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
+- [[check_7]] - `imports` [EXTRACTED]
 - [[check()_1]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[fgfingerprint.h]] - `imports` [EXTRACTED]
 - [[fgmodel.h]] - `imports` [EXTRACTED]
-- [[fingerprint()_2]] - `contains` [EXTRACTED]
+- [[fingerprint()_1]] - `contains` [EXTRACTED]
+- [[fingerprint_lines()]] - `contains` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
-- [[graphfingerprint.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[shape()]] - `contains` [EXTRACTED]
 - [[short_number()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_344
+#graphify/code #graphify/EXTRACTED #community/Community_225

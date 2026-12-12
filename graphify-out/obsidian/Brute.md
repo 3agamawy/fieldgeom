@@ -28,6 +28,6 @@ struct Brute {
 - [[brute_nearest()_1]] - `references` [EXTRACTED]
 - [[distance_3]] - `defines` [EXTRACTED]
 - [[kernel_test.cpp]] - `contains` [EXTRACTED]
-- [[t_6]] - `defines` [EXTRACTED]
+- [[t_8]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_30

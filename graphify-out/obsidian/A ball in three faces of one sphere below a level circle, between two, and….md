@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Community 23"
-location: "L909"
+community: "Community 90"
+location: "L1043"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_90
 ---
 
 # A ball in three faces of one sphere: below a level circle, between two, and…
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:909-933](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:909)
+From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1043-1067](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1043)
 
 ```python
     """A ball in three faces of one sphere: below a level circle, between two, and above the
@@ -48,4 +48,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[sphere_bands_solid()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_23
+#graphify/rationale #graphify/EXTRACTED #community/Community_90

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 12"
+community: "Community 28"
 location: "L655"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_28
 ---
 
 # prepare_torus()
@@ -39,7 +39,7 @@ bool prepare_torus(const FaceSet::Data& d, PFace& f) {
     }
     const Vec3 c = to_local(frame, st.frame.origin);
     const double tilt = dot(st.frame.z, frame.z);
-    const double off = std::hypot(c.x, c.y);
+    const double off = hypot2(c.x, c.y);
     const double go = use.along ? 1.0 : -1.0;
     int which = 0;
     bool start = false;
@@ -47,7 +47,7 @@ bool prepare_torus(const FaceSet::Data& d, PFace& f) {
     if (std::fabs(std::fabs(tilt) - 1.0) <= 1e-9 && off <= slop) {
       which = 1;
       at = {st.a - big, c.z};
-      if (std::fabs(std::hypot(at.c, at.s) - small) > slop) {
+      if (std::fabs(hypot2(at.c, at.s) - small) > slop) {
         return false;
       }
       // Seen from outside, with the turn about the axis to the right, the tube's angle grows
@@ -95,8 +95,10 @@ bool prepare_torus(const FaceSet::Data& d, PFace& f) {
 - [[Data_1]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[arc_between()]] - `calls` [EXTRACTED]
+- [[dot()_5]] - `calls` [INFERRED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
+- [[hypot2()]] - `calls` [INFERRED]
 - [[rotate()]] - `calls` [INFERRED]
 - [[to_local_1]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_28

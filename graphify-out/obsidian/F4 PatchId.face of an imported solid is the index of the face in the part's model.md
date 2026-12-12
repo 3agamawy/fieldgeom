@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DECISIONS.md"
 type: "rationale"
-community: "Community 77"
+community: "Community 232"
 location: "L148"
 tags:
   - graphify/rationale
   - graphify/INFERRED
-  - community/Community_77
+  - community/Community_232
 ---
 
 # F4: PatchId.face of an imported solid is the index of the face in the part's model
@@ -19,10 +19,10 @@ tags:
 > |---|---|---|---|
 > | F3 | **A solid names itself by a content id: the SHA-256 of a canonical dump of everything its answers depend on, the measured tolerance included.** The `FaceSet` node refers to the solid by it | S9. The same solid is the same resource wherever it comes from, and a change of the geometry is a change of the id | Moderate: saved projects will hold these ids |
 
-Open in VS Code: [docs/DECISIONS.md:173](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:173)
+Open in VS Code: [docs/DECISIONS.md:180](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:180)
 <!-- context:end -->
 
 ## Connections
 - [[PatchInfo]] - `rationale_for` [INFERRED]
 
-#graphify/rationale #graphify/INFERRED #community/Community_77
+#graphify/rationale #graphify/INFERRED #community/Community_232

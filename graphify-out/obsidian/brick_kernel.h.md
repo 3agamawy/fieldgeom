@@ -794,7 +794,7 @@ Opening comment:
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
 - [[settle_side()]] - `contains` [EXTRACTED]
 - [[side_of()_1]] - `contains` [EXTRACTED]
-- [[size_of()_1]] - `contains` [EXTRACTED]
+- [[size_of()_2]] - `contains` [EXTRACTED]
 - [[size_of_face()]] - `contains` [EXTRACTED]
 - [[stduint32_t cell_at()]] - `contains` [EXTRACTED]
 - [[stduint32_t cell_of()]] - `contains` [EXTRACTED]

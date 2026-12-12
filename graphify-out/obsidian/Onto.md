@@ -30,7 +30,7 @@ enum class Onto : std::uint8_t {
 
 ## Connections
 - [[AboutZ]] - `case_of` [EXTRACTED]
-- [[Along_1]] - `case_of` [EXTRACTED]
+- [[Along_2]] - `case_of` [EXTRACTED]
 - [[AnyTurn]] - `case_of` [EXTRACTED]
 - [[HalfTurn]] - `case_of` [EXTRACTED]
 - [[Primitive]] - `references` [EXTRACTED]

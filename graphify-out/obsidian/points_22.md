@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "include/fieldgeom/scan/compare.h"
 type: "code"
-community: "Community 88"
-location: "L293"
+community: "Community 359"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_359
 ---
 
 # points
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:293](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:293)
+in [[compare.h]] · [include/fieldgeom/scan/compare.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/scan/compare.h:65)
 
 ```cpp
-  std::vector<Vec3> points;
+  double reach = 0.0;            // mm: a point is covered when a triangle is no farther than this
+  std::vector<FaceCover> faces;  // sorted by the record's bits
+  std::uint64_t points = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[EvalJobImpl]] - `defines` [EXTRACTED]
+- [[Coverage]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_359

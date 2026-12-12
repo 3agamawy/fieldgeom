@@ -48,14 +48,14 @@ struct ToModel {
 - [[dot-point()_1]] - `method` [EXTRACTED]
 - [[dot-way()]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[a_6]] - `defines` [EXTRACTED]
+- [[a_7]] - `defines` [EXTRACTED]
 - [[axis_json()]] - `references` [EXTRACTED]
 - [[edge_json()]] - `references` [EXTRACTED]
 - [[face.cpp]] - `contains` [EXTRACTED]
 - [[identity_2]] - `defines` [EXTRACTED]
 - [[scale_4]] - `defines` [EXTRACTED]
 - [[surface_json()]] - `references` [EXTRACTED]
-- [[t_5]] - `defines` [EXTRACTED]
+- [[t_7]] - `defines` [EXTRACTED]
 - [[to_model()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_290

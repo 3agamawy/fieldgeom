@@ -22,7 +22,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[B_10]] - `references` [EXTRACTED]
+- [[B_16]] - `references` [EXTRACTED]
 - [[FG_IM]] - `references` [EXTRACTED]
 - [[IntervalMath]] - `method` [EXTRACTED]
 - [[sub_down()]] - `calls` [EXTRACTED]

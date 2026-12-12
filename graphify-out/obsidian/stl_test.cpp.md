@@ -145,7 +145,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[TEST()]] - `contains` [EXTRACTED]
+- [[TEST()_37]] - `contains` [EXTRACTED]
 - [[area()]] - `contains` [EXTRACTED]
 - [[binary()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -153,6 +153,6 @@ Opening comment:
 - [[cstring]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[stl.h]] - `imports` [EXTRACTED]
-- [[string_122]] - `imports` [EXTRACTED]
+- [[string_141]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_344

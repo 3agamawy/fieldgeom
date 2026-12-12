@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 88"
-location: "L137"
+community: "Community 99"
+location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_99
 ---
 
 # Chosen
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:137](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:137)
+in [[engine.cpp]] · [src/api/engine.cpp:138](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:138)
 
 ```cpp
 // The evaluator for a job: on the graphics card if there is a keeper and the field can go there.
@@ -56,14 +56,14 @@ struct Chosen {
 
 ## Connections
 - [[dot-Chosen()]] - `method` [EXTRACTED]
-- [[dot-report()_1]] - `method` [EXTRACTED]
+- [[dot-report()_3]] - `method` [EXTRACTED]
 - [[CardEvaluator]] - `references` [EXTRACTED]
 - [[Evaluator]] - `references` [EXTRACTED]
-- [[GpuUse_6]] - `references` [EXTRACTED]
-- [[before_4]] - `defines` [EXTRACTED]
+- [[GpuUse_7]] - `references` [EXTRACTED]
+- [[before_5]] - `defines` [EXTRACTED]
 - [[card_4]] - `defines` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[evaluator_2]] - `defines` [EXTRACTED]
-- [[shared_ptr_37]] - `references` [EXTRACTED]
+- [[evaluator_7]] - `defines` [EXTRACTED]
+- [[shared_ptr_52]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_99

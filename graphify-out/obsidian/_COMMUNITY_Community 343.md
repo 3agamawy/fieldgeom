@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 18
 ---
 
 # Community 343
 
-**Members:** 7 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Part_1]] - code - bench/freeform_trial.h
-- [[centre_7]] - code - bench/freeform_trial.h
-- [[nodes_4]] - code - bench/freeform_trial.h
-- [[pieces_6]] - code - bench/freeform_trial.h
-- [[side_nodes_1]] - code - bench/freeform_trial.h
-- [[sides_3]] - code - bench/freeform_trial.h
-- [[vector_88]] - code
+- [[Wall_1]] - code - src/feature/recognise.cpp
+- [[covered_2]] - code - src/feature/recognise.cpp
+- [[covered_mid]] - code - src/feature/recognise.cpp
+- [[end_hi]] - code - src/feature/recognise.cpp
+- [[end_lo]] - code - src/feature/recognise.cpp
+- [[exact_8]] - code - src/feature/recognise.cpp
+- [[faces_15]] - code - src/feature/recognise.cpp
+- [[has_reach]] - code - src/feature/recognise.cpp
+- [[hi_24]] - code - src/feature/recognise.cpp
+- [[joined_hi]] - code - src/feature/recognise.cpp
+- [[joined_lo]] - code - src/feature/recognise.cpp
+- [[lo_25]] - code - src/feature/recognise.cpp
+- [[material_1]] - code - src/feature/recognise.cpp
+- [[other_borders]] - code - src/feature/recognise.cpp
+- [[rims]] - code - src/feature/recognise.cpp
+- [[round_6]] - code - src/feature/recognise.cpp
+- [[to_apex]] - code - src/feature/recognise.cpp
+- [[whole_1]] - code - src/feature/recognise.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,10 +41,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 245]]
-- 1 edge to [[_COMMUNITY_Community 345]]
-- 1 edge to [[_COMMUNITY_Community 238]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 4 edges to [[_COMMUNITY_Community 238]]
+- 2 edges to [[_COMMUNITY_Community 306]]
+- 1 edge to [[_COMMUNITY_Community 416]]
 
 ## Top bridge nodes
-- [[Part_1]] - degree 11, connects to 4 communities
+- [[Wall_1]] - degree 24, connects to 3 communities

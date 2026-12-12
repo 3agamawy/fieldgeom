@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 56"
-location: "L901"
+community: "Community 155"
+location: "L900"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_155
 ---
 
 # PatchFace::normal_near()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchFace::normal_near` · in [[patch.cpp]] · [src/brep/patch.cpp:901](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:901)
+`fg::brep::PatchFace::normal_near` · in [[patch.cpp]] · [src/brep/patch.cpp:900](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:900)
 
 ```cpp
 bool PatchFace::normal_near(const Vec3& x, double off, IVec3& normal) const {
@@ -50,8 +50,10 @@ bool PatchFace::normal_near(const Vec3& x, double off, IVec3& normal) const {
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PatchFace]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[dot()_5]] - `calls` [INFERRED]
 - [[inflate()]] - `calls` [INFERRED]
+- [[norm()_2]] - `calls` [INFERRED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
 - [[point_at()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_155

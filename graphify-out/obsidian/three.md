@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/package.json"
 type: "concept"
-community: "Community 93"
+community: "Community 438"
 location: "L13"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_438
 ---
 
 # three
@@ -36,4 +36,4 @@ From [[package.json|apps/web/package.json]] · [apps/web/package.json:13-23](vsc
 - [[three@0.187.0]] - `declares` [EXTRACTED]
 - [[viewport.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_93
+#graphify/concept #graphify/EXTRACTED #community/Community_438

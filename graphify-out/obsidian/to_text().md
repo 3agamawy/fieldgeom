@@ -30,10 +30,10 @@ std::string to_text(const ExchangeFile& file, const Value& value) {
 - [[dot-records_of()]] - `calls` [INFERRED]
 - [[dot-type_name()]] - `calls` [INFERRED]
 - [[ExchangeFile]] - `references` [EXTRACTED]
-- [[Instance_2]] - `references` [EXTRACTED]
+- [[Instance_4]] - `references` [EXTRACTED]
 - [[Value]] - `references` [EXTRACTED]
 - [[append_value()]] - `calls` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
-- [[string_60]] - `references` [EXTRACTED]
+- [[string_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_239

@@ -31,7 +31,7 @@ struct XLoop {
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
 - [[same_cycle()]] - `references` [EXTRACTED]
 - [[uint64_t_8]] - `references` [EXTRACTED]
-- [[vector_47]] - `references` [EXTRACTED]
+- [[vector_49]] - `references` [EXTRACTED]
 - [[vertex_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_125

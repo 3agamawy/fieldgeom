@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 157"
-location: "L601"
+location: "L600"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:601](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:601)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:600](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:600)
 
 ```cpp
   // What the arithmetic may be off with numbers as large as `size`: 32 roundings of them.

@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 2. Layers and modules
 > | Layer | Module | Namespace | Contents | Depends on |
 > |---|---|---|---|---|
-> | kernel | mesh (first version in step 3, for display) | `fg::mesh` | feature-preserving extraction | query |
+> | kernel | view (new, Phase 1.5) | `fg::view` | the two new ways to form the surface (step #8): the cells of one fixed grid that may hold surface (`cells.h`), the direct view with a ray a pixel, which takes a cut plane with the camera (`direct.h`), and the kept surface points with their refill after an edit (`witness.h`). A point stands for a flat piece of the surface: the disc of its footprint, c …
 
 Open in VS Code: [docs/ARCHITECTURE.md:102](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:102)
 <!-- context:end -->

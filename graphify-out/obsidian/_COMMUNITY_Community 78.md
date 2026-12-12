@@ -1,11 +1,11 @@
 ---
 type: community
-members: 31
+members: 32
 ---
 
 # Community 78
 
-**Members:** 31 nodes
+**Members:** 32 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,7 +14,8 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-add()_11]] - code - include/fieldgeom/core/interval_math.h
+- [[3. Directed rounding behind a trait, and Linux CI]] - document - docs/ROADMAP.md
+- [[dot-add()_12]] - code - include/fieldgeom/core/interval_math.h
 - [[dot-div()]] - code - include/fieldgeom/core/interval_math.h
 - [[dot-down()]] - code - include/fieldgeom/core/interval_math.h
 - [[dot-entire()_1]] - code - include/fieldgeom/core/interval_math.h
@@ -56,16 +57,16 @@ SORT file.name ASC
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_Community 95]]
 - 2 edges to [[_COMMUNITY_Community 185]]
-- 1 edge to [[_COMMUNITY_Community 202]]
-- 1 edge to [[_COMMUNITY_Community 165]]
+- 1 edge to [[_COMMUNITY_Community 136]]
 - 1 edge to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 344]]
 - 1 edge to [[_COMMUNITY_Community 322]]
 - 1 edge to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 165]]
 
 ## Top bridge nodes
 - [[interval_math.h]] - degree 19, connects to 7 communities
-- [[IntervalMath]] - degree 21, connects to 2 communities
+- [[IntervalMath]] - degree 21, connects to 1 community
 - [[dot-div()]] - degree 10, connects to 1 community
 - [[dot-mul()]] - degree 7, connects to 1 community
 - [[dot-sqrt()]] - degree 7, connects to 1 community

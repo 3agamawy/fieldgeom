@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 32"
-location: "L315"
+community: "Community 188"
+location: "L330"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_188
 ---
 
 # .load_bytes()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[__init__.py]] · [python/fieldgeom/__init__.py:315](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:315)
+in [[__init__.py]] · [python/fieldgeom/__init__.py:330](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:330)
 
 ```python
     def load_bytes(self, data: bytes, name: str = "part") -> Scene:
@@ -32,4 +32,4 @@ in [[__init__.py]] · [python/fieldgeom/__init__.py:315](vscode://file/C:/Users/
 - [[Scene_2]] - `calls` [EXTRACTED]
 - [[_said()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_188

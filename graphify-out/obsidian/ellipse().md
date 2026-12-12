@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 190"
+community: "Community 116"
 location: "L177"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_116
 ---
 
 # ellipse()
@@ -40,4 +40,4 @@ Profile ellipse(const Frame3& f, double a, double b) {
 - [[profile_of()]] - `calls` [EXTRACTED]
 - [[weighted()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_116

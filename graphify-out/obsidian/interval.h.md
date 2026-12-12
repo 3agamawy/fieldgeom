@@ -234,7 +234,7 @@ Opening comment:
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[from()]] - `contains` [EXTRACTED]
-- [[hull()]] - `contains` [EXTRACTED]
+- [[hull()_1]] - `contains` [EXTRACTED]
 - [[interval_math.h]] - `imports` [EXTRACTED]
 - [[interval_math_test.cpp]] - `imports` [EXTRACTED]
 - [[interval_test.cpp]] - `imports` [EXTRACTED]
@@ -245,12 +245,12 @@ Opening comment:
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[max()]] - `contains` [EXTRACTED]
 - [[min()]] - `contains` [EXTRACTED]
-- [[operator-()]] - `contains` [EXTRACTED]
+- [[operator-()_1]] - `contains` [EXTRACTED]
 - [[possibly_less()]] - `contains` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[sqr()]] - `contains` [EXTRACTED]
 - [[sqrt()]] - `contains` [EXTRACTED]
-- [[up()_1]] - `contains` [EXTRACTED]
+- [[up()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_322

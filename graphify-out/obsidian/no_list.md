@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
 community: "Community 241"
-location: "L78"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:78](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:78)
+in [[engine.h]] · [include/fieldgeom/api/engine.h:83](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:83)
 
 ```cpp
     // Their brick has no list of faces: too many faces are near, or float32 is too coarse there.

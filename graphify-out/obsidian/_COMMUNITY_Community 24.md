@@ -21,7 +21,6 @@ Where its members come from:
 - [[dot-fail()_3]] - code - src/brep/bricks_build.cpp
 - [[dot-grow()_2]] - code - src/brep/bricks_build.cpp
 - [[dot-ok()]] - code - src/brep/bricks_build.cpp
-- [[dot-operator=()]] - code - src/brep/bricks_build.cpp
 - [[dot-put()_2]] - code - src/brep/bricks_build.cpp
 - [[dot-read()_1]] - code - src/brep/bricks_build.cpp
 - [[dot-resize()]] - code - src/brep/bricks_build.cpp
@@ -32,19 +31,20 @@ Where its members come from:
 - [[busy_]] - code - src/brep/bricks_build.cpp
 - [[condition_variable]] - code
 - [[done_]] - code - src/brep/bricks_build.cpp
+- [[function_5]] - code
 - [[job_]] - code - src/brep/bricks_build.cpp
 - [[kFaces]] - code - src/brep/bricks_build.cpp
-- [[mutex_6]] - code
-- [[mutex__7]] - code - src/brep/bricks_build.cpp
+- [[mutex_8]] - code
+- [[mutex__8]] - code - src/brep/bricks_build.cpp
 - [[pool_]] - code - src/brep/bricks_build.cpp
 - [[round__1]] - code - src/brep/bricks_build.cpp
 - [[start_]] - code - src/brep/bricks_build.cpp
 - [[stop_]] - code - src/brep/bricks_build.cpp
-- [[string_61]] - code
-- [[thread]] - code
-- [[uint64_t_24]] - code
+- [[string_63]] - code
+- [[thread_1]] - code
+- [[uint64_t_30]] - code
 - [[v_]] - code - src/brep/bricks_build.cpp
-- [[vector_60]] - code
+- [[vector_69]] - code
 - [[why__2]] - code - src/brep/bricks_build.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -55,17 +55,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 44]]
+- 9 edges to [[_COMMUNITY_Community 44]]
 - 6 edges to [[_COMMUNITY_Community 157]]
-- 1 edge to [[_COMMUNITY_Community 354]]
-- 1 edge to [[_COMMUNITY_Community 185]]
-- 1 edge to [[_COMMUNITY_Community 96]]
 - 1 edge to [[_COMMUNITY_Community 6]]
-- 1 edge to [[_COMMUNITY_Community 122]]
 
 ## Top bridge nodes
-- [[OnThreads]] - degree 30, connects to 3 communities
-- [[vector_60]] - degree 13, connects to 3 communities
+- [[vector_69]] - degree 13, connects to 3 communities
+- [[OnThreads]] - degree 30, connects to 2 communities
 - [[dot-resize()]] - degree 4, connects to 2 communities
 - [[Array_1]] - degree 9, connects to 1 community
 - [[dot-grow()_2]] - degree 3, connects to 1 community

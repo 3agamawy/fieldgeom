@@ -28,12 +28,12 @@ struct Again {
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_16]] - `method` [EXTRACTED]
+- [[dot-add()_17]] - `method` [EXTRACTED]
 - [[dot-none_again()]] - `references` [EXTRACTED]
-- [[ask()_5]] - `references` [EXTRACTED]
+- [[ask()_8]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
-- [[count_16]] - `defines` [EXTRACTED]
-- [[list_4]] - `defines` [EXTRACTED]
+- [[count_17]] - `defines` [EXTRACTED]
+- [[list_5]] - `defines` [EXTRACTED]
 - [[look_at_designs()]] - `references` [EXTRACTED]
 - [[score_poses()]] - `references` [EXTRACTED]
 

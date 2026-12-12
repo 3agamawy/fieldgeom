@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cpp"
+source_file: "include/fieldgeom/scan/compare.h"
 type: "code"
-community: "Community 92"
-location: "L446"
+community: "Community 359"
+location: "L54"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_359
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-[bench/freeform_trial.cpp:446](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:446)
+in [[compare.h]] · [include/fieldgeom/scan/compare.h:54](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/scan/compare.h:54)
 
 ```cpp
-  std::size_t points = 200000;
+  std::uint64_t points = 0;   // points of the part on this face
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Settings_1]] - `defines` [EXTRACTED]
+- [[FaceCover]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_359

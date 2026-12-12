@@ -2,7 +2,7 @@
 source_file: "src/brep/patch.cpp"
 type: "code"
 community: "Community 153"
-location: "L685"
+location: "L684"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchSolver::room` · in [[patch.cpp]] · [src/brep/patch.cpp:685](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:685)
+`fg::brep::PatchSolver::room` · in [[patch.cpp]] · [src/brep/patch.cpp:684](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:684)
 
 ```cpp
   // Room for the control points of the parts on the stack.

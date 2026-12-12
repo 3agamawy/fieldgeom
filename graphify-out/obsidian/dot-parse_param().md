@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 152"
+community: "Community 187"
 location: "L197"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Community_187
 ---
 
 # .parse_param()
@@ -35,7 +35,7 @@ in [[part21.cpp]] · [src/step/part21.cpp:197](vscode://file/C:/Users/3agamawy/f
 - [[dot-parse_param()]] - `calls` [EXTRACTED]
 - [[dot-parse_string()]] - `calls` [EXTRACTED]
 - [[dot-peek()]] - `calls` [EXTRACTED]
-- [[dot-push()]] - `calls` [EXTRACTED]
+- [[dot-push()_1]] - `calls` [EXTRACTED]
 - [[dot-read_keyword()]] - `calls` [EXTRACTED]
 - [[dot-read_uint()]] - `calls` [EXTRACTED]
 - [[dot-shown()]] - `calls` [EXTRACTED]
@@ -44,6 +44,6 @@ in [[part21.cpp]] · [src/step/part21.cpp:197](vscode://file/C:/Users/3agamawy/f
 - [[is_digit()]] - `calls` [EXTRACTED]
 - [[is_letter()]] - `calls` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_18]] - `references` [EXTRACTED]
+- [[uint32_t_34]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/Community_187

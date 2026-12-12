@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
 community: "Community 114"
-location: "L58"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[vec.h]] · [include/fieldgeom/core/vec.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:58)
+in [[vec.h]] · [include/fieldgeom/core/vec.h:66](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:66)
 
 ```cpp
 constexpr Frame3 inverse(const Frame3& f) {

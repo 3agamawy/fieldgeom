@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 2. Layers and modules
 > | Layer | Module | Namespace | Contents | Depends on |
 > |---|---|---|---|---|
-> | kernel | feature (new, step 2c) | `fg::feature` | the state of every feature and the coverage of the surfaces, worked out from the field. The feature records themselves are in graph | eval |
+> | kernel | feature (new, step 2c) | `fg::feature` | the state of every feature and the coverage of the surfaces, worked out from the field. The feature records themselves are in graph. Since Phase 1.5 also the round features of an imported part, read by the side the material is on (`recognise.h`, step #23), and their edits as field operations: a plug joined on and a cutter taken away (`edit.h`, st …
 
 Open in VS Code: [docs/ARCHITECTURE.md:101](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:101)
 <!-- context:end -->

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 190"
-location: "L552"
+community: "Community 116"
+location: "L551"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_116
 ---
 
 # patches_of()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.cpp]] · [src/brep/patch.cpp:552](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:552)
+in [[patch.cpp]] · [src/brep/patch.cpp:551](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:551)
 
 ```cpp
 const char* patches_of(const Model& m, const Face& face, PatchSurface& out) {
@@ -64,8 +64,8 @@ const char* patches_of(const Model& m, const Face& face, PatchSurface& out) {
 <!-- context:end -->
 
 ## Connections
-- [[Face_11]] - `references` [EXTRACTED]
-- [[Model_20]] - `references` [EXTRACTED]
+- [[Face_3]] - `references` [EXTRACTED]
+- [[Model_3]] - `references` [EXTRACTED]
 - [[PatchSurface]] - `references` [EXTRACTED]
 - [[check()]] - `calls` [INFERRED]
 - [[from_extrusion()]] - `calls` [EXTRACTED]
@@ -73,4 +73,4 @@ const char* patches_of(const Model& m, const Face& face, PatchSurface& out) {
 - [[from_spline()]] - `calls` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_116

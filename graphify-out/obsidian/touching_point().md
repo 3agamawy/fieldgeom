@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 74"
+community: "Community 20"
 location: "L205"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_20
 ---
 
 # touching_point()
@@ -63,11 +63,13 @@ bool touching_point(const Carrier& a, const Carrier& b, Vec3& p) {
 ## Connections
 - [[Carrier]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[cross()_4]] - `calls` [INFERRED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
-- [[follow()_1]] - `calls` [EXTRACTED]
+- [[follow()]] - `calls` [EXTRACTED]
+- [[norm()_2]] - `calls` [INFERRED]
 - [[normal()]] - `calls` [EXTRACTED]
 - [[roundness()]] - `calls` [EXTRACTED]
 - [[solve()]] - `calls` [EXTRACTED]
-- [[value()_1]] - `calls` [EXTRACTED]
+- [[value()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_20

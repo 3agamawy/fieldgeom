@@ -1,11 +1,11 @@
 ---
 type: community
-members: 8
+members: 21
 ---
 
 # Community 324
 
-**Members:** 8 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,14 +14,27 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Kind_25]] - code
-- [[Node_20]] - code
-- [[basic()]] - code - apps/service/face.cpp
-- [[side_name()]] - code - apps/service/face.cpp
-- [[size_names()]] - code - apps/service/face.cpp
-- [[span_28]] - code
-- [[string_view_24]] - code
-- [[uint32_t_62]] - code
+- [[DirectView]] - code - include/fieldgeom/view/direct.h
+- [[asked_8]] - code - include/fieldgeom/view/direct.h
+- [[away]] - code - include/fieldgeom/view/direct.h
+- [[by_spans]] - code - include/fieldgeom/view/direct.h
+- [[by_steps]] - code - include/fieldgeom/view/direct.h
+- [[cleared]] - code - include/fieldgeom/view/direct.h
+- [[hit_4]] - code - include/fieldgeom/view/direct.h
+- [[normal_8]] - code - include/fieldgeom/view/direct.h
+- [[note_4]] - code - include/fieldgeom/view/direct.h
+- [[on_cut]] - code - include/fieldgeom/view/direct.h
+- [[patch_8]] - code - include/fieldgeom/view/direct.h
+- [[patches_4]] - code - include/fieldgeom/view/direct.h
+- [[rounds_1]] - code - include/fieldgeom/view/direct.h
+- [[rows_1]] - code - include/fieldgeom/view/direct.h
+- [[skipped]] - code - include/fieldgeom/view/direct.h
+- [[spans_used]] - code - include/fieldgeom/view/direct.h
+- [[string_92]] - code
+- [[t_9]] - code - include/fieldgeom/view/direct.h
+- [[tolerance_6]] - code - include/fieldgeom/view/direct.h
+- [[width_1]] - code - include/fieldgeom/view/direct.h
+- [[within_1]] - code - include/fieldgeom/view/direct.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,11 +44,18 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 57]]
-- 3 edges to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 386]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 374]]
+- 1 edge to [[_COMMUNITY_Community 429]]
+- 1 edge to [[_COMMUNITY_Community 414]]
+- 1 edge to [[_COMMUNITY_Community 99]]
+- 1 edge to [[_COMMUNITY_Community 441]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 398]]
+- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 211]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 
 ## Top bridge nodes
-- [[side_name()]] - degree 6, connects to 2 communities
-- [[size_names()]] - degree 5, connects to 2 communities
-- [[basic()]] - degree 4, connects to 2 communities
-- [[Node_20]] - degree 2, connects to 1 community
+- [[DirectView]] - degree 35, connects to 12 communities

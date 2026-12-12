@@ -1,11 +1,11 @@
 ---
 type: community
-members: 38
+members: 37
 ---
 
 # Community 16
 
-**Members:** 38 nodes
+**Members:** 37 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,7 +16,6 @@ Where its members come from:
 ## Members
 - [[Brute-force reference sizes spacing 0.02 mm, 100 scenes of 200 points, 100,000 points per imported model]] - concept - docs/specs/TEST_PLAN.md
 - [[Brute-force reference surface samples are kept only where the composite field changes sign]] - concept - docs/specs/C1.md
-- [[C1 proposed pass criteria the enclosure contains the closed form, half-width 50 nm (1 nm target on the CPU), zero violations, determinism]] - concept - docs/specs/C1.md
 - [[C1 status a proposal, not approved and not due until Phase 2; the old M1 spec kept as written]] - concept - docs/specs/C1.md
 - [[C1 tests kept from the first plan]] - concept - docs/specs/TEST_PLAN.md
 - [[C1 cusp test and sweep tests]] - concept - docs/PROJECT_BRIEF.md
@@ -62,20 +61,19 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_Community 2]]
-- 7 edges to [[_COMMUNITY_Community 168]]
+- 6 edges to [[_COMMUNITY_Community 168]]
+- 5 edges to [[_COMMUNITY_Community 9]]
 - 4 edges to [[_COMMUNITY_Community 73]]
-- 3 edges to [[_COMMUNITY_Community 84]]
-- 3 edges to [[_COMMUNITY_Community 9]]
-- 2 edges to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Community 344]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 36]]
+- 3 edges to [[_COMMUNITY_Community 36]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 2 edges to [[_COMMUNITY_Community 229]]
+- 1 edge to [[_COMMUNITY_Community 84]]
+- 1 edge to [[_COMMUNITY_Community 0]]
 - 1 edge to [[_COMMUNITY_Community 5]]
-- 1 edge to [[_COMMUNITY_Community 380]]
 
 ## Top bridge nodes
 - [[specsTEST_PLAN]] - degree 9, connects to 3 communities
 - [[C1 cusp test and sweep tests]] - degree 9, connects to 2 communities
-- [[Working agreements (brief section 8)]] - degree 8, connects to 2 communities
+- [[specsC1]] - degree 9, connects to 2 communities
+- [[U14 the C1 pass criteria are explained and confirmed before C1 starts]] - degree 4, connects to 2 communities
 - [[Five independent references Boolean twin, closed forms, brute force, slow in-trim, ray parity]] - degree 4, connects to 2 communities
-- [[Rule 7 every reader is tested with damaged and randomly corrupted input]] - degree 3, connects to 2 communities

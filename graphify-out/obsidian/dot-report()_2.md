@@ -1,12 +1,12 @@
 ---
-source_file: "tests/mesh_test.cpp"
+source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 46"
-location: "L313"
+community: "Community 221"
+location: "L268"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_221
 ---
 
 # .report()
@@ -14,17 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[mesh_test.cpp]] · [tests/mesh_test.cpp:313](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:313)
+`fg::api::ScanJob::report` · in [[engine.h]] · [include/fieldgeom/api/engine.h:268](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:268)
 
 ```cpp
-  void report(std::string_view stage, double fraction) override {
-    said.emplace_back(std::string(stage), fraction);
-  }
+  std::span<const eval::Sample> samples() const;  // after wait(): one per point of the mesh
+  const ScanReport& report() const;               // after wait()
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Watched]] - `method` [EXTRACTED]
-- [[string_view_28]] - `references` [EXTRACTED]
+- [[ScanJob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_221

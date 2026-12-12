@@ -41,7 +41,7 @@ void append_utf8(std::string& out, std::uint32_t cp) {
 ## Connections
 - [[dot-parse_string()]] - `calls` [EXTRACTED]
 - [[part21.cpp]] - `contains` [EXTRACTED]
-- [[string_60]] - `references` [EXTRACTED]
-- [[uint32_t_18]] - `references` [EXTRACTED]
+- [[string_28]] - `references` [EXTRACTED]
+- [[uint32_t_34]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_152

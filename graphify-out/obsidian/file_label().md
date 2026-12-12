@@ -32,7 +32,7 @@ std::string file_label(const ::testing::TestParamInfo<std::size_t>& info) {
 - [[TestParamInfo]] - `references` [EXTRACTED]
 - [[expected_files()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_7]] - `references` [EXTRACTED]
-- [[string_12]] - `references` [EXTRACTED]
+- [[size_t_8]] - `references` [EXTRACTED]
+- [[string_11]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_128

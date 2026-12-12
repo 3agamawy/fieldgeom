@@ -29,7 +29,7 @@ FG_HOT std::uint32_t cell_of(const View& v, const Point& p) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[Point]] - `references` [EXTRACTED]
 - [[View_1]] - `references` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]

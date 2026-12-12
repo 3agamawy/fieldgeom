@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 74"
+community: "Community 20"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_20
 ---
 
 # grown()
@@ -29,4 +29,4 @@ Box3 grown(const Box3& b, double by) { return {b.lo - Vec3{by, by, by}, b.hi + V
 - [[followed()]] - `calls` [EXTRACTED]
 - [[pipe_and_bend()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_20

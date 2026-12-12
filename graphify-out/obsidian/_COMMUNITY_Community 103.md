@@ -1,11 +1,11 @@
 ---
 type: community
-members: 27
+members: 21
 ---
 
 # Community 103
 
-**Members:** 27 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,16 +16,10 @@ Where its members come from:
 ## Members
 - [[dot-blob()]] - code - src/mesh/elements.h
 - [[dot-same_skin()]] - code - src/mesh/elements.h
-- [[dot-size()_5]] - code - src/mesh/elements.h
-- [[Arc_1]] - code - src/mesh/elements.h
-- [[Blob]] - code - src/mesh/elements.h
-- [[BoxPart]] - code - src/mesh/elements.h
+- [[dot-size()_6]] - code - src/mesh/elements.h
 - [[Element]] - code - src/mesh/elements.h
 - [[Elements]] - code - src/mesh/elements.h
-- [[Kind_5]] - code - src/mesh/elements.h
 - [[Place_3]] - code - src/mesh/elements.h
-- [[Plane_1]] - code - src/mesh/elements.h
-- [[Segment]] - code - src/mesh/elements.h
 - [[c]] - code - src/mesh/elements.h
 - [[flipped]] - code - src/mesh/elements.h
 - [[leaf_2]] - code - src/mesh/elements.h
@@ -36,11 +30,11 @@ Where its members come from:
 - [[places_]] - code - src/mesh/elements.h
 - [[rounded]] - code - src/mesh/elements.h
 - [[side_5]] - code - src/mesh/elements.h
-- [[size_t_2]] - code
+- [[size_t]] - code
 - [[stretch_1]] - code - src/mesh/elements.h
 - [[uint32_t]] - code
 - [[v_1]] - code - src/mesh/elements.h
-- [[vector_4]] - code
+- [[vector_2]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -51,12 +45,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_Community 185]]
-- 2 edges to [[_COMMUNITY_Community 246]]
-- 1 edge to [[_COMMUNITY_Community 90]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 442]]
 - 1 edge to [[_COMMUNITY_Community 179]]
 - 1 edge to [[_COMMUNITY_Community 22]]
 
 ## Top bridge nodes
 - [[Elements]] - degree 13, connects to 5 communities
+- [[Element]] - degree 8, connects to 2 communities
 - [[Place_3]] - degree 9, connects to 1 community
-- [[Element]] - degree 8, connects to 1 community

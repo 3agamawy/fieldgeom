@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 183"
+community: "Community 172"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_183
+  - community/Community_172
 ---
 
 # shared_ptr
@@ -17,11 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-exact()_1]] - `references` [EXTRACTED]
-- [[dot-field()_1]] - `references` [EXTRACTED]
-- [[dot-memory()_1]] - `references` [EXTRACTED]
-- [[DesignFaces]] - `references` [EXTRACTED]
-- [[Scene]] - `references` [EXTRACTED]
-- [[SceneSolid]] - `references` [EXTRACTED]
+- [[Local]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_183
+#graphify/code #graphify/EXTRACTED #community/Community_172

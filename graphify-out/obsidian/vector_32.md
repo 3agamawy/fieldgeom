@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 158"
+community: "Community 155"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_158
+  - community/Community_155
 ---
 
 # vector
@@ -17,8 +17,11 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-leaf()_3]] - `references` [EXTRACTED]
-- [[dot-run()_13]] - `references` [EXTRACTED]
-- [[PatchFacecrossings()]] - `references` [EXTRACTED]
+- [[dot-add()_16]] - `references` [EXTRACTED]
+- [[dot-simplify()]] - `references` [EXTRACTED]
+- [[dot-to_its_side()]] - `references` [EXTRACTED]
+- [[dot-walk()_2]] - `references` [EXTRACTED]
+- [[PatchFaceboxes()]] - `references` [EXTRACTED]
+- [[PatchTracer]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_158
+#graphify/code #graphify/EXTRACTED #community/Community_155

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/FORMULA.md"
 type: "document"
-community: "Community 333"
+community: "Community 84"
 location: "L133"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_333
+  - community/Community_84
 ---
 
 # Both methods, 2026-12-08
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[FORMULA_15|docs/reports/FORMULA.md]] › The formula of a design on the GPU › The same test on an RTX 5070
+> [!quote] `docs/reports/FORMULA.md` › The formula of a design on the GPU › The same test on an RTX 5070
 > **Both methods, 2026-12-08**
 >
 > You ran the test again on that computer on 2026-12-08, now with both methods: "old" is bricks, "new"
@@ -72,4 +72,4 @@ Open in VS Code: [docs/reports/FORMULA.md:133](vscode://file/C:/Users/3agamawy/f
 ## Connections
 - [[The same test on an RTX 5070]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_333
+#graphify/document #graphify/EXTRACTED #community/Community_84

@@ -31,7 +31,7 @@ in [[boundary_test.cpp]] · [tests/boundary_test.cpp:61](vscode://file/C:/Users/
 <!-- context:end -->
 
 ## Connections
-- [[dot-view()_1]] - `calls` [INFERRED]
+- [[dot-view()_2]] - `calls` [INFERRED]
 - [[Program]] - `references` [EXTRACTED]
 - [[Quick]] - `method` [EXTRACTED]
 - [[map_cell()]] - `calls` [INFERRED]

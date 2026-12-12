@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/engine.h"
+source_file: "tests/seam_free_test.cpp"
 type: "code"
-community: "Community 241"
-location: "L71"
+community: "Community 301"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_241
+  - community/Community_301
 ---
 
 # left
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:71](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:71)
+in [[seam_free_test.cpp]] · [tests/seam_free_test.cpp:169](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:169)
 
 ```cpp
-  double preparing = 0.0;    // seconds to bring the solids there, when this job had to
-  std::uint64_t points = 0;  // points it was asked about
-  std::uint64_t left = 0;    // those the processor answered, because the card could not
+  std::size_t not_there = 0;   // and it is not: no point around the nearest one has it
+  std::size_t wide = 0;        // the GPU's bound is wider than was allowed
+  std::size_t left = 0;        // points the GPU left to the processor
 ```
 <!-- context:end -->
 
 ## Connections
-- [[GpuUse]] - `defines` [EXTRACTED]
+- [[Tally]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_241
+#graphify/code #graphify/EXTRACTED #community/Community_301

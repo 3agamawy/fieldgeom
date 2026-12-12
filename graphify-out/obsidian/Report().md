@@ -2,7 +2,7 @@
 source_file: "apps/web/src/panels.tsx"
 type: "code"
 community: "Community 107"
-location: "L37"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[panels.tsx]] · [apps/web/src/panels.tsx:37](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/panels.tsx:37)
+in [[panels.tsx]] · [apps/web/src/panels.tsx:45](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/panels.tsx:45)
 
 ```text
 export function Report({ view }: { view: View }) {
@@ -25,10 +25,6 @@ export function Report({ view }: { view: View }) {
   const notes = all.filter((d) => d.severity === 'info');
   const left = census.filter((c) => ['deferred', 'unsupported', 'unknown'].includes(c.treatment) || c.reported > 0);
   const errors = all.filter((d) => d.severity === 'error' || d.severity === 'fatal').length;
-  const prints = view.field.fingerprint
-    ? [{ print: view.field.fingerprint, name: undefined }]
-    : view.outline.parts.flatMap((p) => p.fingerprints.map((print, i) =>
-        ({ print, name: view.outline.parts.length > 1 || i > 0 ? `${p.name} ${p.fingerprints.length > 1 ? i + 1 : ''}` : undefined })));
   return (
     <section>
       <h1>{file.name}</h1>
@@ -58,15 +54,6 @@ export function Report({ view }: { view: View }) {
         {serious.length > 0 && <Fold title={plural(serious.length, 'error or warning', 'errors and warnings')} open={serious.length <= 12}>{() => <Issues list={serious} />}</Fold>}
         {notes.length > 0 && <Fold title={plural(notes.length, 'note')}>{() => <Issues list={notes} />}</Fold>}
       </div>
-      {(view.field.seams?.length ?? 0) > 0 && <><h2>Loosest seams</h2>
-        <div id="seams">
-          <p className="dim">Where the file's edges and faces miss each other most. A distance is trusted to twice the gap of the seams near it.</p>
-          {view.field.seams!.map((seam, i) => <div key={i} className="mono seam">
-            {seamLine(seam, view.outline.parts.length > 1 ? view.outline.parts[seam.part]?.name || `part ${seam.part + 1}` : undefined)}</div>)}
-        </div></>}
-      {prints.length > 0 && <><h2>Fingerprint</h2>
-        {prints.slice(0, 3).map((p, i) => <Print key={i} {...p} />)}
-        {prints.length > 3 && <Fold title={`${prints.length - 3} more`}>{() => prints.slice(3).map((p, i) => <Print key={i} {...p} />)}</Fold>}</>}
     </section>
   );
 }
@@ -76,12 +63,10 @@ export function Report({ view }: { view: View }) {
 ## Connections
 - [[Fold()]] - `calls` [EXTRACTED]
 - [[Issues()]] - `calls` [EXTRACTED]
-- [[Print()]] - `calls` [EXTRACTED]
 - [[Workspace()]] - `calls` [EXTRACTED]
 - [[mm()_1]] - `calls` [EXTRACTED]
 - [[panels.tsx]] - `contains` [EXTRACTED]
 - [[plural()]] - `calls` [EXTRACTED]
-- [[seamLine()]] - `calls` [EXTRACTED]
 - [[workspace.tsx]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_107

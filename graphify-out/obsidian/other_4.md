@@ -1,12 +1,12 @@
 ---
-source_file: "tests/far_from_origin_test.cpp"
+source_file: "include/fieldgeom/api/checks.h"
 type: "code"
-community: "Community 67"
-location: "L130"
+community: "Community 400"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_400
 ---
 
 # other
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[far_from_origin_test.cpp]] · [tests/far_from_origin_test.cpp:130](vscode://file/C:/Users/3agamawy/fieldgeom/tests/far_from_origin_test.cpp:130)
+in [[checks.h]] · [include/fieldgeom/api/checks.h:73](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/checks.h:73)
 
 ```cpp
-  std::size_t outside = 0;    // mark 66: the GPU's answer is not within its bound of the reference
-  std::size_t unlike = 0;     // mark 67: not the answer of the origin
-  std::size_t other = 0;      // another face is named, and is equally near
+  // clearance: the other body. reach: what stands in the way beside the part (a fixture). Null:
+  // nothing.
+  std::shared_ptr<const Scene> other;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Found_2]] - `defines` [EXTRACTED]
+- [[DfmRequest]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_400

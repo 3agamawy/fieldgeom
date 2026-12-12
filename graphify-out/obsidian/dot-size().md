@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/source.h"
+source_file: "include/fieldgeom/api/document.h"
 type: "code"
-community: "Community 138"
-location: "L22"
+community: "Community 190"
+location: "L70"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_138
+  - graphify/EXTRACTED
+  - community/Community_190
 ---
 
 # .size()
@@ -14,19 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::io::ByteSource::size` · in [[source.h]] · [include/fieldgeom/io/source.h:22](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/source.h:22)
+`fg::api::Document::size` · in [[document.h]] · [include/fieldgeom/api/document.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/document.h:70)
 
 ```cpp
-  // Total size in bytes.
-  virtual std::uint64_t size() const = 0;
+  std::uint64_t state() const;                    // see above
+  std::size_t at() const;                         // 0: the model as it was opened
+  std::size_t size() const;                       // scenes in the row
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-import()_3]] - `calls` [INFERRED]
-- [[dot-import()_2]] - `calls` [INFERRED]
-- [[ByteSource]] - `method` [EXTRACTED]
-- [[Engineload()]] - `calls` [INFERRED]
-- [[read_all()]] - `calls` [INFERRED]
+- [[Document]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_138
+#graphify/code #graphify/EXTRACTED #community/Community_190

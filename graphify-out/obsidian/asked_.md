@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "src/feature/recognise.cpp"
 type: "code"
-community: "Community 89"
-location: "L402"
+community: "Community 238"
+location: "L563"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_238
 ---
 
 # asked_
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:402](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:402)
+in [[recognise.cpp]] · [src/feature/recognise.cpp:563](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/recognise.cpp:563)
 
-```text
-  bool asked_ = false;  // what the driver can do
+```cpp
+  std::map<std::uint32_t, std::uint32_t> wall_of_;             // face -> wall
+  std::map<std::uint32_t, std::vector<std::uint32_t>> users_;  // edge -> the faces that use it
+  std::uint64_t asked_ = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[OnCard]] - `defines` [EXTRACTED]
+- [[Reader_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_238

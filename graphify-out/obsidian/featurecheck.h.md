@@ -133,7 +133,7 @@ Opening comment:
 
 ## Connections
 - [[CheckOptions]] - `contains` [EXTRACTED]
-- [[Coverage]] - `contains` [EXTRACTED]
+- [[Coverage_1]] - `contains` [EXTRACTED]
 - [[FaceCheck]] - `contains` [EXTRACTED]
 - [[L15 a new module, feature (fgfeature), above eval and beside query in the layering]] - `rationale_for` [INFERRED]
 - [[L3 the state of a feature is never stored; it is worked out from the field after every edit, with what failed, where, and what to do]] - `rationale_for` [INFERRED]
@@ -142,11 +142,10 @@ Opening comment:
 - [[Status]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[feature.h]] - `imports` [EXTRACTED]
-- [[features.cpp]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
-- [[string_122]] - `imports` [EXTRACTED]
-- [[string_view_40]] - `imports` [EXTRACTED]
-- [[vector_129]] - `imports` [EXTRACTED]
+- [[string_141]] - `imports` [EXTRACTED]
+- [[string_view_44]] - `imports` [EXTRACTED]
+- [[vector_155]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_344

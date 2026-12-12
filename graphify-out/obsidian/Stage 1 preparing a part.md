@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/STEP5.md"
 type: "document"
-community: "Community 353"
+community: "Community 84"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_353
+  - community/Community_84
 ---
 
 # Stage 1: preparing a part
@@ -54,4 +54,4 @@ Open in VS Code: [docs/reports/STEP5.md:8](vscode://file/C:/Users/3agamawy/field
 ## Connections
 - [[Step 5 the engine on the GPU]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_353
+#graphify/document #graphify/EXTRACTED #community/Community_84

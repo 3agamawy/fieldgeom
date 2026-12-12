@@ -1,12 +1,12 @@
 ---
-source_file: "apps/web/src/viewport.ts"
+source_file: "bench/surface_paths.cpp"
 type: "code"
-community: "Community 4"
-location: "L15"
+community: "Community 28"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_28
 ---
 
 # Seen
@@ -14,17 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[viewport.ts]] · [apps/web/src/viewport.ts:15](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:15)
+in [[surface_paths.cpp]] · [bench/surface_paths.cpp:80](vscode://file/C:/Users/3agamawy/fieldgeom/bench/surface_paths.cpp:80)
 
-```text
-// What is seen at a click while faces are hidden: a place close to the surface, and its face.
-export interface Seen { point: Vec; patch: number }
+```cpp
+struct Seen {
+  double column = 0.0;  // in pixels from the middle of pixel (0, 0)
+  double row = 0.0;
+  double t = 0.0;
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Vec]] - `references` [EXTRACTED]
-- [[viewport.ts]] - `contains` [EXTRACTED]
-- [[workspace.tsx]] - `imports` [EXTRACTED]
+- [[column_1]] - `defines` [EXTRACTED]
+- [[row]] - `defines` [EXTRACTED]
+- [[seen()]] - `references` [EXTRACTED]
+- [[surface_paths.cpp]] - `contains` [EXTRACTED]
+- [[t_6]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_28

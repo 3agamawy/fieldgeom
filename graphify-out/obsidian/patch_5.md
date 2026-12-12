@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/simulate.h"
+source_file: "include/fieldgeom/view/witness.h"
 type: "code"
-community: "Community 194"
-location: "L57"
+community: "Community 138"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_194
+  - community/Community_138
 ---
 
 # patch
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:57](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/simulate.h:57)
+in [[witness.h]] · [include/fieldgeom/view/witness.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/witness.h:58)
 
 ```cpp
-  std::uint32_t what = 0;  // what the tool is nearest to: 0 the part, 1 the first one of `around`
-  eval::PatchId patch;     // and which face of it
+  Vec3 normal;          // out of the material, of unit length. On an edge: of `patch`
+  eval::PatchId patch;  // the 64-bit record of the face it lies on. On an edge: of one of them
 ```
 <!-- context:end -->
 
 ## Connections
-- [[MotionScore]] - `defines` [EXTRACTED]
+- [[Witness]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_194
+#graphify/code #graphify/EXTRACTED #community/Community_138

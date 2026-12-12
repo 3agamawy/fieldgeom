@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | F5 | **A cone face that holds its apex with no vertex or edge there reaches the apex: its box takes the apex in, and so does the box `fg inspect` reports** | Found by the check against real files. Before, such a cone was answered wrongly and certified | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:175](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:175)
+Open in VS Code: [docs/DECISIONS.md:182](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:182)
 <!-- context:end -->
 
 ## Connections

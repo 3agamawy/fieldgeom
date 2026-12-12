@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.h"
 type: "code"
-community: "Community 207"
+community: "Community 352"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_207
+  - community/Community_352
 ---
 
 # GpuEvaluator
@@ -69,9 +69,9 @@ class GpuEvaluator final : public CardEvaluator {
 - [[DesignBricks]] - `references` [EXTRACTED]
 - [[GpuEvaluatorbatch()]] - `method` [EXTRACTED]
 - [[GpuEvaluatoruse()]] - `method` [EXTRACTED]
-- [[Impl_1]] - `references` [EXTRACTED]
+- [[Impl]] - `references` [EXTRACTED]
 - [[gpu_evaluator.h]] - `contains` [EXTRACTED]
 - [[impl__1]] - `defines` [EXTRACTED]
-- [[unique_ptr_6]] - `references` [EXTRACTED]
+- [[unique_ptr_14]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_207
+#graphify/code #graphify/EXTRACTED #community/Community_352

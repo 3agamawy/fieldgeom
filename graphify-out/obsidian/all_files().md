@@ -32,6 +32,6 @@ std::vector<XFile>& all_files() {
 - [[add_file()]] - `calls` [EXTRACTED]
 - [[expected_files()]] - `calls` [EXTRACTED]
 - [[reader_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_47]] - `references` [EXTRACTED]
+- [[vector_49]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_197

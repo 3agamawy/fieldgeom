@@ -2,7 +2,7 @@
 source_file: "docs/specs/STEPS_23_24.md"
 type: "document"
 community: "Community 84"
-location: "L85"
+location: "L87"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -28,7 +28,7 @@ tags:
 >    the first use of the record's edit and parent fields on real faces.
 >
 
-Open in VS Code: [docs/specs/STEPS_23_24.md:85](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/STEPS_23_24.md:85)
+Open in VS Code: [docs/specs/STEPS_23_24.md:87](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/STEPS_23_24.md:87)
 <!-- context:end -->
 
 ## Connections

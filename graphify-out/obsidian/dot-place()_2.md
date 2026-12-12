@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cpp"
 type: "code"
-community: "Community 329"
+community: "Community 28"
 location: "L56"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_329
+  - graphify/INFERRED
+  - community/Community_28
 ---
 
 # .place()
@@ -40,7 +40,9 @@ tags:
 - [[PatchExport_1]] - `method` [EXTRACTED]
 - [[PatchFace]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[cross()_5]] - `calls` [INFERRED]
+- [[cross()_3]] - `calls` [INFERRED]
+- [[cross()_4]] - `calls` [INFERRED]
+- [[norm()_2]] - `calls` [INFERRED]
 - [[point_at()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_329
+#graphify/code #graphify/INFERRED #community/Community_28

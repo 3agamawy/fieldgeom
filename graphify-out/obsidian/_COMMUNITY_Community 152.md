@@ -1,11 +1,11 @@
 ---
 type: community
-members: 23
+members: 26
 ---
 
 # Community 152
 
-**Members:** 23 nodes
+**Members:** 26 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,29 +14,32 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-fail()]] - code - src/step/part21.cpp
-- [[dot-intern()]] - code - src/step/part21.cpp
+- [[dot-interpret_header()]] - code - src/step/part21.cpp
 - [[dot-lenient()]] - code - src/step/part21.cpp
-- [[dot-parse_binary()]] - code - src/step/part21.cpp
+- [[dot-link()]] - code - src/step/part21.cpp
+- [[dot-list_param()]] - code - src/step/part21.cpp
+- [[dot-looking_at()]] - code - src/step/part21.cpp
+- [[dot-looks_like_instance_start()]] - code - src/step/part21.cpp
 - [[dot-parse_enum()]] - code - src/step/part21.cpp
 - [[dot-parse_number()]] - code - src/step/part21.cpp
-- [[dot-parse_param()]] - code - src/step/part21.cpp
 - [[dot-parse_string()]] - code - src/step/part21.cpp
-- [[dot-push()]] - code - src/step/part21.cpp
-- [[dot-read_keyword()]] - code - src/step/part21.cpp
-- [[dot-read_uint()]] - code - src/step/part21.cpp
-- [[ExchangeFilefind()]] - code - src/step/part21.cpp
+- [[dot-push()_1]] - code - src/step/part21.cpp
+- [[dot-rollback()]] - code - src/step/part21.cpp
+- [[dot-settle()]] - code - src/step/part21.cpp
+- [[dot-string_param()]] - code - src/step/part21.cpp
+- [[append_real()]] - code - src/step/part21.cpp
 - [[append_utf8()]] - code - src/step/part21.cpp
 - [[hex_value()]] - code - src/step/part21.cpp
-- [[int64_t]] - code
 - [[is_digit()]] - code - src/step/part21.cpp
-- [[is_letter()]] - code - src/step/part21.cpp
+- [[is_ignored()]] - code - src/step/part21.cpp
 - [[is_lower()]] - code - src/step/part21.cpp
 - [[is_upper()]] - code - src/step/part21.cpp
 - [[part21.cpp]] - code - src/step/part21.cpp
+- [[size_t_13]] - code
+- [[string_28]] - code
 - [[to_upper()]] - code - src/step/part21.cpp
-- [[uint32_t_18]] - code
-- [[uint64_t_14]] - code
+- [[utf8_sequence()]] - code - src/step/part21.cpp
+- [[vector_29]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -46,18 +49,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 62 edges to [[_COMMUNITY_Community 187]]
-- 25 edges to [[_COMMUNITY_Community 0]]
+- 66 edges to [[_COMMUNITY_Community 187]]
+- 24 edges to [[_COMMUNITY_Community 0]]
 - 8 edges to [[_COMMUNITY_Community 239]]
-- 4 edges to [[_COMMUNITY_Community 349]]
-- 3 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 184]]
+- 2 edges to [[_COMMUNITY_Community 225]]
 - 2 edges to [[_COMMUNITY_Community 344]]
-- 1 edge to [[_COMMUNITY_Community 284]]
+- 1 edge to [[_COMMUNITY_Community 456]]
+- 1 edge to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 327]]
+- 1 edge to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 184]]
 
 ## Top bridge nodes
-- [[part21.cpp]] - degree 52, connects to 8 communities
-- [[dot-lenient()]] - degree 8, connects to 4 communities
-- [[dot-fail()]] - degree 12, connects to 3 communities
-- [[dot-parse_param()]] - degree 24, connects to 2 communities
-- [[dot-read_keyword()]] - degree 15, connects to 2 communities
+- [[part21.cpp]] - degree 52, connects to 10 communities
+- [[string_28]] - degree 12, connects to 3 communities
+- [[dot-push()_1]] - degree 7, connects to 3 communities
+- [[dot-parse_enum()]] - degree 14, connects to 2 communities
+- [[dot-parse_string()]] - degree 12, connects to 2 communities

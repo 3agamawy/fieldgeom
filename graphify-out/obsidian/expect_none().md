@@ -28,9 +28,9 @@ void expect_none(const Tally& t, const std::string& name) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_23]] - `calls` [EXTRACTED]
+- [[TEST()_21]] - `calls` [EXTRACTED]
 - [[Tally]] - `references` [EXTRACTED]
 - [[seam_free_test.cpp]] - `contains` [EXTRACTED]
-- [[string_72]] - `references` [EXTRACTED]
+- [[string_78]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_279

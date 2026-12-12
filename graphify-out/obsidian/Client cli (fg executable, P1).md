@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|---|
 > | client | bindings (P2) | Python `fieldgeom` | ctypes and NumPy over a small C interface to the facade (`DECISIONS.md`, G34). Since step #20, first part, also `fieldgeom.shapes`: plain Python that writes a design as a shape file, with no call into the engine (G64) | api |
 
-Open in VS Code: [docs/ARCHITECTURE.md:111](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:111)
+Open in VS Code: [docs/ARCHITECTURE.md:114](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:114)
 <!-- context:end -->
 
 ## Connections

@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 23"
-location: "L50"
+community: "Community 277"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_277
 ---
 
 # cross()
@@ -14,19 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:50](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:50)
+in [[freeform_trial.cu]] · [bench/freeform_trial.cu:37](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:37)
 
-```python
-def cross(a, b):
-    return (a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0])
+```text
+__device__ float3 cross(float3 a, float3 b) {
+  return make_float3(a.y * b.z - a.z * b.y, a.z * b.x - a.x * b.z, a.x * b.y - a.y * b.x);
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[bracket_solid()]] - `calls` [EXTRACTED]
-- [[check_solid()]] - `calls` [EXTRACTED]
-- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[make_frame()_1]] - `calls` [EXTRACTED]
-- [[write_parts()]] - `calls` [EXTRACTED]
+- [[dot-place()_2]] - `calls` [INFERRED]
+- [[float3]] - `references` [EXTRACTED]
+- [[freeform_trial.cu]] - `contains` [EXTRACTED]
+- [[look()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_277

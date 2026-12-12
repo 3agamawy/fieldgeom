@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cu"
+source_file: "src/mesh/export.cpp"
 type: "code"
-community: "Community 277"
-location: "L370"
+community: "Community 211"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_277
+  - community/Community_211
 ---
 
 # ask()
@@ -14,22 +14,36 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cu]] · [bench/freeform_trial.cu:370](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:370)
+in [[export.cpp]] · [src/mesh/export.cpp:33](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/export.cpp:33)
 
-```text
-__global__ void ask(View v, const double4* points, Answer* out, int n) {
-  const int i = int(blockIdx.x * blockDim.x + threadIdx.x);
-  if (i < n) {
-    out[i] = answer(v, points[i]);
+```cpp
+void ask(const eval::Evaluator& evaluator, std::span<const Vec3> points, bool gradient,
+         double within, std::vector<eval::Sample>& out, std::uint64_t& asked) {
+  out.resize(points.size());
+  eval::EvalOptions how;
+  how.gradient = gradient;
+  how.within_mm = within;
+  const std::size_t batch = std::max<std::size_t>(1, evaluator.batch());
+  for (std::size_t at = 0; at < points.size(); at += batch) {
+    const std::size_t count = std::min(batch, points.size() - at);
+    evaluator.eval(points.subspan(at, count), how, std::span<eval::Sample>(out).subspan(at, count));
   }
+  asked += points.size();
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[View_2]] - `references` [EXTRACTED]
-- [[answer()]] - `calls` [EXTRACTED]
-- [[double4]] - `references` [EXTRACTED]
-- [[freeform_trial.cu]] - `contains` [EXTRACTED]
+- [[dot-batch()_4]] - `calls` [INFERRED]
+- [[dot-eval()_3]] - `calls` [INFERRED]
+- [[Evaluator]] - `references` [EXTRACTED]
+- [[Sample_18]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[creases()]] - `calls` [EXTRACTED]
+- [[export.cpp]] - `contains` [EXTRACTED]
+- [[export_mesh()]] - `calls` [EXTRACTED]
+- [[span_17]] - `references` [EXTRACTED]
+- [[uint64_t_53]] - `references` [EXTRACTED]
+- [[vector_57]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_277
+#graphify/code #graphify/EXTRACTED #community/Community_211

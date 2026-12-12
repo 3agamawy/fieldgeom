@@ -67,11 +67,12 @@ tags:
 
 ## Connections
 - [[dot-at_side()]] - `calls` [EXTRACTED]
-- [[dot-run()_15]] - `calls` [EXTRACTED]
+- [[dot-run()_19]] - `calls` [EXTRACTED]
 - [[dot-settle()_2]] - `calls` [EXTRACTED]
 - [[dot-walk()_2]] - `calls` [EXTRACTED]
 - [[BoundaryRun]] - `references` [EXTRACTED]
 - [[PatchFace]] - `references` [INFERRED]
 - [[PatchTracer]] - `method` [EXTRACTED]
+- [[norm()_2]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_155

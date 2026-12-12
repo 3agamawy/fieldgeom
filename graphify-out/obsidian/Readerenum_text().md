@@ -29,6 +29,6 @@ std::string_view Reader::enum_text(const Value* v) const {
 - [[Reader]] - `method` [EXTRACTED]
 - [[Value]] - `references` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[string_view_34]] - `references` [EXTRACTED]
+- [[string_view_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_64

@@ -113,7 +113,7 @@ in [[shape.cpp]] · [src/graph/shape.cpp:80](vscode://file/C:/Users/3agamawy/fie
 - [[Graph]] - `references` [INFERRED]
 - [[Graphrestore()]] - `calls` [EXTRACTED]
 - [[JsonValue]] - `references` [EXTRACTED]
-- [[Reader_1]] - `method` [EXTRACTED]
-- [[Shape_12]] - `references` [EXTRACTED]
+- [[Reader_2]] - `method` [EXTRACTED]
+- [[Shape_10]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_18

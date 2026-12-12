@@ -1,12 +1,12 @@
 ---
 source_file: "tests/seam_free_test.cpp"
 type: "code"
-community: "Community 293"
+community: "Community 279"
 location: "L316"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_293
+  - community/Community_279
 ---
 
 # turned_about_own_z()
@@ -30,4 +30,4 @@ Frame3 turned_about_own_z(const Frame3& f, double angle) {
 - [[seam_free_test.cpp]] - `contains` [EXTRACTED]
 - [[seams_elsewhere()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_293
+#graphify/code #graphify/EXTRACTED #community/Community_279

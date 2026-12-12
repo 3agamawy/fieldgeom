@@ -1,12 +1,12 @@
 ---
-source_file: "tests/interval_math_test.cpp"
+source_file: "tests/shape_test.cpp"
 type: "code"
-community: "Community 95"
-location: "L316"
+community: "Community 58"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_58
 ---
 
 # TEST()
@@ -14,32 +14,45 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[interval_math_test.cpp]] · [tests/interval_math_test.cpp:316](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_math_test.cpp:316)
+in [[shape_test.cpp]] · [tests/shape_test.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:35)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`IntervalMath.TheFallbackHoldsTheExactResultWithinOneFloatInFloat64`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_math_test.cpp:316)
-- [`IntervalMath.TheFallbackHoldsTheExactResultWithinOneFloatInFloat32`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_math_test.cpp:319)
-- [`IntervalMath.TheGpuRoundsEachEndCorrectlyInFloat64`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_math_test.cpp:322)
-- [`IntervalMath.TheGpuRoundsEachEndCorrectlyInFloat32`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_math_test.cpp:323)
-- [`IntervalMath.SpecialValues`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_math_test.cpp:374)
-- [`IntervalMath.TheEnginesIntervalIsTheFallbackInFloat64`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_math_test.cpp:380): The interval type of the engine goes through the same place and gives what it gave before.
+- [`JsonReader.ReadsEveryKindOfValue`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:35): ------------------------------------------------------------------------------ the JSON reader
+- [`JsonReader.TextReadsBackAsItWasWritten`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:62)
+- [`JsonReader.ANumberReadsBackToTheSameBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:80)
+- [`JsonReader.WhatIsNotJsonIsRefusedWithThePlace`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:108)
+- [`Shape.SavedLoadedAndSavedAgainIsTheSameBytes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:232)
+- [`Shape.TheStoredFilesAreTheShapesBuiltInCode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:253): The two shapes are also files under tests/data/shape, for the tool's tests and for people to read. To store them again after a deliberate change, run the tests once with FG_UPDATE_SHAPES=1 and read the difference before committing it.
+- [`Shape.TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:276)
+- [`Shape.ANumberKeepsEveryBitAndMinusZeroItsSign`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:301)
+- [`Shape.EveryDamagedOrUnknownInputIsRefusedWithItsReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:326)
+- [`Shape.WhatIsLeftOutOrOutOfOrderIsStillRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:400)
+- [`Shape.CorruptedCopiesNeverCrashAndAreNeverHalfRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:420)
 <!-- context:end -->
 
 ## Connections
-- [[dot-hi()]] - `calls` [INFERRED]
-- [[dot-lo()]] - `calls` [INFERRED]
-- [[IntervalMath]] - `references` [EXTRACTED]
-- [[SpecialValues]] - `references` [EXTRACTED]
-- [[TheEnginesIntervalIsTheFallbackInFloat64]] - `references` [EXTRACTED]
-- [[TheFallbackHoldsTheExactResultWithinOneFloatInFloat32]] - `references` [EXTRACTED]
-- [[TheFallbackHoldsTheExactResultWithinOneFloatInFloat64]] - `references` [EXTRACTED]
-- [[TheGpuRoundsEachEndCorrectlyInFloat32]] - `references` [EXTRACTED]
-- [[TheGpuRoundsEachEndCorrectlyInFloat64]] - `references` [EXTRACTED]
-- [[fallback_is_right()]] - `calls` [EXTRACTED]
-- [[gpu_is_right()]] - `calls` [EXTRACTED]
-- [[interval_math_test.cpp]] - `contains` [EXTRACTED]
-- [[operands()]] - `calls` [EXTRACTED]
-- [[special_values()]] - `calls` [EXTRACTED]
+- [[dot-has_errors()]] - `calls` [INFERRED]
+- [[ANumberKeepsEveryBitAndMinusZeroItsSign]] - `references` [EXTRACTED]
+- [[ANumberReadsBackToTheSameBits]] - `references` [EXTRACTED]
+- [[CorruptedCopiesNeverCrashAndAreNeverHalfRead]] - `references` [EXTRACTED]
+- [[EveryDamagedOrUnknownInputIsRefusedWithItsReason]] - `references` [EXTRACTED]
+- [[JsonReader]] - `references` [EXTRACTED]
+- [[ReadsEveryKindOfValue]] - `references` [EXTRACTED]
+- [[SavedLoadedAndSavedAgainIsTheSameBytes]] - `references` [EXTRACTED]
+- [[Shape_27]] - `references` [EXTRACTED]
+- [[TextReadsBackAsItWasWritten]] - `references` [EXTRACTED]
+- [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - `references` [EXTRACTED]
+- [[TheStoredFilesAreTheShapesBuiltInCode]] - `references` [EXTRACTED]
+- [[WhatIsLeftOutOrOutOfOrderIsStillRead]] - `references` [EXTRACTED]
+- [[WhatIsNotJsonIsRefusedWithThePlace]] - `references` [EXTRACTED]
+- [[bits()_1]] - `calls` [EXTRACTED]
+- [[block_with_hole()_2]] - `calls` [EXTRACTED]
+- [[edited()_2]] - `calls` [EXTRACTED]
+- [[one_of_everything()]] - `calls` [EXTRACTED]
+- [[points()]] - `calls` [EXTRACTED]
+- [[same_bits()_2]] - `calls` [EXTRACTED]
+- [[shape_test.cpp]] - `contains` [EXTRACTED]
+- [[stored()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_58

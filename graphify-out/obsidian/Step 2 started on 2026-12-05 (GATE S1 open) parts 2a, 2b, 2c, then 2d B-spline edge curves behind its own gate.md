@@ -1,12 +1,12 @@
 ---
 source_file: "docs/TASKS.md"
 type: "concept"
-community: "Community 237"
+community: "Community 280"
 location: "L20"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_237
+  - community/Community_280
 ---
 
 # Step 2 started on 2026-12-05 (GATE S1 open): parts 2a, 2b, 2c, then 2d B-spline edge curves behind its own gate
@@ -26,4 +26,4 @@ Open in VS Code: [docs/TASKS.md:21](vscode://file/C:/Users/3agamawy/fieldgeom/do
 - [[GATE S1 (hard) step 2 starts only when the user explicitly says so]] - `references` [EXTRACTED]
 - [[U18 step 2 started on 2026-12-05, which opens GATE S1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_237
+#graphify/concept #graphify/EXTRACTED #community/Community_280

@@ -106,11 +106,11 @@ struct Star {
 - [[dot-distance()]] - `method` [EXTRACTED]
 - [[dot-model()_1]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[corner_2]] - `defines` [EXTRACTED]
+- [[corner_3]] - `defines` [EXTRACTED]
 - [[face_set_test.cpp]] - `contains` [EXTRACTED]
 - [[hole]] - `defines` [EXTRACTED]
 - [[kHalf]] - `defines` [EXTRACTED]
 - [[kSides]] - `defines` [EXTRACTED]
-- [[vector_38]] - `references` [EXTRACTED]
+- [[vector_40]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_175

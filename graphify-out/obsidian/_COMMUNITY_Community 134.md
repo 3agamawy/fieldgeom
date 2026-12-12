@@ -16,13 +16,13 @@ Where its members come from:
 ## Members
 - [[XShell]] - code - tests/reader_test.cpp
 - [[boundary]] - code - tests/reader_test.cpp
-- [[closed_1]] - code - tests/reader_test.cpp
+- [[closed]] - code - tests/reader_test.cpp
 - [[e]] - code - tests/reader_test.cpp
 - [[f]] - code - tests/reader_test.cpp
-- [[faces_5]] - code - tests/reader_test.cpp
+- [[faces_4]] - code - tests/reader_test.cpp
 - [[genus]] - code - tests/reader_test.cpp
-- [[id_4]] - code - tests/reader_test.cpp
-- [[is_void_1]] - code - tests/reader_test.cpp
+- [[id_3]] - code - tests/reader_test.cpp
+- [[is_void]] - code - tests/reader_test.cpp
 - [[l]] - code - tests/reader_test.cpp
 - [[misoriented]] - code - tests/reader_test.cpp
 - [[nonmanifold]] - code - tests/reader_test.cpp
@@ -41,7 +41,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 287]]
 - 1 edge to [[_COMMUNITY_Community 197]]
 - 1 edge to [[_COMMUNITY_Community 351]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 80]]
 - 1 edge to [[_COMMUNITY_Community 265]]
 
 ## Top bridge nodes

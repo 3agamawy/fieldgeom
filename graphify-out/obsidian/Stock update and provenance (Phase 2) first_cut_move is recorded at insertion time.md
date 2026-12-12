@@ -14,17 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 7. Spatial cache › 7.4 Stock update and provenance (Phase 2)
-> Adding move `i` inserts one sweep leaf. Only cells that meet the leaf's bounds are touched: the
-> leaf's range over the cell decides whether it joins the cell's list, and the list is pruned again
-> because a new cut can make older ones irrelevant.
->
-> `first_cut_move` is recorded at insertion time and cannot be derived later, because pruning drops
-> early moves that a later, deeper move has overtaken. Its meaning is conservative: the smallest move
-> index whose swept volume may reach material in the cell. The exact first-cut index at a point is a
-> query over the unpruned leaves near that point.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 6. Evaluation API › 6.1 Results
+> The API is batch-first (arrays in, arrays out) because that is the only shape that maps to a GPU,
+> to NumPy and to a network request without copies or chatter.
 
-Open in VS Code: [docs/ARCHITECTURE.md:951](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:951)
+Open in VS Code: [docs/ARCHITECTURE.md:817](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:817)
 
 Groups it belongs to:
 

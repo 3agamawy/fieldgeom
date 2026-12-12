@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [python/native.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/python/native.cpp) · 292 lines
+File [python/native.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/python/native.cpp) · 303 lines
 
 Recent commits:
 
+- 2026-12-11 · `e7fd5d6b8` · Phase 1.5: three surface paths, scan read-outs, curvature, making checks, round features and their edits
 - 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 
@@ -31,7 +32,7 @@ Opening comment:
 // fails returns null or a negative number and writes why into `why`.
 ```
 
-> [!abstract]- Full source (292 lines)
+> [!abstract]- Full source (303 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -49,6 +50,7 @@ Opening comment:
 > #include <utility>
 > #include <vector>
 >
+> #include "fieldgeom/api/document.h"
 > #include "fieldgeom/api/engine.h"
 > #include "fieldgeom/core/json.h"
 > #include "fieldgeom/io/source.h"
@@ -113,7 +115,7 @@ Opening comment:
 > }  // namespace
 >
 > // Changes with every change of these functions.
-> FG_OUT int fg_abi() { return 2; }
+> FG_OUT int fg_abi() { return 3; }
 >
 > FG_OUT void* fg_engine(unsigned threads, int gpu, char* why, int room) {
 >   return guarded<void*>({why, room}, nullptr, [&]() -> void* {
@@ -161,6 +163,16 @@ Opening comment:
 >     w.end_object();
 >     w.end_object();
 >     const std::string out = w.take();
+>     Text{text, room}.say(out);
+>     return static_cast<int>(out.size());
+>   });
+> }
+>
+> // The round features recognised on the solids of an imported part (step #23): the engine's own
+> // list, as api::Document gives it and `fg features --json` prints it. Returns the length.
+> FG_OUT int fg_round_features(void* scene, char* text, int room) {
+>   return guarded<int>({text, room}, -1, [&] {
+>     const std::string out = api::Document::open(*static_cast<Scene*>(scene))->round_features_json();
 >     Text{text, room}.say(out);
 >     return static_cast<int>(out.size());
 >   });
@@ -331,12 +343,13 @@ Opening comment:
 ## Connections
 - [[Memory_5]] - `imports` [EXTRACTED]
 - [[Motions_4]] - `contains` [EXTRACTED]
-- [[Scene_27]] - `contains` [EXTRACTED]
+- [[Scene_39]] - `contains` [EXTRACTED]
 - [[Text]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
+- [[document.h]] - `imports` [EXTRACTED]
 - [[ended_well()]] - `contains` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[exception]] - `imports` [EXTRACTED]
@@ -353,6 +366,7 @@ Opening comment:
 - [[fg_result_patches()]] - `contains` [EXTRACTED]
 - [[fg_result_problem()]] - `contains` [EXTRACTED]
 - [[fg_result_read()]] - `contains` [EXTRACTED]
+- [[fg_round_features()]] - `contains` [EXTRACTED]
 - [[fg_scene_about()]] - `contains` [EXTRACTED]
 - [[fg_scene_free()]] - `contains` [EXTRACTED]
 - [[fg_simulate()]] - `contains` [EXTRACTED]
@@ -361,9 +375,9 @@ Opening comment:
 - [[json.h]] - `imports` [EXTRACTED]
 - [[lines()]] - `contains` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
-- [[string_122]] - `imports` [EXTRACTED]
-- [[string_view_40]] - `imports` [EXTRACTED]
+- [[string_141]] - `imports` [EXTRACTED]
+- [[string_view_44]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_129]] - `imports` [EXTRACTED]
+- [[vector_155]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_85

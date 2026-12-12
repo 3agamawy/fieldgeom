@@ -13,10 +13,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt) · 117 lines
+File [tests/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt) · 126 lines
 
 Recent commits:
 
+- 2026-12-11 · `e7fd5d6b8` · Phase 1.5: three surface paths, scan read-outs, curvature, making checks, round features and their edits
+- 2026-12-11 · `0749edafe` · Linux: the build runs on GitHub and passes, with the engine's own length of (x, y)
 - 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
@@ -25,9 +27,7 @@ Recent commits:
 - 2026-12-08 · `835fad907` · Reader: solids that touch themselves, corners written twice and loops written the wrong way round
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-07 · `eea70728e` · Boundary: the faces, edges and corners of a designed part
-- 2026-12-07 · `70e0d8966` · The fingerprint of a design: one formula straight from the graph, and a code
-- 2026-12-07 · `eefd9f548` · The fingerprint of a part: its field equation and a code
-- and 25 earlier
+- and 27 earlier
 
 Opening comment:
 
@@ -36,7 +36,7 @@ Opening comment:
 # repository. See docs/DECISIONS.md, T3 and T9.
 ```
 
-> [!abstract]- Full source (117 lines)
+> [!abstract]- Full source (126 lines)
 > ```cmake
 > # GoogleTest is fetched at configure time and pinned by archive hash. Nothing is copied into the
 > # repository. See docs/DECISIONS.md, T3 and T9.
@@ -93,6 +93,13 @@ Opening comment:
 >   shape_v1_test.cpp
 >   field_apart_test.cpp
 >   surface_golden_test.cpp
+>   view_test.cpp
+>   curvature_test.cpp
+>   export_test.cpp
+>   scan_test.cpp
+>   dfm_test.cpp
+>   recognise_test.cpp
+>   edit_test.cpp
 >   oracle_test.cpp
 >   cli_test.cpp)
 > target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom fg_cli fg_service_lib GTest::gtest_main)
@@ -123,10 +130,12 @@ Opening comment:
 >   layering.sees_rounding PROPERTIES LABELS unit PASS_REGULAR_EXPRESSION
 >                                     "planted.cpp:[ \r\n]+rounds outside fieldgeom/core/interval_math.h")
 > # Step #4: a module that answers a point asks for no angle. Step #6: no geometry module includes
-> # `process` or `motion`, and none holds one of their terms.
+> # `process` or `motion`, and none holds one of their terms. The first Linux run: the engine does
+> # not call the C library's length of (x, y).
 > foreach(case "angles:asks for an angle where a point is answered"
 >              "process:module 'eval' must not include module 'process'"
->              "terms:module 'eval' holds a term of process or motion")
+>              "terms:module 'eval' holds a term of process or motion"
+>              "length:calls the library's hypot")
 >   string(REPLACE ":" ";" case "${case}")
 >   list(GET case 0 fault)
 >   list(GET case 1 said)

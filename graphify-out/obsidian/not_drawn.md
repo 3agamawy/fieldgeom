@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 280"
-location: "L109"
+community: "Community 367"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_280
+  - community/Community_367
 ---
 
 # not_drawn
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli.cpp]] · [apps/fg/cli.cpp:109](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:109)
+in [[cli.cpp]] · [apps/fg/cli.cpp:118](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:118)
 
 ```cpp
   std::string note;    // what was left out, or why it failed
@@ -25,4 +25,4 @@ in [[cli.cpp]] · [apps/fg/cli.cpp:109](vscode://file/C:/Users/3agamawy/fieldgeo
 ## Connections
 - [[Viewed]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_280
+#graphify/code #graphify/EXTRACTED #community/Community_367

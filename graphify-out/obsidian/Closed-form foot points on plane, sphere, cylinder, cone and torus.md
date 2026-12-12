@@ -14,16 +14,42 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.6 Faces that cannot be evaluated exactly yet
-> As built in part 2d: a face is no longer bound-only because of a B-spline, hyperbola or parabola
-> edge. What remains is an edge whose curve is refused: a B-spline curve above degree 16, with a
-> weight that is not positive, with knots that decrease, or without its data. The diagnostic names
-> the reason ("an edge of it ..."). A refused curve whose numbers are sound is boxed by its control
-> points and its face is bound-only. One whose numbers are not sound has no box: on a sphere or a
-> torus the surface bounds the face, on a plane, cylinder or cone the face counts as unbounded and
-> the whole solid has no answer (`DECISIONS.md`, E7).
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.1 What is imported, and what is deliberately not built
+> ```cpp
+> namespace fg::brep {
+>
+> struct SourceRef { std::uint64_t entity_id; std::string_view entity_type; };   // "#1234", "ADVANCED_FACE"
+>
+> enum class SurfaceKind : std::uint8_t { Plane, Cylinder, Cone, Sphere, Torus,      // exact in P2
+>                                         BSpline, Revolution, Extrusion,            // 4.10
+>                                         Unsupported };
+> enum class CurveKind : std::uint8_t { Line, Circle, Ellipse,                       // exact in P2
+>                                       BSpline,                                     // part 2d
+>                                       Unsupported };
+>
+> struct Surface { SurfaceKind kind; Frame3 frame; std::array<double, 4> params; SourceRef source; };
+> struct Curve   { CurveKind kind; Frame3 frame; std::array<double, 2> params; SourceRef source; };
+> struct Vertex  { Vec3 point; SourceRef source; };
+> struct Edge    { std::uint32_t curve, v0, v1; double t0, t1; bool same_sense; SourceRef source; };
+> struct CoEdge  { std::uint32_t edge; bool reversed; };       // one use of an edge by a face
+> struct Loop    { std::vector<CoEdge> coedges; };              // STEP orients it with the face on its left
+> struct Face    { std::uint32_t surface; bool same_sense; std::vector<Loop> loops;
+>                  std::string name; SourceRef source; };
+> struct Shell   { std::vector<std::uint32_t> faces; bool closed; bool is_void; };
+> struct Solid   { std::vector<Shell> shells; std::string name; SourceRef source; };
+>
+> struct Model {                      // one part, in millimetres, in its own frame
+>   std::vector<Surface> surfaces;  std::vector<Curve> curves;  std::vector<Vertex> vertices;
+>   std::vector<Edge> edges;        std::vector<Face> faces;    std::vector<Solid> solids;
+> };
+>
+> class FaceSet;                      // one solid prepared for evaluation: checked topology, per-edge and
+>                                     // per-vertex sign data, face hierarchy, measured tolerance
+>
+> }  // namespace fg::brep
+> ```
 
-Open in VS Code: [docs/ARCHITECTURE.md:536](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:536)
+Open in VS Code: [docs/ARCHITECTURE.md:295](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:295)
 <!-- context:end -->
 
 ## Connections

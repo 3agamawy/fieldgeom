@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/gpu_evaluator.h"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 149"
-location: "L64"
+community: "Community 136"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_149
+  - community/Community_136
 ---
 
 # Formula
@@ -14,14 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:64)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:34](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:34)
 
-```cpp
-  Formula,  // the formula alone
+```text
+using Formula = prim::formula::View;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Way]] - `case_of` [EXTRACTED]
+- [[dot-designs()_1]] - `references` [EXTRACTED]
+- [[Engine]] - `references` [EXTRACTED]
+- [[Solids]] - `references` [EXTRACTED]
+- [[ask_design()]] - `references` [EXTRACTED]
+- [[brick_engine.cu]] - `contains` [EXTRACTED]
+- [[map_designs()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_149
+#graphify/code #graphify/EXTRACTED #community/Community_136

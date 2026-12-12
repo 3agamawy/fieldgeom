@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_build.cpp"
+source_file: "src/compile/formula_edges.cpp"
 type: "code"
-community: "Community 306"
-location: "L1533"
+community: "Community 28"
+location: "L703"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_306
+  - community/Community_28
 ---
 
 # size_
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1533](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:1533)
+in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:703](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula_edges.cpp:703)
 
 ```cpp
   double size_ = 0.0;
@@ -22,6 +22,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1533](vscode://file/C:
 <!-- context:end -->
 
 ## Connections
-- [[CrossingSearch]] - `defines` [EXTRACTED]
+- [[Finder]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_306
+#graphify/code #graphify/EXTRACTED #community/Community_28

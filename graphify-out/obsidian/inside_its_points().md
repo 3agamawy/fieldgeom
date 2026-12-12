@@ -25,6 +25,6 @@ bool inside_its_points(const BSplineCurve& c) { return refuse(c, true) == nullpt
 - [[BSplineCurve]] - `references` [EXTRACTED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
 - [[edge_box()]] - `calls` [INFERRED]
-- [[refuse()]] - `calls` [EXTRACTED]
+- [[refuse()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

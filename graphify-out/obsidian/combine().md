@@ -26,9 +26,9 @@ NodeId combine(Graph& g, Kind kind, const std::vector<NodeId>& parts) {
 
 ## Connections
 - [[Graph]] - `references` [EXTRACTED]
-- [[Kind_28]] - `references` [EXTRACTED]
+- [[Kind_33]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[oracle_test.cpp]] - `contains` [EXTRACTED]
-- [[vector_91]] - `references` [EXTRACTED]
+- [[vector_104]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_35

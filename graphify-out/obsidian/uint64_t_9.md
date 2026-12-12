@@ -19,7 +19,7 @@ tags:
 ## Connections
 - [[dot-total()]] - `references` [EXTRACTED]
 - [[CodeCount]] - `references` [EXTRACTED]
-- [[Counts]] - `references` [EXTRACTED]
+- [[Counts_1]] - `references` [EXTRACTED]
 - [[Diagnostic]] - `references` [EXTRACTED]
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]

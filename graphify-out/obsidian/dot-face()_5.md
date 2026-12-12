@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/patch_id.h"
 type: "code"
-community: "Community 57"
+community: "Community 130"
 location: "L120"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_57
+  - community/Community_130
 ---
 
 # .face()
@@ -24,20 +24,23 @@ tags:
 ## Connections
 - [[dot-key()_2]] - `calls` [INFERRED]
 - [[dot-parent_a()]] - `calls` [EXTRACTED]
+- [[dot-record()]] - `calls` [INFERRED]
 - [[dot-write()_2]] - `calls` [INFERRED]
 - [[PatchId]] - `method` [EXTRACTED]
 - [[PatchTableindex()]] - `calls` [INFERRED]
 - [[compare()_3]] - `calls` [INFERRED]
 - [[describe()_3]] - `calls` [INFERRED]
 - [[design_face_json()]] - `calls` [INFERRED]
+- [[face_geometry()]] - `calls` [INFERRED]
 - [[feature_json()]] - `calls` [INFERRED]
-- [[key()]] - `calls` [INFERRED]
+- [[key()_1]] - `calls` [INFERRED]
 - [[name()]] - `calls` [INFERRED]
 - [[patch_json()]] - `calls` [INFERRED]
 - [[put_face()]] - `calls` [INFERRED]
 - [[same_face()]] - `calls` [INFERRED]
 - [[sample_json()]] - `calls` [INFERRED]
-- [[uint32_t_74]] - `references` [EXTRACTED]
+- [[status()]] - `calls` [INFERRED]
+- [[uint32_t_100]] - `references` [EXTRACTED]
 - [[write_text()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_57
+#graphify/code #graphify/INFERRED #community/Community_130

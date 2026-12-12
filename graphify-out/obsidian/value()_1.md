@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/curves.cpp"
+source_file: "src/brep/bezier.cpp"
 type: "code"
-community: "Community 74"
-location: "L499"
+community: "Community 322"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_322
 ---
 
 # value()
@@ -14,46 +14,27 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curves.cpp]] · [src/boundary/curves.cpp:499](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.cpp:499)
+in [[bezier.cpp]] · [src/brep/bezier.cpp:87](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:87)
 
 ```cpp
-double value(const Carrier& c, const Vec3& p) {
-  const Vec3 l = to_local(c.f, p);
-  switch (c.kind) {
-    case SurfaceKind::Plane:
-      return l.z;
-    case SurfaceKind::Cylinder:
-      return ring(l) - c.r;
-    case SurfaceKind::Cone:
-      return (ring(l) - c.r - c.k * l.z) / std::sqrt(1.0 + c.k * c.k);
-    case SurfaceKind::Sphere:
-      return norm(l) - c.r;
-    default: {
-      const double w = ring(l) - c.big;
-      return std::sqrt(w * w + l.z * l.z) - c.r;
+Interval value(const Interval* c, int n, double t) {
+  Interval b[kMaxPoly + 1];
+  std::copy(c, c + n + 1, b);
+  const Interval at(t);
+  const Interval rest = Interval(1.0) - at;
+  for (int r = 1; r <= n; ++r) {
+    for (int i = 0; i + r <= n; ++i) {
+      b[i] = rest * b[i] + at * b[i + 1];
     }
   }
+  return b[0];
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-faces()]] - `calls` [INFERRED]
-- [[dot-hold_against_the_formula()]] - `calls` [INFERRED]
-- [[dot-in_piece()]] - `calls` [INFERRED]
-- [[dot-keep()_1]] - `calls` [INFERRED]
-- [[dot-on_face()]] - `calls` [INFERRED]
-- [[dot-stretch()]] - `calls` [INFERRED]
-- [[Carrier]] - `references` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[common_point()]] - `calls` [EXTRACTED]
-- [[crossings()_2]] - `calls` [EXTRACTED]
-- [[curves.cpp]] - `contains` [EXTRACTED]
-- [[fit()]] - `calls` [EXTRACTED]
-- [[meet()_1]] - `calls` [EXTRACTED]
-- [[ring()]] - `calls` [EXTRACTED]
-- [[settle()_2]] - `calls` [EXTRACTED]
-- [[to_local_1]] - `calls` [INFERRED]
-- [[touching_point()]] - `calls` [EXTRACTED]
+- [[dot-one_root()]] - `calls` [EXTRACTED]
+- [[Interval]] - `references` [EXTRACTED]
+- [[bezier.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_322

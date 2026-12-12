@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 88"
-location: "L279"
+location: "L280"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::LoadJob::Impl` · in [[engine.cpp]] · [src/api/engine.cpp:279](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:279)
+`fg::api::LoadJob::Impl` · in [[engine.cpp]] · [src/api/engine.cpp:280](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:280)
 
 ```cpp
 // --------------------------------------------------------------------------------- load
@@ -27,12 +27,12 @@ struct LoadJob::Impl final : Job::Core {
 
 ## Connections
 - [[ByteSource]] - `references` [EXTRACTED]
-- [[Core_2]] - `inherits` [EXTRACTED]
-- [[Scene_28]] - `references` [EXTRACTED]
+- [[Core_1]] - `inherits` [EXTRACTED]
+- [[Scene_40]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[scene_30]] - `defines` [EXTRACTED]
-- [[shared_ptr_37]] - `references` [EXTRACTED]
-- [[source_11]] - `defines` [EXTRACTED]
-- [[unique_ptr_19]] - `references` [EXTRACTED]
+- [[scene_42]] - `defines` [EXTRACTED]
+- [[shared_ptr_52]] - `references` [EXTRACTED]
+- [[source_13]] - `defines` [EXTRACTED]
+- [[unique_ptr_24]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_88

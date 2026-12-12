@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 81"
-location: "L1305"
+community: "Community 90"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_90
 ---
 
 # .__init__()
@@ -14,32 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1305](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1305)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:105](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:105)
 
 ```python
-    def __init__(self, w, name, u, solids=(), indirect=False, uncertainty=1e-6):
-        self.w, self.name, self.u = w, name, u
-        self.pd, self.pds = w.product(name)
-        self.ctx = w.context(u, uncertainty)
-        self.origin = w.placement((0.0, 0.0, 0.0), Z, X)
-        self.items = [self.origin]
-        self.rep = w.reserve()
-        w.add("SHAPE_DEFINITION_REPRESENTATION(#%d,#%d)" % (self.pds, self.rep))
-        self.solids = []
-        self.extra_absr_items = []
-        self.absr = None
-        self.indirect = indirect
-        self.stated = uncertainty * u.len
-        for s in solids:
-            self.solids.append(emit_solid(w, s, u))
-        if solids and indirect:
-            self.absr = w.reserve()
-            w.add("SHAPE_REPRESENTATION_RELATIONSHIP('','',#%d,#%d)" % (self.rep, self.absr))
+    def __init__(self, kind, o, axis, ref, params=()):
+        self.kind, self.o, self.axis, self.ref = kind, o, axis, ref
+        self.params = tuple(float(p) for p in params)
+        self.written = None
+        self.omit = ''
+        self.data = None  # a B-spline curve: (degree, points, weights or None, knots)
+        if kind == 'line':
+            self.frame = (o, unit(axis), None, None)
+        else:
+            self.frame = make_frame(o, axis, ref)
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Shape_3]] - `method` [EXTRACTED]
-- [[emit_solid()]] - `calls` [EXTRACTED]
+- [[Geo]] - `method` [EXTRACTED]
+- [[make_frame()_1]] - `calls` [EXTRACTED]
+- [[unit()_13]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_90

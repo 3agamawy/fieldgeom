@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 56"
+community: "Community 116"
 location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_116
 ---
 
 # .leaves()
@@ -22,8 +22,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-size()_1]] - `calls` [EXTRACTED]
+- [[dot-size()_2]] - `calls` [EXTRACTED]
 - [[PatchFace]] - `method` [EXTRACTED]
-- [[size_t_49]] - `references` [EXTRACTED]
+- [[size_t_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_116

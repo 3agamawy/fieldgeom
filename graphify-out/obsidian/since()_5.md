@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/simulator.cpp"
+source_file: "bench/surface_paths.cpp"
 type: "code"
-community: "Community 309"
-location: "L27"
+community: "Community 398"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_309
+  - community/Community_398
 ---
 
 # since()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[simulator.cpp]] · [src/api/simulator.cpp:27](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.cpp:27)
+in [[surface_paths.cpp]] · [bench/surface_paths.cpp:52](vscode://file/C:/Users/3agamawy/fieldgeom/bench/surface_paths.cpp:52)
 
 ```cpp
 double since(Clock::time_point from) {
@@ -24,8 +24,13 @@ double since(Clock::time_point from) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-simulate()_1]] - `calls` [EXTRACTED]
-- [[simulator.cpp]] - `contains` [EXTRACTED]
-- [[time_point_5]] - `references` [EXTRACTED]
+- [[dot-compare()]] - `calls` [EXTRACTED]
+- [[Direct]] - `calls` [EXTRACTED]
+- [[Mesh]] - `calls` [EXTRACTED]
+- [[Points_1]] - `calls` [EXTRACTED]
+- [[plate()_1]] - `calls` [EXTRACTED]
+- [[spring()]] - `calls` [EXTRACTED]
+- [[surface_paths.cpp]] - `contains` [EXTRACTED]
+- [[time_point_7]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_309
+#graphify/code #graphify/EXTRACTED #community/Community_398

@@ -27,7 +27,7 @@ struct SetFeature {  // "feature.set": replaces the feature that has feature.id
 - [[dot-operator()()_1]] - `references` [EXTRACTED]
 - [[dot-operator()()]] - `references` [EXTRACTED]
 - [[Feature]] - `references` [EXTRACTED]
-- [[feature_4]] - `defines` [EXTRACTED]
+- [[feature_5]] - `defines` [EXTRACTED]
 - [[history.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_255

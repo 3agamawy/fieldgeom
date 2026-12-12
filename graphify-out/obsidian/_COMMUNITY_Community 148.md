@@ -16,26 +16,26 @@ Where its members come from:
 ## Members
 - [[dot-batch()_3]] - code - src/api/formula_evaluator.h
 - [[dot-use()_2]] - code - src/api/formula_evaluator.h
-- [[Formula_2]] - code
+- [[Formula_4]] - code
 - [[FormulaEvaluator]] - code - src/api/formula_evaluator.h
 - [[FormulaEvaluatoruse()]] - code - src/api/formula_evaluator.cpp
 - [[GpuUse_2]] - code
 - [[GpuUse_3]] - code
-- [[Scene_6]] - code
+- [[Scene_8]] - code
 - [[card__1]] - code - src/api/formula_evaluator.h
 - [[exact_]] - code - src/api/formula_evaluator.h
 - [[faces__1]] - code - src/api/formula_evaluator.h
 - [[formula_]] - code - src/api/formula_evaluator.h
 - [[id_]] - code - src/api/formula_evaluator.h
-- [[mutex_3]] - code
+- [[mutex_2]] - code
 - [[mutex__3]] - code - src/api/formula_evaluator.h
 - [[reference_]] - code - src/api/formula_evaluator.h
 - [[scene_]] - code - src/api/formula_evaluator.h
-- [[shared_ptr_7]] - code
+- [[shared_ptr_8]] - code
 - [[size_t_12]] - code
 - [[threads_]] - code - src/api/formula_evaluator.h
-- [[uint64_t_13]] - code
-- [[unique_ptr_3]] - code
+- [[uint64_t_15]] - code
+- [[unique_ptr_2]] - code
 - [[waited_]] - code - src/api/formula_evaluator.h
 
 ## Live Query (requires Dataview plugin)
@@ -46,15 +46,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 200]]
-- 3 edges to [[_COMMUNITY_Community 294]]
+- 3 edges to [[_COMMUNITY_Community 200]]
+- 2 edges to [[_COMMUNITY_Community 211]]
+- 2 edges to [[_COMMUNITY_Community 294]]
 - 1 edge to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 211]]
 - 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 149]]
-- 1 edge to [[_COMMUNITY_Community 309]]
+- 1 edge to [[_COMMUNITY_Community 352]]
+- 1 edge to [[_COMMUNITY_Community 225]]
 
 ## Top bridge nodes
 - [[FormulaEvaluator]] - degree 30, connects to 6 communities
-- [[Formula_2]] - degree 3, connects to 2 communities
 - [[FormulaEvaluatoruse()]] - degree 3, connects to 1 community
+- [[Formula_4]] - degree 2, connects to 1 community

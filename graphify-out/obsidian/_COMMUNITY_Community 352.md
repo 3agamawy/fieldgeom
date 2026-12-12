@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 17
 ---
 
 # Community 352
 
-**Members:** 6 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[As built in part 2d edges on B-spline curves, hyperbolas and parabolas; a crossing counts only when it is certain; known places on spheres and tori come from the nearest boundary point; three_0fa2389e]] - concept - docs/ARCHITECTURE.md
-- [[Criterion 31 passes 269,621 points on the faces of 20 models, no confident wrong answer, 0 cannot tell]] - concept - docs/reports/P2.md
-- [[E4 a crossing of a path with such an edge counts only when it is certain (one simple root strictly inside a piece); the rest is settled by the ends of the stretch or the path answers cannot tell]] - rationale - docs/DECISIONS.md
-- [[E5 on a sphere or a torus a face with such edges gets its known point from the boundary point nearest to a probe; on a torus only below 0.9 of the smaller of the tube's radius and the hole's]] - rationale - docs/DECISIONS.md
-- [[E6 a torus face that is no rectangle in its two angles is tested with three rings; the rectangle reading is tried first]] - rationale - docs/DECISIONS.md
-- [[P2 criterion 31, in-trim a surface point is on the right side of such an edge; cannot tell is allowed, a confident wrong answer fails]] - concept - docs/specs/P2.md
+- [[dot-batch()]] - code - src/api/gpu_evaluator.h
+- [[dot-by_parts()]] - code - src/api/gpu_evaluator.h
+- [[dot-eval()]] - code - src/api/formula_evaluator.h
+- [[dot-eval()_1]] - code - src/api/gpu_evaluator.h
+- [[dot-evaluate()_1]] - code - include/fieldgeom/gpu/brick_engine.h
+- [[dot-made()]] - code - src/api/gpu_evaluator.h
+- [[dot-range()_1]] - code - src/api/gpu_evaluator.h
+- [[dot-use()_3]] - code - src/api/gpu_evaluator.h
+- [[Answer_10]] - code
+- [[GpuEvaluator]] - code - src/api/gpu_evaluator.h
+- [[Impl]] - code
+- [[Range_10]] - code
+- [[Sample_26]] - code
+- [[Sample_27]] - code
+- [[count_left()]] - code - src/api/gpu_evaluator.cpp
+- [[span_35]] - code
+- [[unique_ptr_14]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,16 +40,26 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 151]]
-- 1 edge to [[_COMMUNITY_Community 185]]
+- 7 edges to [[_COMMUNITY_Community 207]]
+- 6 edges to [[_COMMUNITY_Community 294]]
+- 4 edges to [[_COMMUNITY_Community 200]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 169]]
+- 2 edges to [[_COMMUNITY_Community 119]]
+- 2 edges to [[_COMMUNITY_Community 211]]
+- 1 edge to [[_COMMUNITY_Community 148]]
+- 1 edge to [[_COMMUNITY_Community 246]]
+- 1 edge to [[_COMMUNITY_Community 325]]
+- 1 edge to [[_COMMUNITY_Community 69]]
+- 1 edge to [[_COMMUNITY_Community 241]]
 - 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 168]]
-- 1 edge to [[_COMMUNITY_Community 356]]
+- 1 edge to [[_COMMUNITY_Community 232]]
+- 1 edge to [[_COMMUNITY_Community 20]]
+- 1 edge to [[_COMMUNITY_Community 162]]
 
 ## Top bridge nodes
-- [[As built in part 2d edges on B-spline curves, hyperbolas and parabolas; a crossing counts only when it is certain; known places on spheres and tori come from the nearest boundary point; three_0fa2389e]] - degree 5, connects to 2 communities
-- [[P2 criterion 31, in-trim a surface point is on the right side of such an edge; cannot tell is allowed, a confident wrong answer fails]] - degree 3, connects to 1 community
-- [[E4 a crossing of a path with such an edge counts only when it is certain (one simple root strictly inside a piece); the rest is settled by the ends of the stretch or the path answers cannot tell]] - degree 3, connects to 1 community
-- [[Criterion 31 passes 269,621 points on the faces of 20 models, no confident wrong answer, 0 cannot tell]] - degree 2, connects to 1 community
-- [[E5 on a sphere or a torus a face with such edges gets its known point from the boundary point nearest to a probe; on a torus only below 0.9 of the smaller of the tube's radius and the hole's]] - degree 2, connects to 1 community
+- [[dot-eval()]] - degree 15, connects to 8 communities
+- [[GpuEvaluator]] - degree 19, connects to 5 communities
+- [[dot-eval()_1]] - degree 10, connects to 4 communities
+- [[dot-made()]] - degree 5, connects to 3 communities
+- [[dot-by_parts()]] - degree 6, connects to 2 communities

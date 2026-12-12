@@ -1,11 +1,11 @@
 ---
 type: community
-members: 70
+members: 71
 ---
 
 # Community 26
 
-**Members:** 70 nodes
+**Members:** 71 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -26,15 +26,16 @@ Where its members come from:
 - [[dot-grow()_4]] - code - src/brep/patch_pieces.cpp
 - [[dot-product()_3]] - code - src/brep/patch_pieces.cpp
 - [[dot-raise()]] - code - src/brep/patch_pieces.cpp
-- [[dot-run()_12]] - code - src/brep/patch_pieces.cpp
+- [[dot-run()_16]] - code - src/brep/patch_pieces.cpp
 - [[dot-spread()_2]] - code - src/brep/patch_pieces.cpp
 - [[dot-trim()]] - code - src/brep/patch_pieces.cpp
 - [[dot-uneven_at()]] - code - src/brep/patch_pieces.cpp
 - [[dot-up()_1]] - code - src/brep/patch_pieces.cpp
 - [[dot-values()]] - code - src/brep/patch_pieces.cpp
 - [[Cubic_1]] - code - src/brep/patch_pieces.cpp
-- [[Leaf_14]] - code
+- [[Leaf_11]] - code
 - [[PatchExport]] - code - src/brep/patch_pieces.cpp
+- [[Pieces_10]] - code
 - [[Range_4]] - code - src/brep/patch_pieces.cpp
 - [[Stretch2]] - code - src/brep/patch_pieces.cpp
 - [[at_side_]] - code - src/brep/patch_pieces.cpp
@@ -42,7 +43,7 @@ Where its members come from:
 - [[at_v_]] - code - src/brep/patch_pieces.cpp
 - [[boxes__1]] - code - src/brep/patch_pieces.cpp
 - [[budget__4]] - code - src/brep/patch_pieces.cpp
-- [[c_4]] - code - src/brep/patch_pieces.cpp
+- [[c_5]] - code - src/brep/patch_pieces.cpp
 - [[control_]] - code - src/brep/patch_pieces.cpp
 - [[cut_into_pieces()]] - code - src/brep/patch_pieces.cpp
 - [[errors_]] - code - src/brep/patch_pieces.cpp
@@ -61,8 +62,8 @@ Where its members come from:
 - [[kUneven_1]] - code - src/brep/patch_pieces.cpp
 - [[leaf_]] - code - src/brep/patch_pieces.cpp
 - [[mid__1]] - code - src/brep/patch_pieces.cpp
-- [[middle_1]] - code - src/brep/patch_pieces.cpp
-- [[off_6]] - code - src/brep/patch_pieces.cpp
+- [[middle]] - code - src/brep/patch_pieces.cpp
+- [[off_4]] - code - src/brep/patch_pieces.cpp
 - [[over_]] - code - src/brep/patch_pieces.cpp
 - [[poles_]] - code - src/brep/patch_pieces.cpp
 - [[power_]] - code - src/brep/patch_pieces.cpp
@@ -70,19 +71,19 @@ Where its members come from:
 - [[raise_v_]] - code - src/brep/patch_pieces.cpp
 - [[root_]] - code - src/brep/patch_pieces.cpp
 - [[sense__1]] - code - src/brep/patch_pieces.cpp
-- [[size__2]] - code - src/brep/patch_pieces.cpp
+- [[size__3]] - code - src/brep/patch_pieces.cpp
 - [[size_of_face_]] - code - src/brep/patch_pieces.cpp
-- [[size_t_32]] - code
+- [[size_t_37]] - code
 - [[solid_]] - code - src/brep/patch_pieces.cpp
-- [[span_19]] - code
+- [[span_24]] - code
 - [[steepest_]] - code - src/brep/patch_pieces.cpp
 - [[u0_3]] - code - src/brep/patch_pieces.cpp
 - [[u1_2]] - code - src/brep/patch_pieces.cpp
-- [[uint32_t_50]] - code
+- [[uint32_t_55]] - code
 - [[uneven_]] - code - src/brep/patch_pieces.cpp
 - [[v0_5]] - code - src/brep/patch_pieces.cpp
 - [[v1_5]] - code - src/brep/patch_pieces.cpp
-- [[vector_67]] - code
+- [[vector_80]] - code
 - [[with_1]] - code - src/brep/patch_pieces.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -93,16 +94,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 246]]
-- 5 edges to [[_COMMUNITY_Community 56]]
-- 3 edges to [[_COMMUNITY_Community 260]]
+- 15 edges to [[_COMMUNITY_Community 28]]
+- 4 edges to [[_COMMUNITY_Community 155]]
+- 3 edges to [[_COMMUNITY_Community 116]]
+- 2 edges to [[_COMMUNITY_Community 246]]
 - 2 edges to [[_COMMUNITY_Community 185]]
-- 2 edges to [[_COMMUNITY_Community 116]]
 - 1 edge to [[_COMMUNITY_Community 157]]
 
 ## Top bridge nodes
-- [[cut_into_pieces()]] - degree 6, connects to 5 communities
-- [[PatchExport]] - degree 64, connects to 4 communities
-- [[dot-PatchExport()]] - degree 7, connects to 3 communities
-- [[dot-cut()_1]] - degree 16, connects to 2 communities
-- [[dot-fit()_1]] - degree 6, connects to 2 communities
+- [[PatchExport]] - degree 64, connects to 5 communities
+- [[cut_into_pieces()]] - degree 6, connects to 4 communities
+- [[dot-cut()_1]] - degree 18, connects to 3 communities
+- [[dot-PatchExport()]] - degree 7, connects to 2 communities
+- [[dot-fit()_1]] - degree 7, connects to 2 communities

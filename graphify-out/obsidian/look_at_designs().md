@@ -39,12 +39,12 @@ __global__ __launch_bounds__(128, 4) void look_at_designs(Solids solids, const B
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_16]] - `calls` [INFERRED]
+- [[dot-add()_17]] - `calls` [INFERRED]
 - [[Again]] - `references` [EXTRACTED]
 - [[Ball]] - `references` [EXTRACTED]
 - [[Board]] - `references` [EXTRACTED]
 - [[Looks]] - `references` [EXTRACTED]
-- [[Poses_5]] - `references` [EXTRACTED]
+- [[Poses]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]
 - [[Solids]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]

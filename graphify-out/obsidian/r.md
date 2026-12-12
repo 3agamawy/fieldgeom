@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "src/boundary/curves.h"
 type: "code"
-community: "Community 140"
-location: "L135"
+community: "Community 20"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_140
+  - community/Community_20
 ---
 
 # r
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:135](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:135)
+in [[curves.h]] · [src/boundary/curves.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.h:33)
 
 ```cpp
-  V3 r;
+  Frame3 f;          // as brep::Surface has it. A cone's radius grows along z
+  double r = 0.0;    // cylinder, sphere: the radius. Cone: at the origin. Torus: the tube
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Radial]] - `defines` [EXTRACTED]
+- [[Carrier]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_140
+#graphify/code #graphify/EXTRACTED #community/Community_20

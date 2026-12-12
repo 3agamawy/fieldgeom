@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_build.cpp"
+source_file: "src/view/witness.cpp"
 type: "code"
-community: "Community 151"
-location: "L101"
+community: "Community 14"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_14
 ---
 
 # grown()
@@ -14,18 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:101](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_build.cpp:101)
+in [[witness.cpp]] · [src/view/witness.cpp:55](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/witness.cpp:55)
 
 ```cpp
-Box3 grown(const Box3& b, double by) { return inflate(IVec3(b), by).box(); }
+Box3 grown(const Box3& b, double by) {
+  return {{b.lo.x - by, b.lo.y - by, b.lo.z - by}, {b.hi.x + by, b.hi.y + by, b.hi.z + by}};
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-run()_4]] - `calls` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
-- [[apex_side()]] - `calls` [EXTRACTED]
-- [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[inflate()]] - `calls` [INFERRED]
+- [[dirty_boxes()]] - `calls` [EXTRACTED]
+- [[witness.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_14

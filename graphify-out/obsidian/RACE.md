@@ -84,7 +84,7 @@ To compare another GPU with the GTX 1080: `speedtest/README.md`.
 
 ## Connections
 - [[README]] - `references` [EXTRACTED]
-- [[REFERENCES_1]] - `references` [EXTRACTED]
+- [[REFERENCES]] - `references` [EXTRACTED]
 - [[ROADMAP]] - `references` [EXTRACTED]
 - [[fieldgeom against Open CASCADE and CadQuery]] - `contains` [EXTRACTED]
 

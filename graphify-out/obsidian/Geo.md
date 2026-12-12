@@ -40,7 +40,7 @@ class Geo:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_3]] - `method` [EXTRACTED]
+- [[dot-__init__()_14]] - `method` [EXTRACTED]
 - [[dot-circle()_1]] - `calls` [EXTRACTED]
 - [[dot-cone()_1]] - `calls` [EXTRACTED]
 - [[dot-cyl()]] - `calls` [EXTRACTED]

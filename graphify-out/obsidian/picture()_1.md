@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
-community: "Community 252"
-location: "L57"
+community: "Community 72"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_252
+  - community/Community_72
 ---
 
 # picture()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:57](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:57)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:66](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:66)
 
 ```text
   // A picture that cannot be had is not needed: the solid follows.
@@ -27,4 +27,4 @@ in [[workspace.tsx]] · [apps/web/src/workspace.tsx:57](vscode://file/C:/Users/3
 ## Connections
 - [[drawingOf()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_252
+#graphify/code #graphify/EXTRACTED #community/Community_72

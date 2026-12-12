@@ -18,6 +18,7 @@ File [src/compile/formula_edges.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/s
 
 Recent commits:
 
+- 2026-12-11 · `0749edafe` · Linux: the build runs on GitHub and passes, with the engine's own length of (x, y)
 - 2026-12-08 · `3dae35261` · Exact distances at edges from a design's formula, and a map of which shapes matter where
 
 Opening comment:
@@ -293,7 +294,7 @@ Opening comment:
 >     const auto up_to = [&](double x, double end, std::uint32_t bit) {
 >       if (((open >> bit) & 1U) == 0U) off = std::max(off, x - end);
 >     };
->     const double rho = std::hypot(q[0], q[1]);
+>     const double rho = hypot2(q[0], q[1]);
 >     switch (s.kind) {
 >       case 2:
 >         for (std::uint32_t i = 0; i < 3; ++i) {
@@ -320,7 +321,7 @@ Opening comment:
 >     const double a = std::fabs(q[0]) - k[0];
 >     const double b = std::fabs(q[1]) - k[1];
 >     if (f.face < 2U) {
->       const double outline = (a > 0.0 && b > 0.0 ? std::hypot(a, b) : std::max(a, b)) - k[3];
+>       const double outline = (a > 0.0 && b > 0.0 ? hypot2(a, b) : std::max(a, b)) - k[3];
 >       return std::max(0.0, outline + (f.face == 0U ? s.round : 0.0));
 >     }
 >     const bool round = f.face >= 10U;
@@ -506,12 +507,12 @@ Opening comment:
 >       case Surface::kCylinder:
 >         return std::fabs(far - s.r);
 >       case Surface::kCone: {
->         const double len = std::hypot(s.r, 1.0);
+>         const double len = hypot2(s.r, 1.0);
 >         const double along = (far * s.r + h) / len;
 >         return along > 0.0 ? std::fabs(far - h * s.r) / len : norm(p - s.c);
 >       }
 >       case Surface::kRing:
->         return std::fabs(std::hypot(far - s.r, h) - s.tube);
+>         return std::fabs(hypot2(far - s.r, h) - s.tube);
 >     }
 >     return 0.0;
 >   }
@@ -655,7 +656,7 @@ Opening comment:
 >       case Surface::kCylinder:
 >         return {false, s.r, 0.0, 0.0, 1.0, 0.0};
 >       case Surface::kCone: {
->         const double len = std::hypot(s.r, 1.0);
+>         const double len = hypot2(s.r, 1.0);
 >         return {false, 0.0, z, s.r / len, (dot(s.n, n) > 0.0 ? 1.0 : -1.0) / len, 0.0};
 >       }
 >       case Surface::kRing:
@@ -686,7 +687,7 @@ Opening comment:
 >     }
 >     const double dr = t.r - s.r;
 >     const double dz = t.z - s.z;
->     const double far = std::hypot(dr, dz);
+>     const double far = hypot2(dr, dz);
 >     if (far < kTouch || far > s.radius + t.radius - kTouch ||
 >         far < std::fabs(s.radius - t.radius) + kTouch) {
 >       return;
@@ -763,11 +764,11 @@ Opening comment:
 
 ## Connections
 - [[Finder]] - `contains` [EXTRACTED]
+- [[Formula_14]] - `imports` [EXTRACTED]
 - [[Numbers_2]] - `imports` [EXTRACTED]
 - [[Surface_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[compileformula.h]] - `imports` [EXTRACTED]
 - [[make_edges()]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/importer.h"
 type: "code"
-community: "Community 138"
+community: "Community 212"
 location: "L125"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_138
+  - community/Community_212
 ---
 
 # ImportOptions
@@ -26,14 +26,14 @@ struct ImportOptions {
 ## Connections
 - [[dot-import()_3]] - `references` [EXTRACTED]
 - [[dot-import()_2]] - `references` [EXTRACTED]
-- [[dot-read()_3]] - `references` [EXTRACTED]
+- [[dot-read()_4]] - `references` [EXTRACTED]
 - [[Engineimport()]] - `references` [EXTRACTED]
 - [[Engineimport_file()]] - `references` [EXTRACTED]
 - [[Engineload()]] - `references` [EXTRACTED]
 - [[Engineload_file()]] - `references` [EXTRACTED]
 - [[R9 the reader stops after a fixed amount of work per file and says so]] - `rationale_for` [INFERRED]
 - [[importer.h]] - `contains` [EXTRACTED]
-- [[max_bytes]] - `defines` [EXTRACTED]
-- [[uint64_t_47]] - `references` [EXTRACTED]
+- [[max_bytes_1]] - `defines` [EXTRACTED]
+- [[uint64_t_65]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_138
+#graphify/code #graphify/EXTRACTED #community/Community_212

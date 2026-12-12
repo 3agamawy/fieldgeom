@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json_value.h"
 type: "code"
-community: "Community 141"
-location: "L36"
+community: "Community 110"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_110
 ---
 
 # column
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[json_value.h]] · [include/fieldgeom/core/json_value.h:36](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:36)
+in [[json_value.h]] · [include/fieldgeom/core/json_value.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:45)
 
 ```cpp
   std::uint32_t line = 0;    // from 1
@@ -25,4 +25,4 @@ in [[json_value.h]] · [include/fieldgeom/core/json_value.h:36](vscode://file/C:
 ## Connections
 - [[JsonError]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_110

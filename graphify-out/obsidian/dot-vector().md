@@ -28,6 +28,6 @@ in [[fingerprint_text.cpp]] · [src/brep/fingerprint_text.cpp:219](vscode://file
 ## Connections
 - [[Line]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[string_view_13]] - `references` [EXTRACTED]
+- [[string_view_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_213

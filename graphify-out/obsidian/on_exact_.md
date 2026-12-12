@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 306"
+community: "Community 153"
 location: "L1538"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_306
+  - community/Community_153
 ---
 
 # on_exact_
@@ -25,4 +25,4 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1538](vscode://file/C:
 ## Connections
 - [[CrossingSearch]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_306
+#graphify/code #graphify/EXTRACTED #community/Community_153

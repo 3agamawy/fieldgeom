@@ -1,12 +1,12 @@
 ---
 source_file: "tests/seam_free_test.cpp"
 type: "code"
-community: "Community 307"
+community: "Community 301"
 location: "L304"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_307
+  - community/Community_301
 ---
 
 # refit()
@@ -36,9 +36,9 @@ void refit(const brep::Model& m, brep::Edge& e) {
 <!-- context:end -->
 
 ## Connections
-- [[Edge_17]] - `references` [EXTRACTED]
-- [[Model_26]] - `references` [EXTRACTED]
+- [[Edge_15]] - `references` [EXTRACTED]
+- [[Model_25]] - `references` [EXTRACTED]
 - [[seam_free_test.cpp]] - `contains` [EXTRACTED]
 - [[seams_elsewhere()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_307
+#graphify/code #graphify/EXTRACTED #community/Community_301

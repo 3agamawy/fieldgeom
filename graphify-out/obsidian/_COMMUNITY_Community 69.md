@@ -26,30 +26,30 @@ Where its members come from:
 - [[dot-~BrickEngine()]] - code - include/fieldgeom/gpu/brick_engine.h
 - [[BrickEngine]] - code - include/fieldgeom/gpu/brick_engine.h
 - [[Case_2]] - code - bench/design_speed.cpp
-- [[Formula_13]] - code
-- [[Shape_27]] - code
+- [[Formula_16]] - code
+- [[Shape_29]] - code
 - [[check()_4]] - code - bench/design_speed.cpp
 - [[compare()_4]] - code - bench/design_speed.cpp
 - [[fail()]] - code - bench/design_speed.cpp
-- [[formula_12]] - code - bench/design_speed.cpp
+- [[formula_15]] - code - bench/design_speed.cpp
 - [[load()_3]] - code - bench/design_speed.cpp
-- [[main()_12]] - code - bench/design_speed.cpp
-- [[name_41]] - code - bench/design_speed.cpp
+- [[main()_13]] - code - bench/design_speed.cpp
+- [[name_42]] - code - bench/design_speed.cpp
 - [[on_gpu()]] - code - bench/design_speed.cpp
 - [[passes()]] - code - bench/design_speed.cpp
 - [[poses_4]] - code - bench/design_speed.cpp
-- [[prepare()_1]] - code - bench/design_speed.cpp
-- [[shape_26]] - code - bench/design_speed.cpp
-- [[since()_7]] - code - bench/design_speed.cpp
-- [[size_t_53]] - code
-- [[span_35]] - code
+- [[prepare()_2]] - code - bench/design_speed.cpp
+- [[shape_28]] - code - bench/design_speed.cpp
+- [[since()_8]] - code - bench/design_speed.cpp
+- [[size_t_61]] - code
+- [[span_42]] - code
 - [[steady()]] - code - bench/design_speed.cpp
-- [[string_108]] - code
+- [[string_129]] - code
 - [[table_2]] - code - bench/design_speed.cpp
-- [[time_point_7]] - code
+- [[time_point_10]] - code
 - [[tool()_1]] - code - bench/design_speed.cpp
-- [[unique_ptr_18]] - code
-- [[vector_114]] - code
+- [[unique_ptr_23]] - code
+- [[vector_144]] - code
 - [[versions()]] - code - bench/design_speed.cpp
 - [[whole()_1]] - code - bench/design_speed.cpp
 
@@ -61,22 +61,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 14 edges to [[_COMMUNITY_Community 92]]
+- 15 edges to [[_COMMUNITY_Community 294]]
 - 5 edges to [[_COMMUNITY_Community 29]]
-- 5 edges to [[_COMMUNITY_Community 65]]
+- 5 edges to [[_COMMUNITY_Community 136]]
 - 4 edges to [[_COMMUNITY_Community 202]]
 - 3 edges to [[_COMMUNITY_Community 111]]
 - 2 edges to [[_COMMUNITY_Community 137]]
-- 2 edges to [[_COMMUNITY_Community 139]]
-- 2 edges to [[_COMMUNITY_Community 200]]
+- 2 edges to [[_COMMUNITY_Community 407]]
 - 2 edges to [[_COMMUNITY_Community 162]]
 - 1 edge to [[_COMMUNITY_Community 82]]
 - 1 edge to [[_COMMUNITY_Community 44]]
 - 1 edge to [[_COMMUNITY_Community 142]]
+- 1 edge to [[_COMMUNITY_Community 352]]
 - 1 edge to [[_COMMUNITY_Community 325]]
-- 1 edge to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 132]]
 - 1 edge to [[_COMMUNITY_Community 17]]
+- 1 edge to [[_COMMUNITY_Community 200]]
 - 1 edge to [[_COMMUNITY_Community 195]]
 - 1 edge to [[_COMMUNITY_Community 53]]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ENVIRONMENT.md"
 type: "concept"
-community: "Community 73"
+community: "Community 9"
 location: "L48"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_9
 ---
 
 # The CUDA Toolkit is not installed; it needs approval, asked when P3 is next
@@ -27,4 +27,4 @@ Open in VS Code: [docs/ENVIRONMENT.md:18](vscode://file/C:/Users/3agamawy/fieldg
 - [[U10 CUDA is not installed until it is approved when P3 is next (12.x on D or E)]] - `references` [INFERRED]
 - [[docsENVIRONMENT]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_73
+#graphify/concept #graphify/EXTRACTED #community/Community_9

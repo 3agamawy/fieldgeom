@@ -1,11 +1,11 @@
 ---
 type: community
-members: 29
+members: 33
 ---
 
 # Community 15
 
-**Members:** 29 nodes
+**Members:** 33 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -17,21 +17,25 @@ Where its members come from:
 - [[AModelWithoutAFieldOrWithoutABoxHasNoneAndSaysWhy]] - code
 - [[AnEdgeThatCannotBeDrawnIsListedAndNotLeftOut]] - code
 - [[Cli]] - code
+- [[DfmAsksTheFourQuestionsAboutMakingAPart]] - code
 - [[EverySampleIsTheProbeAtItsPointAndThePageCarriesItsBits]] - code
 - [[FeaturesListsEveryFeatureWithItsStateAndAccountsForEverySurface]] - code
+- [[FeaturesListsTheRoundFeaturesOfAnImportedPart]] - code
 - [[FeaturesSaysWhatAnEditDidToAFeature]] - code
 - [[FingerprintPrintsTheCodeAndTheEquation]] - code
 - [[InspectSaysWhatIsInAFile]] - code
+- [[MeshWritesAnStlWithTheRecordOfEveryTriangle]] - code
 - [[NamesFromAFileCannotBreakThePage]] - code
 - [[ProbeAndViewTakeTheOverlapCheck]] - code
 - [[ProbeAnswersForAShapeFileAndNamesTheNode]] - code
+- [[ProbeGivesTheTwoCurvaturesOfTheSurface]] - code
 - [[ProbeNamesTheOccurrenceAndWritesJson]] - code
 - [[ProbeReadsManyPointsFromAFile]] - code
 - [[ProbeRefusesWhatItCannotAnswer]] - code
 - [[ProbeSaysWhatTheFieldIsAtAPoint]] - code
 - [[SaysHowItIsUsed]] - code
 - [[SimulateTriesAToolInVersionsOfADesign]] - code
-- [[TEST()_7]] - code - tests/cli_test.cpp
+- [[TEST()_6]] - code - tests/cli_test.cpp
 - [[TheExitCodeSaysWhetherTheModelHasErrors]] - code
 - [[ThePageHoldsTheFingerprintOfEverySolid]] - code
 - [[ThePageHoldsTheReportAndTheEdges]] - code
@@ -52,13 +56,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 234]]
+- 8 edges to [[_COMMUNITY_Community 234]]
 - 5 edges to [[_COMMUNITY_Community 289]]
-- 3 edges to [[_COMMUNITY_Community 236]]
+- 2 edges to [[_COMMUNITY_Community 236]]
 - 1 edge to [[_COMMUNITY_Community 97]]
 - 1 edge to [[_COMMUNITY_Community 144]]
-- 1 edge to [[_COMMUNITY_Community 80]]
-- 1 edge to [[_COMMUNITY_Community 230]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
-- [[TEST()_7]] - degree 45, connects to 7 communities
+- [[TEST()_6]] - degree 50, connects to 6 communities

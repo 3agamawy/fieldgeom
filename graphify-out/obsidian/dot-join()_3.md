@@ -28,7 +28,7 @@ tags:
       }
     }
     const double wide[2] = {f_.scale_[0] * (hi_[0] - lo_[0]), f_.scale_[1] * (hi_[1] - lo_[1])};
-    const double most = 0.05 * std::hypot(wide[0], wide[1]);
+    const double most = 0.05 * hypot2(wide[0], wide[1]);
     const auto at_end = [&](const double* a) {
       for (const int k : {0, 1}) {
         const double off = std::min(a[k] - lo_[k], hi_[k] - a[k]);
@@ -92,9 +92,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-run()_15]] - `calls` [EXTRACTED]
+- [[dot-run()_19]] - `calls` [EXTRACTED]
 - [[dot-scaled()]] - `calls` [EXTRACTED]
 - [[PatchTracer]] - `method` [EXTRACTED]
-- [[point_at()_2]] - `calls` [INFERRED]
+- [[hypot2()]] - `calls` [INFERRED]
+- [[norm()_2]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_155

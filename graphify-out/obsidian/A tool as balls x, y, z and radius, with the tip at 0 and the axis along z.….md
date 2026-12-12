@@ -2,7 +2,7 @@
 source_file: "python/fieldgeom/__init__.py"
 type: "rationale"
 community: "Community 32"
-location: "L157"
+location: "L172"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[__init__.py|python/fieldgeom/__init__.py]] · [python/fieldgeom/__init__.py:157](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:157)
+From [[__init__.py|python/fieldgeom/__init__.py]] · [python/fieldgeom/__init__.py:172](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:172)
 
 ```python
     """A tool as balls: x, y, z and radius, with the tip at 0 and the axis along z.

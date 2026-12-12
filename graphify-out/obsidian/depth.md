@@ -2,7 +2,7 @@
 source_file: "src/brep/patch.cpp"
 type: "code"
 community: "Community 153"
-location: "L666"
+location: "L665"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.cpp]] · [src/brep/patch.cpp:666](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:666)
+in [[patch.cpp]] · [src/brep/patch.cpp:665](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:665)
 
 ```cpp
     int depth;

@@ -24,6 +24,6 @@ in [[shapes.py]] · [python/fieldgeom/shapes.py:110](vscode://file/C:/Users/3aga
 
 ## Connections
 - [[Shape_4]] - `method` [EXTRACTED]
-- [[build()_3]] - `calls` [INFERRED]
+- [[build()_2]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_47

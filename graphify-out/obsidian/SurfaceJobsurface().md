@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 88"
-location: "L400"
+location: "L401"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::SurfaceJob::surface` · in [[engine.cpp]] · [src/api/engine.cpp:400](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:400)
+`fg::api::SurfaceJob::surface` · in [[engine.cpp]] · [src/api/engine.cpp:401](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:401)
 
 ```cpp
 const mesh::Surface& SurfaceJob::surface() const {
@@ -24,7 +24,7 @@ const mesh::Surface& SurfaceJob::surface() const {
 <!-- context:end -->
 
 ## Connections
-- [[Surface_27]] - `references` [EXTRACTED]
+- [[Surface_30]] - `references` [EXTRACTED]
 - [[SurfaceJob]] - `method` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
 

@@ -2,7 +2,7 @@
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
 community: "Community 248"
-location: "L17"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,11 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:17](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:17)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:21](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:21)
 
 ```text
 // What stays when another file is shown and this one comes back. A drawing goes on meanwhile.
 interface Drawing {
+  on: number;  // the state of the model it is a drawing of
   stop: AbortController;
   solid: Promise<Unpacked | null>;
   progress: Progress;

@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/own_frame.cpp"
 type: "code"
-community: "Community 344"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_344
+  - community/Community_225
 ---
 
 # own_frame.cpp
@@ -157,12 +157,12 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Array_13]] - `imports` [EXTRACTED]
-- [[Key_2]] - `contains` [EXTRACTED]
+- [[Array_14]] - `imports` [EXTRACTED]
+- [[Key_3]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[fingerprint_code()]] - `contains` [EXTRACTED]
-- [[map_16]] - `imports` [EXTRACTED]
+- [[map_20]] - `imports` [EXTRACTED]
 - [[mixed()]] - `contains` [EXTRACTED]
 - [[own_frame()]] - `contains` [EXTRACTED]
 - [[own_frame.h]] - `imports` [EXTRACTED]
@@ -171,4 +171,4 @@ Opening comment:
 - [[smallest_group()]] - `contains` [EXTRACTED]
 - [[steps()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_344
+#graphify/code #graphify/EXTRACTED #community/Community_225

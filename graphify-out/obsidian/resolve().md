@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/feature.cpp"
 type: "code"
-community: "Fixture Part Writers"
-location: "L359"
+community: "Community 35"
+location: "L360"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_35
 ---
 
 # resolve()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.cpp]] · [src/graph/feature.cpp:359](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/feature.cpp:359)
+in [[feature.cpp]] · [src/graph/feature.cpp:360](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/feature.cpp:360)
 
 ```cpp
 Resolved resolve(const Features& features, const Graph& graph, const FaceRef& ref) {
@@ -59,11 +59,11 @@ Resolved resolve(const Features& features, const Graph& graph, const FaceRef& re
 
 ## Connections
 - [[FaceRef]] - `references` [EXTRACTED]
-- [[Features_7]] - `references` [EXTRACTED]
+- [[Features_8]] - `references` [EXTRACTED]
 - [[Features]] - `references` [INFERRED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[Resolved]] - `references` [EXTRACTED]
 - [[count_references()]] - `calls` [EXTRACTED]
 - [[feature.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_35

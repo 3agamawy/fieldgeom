@@ -20,10 +20,10 @@ Where its members come from:
 - [[allow]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[cells]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[count_2]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[error_2]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[error_3]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[fine_3]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[first]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[grid]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[grid_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[grid_level]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[nodes_1]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[patches_2]] - code - include/fieldgeom/brep/brick_kernel.h

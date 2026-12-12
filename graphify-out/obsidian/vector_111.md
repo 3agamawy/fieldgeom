@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 61"
+community: "Community 38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_38
 ---
 
 # vector
@@ -17,7 +17,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[ModelCheck]] - `references` [EXTRACTED]
-- [[SolidCheck]] - `references` [EXTRACTED]
+- [[dot-look()_2]] - `references` [EXTRACTED]
+- [[dot-requests()]] - `references` [EXTRACTED]
+- [[impl_]] - `references` [EXTRACTED]
+- [[singles()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_38

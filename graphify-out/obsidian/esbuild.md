@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/package.json"
 type: "concept"
-community: "Community 93"
+community: "Community 437"
 location: "L20"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_437
 ---
 
 # esbuild
@@ -29,4 +29,4 @@ From [[package.json|apps/web/package.json]] · [apps/web/package.json:20-23](vsc
 - [[esbuild@]] - `declares` [EXTRACTED]
 - [[package.json]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_93
+#graphify/concept #graphify/EXTRACTED #community/Community_437

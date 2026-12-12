@@ -51,9 +51,9 @@ void edge_json(const brep::Model& m, const brep::Edge& e, const ToModel& to, Jso
 <!-- context:end -->
 
 ## Connections
-- [[Edge_16]] - `references` [EXTRACTED]
+- [[Edge_14]] - `references` [EXTRACTED]
 - [[JsonWriter]] - `references` [EXTRACTED]
-- [[Model_24]] - `references` [EXTRACTED]
+- [[Model_23]] - `references` [EXTRACTED]
 - [[ToModel]] - `references` [EXTRACTED]
 - [[curve_of()]] - `calls` [EXTRACTED]
 - [[design_face_json()]] - `calls` [EXTRACTED]

@@ -27,8 +27,8 @@ struct Fault {
 <!-- context:end -->
 
 ## Connections
-- [[at_28]] - `defines` [EXTRACTED]
-- [[code_6]] - `defines` [EXTRACTED]
+- [[at_26]] - `defines` [EXTRACTED]
+- [[code_5]] - `defines` [EXTRACTED]
 - [[name_36]] - `defines` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 - [[uint64_t_2]] - `references` [EXTRACTED]

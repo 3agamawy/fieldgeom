@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 199"
-location: "L1437"
+community: "Community 307"
+location: "L1571"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_199
+  - community/Community_307
 ---
 
 # single()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1437](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1437)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1571](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1571)
 
 ```python
 # ----------------------------------------------------------------------------- single-part files
@@ -43,8 +43,6 @@ def single(out, fname, group, solids, u=None, ap='AP214', indirect=False, genus=
 <!-- context:end -->
 
 ## Connections
-- [[dot-close()_3]] - `calls` [INFERRED]
-- [[dot-expected_part()]] - `calls` [INFERRED]
 - [[dot-text()_2]] - `calls` [INFERRED]
 - [[Shape_3]] - `calls` [EXTRACTED]
 - [[Units_1]] - `calls` [EXTRACTED]
@@ -53,4 +51,4 @@ def single(out, fname, group, solids, u=None, ap='AP214', indirect=False, genus=
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[write_parts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_199
+#graphify/code #graphify/EXTRACTED #community/Community_307

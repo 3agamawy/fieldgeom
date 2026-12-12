@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/__init__.py"
 type: "rationale"
-community: "Community 32"
-location: "L125"
+community: "Community 188"
+location: "L126"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_188
 ---
 
 # A part, a fixture or anything else that was loaded.
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[__init__.py|python/fieldgeom/__init__.py]] · [python/fieldgeom/__init__.py:125](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:125)
+From [[__init__.py|python/fieldgeom/__init__.py]] · [python/fieldgeom/__init__.py:126](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:126)
 
 ```python
     """A part, a fixture or anything else that was loaded."""
@@ -24,4 +24,4 @@ From [[__init__.py|python/fieldgeom/__init__.py]] · [python/fieldgeom/__init__.
 ## Connections
 - [[Scene_2]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_32
+#graphify/rationale #graphify/EXTRACTED #community/Community_188

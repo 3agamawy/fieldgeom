@@ -39,14 +39,14 @@ struct IAffine {
 
 ## Connections
 - [[dot-apply()_1]] - `method` [EXTRACTED]
-- [[dot-linear()_1]] - `method` [EXTRACTED]
+- [[dot-linear()_2]] - `method` [EXTRACTED]
 - [[dot-transform_of()]] - `references` [EXTRACTED]
-- [[dot-transposed()]] - `method` [EXTRACTED]
+- [[dot-transposed()_1]] - `method` [EXTRACTED]
 - [[Context_1]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[Placement]] - `references` [EXTRACTED]
-- [[c_5]] - `defines` [EXTRACTED]
+- [[c_6]] - `defines` [EXTRACTED]
 - [[ivec.h]] - `contains` [EXTRACTED]
 - [[m_3]] - `defines` [EXTRACTED]
 - [[then()]] - `references` [EXTRACTED]

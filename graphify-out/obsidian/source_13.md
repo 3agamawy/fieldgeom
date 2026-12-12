@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 99"
-location: "L67"
+community: "Community 88"
+location: "L281"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_88
 ---
 
 # source
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:67)
+in [[engine.cpp]] · [src/api/engine.cpp:281](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:281)
 
 ```cpp
-  prim::Params params{};       // primitives: the sizes, in the leaf's own frame
-  std::uint32_t resource = 0;  // FaceSet: index into Program::face_sets
-  graph::NodeId source;        // the node this leaf came from, for identity
+  std::unique_ptr<io::ByteSource> source;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Leaf]] - `defines` [EXTRACTED]
+- [[LoadJobImpl]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/Community_88

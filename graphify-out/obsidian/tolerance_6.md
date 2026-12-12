@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "include/fieldgeom/view/direct.h"
 type: "code"
-community: "Community 66"
-location: "L37"
+community: "Community 324"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_324
 ---
 
 # tolerance
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:37](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:37)
+in [[direct.h]] · [include/fieldgeom/view/direct.h:107](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/direct.h:107)
 
 ```cpp
-  double tolerance;
+  double tolerance = 0.0;  // the one that was used
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Plan]] - `defines` [EXTRACTED]
+- [[DirectView]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_324

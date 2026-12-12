@@ -2,7 +2,7 @@
 source_file: "apps/service/service.h"
 type: "code"
 community: "Community 38"
-location: "L57"
+location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Service` · in [[service.h]] · [apps/service/service.h:57](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:57)
+`fg::service::Service::Service` · in [[service.h]] · [apps/service/service.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:88)
 
 ```cpp
   ~Service();  // stops

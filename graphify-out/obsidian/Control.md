@@ -28,7 +28,7 @@ struct Control {
 <!-- context:end -->
 
 ## Connections
-- [[dot-along()_3]] - `references` [EXTRACTED]
+- [[dot-along()_4]] - `references` [EXTRACTED]
 - [[dot-cut()_1]] - `references` [EXTRACTED]
 - [[dot-fit()_1]] - `references` [EXTRACTED]
 - [[dot-fit()]] - `references` [EXTRACTED]
@@ -42,7 +42,7 @@ struct Control {
 - [[PatchSurface]] - `references` [EXTRACTED]
 - [[Profile_1]] - `references` [EXTRACTED]
 - [[add()]] - `references` [EXTRACTED]
-- [[box_of()_1]] - `references` [EXTRACTED]
+- [[box_of()]] - `references` [EXTRACTED]
 - [[evaluate()]] - `references` [EXTRACTED]
 - [[halve()]] - `references` [EXTRACTED]
 - [[keep()]] - `references` [EXTRACTED]
@@ -50,7 +50,7 @@ struct Control {
 - [[low_point()]] - `references` [EXTRACTED]
 - [[minus()]] - `references` [EXTRACTED]
 - [[mix()]] - `references` [EXTRACTED]
-- [[moved()_1]] - `references` [EXTRACTED]
+- [[moved()]] - `references` [EXTRACTED]
 - [[one_low_point()]] - `references` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
 - [[place()]] - `references` [EXTRACTED]

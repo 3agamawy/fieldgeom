@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 73"
+community: "Community 9"
 location: "L61"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_9
 ---
 
 # P3: GPU evaluation
@@ -52,4 +52,4 @@ Groups it belongs to:
 - [[The CUDA Toolkit is not installed; it needs approval, asked when P3 is next]] - `references` [EXTRACTED]
 - [[U10 CUDA is not installed until it is approved when P3 is next (12.x on D or E)]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_73
+#graphify/concept #graphify/EXTRACTED #community/Community_9

@@ -1,12 +1,12 @@
 ---
 source_file: "CMakeLists.txt"
 type: "concept"
-community: "Community 36"
+community: "Community 184"
 location: "L56"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_184
 ---
 
 # The bench folder comes before the tests, because the harness has unit tests of its own
@@ -17,8 +17,20 @@ tags:
 From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:56-80](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt:56)
 
 ```cmake
+  src/view/camera.cpp
+  src/view/cells.cpp
+  src/view/spans.cpp
+  src/view/direct.cpp
+  src/view/witness.cpp
+  src/feature/check.cpp
+  src/feature/recognise.cpp
+  src/feature/edit.cpp
+  src/mesh/elements.cpp
   src/mesh/faces.cpp
   src/mesh/surface.cpp
+  src/mesh/export.cpp
+  src/scan/compare.cpp
+  src/dfm/dfm.cpp
   src/boundary/curves.cpp
   src/boundary/table.cpp
   src/io/source.cpp
@@ -30,18 +42,6 @@ From [[CMakeLists.txt|CMakeLists.txt]] · [CMakeLists.txt:56-80](vscode://file/C
   src/step/reader.cpp
   src/step/reader_units.cpp
   src/step/reader_geometry.cpp
-  src/step/reader_topology.cpp
-  src/step/reader_assembly.cpp
-  src/api/formula_evaluator.cpp
-  src/api/gpu_evaluator.cpp
-  src/api/scene.cpp
-  src/api/simulator.cpp
-  src/api/engine.cpp)
-add_library(fieldgeom::fieldgeom ALIAS fieldgeom)
-target_include_directories(fieldgeom PUBLIC include)
-set_target_properties(fieldgeom PROPERTIES POSITION_INDEPENDENT_CODE ON) # for python/
-target_compile_definitions(
-  fieldgeom
 ```
 <!-- context:end -->
 
@@ -49,4 +49,4 @@ target_compile_definitions(
 - [[CMakeLists.txt]] - `references` [EXTRACTED]
 - [[The benchmark harness is a library so that it can be unit tested]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_36
+#graphify/concept #graphify/EXTRACTED #community/Community_184

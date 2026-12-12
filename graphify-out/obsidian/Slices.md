@@ -26,10 +26,10 @@ struct Slices {
 
 ## Connections
 - [[Slice]] - `references` [EXTRACTED]
-- [[TEST()_7]] - `references` [EXTRACTED]
+- [[TEST()_6]] - `references` [EXTRACTED]
 - [[evaluate_slices()]] - `references` [EXTRACTED]
 - [[list]] - `defines` [EXTRACTED]
-- [[note_1]] - `defines` [EXTRACTED]
+- [[note_2]] - `defines` [EXTRACTED]
 - [[plan_slices()]] - `references` [EXTRACTED]
 - [[string_22]] - `references` [EXTRACTED]
 - [[vector_22]] - `references` [EXTRACTED]

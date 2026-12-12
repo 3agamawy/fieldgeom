@@ -68,6 +68,7 @@ tags:
 - [[Cubic_1]] - `references` [EXTRACTED]
 - [[PatchExport]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[vector_67]] - `references` [EXTRACTED]
+- [[norm()_2]] - `calls` [INFERRED]
+- [[vector_80]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

@@ -2,7 +2,7 @@
 source_file: "apps/web/src/data.ts"
 type: "code"
 community: "Community 248"
-location: "L14"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,11 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[data.ts]] · [apps/web/src/data.ts:14](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:14)
+in [[data.ts]] · [apps/web/src/data.ts:16](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:16)
 
 ```text
-// `pictures`: of a drawing, how many it has shown so far while it goes on.
-export interface JobStatus extends Progress { id: number; model: number; kind: string; pictures?: number }
+// `pictures`: of a drawing, how many it has shown so far while it goes on. `made_on`: the state of
+// its model the job was started on. `stale`: the model has moved on since.
+export interface JobStatus extends Progress {
+  id: number; model: number; kind: string; pictures?: number; made_on?: number; stale?: boolean;
+}
 ```
 <!-- context:end -->
 

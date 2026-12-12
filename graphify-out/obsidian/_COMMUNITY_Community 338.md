@@ -15,8 +15,8 @@ Where its members come from:
 
 ## Members
 - [[XEdge]] - code - tests/reader_test.cpp
-- [[curve_16]] - code - tests/reader_test.cpp
-- [[id_12]] - code - tests/reader_test.cpp
+- [[curve_17]] - code - tests/reader_test.cpp
+- [[id_14]] - code - tests/reader_test.cpp
 - [[same_1]] - code - tests/reader_test.cpp
 - [[t0_6]] - code - tests/reader_test.cpp
 - [[t1_5]] - code - tests/reader_test.cpp
@@ -33,7 +33,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 126]]
 - 1 edge to [[_COMMUNITY_Community 125]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 80]]
 
 ## Top bridge nodes
 - [[XEdge]] - degree 10, connects to 3 communities

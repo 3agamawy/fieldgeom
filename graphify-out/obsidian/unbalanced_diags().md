@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 199"
-location: "L1581"
+community: "Community 307"
+location: "L1715"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_199
+  - community/Community_307
 ---
 
 # unbalanced_diags()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1581](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1581)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1715](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1715)
 
 ```python
     def unbalanced_diags(w, sh, m):
@@ -32,4 +32,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1581](vscode://file/C
 - [[single_unbalanced()]] - `calls` [EXTRACTED]
 - [[write_parts()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_199
+#graphify/code #graphify/EXTRACTED #community/Community_307

@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 23"
-location: "L1460"
+community: "Community 90"
+location: "L1594"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_90
 ---
 
 # point_line_distance()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1460](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1460)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1594](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1594)
 
 ```python
 def point_line_distance(p, a, d):
@@ -24,11 +24,11 @@ def point_line_distance(p, a, d):
 <!-- context:end -->
 
 ## Connections
-- [[dot()_4]] - `calls` [EXTRACTED]
+- [[dot()_7]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]
-- [[norm()_3]] - `calls` [EXTRACTED]
-- [[sub()]] - `calls` [EXTRACTED]
+- [[norm()_4]] - `calls` [EXTRACTED]
+- [[sub()_1]] - `calls` [EXTRACTED]
 - [[write_parts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_90

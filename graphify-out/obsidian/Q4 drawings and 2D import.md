@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_BRIEF.md"
 type: "concept"
-community: "Community 9"
+community: "Community 33"
 location: "L84"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_9
+  - community/Community_33
 ---
 
 # Q4: drawings and 2D import
@@ -34,4 +34,4 @@ Open in VS Code: [docs/PROJECT_BRIEF.md:84](vscode://file/C:/Users/3agamawy/fiel
 - [[Q4.3 Drawing output (DXF and PDF)]] - `references` [EXTRACTED]
 - [[Q4.4 DXF, DWG and PDF import]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_9
+#graphify/concept #graphify/EXTRACTED #community/Community_33

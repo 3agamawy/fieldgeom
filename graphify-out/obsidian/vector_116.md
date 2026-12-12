@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 74"
+community: "Community 396"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_396
 ---
 
 # vector
@@ -17,14 +17,6 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Walk]] - `references` [EXTRACTED]
-- [[add_line()]] - `references` [EXTRACTED]
-- [[add_round()]] - `references` [EXTRACTED]
-- [[crossings()_2]] - `references` [EXTRACTED]
-- [[followed()]] - `references` [EXTRACTED]
-- [[meet()_1]] - `references` [EXTRACTED]
-- [[meet_flat()]] - `references` [EXTRACTED]
-- [[pipe_and_bend()]] - `references` [EXTRACTED]
-- [[plane_cylinder()]] - `references` [EXTRACTED]
+- [[Grid]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_396

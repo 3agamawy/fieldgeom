@@ -56,7 +56,7 @@ in [[shapes.py]] · [python/fieldgeom/shapes.py:230](vscode://file/C:/Users/3aga
 <!-- context:end -->
 
 ## Connections
-- [[dot-box()_5]] - `calls` [EXTRACTED]
+- [[dot-box()_6]] - `calls` [EXTRACTED]
 - [[dot-capsule()]] - `calls` [EXTRACTED]
 - [[dot-complement()]] - `calls` [EXTRACTED]
 - [[dot-cone()]] - `calls` [EXTRACTED]
@@ -76,7 +76,7 @@ in [[shapes.py]] · [python/fieldgeom/shapes.py:230](vscode://file/C:/Users/3aga
 - [[Shape_4]] - `calls` [EXTRACTED]
 - [[ShapeError]] - `calls` [EXTRACTED]
 - [[_plain()]] - `calls` [EXTRACTED]
-- [[build()_3]] - `calls` [INFERRED]
+- [[build()_2]] - `calls` [INFERRED]
 - [[rebuilt()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_47

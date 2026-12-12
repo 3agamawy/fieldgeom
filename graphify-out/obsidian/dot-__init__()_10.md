@@ -1,12 +1,12 @@
 ---
-source_file: "python/fieldgeom/__init__.py"
+source_file: "python/fieldgeom/shapes.py"
 type: "code"
-community: "Community 32"
-location: "L163"
+community: "Community 377"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_377
 ---
 
 # .__init__()
@@ -14,18 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[__init__.py]] · [python/fieldgeom/__init__.py:163](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:163)
+in [[shapes.py]] · [python/fieldgeom/shapes.py:64](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/shapes.py:64)
 
 ```python
-    def __init__(self, balls, miss: float = 0.0, holder: int | None = None, larger: float = 0.0):
-        self.balls = np.ascontiguousarray(balls, dtype=np.float32).reshape(-1, 4)
-        self.miss = float(miss)
-        self.holder = len(self.balls) if holder is None else int(holder)
-        self.larger = float(larger)
+    def __init__(self, design, id, name, value):
+        self.design, self.id, self.name, self.value = design, id, name, value
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tool]] - `method` [EXTRACTED]
+- [[Param_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_377

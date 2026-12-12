@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_score.h"
+source_file: "include/fieldgeom/core/interval_math.h"
 type: "code"
-community: "Community 111"
-location: "L213"
+community: "Community 78"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_111
+  - community/Community_78
 ---
 
 # .add()
@@ -14,26 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::Later::add` · in [[brick_score.h]] · [include/fieldgeom/brep/brick_score.h:213](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_score.h:213)
+`fg::IntervalMath::add` · in [[interval_math.h]] · [include/fieldgeom/core/interval_math.h:66](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval_math.h:66)
 
 ```cpp
-  FG_HD_MEMBER void add(std::uint32_t i, float clearance) {
-    floor = smaller(floor, clearance);
-    for (std::uint32_t k = 0; k < kMost; ++k) {  // no index that the GPU would need memory for
-      if (k == count) {
-        ball[k] = i;
-        least[k] = clearance;
-      }
-    }
-    ++count;
-  }
+  static FG_IM B add(const B& a, const B& b) { return {add_down(a.lo, b.lo), add_up(a.hi, b.hi)}; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD_MEMBER]] - `references` [EXTRACTED]
-- [[Later]] - `method` [EXTRACTED]
-- [[smaller()]] - `calls` [INFERRED]
-- [[uint32_t_5]] - `references` [EXTRACTED]
+- [[B_16]] - `references` [EXTRACTED]
+- [[FG_IM]] - `references` [EXTRACTED]
+- [[IntervalMath]] - `method` [EXTRACTED]
+- [[add_down()]] - `calls` [EXTRACTED]
+- [[add_up()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_111
+#graphify/code #graphify/EXTRACTED #community/Community_78

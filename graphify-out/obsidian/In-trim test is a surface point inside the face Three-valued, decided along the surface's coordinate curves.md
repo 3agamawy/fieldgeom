@@ -15,7 +15,8 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.2 Distance to one trimmed face
-> The boundary term needs the closest point on each edge curve:
+> Only some of these can be closest points, but all are tested. An extra candidate that passes the
+> in-trim test of section 4.3 is a real point of the face, so it can never make the result too small.
 
 Open in VS Code: [docs/ARCHITECTURE.md:328](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:328)
 <!-- context:end -->

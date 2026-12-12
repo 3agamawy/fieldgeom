@@ -32,7 +32,7 @@ tags:
 ## Connections
 - [[dot-pad()]] - `calls` [EXTRACTED]
 - [[Batch]] - `method` [EXTRACTED]
-- [[Corners_4]] - `references` [EXTRACTED]
+- [[Corners_5]] - `references` [EXTRACTED]
 - [[FG_HD_5]] - `references` [EXTRACTED]
 - [[beaten()]] - `calls` [INFERRED]
 - [[near_to()]] - `calls` [INFERRED]

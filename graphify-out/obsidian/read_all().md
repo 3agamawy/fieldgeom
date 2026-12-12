@@ -1,12 +1,12 @@
 ---
 source_file: "src/io/source.cpp"
 type: "code"
-community: "Community 138"
+community: "Community 212"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_138
+  - community/Community_212
 ---
 
 # read_all()
@@ -40,10 +40,10 @@ bool read_all(ByteSource& source, std::uint64_t max_bytes, std::string& out) {
 
 ## Connections
 - [[dot-read_at()]] - `calls` [INFERRED]
-- [[dot-size()]] - `calls` [INFERRED]
+- [[dot-size()_1]] - `calls` [INFERRED]
 - [[ByteSource]] - `references` [EXTRACTED]
 - [[source.cpp]] - `contains` [EXTRACTED]
-- [[string_90]] - `references` [EXTRACTED]
-- [[uint64_t_22]] - `references` [EXTRACTED]
+- [[string_43]] - `references` [EXTRACTED]
+- [[uint64_t_27]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_138
+#graphify/code #graphify/EXTRACTED #community/Community_212

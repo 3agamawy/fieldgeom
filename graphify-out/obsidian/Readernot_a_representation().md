@@ -33,12 +33,12 @@ void Reader::not_a_representation(Inst i, std::string_view effect) {
 
 ## Connections
 - [[dot-diag()]] - `calls` [EXTRACTED]
-- [[dot-label()]] - `calls` [EXTRACTED]
+- [[dot-label()_1]] - `calls` [EXTRACTED]
 - [[dot-reported()]] - `calls` [EXTRACTED]
 - [[dot-role()]] - `calls` [EXTRACTED]
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader_assembly.cpp]] - `contains` [EXTRACTED]
-- [[string_view_36]] - `references` [EXTRACTED]
+- [[string_view_40]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/patch_id.h"
 type: "code"
-community: "Community 100"
+community: "Community 57"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Community_57
 ---
 
 # patch_from_text()
@@ -42,9 +42,9 @@ inline std::optional<PatchId> patch_from_text(std::string_view text) {
 - [[dot-from_bits()]] - `calls` [EXTRACTED]
 - [[PatchId]] - `references` [EXTRACTED]
 - [[is_role()]] - `calls` [EXTRACTED]
-- [[optional]] - `references` [EXTRACTED]
+- [[optional_3]] - `references` [EXTRACTED]
 - [[patch_from_json()]] - `calls` [INFERRED]
 - [[patch_id.h]] - `contains` [EXTRACTED]
-- [[string_view_1]] - `references` [EXTRACTED]
+- [[string_view_37]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Community_57

@@ -50,9 +50,9 @@ struct Memory {
 - [[dot-copy()_1]] - `method` [EXTRACTED]
 - [[dot-room()]] - `method` [EXTRACTED]
 - [[dot-~Memory()]] - `method` [EXTRACTED]
-- [[all_3]] - `defines` [EXTRACTED]
+- [[all_2]] - `defines` [EXTRACTED]
 - [[bad]] - `defines` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
-- [[vector_75]] - `references` [EXTRACTED]
+- [[vector_91]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_286

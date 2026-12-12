@@ -33,14 +33,13 @@ struct Datum {
 - [[DatumId]] - `references` [EXTRACTED]
 - [[DatumKind]] - `references` [EXTRACTED]
 - [[Features]] - `references` [EXTRACTED]
-- [[Featuresfind_datum()]] - `references` [EXTRACTED]
 - [[Scalar]] - `references` [EXTRACTED]
 - [[args_2]] - `defines` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
 - [[id_17]] - `defines` [EXTRACTED]
-- [[kind_29]] - `defines` [EXTRACTED]
-- [[name_37]] - `defines` [EXTRACTED]
-- [[string_95]] - `references` [EXTRACTED]
-- [[vector_93]] - `references` [EXTRACTED]
+- [[kind_35]] - `defines` [EXTRACTED]
+- [[name_38]] - `defines` [EXTRACTED]
+- [[string_115]] - `references` [EXTRACTED]
+- [[vector_117]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_40

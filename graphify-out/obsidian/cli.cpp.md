@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/cli.cpp"
 type: "code"
-community: "Community 184"
+community: "Community 344"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_344
 ---
 
 # cli.cpp
@@ -14,10 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/cli.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp) · 375 lines
+File [apps/fg/cli.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp) · 386 lines
 
 Recent commits:
 
+- 2026-12-11 · `e7fd5d6b8` · Phase 1.5: three surface paths, scan read-outs, curvature, making checks, round features and their edits
+- 2026-12-11 · `0749edafe` · Linux: the build runs on GitHub and passes, with the engine's own length of (x, y)
 - 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-08 · `68ff55b4a` · fg simulate: does a tool come too close to a part or its fixture?
 - 2026-12-07 · `a17c305d6` · fg view and fg probe use the GPU
@@ -26,11 +28,9 @@ Recent commits:
 - 2026-12-06 · `098ece88e` · fg view: shaded surface for shape files, legends with scales, layout
 - 2026-12-05 · `6e7df464a` · fg: the features command, --set, and the feature in probe's answer
 - 2026-12-05 · `bfdd35604` · api, fg: a shape file loads, is probed and is cut like a STEP file
-- 2026-12-05 · `7974c240b` · fg view: slices through the field, drawn in the 3D view
-- 2026-12-05 · `bd4f6bebe` · fg probe: the signed distance to a model at a point, or at a file of points
-- and 2 earlier
+- and 4 earlier
 
-> [!abstract]- Full source (375 lines)
+> [!abstract]- Full source (386 lines)
 > ```cpp
 > #include "cli.h"
 >
@@ -43,7 +43,8 @@ Recent commits:
 > #include <system_error>
 > #include <thread>
 >
-> #include "features.h"
+> #include "checks_command.h"
+> #include "features_command.h"
 > #include "fieldgeom/api/engine.h"
 > #include "fieldgeom/io/report.h"
 > #include "fieldgeom/version.h"
@@ -71,9 +72,16 @@ Recent commits:
 >     "  fg probe <file> --points <file>   the same at every point of a text file\n"
 >     "                  [--json]\n"
 >     "                  [--gpu]           on the GPU, within 0.001 mm: for many points\n"
+>     "                  [--curvature]     one point: also the two curvatures of the surface there\n"
 >     "                  [--overlap-check all|freeform]\n"
 >     "  fg features <file> [--json]       the features of a model, the state each is in, and\n"
->     "                                    which surfaces belong to none\n"
+>     "                                    which surfaces belong to none. For an imported part:\n"
+>     "                                    the round features recognised on it\n"
+>     "  fg dfm <file> walls|corners|reach|clearance ...\n"
+>     "                                    thin walls, inside corners against a tool radius, what\n"
+>     "                                    a tool reaches from one side, the distance to a fixture\n"
+>     "  fg mesh <file> --out <file.stl>   the surface as triangles with corners on the edges of\n"
+>     "                                    the part, each triangle with the record of its face\n"
 >     "  fg fingerprint <file>...          a code for a part that stays the same when it is moved\n"
 >     "                                    or turned, and changes when the part does\n"
 >     "                 [--equation]       also the equation of its field\n"
@@ -82,7 +90,8 @@ Recent commits:
 >     "  fg version\n"
 >     "All but simulate take a STEP file or a shape file (the engine's own JSON), but inspect takes "
 >     "only STEP.\n"
->     "probe, features and fingerprint also take --set <name>=<value>: a parameter of a shape file\n"
+>     "probe, features, fingerprint, dfm and mesh also take --set <name>=<value>: a parameter of a "
+>     "shape file\n"
 >     "gets a new value before the field is built (the file is not written).\n";
 >
 > std::string html_text(std::string_view s) {
@@ -402,6 +411,8 @@ Recent commits:
 >   if (args[0] == "simulate") return simulate(args, out, err);
 >   if (args[0] == "features") return features(args, out, err);
 >   if (args[0] == "fingerprint") return fingerprint(args, out, err);
+>   if (args[0] == "dfm") return dfm(args, out, err);
+>   if (args[0] == "mesh") return mesh(args, out, err);
 >   err += "fg: unknown command \"" + args[0] + "\"\n" + kUsage;
 >   return 1;
 > }
@@ -415,9 +426,10 @@ Recent commits:
 - [[Viewed]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
+- [[checks_command.h]] - `imports` [EXTRACTED]
 - [[cli.h]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
-- [[features.h]] - `imports` [EXTRACTED]
+- [[features_command.h]] - `imports` [EXTRACTED]
 - [[fgfingerprint.h]] - `imports` [EXTRACTED]
 - [[fgmodel.h]] - `imports` [EXTRACTED]
 - [[fgsimulate.h]] - `imports` [EXTRACTED]
@@ -426,15 +438,15 @@ Recent commits:
 - [[html_text()]] - `contains` [EXTRACTED]
 - [[index_page()]] - `contains` [EXTRACTED]
 - [[inspect()]] - `contains` [EXTRACTED]
-- [[map_16]] - `imports` [EXTRACTED]
+- [[map_20]] - `imports` [EXTRACTED]
 - [[probe.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
 - [[run()_4]] - `contains` [EXTRACTED]
-- [[set_10]] - `imports` [EXTRACTED]
+- [[set_12]] - `imports` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
-- [[thread_4]] - `imports` [EXTRACTED]
+- [[thread_5]] - `imports` [EXTRACTED]
 - [[version.h]] - `imports` [EXTRACTED]
 - [[view()]] - `contains` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_344

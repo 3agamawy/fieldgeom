@@ -2,7 +2,7 @@
 source_file: "python/native.cpp"
 type: "code"
 community: "Community 85"
-location: "L60"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[native.cpp]] · [python/native.cpp:60](vscode://file/C:/Users/3agamawy/fieldgeom/python/native.cpp:60)
+in [[native.cpp]] · [python/native.cpp:61](vscode://file/C:/Users/3agamawy/fieldgeom/python/native.cpp:61)
 
 ```cpp
 // One name a line.
@@ -35,7 +35,7 @@ std::vector<std::string> lines(const char* text) {
 - [[fg_changed()]] - `calls` [EXTRACTED]
 - [[fg_simulate()]] - `calls` [EXTRACTED]
 - [[native.cpp]] - `contains` [EXTRACTED]
-- [[string_115]] - `references` [EXTRACTED]
-- [[vector_122]] - `references` [EXTRACTED]
+- [[string_134]] - `references` [EXTRACTED]
+- [[vector_149]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_85

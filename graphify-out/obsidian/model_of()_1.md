@@ -26,10 +26,10 @@ brep::Model model_of(const std::string& file) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_26]] - `references` [EXTRACTED]
-- [[TEST()_23]] - `calls` [EXTRACTED]
+- [[Model_25]] - `references` [EXTRACTED]
+- [[TEST()_21]] - `calls` [EXTRACTED]
 - [[import_step()]] - `calls` [INFERRED]
 - [[seam_free_test.cpp]] - `contains` [EXTRACTED]
-- [[string_72]] - `references` [EXTRACTED]
+- [[string_78]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_279

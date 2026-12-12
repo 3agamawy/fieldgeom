@@ -16,20 +16,27 @@ tags:
 
 **Why:** If the check fails nothing is claimed and the status stays bound-only
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.11 What the tests must show before any of this is relied on
-> - Hand-written STEP files of a box, a cylinder, a sphere, a torus and a bracket are also built as
->   Boolean expressions of primitives. The **sign** of the face-set leaf must equal the sign of the
->   expression at every test point outside the error band. This reference is fully independent of
->   the B-rep code.
-> - The **distance** must agree with the primitive's closed form where one exists, and elsewhere must
->   never exceed a brute-force upper bound from dense samples of the faces, and must be within the
->   sampling step of it.
-> - The **in-trim test** is compared with the slow winding-number method on random surface points.
-> - The **face identity** of each result must be the face that the brute-force search finds nearest.
-> - The **tolerance term** is tested by perturbing edge curves of a file by a known amount.
-> - Results **with the face hierarchy and without it** must be identical.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 5. From graph to program
+> - **Leaf-level instructions.** Keeter's tapes are made of arithmetic operations, which is right for
+>   arbitrary formulas. Ours are made of whole leaves, because the things the brief requires per
+>   result (identity, closest point, distance class, error bound) are properties of leaves.
+> - **One interface for every leaf.** The evaluator, the cache, the witness check and the queries use
+>   only `leaf_eval` and `leaf_range`. An imported solid goes through the same code paths as a
+>   sphere. This is the brief's requirement that a face set "support the same leaf interface as
+>   primitives".
+> - **Transforms are folded into leaves**, so evaluation never walks a transform stack. An assembly
+>   with a thousand occurrences of one bolt is a thousand small leaves that share one face set.
+> - **`MinRange` / `MaxRange`** take a contiguous run of leaves. An assembly is one `MinRange` over
+>   its occurrences. A stock with 500,000 moves (Phase 2) is one `MinRange` over 500,000 sweep
+>   leaves, and the cache stores, per region, the short list of indices that matter there. This is
+>   Sullivan's per-cell reference list.
+> - **Ties are broken by the lower leaf index**, and inside a face set by the lower face index. That
+>   makes the winner, and therefore the patch id and gradient, deterministic.
+> - A parameter edit recompiles. Comparing leaves by `source` id between the old and new program
+>   gives the changed leaves, and the union of their old and new bounds is the region the cache must
+>   rebuild.
 
-Open in VS Code: [docs/ARCHITECTURE.md:684](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:684)
+Open in VS Code: [docs/ARCHITECTURE.md:745](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:745)
 
 Groups it belongs to:
 

@@ -1,0 +1,23 @@
+---
+source_file: ""
+type: "code"
+community: "Community 454"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_454
+---
+
+# span
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+`std::span` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
+<!-- context:end -->
+
+## Connections
+- [[coverage()_1]] - `references` [EXTRACTED]
+- [[read_out()]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_454

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/far_from_origin_test.cpp"
+source_file: "include/fieldgeom/boundary/table.h"
 type: "code"
-community: "Community 67"
-location: "L136"
+community: "Community 407"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_407
 ---
 
 # why
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[far_from_origin_test.cpp]] · [tests/far_from_origin_test.cpp:136](vscode://file/C:/Users/3agamawy/fieldgeom/tests/far_from_origin_test.cpp:136)
+in [[table.h]] · [include/fieldgeom/boundary/table.h:29](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/boundary/table.h:29)
 
 ```cpp
-  std::string why;
+  std::shared_ptr<const brep::Model> model;         // its faces, edges and corners
+  std::shared_ptr<const brep::FaceSet> solid;       // the same, prepared for distances
+  std::string why;                                  // why there is no table
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Found_2]] - `defines` [EXTRACTED]
+- [[Table]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_407

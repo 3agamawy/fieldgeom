@@ -53,10 +53,10 @@ tags:
 - [[dot-grow()_3]] - `calls` [EXTRACTED]
 - [[dot-part()]] - `calls` [EXTRACTED]
 - [[Box_2]] - `references` [EXTRACTED]
-- [[Part_9]] - `references` [EXTRACTED]
+- [[Part_12]] - `references` [EXTRACTED]
 - [[PatchExport_1]] - `method` [EXTRACTED]
-- [[span_12]] - `references` [EXTRACTED]
-- [[uint32_t_37]] - `references` [EXTRACTED]
-- [[vector_51]] - `references` [EXTRACTED]
+- [[span_13]] - `references` [EXTRACTED]
+- [[uint32_t_38]] - `references` [EXTRACTED]
+- [[vector_54]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_210

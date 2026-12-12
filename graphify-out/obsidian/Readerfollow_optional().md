@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Community 64"
+community: "Community 7"
 location: "L327"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_7
 ---
 
 # Reader::follow_optional()
@@ -37,13 +37,13 @@ Inst Reader::follow_optional(Inst from, Attr a, std::string_view effect) {
 - [[dot-attr_name()]] - `calls` [INFERRED]
 - [[dot-diag()]] - `calls` [EXTRACTED]
 - [[dot-get()_4]] - `calls` [EXTRACTED]
-- [[dot-label()]] - `calls` [EXTRACTED]
+- [[dot-label()_1]] - `calls` [EXTRACTED]
 - [[dot-reported()]] - `calls` [EXTRACTED]
 - [[dot-target()]] - `calls` [EXTRACTED]
 - [[Attr]] - `references` [EXTRACTED]
 - [[Inst_1]] - `references` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[string_view_34]] - `references` [EXTRACTED]
+- [[string_view_39]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_7

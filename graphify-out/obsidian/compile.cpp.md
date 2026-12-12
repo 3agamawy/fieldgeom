@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 185"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_185
+  - community/Community_225
 ---
 
 # compile.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/compile/compile.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp) · 598 lines
+File [src/compile/compile.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp) · 606 lines
 
 Recent commits:
 
+- 2026-12-11 · `e7fd5d6b8` · Phase 1.5: three surface paths, scan read-outs, curvature, making checks, round features and their edits
 - 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
 - 2026-12-05 · `50a34c568` · compile: an imported solid is a leaf of a program
@@ -29,7 +30,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (598 lines)
+> [!abstract]- Full source (606 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "fieldgeom/compile/program.h"
@@ -39,6 +40,7 @@ Opening comment:
 > #include <cstdio>
 > #include <limits>
 > #include <map>
+> #include <span>
 > #include <string>
 >
 > #include "fieldgeom/brep/face_set.h"
@@ -176,6 +178,11 @@ Opening comment:
 >       : g_(g), resources_(resources), out_(out), diagnostics_(d) {
 >     out_.instances.push_back({});
 >     instance_index_.emplace(std::vector<NodeId>{}, 0U);
+>   }
+>
+>   // The placements of an earlier compile keep their numbers: new ones are numbered after them.
+>   void keep(std::span<const InstanceInfo> placements) {
+>     for (const InstanceInfo& known : placements) instance_of(known.path);
 >   }
 >
 >   Slot lower(NodeId id, const Context& ctx) {
@@ -509,7 +516,8 @@ Opening comment:
 >
 > }  // namespace
 >
-> Compiled compile(const Graph& graph, NodeId root, const Resources& resources) {
+> Compiled compile(const Graph& graph, NodeId root, const Resources& resources,
+>                  std::span<const InstanceInfo> placements) {
 >   Compiled result;
 >   result.diagnostics = graph.validate(root);
 >   if (!result.diagnostics.empty()) {
@@ -517,6 +525,7 @@ Opening comment:
 >   }
 >   auto program = std::make_shared<Program>();
 >   Lowering lowering(graph, resources, *program, result.diagnostics);
+>   lowering.keep(placements);
 >   const Slot top = lowering.lower(root, Context{});
 >   if (!result.diagnostics.empty()) {
 >     return result;
@@ -646,18 +655,19 @@ Opening comment:
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[finish_placement()]] - `contains` [EXTRACTED]
 - [[intersection()]] - `contains` [EXTRACTED]
-- [[is_primitive()_2]] - `contains` [EXTRACTED]
+- [[is_primitive()_1]] - `contains` [EXTRACTED]
 - [[leaf_eval()]] - `contains` [EXTRACTED]
 - [[leaf_range()]] - `contains` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[map_16]] - `imports` [EXTRACTED]
+- [[map_20]] - `imports` [EXTRACTED]
 - [[number()_7]] - `contains` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
 - [[shape_of()]] - `contains` [EXTRACTED]
 - [[sizes_of()]] - `contains` [EXTRACTED]
-- [[string_122]] - `imports` [EXTRACTED]
+- [[span_45]] - `imports` [EXTRACTED]
+- [[string_141]] - `imports` [EXTRACTED]
 - [[to_own()]] - `contains` [EXTRACTED]
 - [[to_world()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_185
+#graphify/code #graphify/EXTRACTED #community/Community_225

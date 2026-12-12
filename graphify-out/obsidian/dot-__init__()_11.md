@@ -1,12 +1,12 @@
 ---
-source_file: "python/fieldgeom/shapes.py"
+source_file: "tools/express_attrs.py"
 type: "code"
-community: "Community 47"
-location: "L123"
+community: "Community 389"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_389
 ---
 
 # .__init__()
@@ -14,16 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shapes.py]] · [python/fieldgeom/shapes.py:123](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/shapes.py:123)
+in [[express_attrs.py]] · [tools/express_attrs.py:56](vscode://file/C:/Users/3agamawy/fieldgeom/tools/express_attrs.py:56)
 
 ```python
-    def __init__(self):
-        self._params = []
-        self._nodes = []
+    def __init__(self, name):
+        self.name = name
+        self.supertypes = []
+        self.own = []        # (attribute name, optional flag, type text)
+        self.derived = []    # (supertype, attribute) redeclared as derived: written as "*"
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Design_2]] - `method` [EXTRACTED]
+- [[Entity]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_389

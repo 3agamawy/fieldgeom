@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 168"
+community: "Community 33"
 location: "L1319"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_168
+  - community/Community_33
 ---
 
 # Product readiness (section 14): how each part of the Phase 4 product fits the core without redesign
@@ -14,23 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.4 Project model
-> ```
-> Project        id, name, schema version, units (mm), history
->   Part         id, name, body (NodeId: the root of its field graph), import record, face table
->   Assembly     id, name, occurrences: [ id, name, target (part or assembly), transform ]
->   Resources    immutable blobs by content hash: imported B-rep data, the original file, profiles
->   Graph        every field node and named parameter
->   ---------------------------------------------------------------- Phase 2 and later
->   Stock        id, base shape (NodeId), material name
->   Setup        id, part or assembly, stock, work coordinate system (a frame), fixture (NodeId), machine
->   Tool         id, cutting profile (Profile2D), holder profile, flutes, default feeds and speeds
->   Operation    id, setup, tool, strategy and its parameters, target faces (sets of PatchId)
->   Toolpath     id, operation, moves in the controller-neutral format, the revision it was made from
->   Post         id, target controller, options
-> ```
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 14. Product readiness (CAD and CAM)
+>
+> How each part of the Phase 4 product fits the core above without redesign. Interfaces only. Nothing
+> here is built before its phase. The breakdown of Phase 4 and the hooks each earlier phase must
+> leave are in `docs/PRODUCT_ROADMAP.md`.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1319](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1319)
+Open in VS Code: [docs/ARCHITECTURE.md:1546](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1546)
 <!-- context:end -->
 
 ## Connections
@@ -48,4 +38,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1319](vscode://file/C:/Users/3agamawy/fie
 - [[docsARCHITECTURE]] - `references` [EXTRACTED]
 - [[docsPRODUCT_ROADMAP]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_168
+#graphify/concept #graphify/EXTRACTED #community/Community_33

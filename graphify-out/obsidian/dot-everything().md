@@ -32,6 +32,6 @@ tags:
 - [[Box3]] - `method` [EXTRACTED]
 - [[FaceSetbuild_with()]] - `calls` [EXTRACTED]
 - [[bounds()]] - `calls` [EXTRACTED]
-- [[box_of()]] - `calls` [EXTRACTED]
+- [[box_of()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

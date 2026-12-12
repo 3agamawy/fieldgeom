@@ -1,12 +1,12 @@
 ---
-source_file: "tests/interval_math_test.cpp"
+source_file: "include/fieldgeom/view/camera.h"
 type: "code"
-community: "Community 95"
-location: "L46"
+community: "Community 417"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_417
 ---
 
 # up
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[interval_math_test.cpp]] · [tests/interval_math_test.cpp:46](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_math_test.cpp:46)
+in [[camera.h]] · [include/fieldgeom/view/camera.h:16](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/camera.h:16)
 
 ```cpp
-  R up = 0;
+  Vec3 eye;     // where the camera stands
+  Vec3 target;  // a point it looks at
+  Vec3 up{0.0, 0.0, 1.0};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Exact]] - `defines` [EXTRACTED]
+- [[Camera]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_417

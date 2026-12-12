@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 288"
-location: "L285"
+community: "Community 289"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_288
+  - community/Community_289
 ---
 
 # out
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:285](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:285)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:71](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:71)
 
 ```cpp
-  V out;
+  std::string out, err;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Foot_1]] - `defines` [EXTRACTED]
+- [[Ran]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_288
+#graphify/code #graphify/EXTRACTED #community/Community_289

@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/formula_edges.cpp"
+source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 28"
-location: "L303"
+community: "Community 20"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_20
 ---
 
 # Piece
@@ -14,19 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:303](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula_edges.cpp:303)
+in [[table.cpp]] · [src/boundary/table.cpp:116](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:116)
 
 ```cpp
-  struct Piece {
-    double from, to;
-  };
+struct Piece {
+  std::vector<std::vector<Side>> any;
+  Box3 box;
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-walk()_1]] - `references` [EXTRACTED]
-- [[Finder]] - `contains` [EXTRACTED]
-- [[from_5]] - `defines` [EXTRACTED]
-- [[to_4]] - `defines` [EXTRACTED]
+- [[dot-in_piece()]] - `references` [EXTRACTED]
+- [[Box3]] - `references` [EXTRACTED]
+- [[Builder_1]] - `references` [EXTRACTED]
+- [[Side_2]] - `references` [EXTRACTED]
+- [[any]] - `defines` [EXTRACTED]
+- [[box_10]] - `defines` [EXTRACTED]
+- [[table.cpp]] - `contains` [EXTRACTED]
+- [[vector_51]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_20

@@ -26,7 +26,7 @@ const Datum* Features::find_datum(DatumId id) const {
 <!-- context:end -->
 
 ## Connections
-- [[Datum]] - `references` [EXTRACTED]
+- [[Datum_3]] - `references` [EXTRACTED]
 - [[DatumId]] - `references` [EXTRACTED]
 - [[Features]] - `method` [EXTRACTED]
 - [[feature.cpp]] - `contains` [EXTRACTED]

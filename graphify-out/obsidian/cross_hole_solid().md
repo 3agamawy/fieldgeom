@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Community 23"
-location: "L832"
+location: "L966"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:832](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:832)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:966](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:966)
 
 ```python
 def cross_hole_solid(name, big, h, small, n=32):
@@ -64,7 +64,7 @@ def cross_hole_solid(name, big, h, small, n=32):
 - [[dot-e()]] - `calls` [INFERRED]
 - [[dot-f()]] - `calls` [INFERRED]
 - [[dot-plane()_1]] - `calls` [INFERRED]
-- [[dot-point()_3]] - `indirect_call` [INFERRED]
+- [[dot-point()_4]] - `indirect_call` [INFERRED]
 - [[dot-seg()]] - `calls` [INFERRED]
 - [[dot-spline()_1]] - `calls` [INFERRED]
 - [[dot-v()]] - `calls` [INFERRED]

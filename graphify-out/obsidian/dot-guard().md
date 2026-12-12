@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 305"
-location: "L375"
+location: "L585"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::guard` · in [[service.cpp]] · [apps/service/service.cpp:375](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:375)
+`fg::service::Service::Impl::guard` · in [[service.cpp]] · [apps/service/service.cpp:585](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:585)
 
 ```cpp
   // True: the answer is ready.
@@ -48,6 +48,6 @@ tags:
 - [[Response]] - `references` [EXTRACTED]
 - [[cookie()]] - `calls` [EXTRACTED]
 - [[impl_]] - `method` [EXTRACTED]
-- [[same()_2]] - `calls` [EXTRACTED]
+- [[same()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_305

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "src/mesh/elements.h"
 type: "code"
-community: "Community 94"
-location: "L40"
+community: "Community 442"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_442
 ---
 
 # Plane
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:40)
+in [[elements.h]] · [src/mesh/elements.h:21](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:21)
 
 ```cpp
-  Plane,
+    Plane,    // v = the plane's four numbers, with its distance moved by the offset
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceKind]] - `case_of` [EXTRACTED]
+- [[Kind_5]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Community_442

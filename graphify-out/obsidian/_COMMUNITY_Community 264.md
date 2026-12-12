@@ -17,22 +17,22 @@ Where its members come from:
 - [[FaceSetinfo()]] - code - src/brep/face_set.cpp
 - [[FaceSetInfo]] - code - include/fieldgeom/brep/face_set.h
 - [[FaceSetSample]] - code - include/fieldgeom/brep/face_set.h
-- [[Features_4]] - code - include/fieldgeom/brep/face_set.h
+- [[Features_5]] - code - include/fieldgeom/brep/face_set.h
 - [[None_3]] - code - include/fieldgeom/brep/face_set.h
 - [[Rays]] - code - include/fieldgeom/brep/face_set.h
 - [[SignBy]] - code - include/fieldgeom/brep/face_set.h
-- [[Surface_16]] - code - include/fieldgeom/brep/face_set.h
+- [[Surface_17]] - code - include/fieldgeom/brep/face_set.h
 - [[Walk_2]] - code - include/fieldgeom/brep/face_set.h
-- [[bound_only_2]] - code - include/fieldgeom/brep/face_set.h
-- [[bounds_1]] - code - include/fieldgeom/brep/face_set.h
+- [[bound_only_3]] - code - include/fieldgeom/brep/face_set.h
+- [[bounds_2]] - code - include/fieldgeom/brep/face_set.h
 - [[clear_1]] - code - include/fieldgeom/brep/face_set.h
-- [[closed_4]] - code - include/fieldgeom/brep/face_set.h
+- [[closed_5]] - code - include/fieldgeom/brep/face_set.h
 - [[closest_1]] - code - include/fieldgeom/brep/face_set.h
-- [[crossing_2]] - code - include/fieldgeom/brep/face_set.h
+- [[crossing_3]] - code - include/fieldgeom/brep/face_set.h
 - [[exact_7]] - code - include/fieldgeom/brep/face_set.h
-- [[face_18]] - code - include/fieldgeom/brep/face_set.h
+- [[face_20]] - code - include/fieldgeom/brep/face_set.h
 - [[faces_11]] - code - include/fieldgeom/brep/face_set.h
-- [[freeform_1]] - code - include/fieldgeom/brep/face_set.h
+- [[freeform]] - code - include/fieldgeom/brep/face_set.h
 - [[gaps]] - code - include/fieldgeom/brep/face_set.h
 - [[gradient_2]] - code - include/fieldgeom/brep/face_set.h
 - [[has_closest]] - code - include/fieldgeom/brep/face_set.h
@@ -41,8 +41,8 @@ Where its members come from:
 - [[lower_ok]] - code - include/fieldgeom/brep/face_set.h
 - [[model_faces]] - code - include/fieldgeom/brep/face_set.h
 - [[sign_by]] - code - include/fieldgeom/brep/face_set.h
-- [[tolerance_4]] - code - include/fieldgeom/brep/face_set.h
-- [[uint32_t_53]] - code
+- [[tolerance_5]] - code - include/fieldgeom/brep/face_set.h
+- [[uint32_t_58]] - code
 - [[unbounded]] - code - include/fieldgeom/brep/face_set.h
 - [[upper_ok]] - code - include/fieldgeom/brep/face_set.h
 - [[value_5]] - code - include/fieldgeom/brep/face_set.h
@@ -56,12 +56,13 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 17]]
-- 3 edges to [[_COMMUNITY_Community 185]]
-- 2 edges to [[_COMMUNITY_Community 246]]
+- 3 edges to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 246]]
 - 1 edge to [[_COMMUNITY_Community 312]]
 - 1 edge to [[_COMMUNITY_Community 91]]
 - 1 edge to [[_COMMUNITY_Community 322]]
 - 1 edge to [[_COMMUNITY_Community 22]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
 - [[FaceSetSample]] - degree 18, connects to 5 communities

@@ -1,12 +1,12 @@
 ---
-source_file: "src/boundary/table.cpp"
+source_file: "src/view/spans.h"
 type: "code"
-community: "Community 20"
-location: "L116"
+community: "Community 249"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_20
+  - community/Community_249
 ---
 
 # Piece
@@ -14,24 +14,26 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[table.cpp]] · [src/boundary/table.cpp:116](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/table.cpp:116)
+`fg::view::spans::Piece` · in [[spans.h]] · [src/view/spans.h:18](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/spans.h:18)
 
 ```cpp
 struct Piece {
-  std::vector<std::vector<Side>> any;
-  Box3 box;
+  compile::LeafKind kind = compile::LeafKind::Sphere;
+  prim::Params params{};
+  double m[3][3] = {{1.0, 0.0, 0.0}, {0.0, 1.0, 0.0}, {0.0, 0.0, 1.0}};  // world to its own frame
+  double c[3] = {0.0, 0.0, 0.0};
 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-in_piece()]] - `references` [EXTRACTED]
-- [[Box3]] - `references` [EXTRACTED]
-- [[Builder_1]] - `references` [EXTRACTED]
-- [[Side_2]] - `references` [EXTRACTED]
-- [[any]] - `defines` [EXTRACTED]
-- [[box_11]] - `defines` [EXTRACTED]
-- [[table.cpp]] - `contains` [EXTRACTED]
-- [[vector_48]] - `references` [EXTRACTED]
+- [[LeafKind]] - `references` [EXTRACTED]
+- [[Params_3]] - `references` [EXTRACTED]
+- [[Tape]] - `references` [EXTRACTED]
+- [[c_4]] - `defines` [EXTRACTED]
+- [[kind_19]] - `defines` [EXTRACTED]
+- [[m_2]] - `defines` [EXTRACTED]
+- [[params_4]] - `defines` [EXTRACTED]
+- [[spans.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_20
+#graphify/code #graphify/EXTRACTED #community/Community_249

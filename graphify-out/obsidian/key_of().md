@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/table.cpp"
 type: "code"
-community: "Community 278"
+community: "Community 20"
 location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_278
+  - community/Community_20
 ---
 
 # key_of()
@@ -31,9 +31,9 @@ std::string key_of(const Curve& k) {
 
 ## Connections
 - [[dot-stretches()]] - `calls` [EXTRACTED]
-- [[Curve_14]] - `references` [EXTRACTED]
-- [[add()_2]] - `calls` [EXTRACTED]
-- [[string_71]] - `references` [EXTRACTED]
+- [[Curve_11]] - `references` [EXTRACTED]
+- [[add()_1]] - `calls` [EXTRACTED]
+- [[string_50]] - `references` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_278
+#graphify/code #graphify/EXTRACTED #community/Community_20

@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/fingerprint.cpp"
 type: "code"
-community: "Community 131"
+community: "Community 154"
 location: "L428"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_131
+  - community/Community_154
 ---
 
 # fingerprint()
@@ -70,15 +70,15 @@ Fingerprint fingerprint(const Graph& graph, NodeId root) {
 ## Connections
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[TEST()_23]] - `calls` [INFERRED]
+- [[TEST()_21]] - `calls` [INFERRED]
 - [[collect()_1]] - `calls` [EXTRACTED]
 - [[fingerprint_code()]] - `calls` [INFERRED]
-- [[frame_of()_1]] - `calls` [EXTRACTED]
+- [[frame_of()]] - `calls` [EXTRACTED]
 - [[graphfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[inside()_3]] - `calls` [EXTRACTED]
+- [[inside()]] - `calls` [EXTRACTED]
 - [[mixed()]] - `calls` [INFERRED]
 - [[own_frame()]] - `calls` [INFERRED]
 - [[place_text()]] - `calls` [EXTRACTED]
 - [[set_origin()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_131
+#graphify/code #graphify/EXTRACTED #community/Community_154

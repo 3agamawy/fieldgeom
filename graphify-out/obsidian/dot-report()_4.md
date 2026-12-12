@@ -1,12 +1,12 @@
 ---
-source_file: "tests/part21_test.cpp"
+source_file: "tests/mesh_test.cpp"
 type: "code"
-community: "Community 59"
-location: "L697"
+community: "Community 46"
+location: "L313"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Community_46
 ---
 
 # .report()
@@ -14,18 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21_test.cpp]] · [tests/part21_test.cpp:697](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:697)
+in [[mesh_test.cpp]] · [tests/mesh_test.cpp:313](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:313)
 
 ```cpp
   void report(std::string_view stage, double fraction) override {
-    stages.emplace_back(stage);
-    fractions.push_back(fraction);
+    said.emplace_back(std::string(stage), fraction);
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[RecordingJob]] - `method` [EXTRACTED]
-- [[string_view_33]] - `references` [EXTRACTED]
+- [[Watched]] - `method` [EXTRACTED]
+- [[string_view_31]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Community_46

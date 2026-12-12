@@ -14,14 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 14. Product readiness (CAD and CAM)
-> The tool axis is a direction, not a pair of machine angles, so a toolpath is independent of the
-> machine. The move index is what links a point on the machined surface to the move that cut it (C3)
-> and, later, to a line of G-code.
->
-> **Post-processors.** One per target controller, behind one interface:
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.5 Importers, exporters and diagnostics
+> - STEP is the first importer (P1). STL is the second (P4, for cross-checking): a triangle mesh is
+>   a face set whose faces are all planar, so it uses the same leaf.
+> - **Never fail silently** is enforced by construction. An importer has no way to skip an entity
+>   without either producing data for it or adding a `Diagnostic`. The census counts every entity
+>   type seen, so "what is in my files and what is unsupported" (P6) is a report, not an
+>   investigation.
+> - Exporters mirror this interface: meshes first (P4 uses one internally to send geometry to the
+>   browser), drawings and others in Phase 4. Among the others, since the user's word of 2026-12-10
+>   (`DECISIONS.md`, U39): a STEP exporter for faces of exact analytic form (step #22, planned, not
+>   built). A post-processor is not an exporter. It has its own
+>   interface (section 14).
 
-Open in VS Code: [docs/ARCHITECTURE.md:1601](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1601)
+Open in VS Code: [docs/ARCHITECTURE.md:1382](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1382)
 <!-- context:end -->
 
 ## Connections

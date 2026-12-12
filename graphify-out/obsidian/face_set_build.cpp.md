@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 151"
+community: "Community 92"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_92
 ---
 
 # face_set_build.cpp
@@ -18,6 +18,7 @@ File [src/brep/face_set_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src
 
 Recent commits:
 
+- 2026-12-11 · `0749edafe` · Linux: the build runs on GitHub and passes, with the engine's own length of (x, y)
 - 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-09 · `22baa4db7` · face set: search every solid for a surface through itself, the old way kept
 - 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
@@ -27,8 +28,7 @@ Recent commits:
 - 2026-12-08 · `835fad907` · Reader: solids that touch themselves, corners written twice and loops written the wrong way round
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 - 2026-12-06 · `29ab9b77e` · face set: a hierarchy over the edges of a large face, and over the faces for rays
-- 2026-12-06 · `961259f50` · brep: a small torus face with such edges finds its starting points
-- and 5 earlier
+- and 6 earlier
 
 Opening comment:
 
@@ -92,7 +92,7 @@ Opening comment:
 >   st.d0 = {from.x / st.a, from.y / st.b};
 >   st.d1 = {to.x / st.a, to.y / st.b};
 >   const auto usable = [](const Dir2& d) {
->     const double len = std::hypot(d.c, d.s);
+>     const double len = hypot2(d.c, d.s);
 >     return std::isfinite(len) && len > 1e-6;
 >   };
 >   if (!usable(st.d0) || !usable(st.d1)) {
@@ -366,7 +366,7 @@ Opening comment:
 >         bool fits = box_distance(box, apex) > 0.0;
 >         for (const Vec3& p : points) {
 >           const Vec3 off = p - apex;
->           fits = fits && std::hypot(dot(off, f.x), dot(off, f.y)) > 1e-9 * (1.0 + norm(off));
+>           fits = fits && hypot2(dot(off, f.x), dot(off, f.y)) > 1e-9 * (1.0 + norm(off));
 >           last = std::remainder(angle(p) - first, 2.0 * kPi);
 >           lo = std::min(lo, last);
 >           hi = std::max(hi, last);
@@ -470,7 +470,7 @@ Opening comment:
 >     t = st.frame.x;
 >     if (st.kind != CurveKind::Line) {
 >       const Dir2 at = at_end ? st.d1 : st.d0;
->       const double len = std::hypot(at.c, at.s);
+>       const double len = hypot2(at.c, at.s);
 >       t = (-st.a * at.s / len) * st.frame.x + (st.b * at.c / len) * st.frame.y;
 >       t = t / norm(t);
 >     }
@@ -712,7 +712,7 @@ Opening comment:
 >     }
 >     const Vec3 c = to_local(frame, st.frame.origin);
 >     const double tilt = dot(st.frame.z, frame.z);
->     const double off = std::hypot(c.x, c.y);
+>     const double off = hypot2(c.x, c.y);
 >     const double go = use.along ? 1.0 : -1.0;
 >     int which = 0;
 >     bool start = false;
@@ -720,7 +720,7 @@ Opening comment:
 >     if (std::fabs(std::fabs(tilt) - 1.0) <= 1e-9 && off <= slop) {
 >       which = 1;
 >       at = {st.a - big, c.z};
->       if (std::fabs(std::hypot(at.c, at.s) - small) > slop) {
+>       if (std::fabs(hypot2(at.c, at.s) - small) > slop) {
 >         return false;
 >       }
 >       // Seen from outside, with the turn about the axis to the right, the tube's angle grows
@@ -1729,10 +1729,10 @@ Opening comment:
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[functional]] - `imports` [EXTRACTED]
 - [[grow()]] - `contains` [EXTRACTED]
-- [[grown()]] - `contains` [EXTRACTED]
+- [[grown()_1]] - `contains` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[make_stretch()]] - `contains` [EXTRACTED]
-- [[map_16]] - `imports` [EXTRACTED]
+- [[make_stretch()_1]] - `contains` [EXTRACTED]
+- [[map_20]] - `imports` [EXTRACTED]
 - [[middle_of()]] - `contains` [EXTRACTED]
 - [[prepare_sphere()]] - `contains` [EXTRACTED]
 - [[prepare_torus()]] - `contains` [EXTRACTED]
@@ -1740,10 +1740,10 @@ Opening comment:
 - [[ref()_1]] - `contains` [EXTRACTED]
 - [[round_edges()]] - `contains` [EXTRACTED]
 - [[side_by_nearest()]] - `contains` [EXTRACTED]
-- [[string_122]] - `imports` [EXTRACTED]
-- [[string_view_40]] - `imports` [EXTRACTED]
+- [[string_141]] - `imports` [EXTRACTED]
+- [[string_view_44]] - `imports` [EXTRACTED]
 - [[tessellate.h]] - `imports` [EXTRACTED]
-- [[thread_4]] - `imports` [EXTRACTED]
+- [[thread_5]] - `imports` [EXTRACTED]
 - [[travel()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_92

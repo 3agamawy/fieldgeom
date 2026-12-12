@@ -28,19 +28,19 @@ struct View {
 <!-- context:end -->
 
 ## Connections
-- [[Node_18]] - `references` [EXTRACTED]
-- [[Piece_8]] - `references` [EXTRACTED]
+- [[Node_21]] - `references` [EXTRACTED]
+- [[Piece_11]] - `references` [EXTRACTED]
 - [[Side_14]] - `references` [EXTRACTED]
 - [[SideNode]] - `references` [EXTRACTED]
 - [[answer()]] - `references` [EXTRACTED]
-- [[ask()_2]] - `references` [EXTRACTED]
+- [[ask()_4]] - `references` [EXTRACTED]
 - [[centre_4]] - `defines` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
-- [[inside()_2]] - `references` [EXTRACTED]
+- [[inside()_4]] - `references` [EXTRACTED]
 - [[look()_1]] - `references` [EXTRACTED]
-- [[nodes_3]] - `defines` [EXTRACTED]
-- [[pieces_5]] - `defines` [EXTRACTED]
-- [[side_nodes]] - `defines` [EXTRACTED]
-- [[sides_2]] - `defines` [EXTRACTED]
+- [[nodes_4]] - `defines` [EXTRACTED]
+- [[pieces_11]] - `defines` [EXTRACTED]
+- [[side_nodes_1]] - `defines` [EXTRACTED]
+- [[sides_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_277

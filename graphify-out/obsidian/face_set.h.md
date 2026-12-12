@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/face_set.h"
 type: "code"
-community: "Community 185"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_185
+  - community/Community_225
 ---
 
 # face_set.h
@@ -215,14 +215,15 @@ Opening comment:
 - [[FaceSetQuery]] - `contains` [EXTRACTED]
 - [[FaceSetSample]] - `contains` [EXTRACTED]
 - [[Memory_5]] - `imports` [EXTRACTED]
-- [[Model_29]] - `imports` [EXTRACTED]
+- [[Model_16]] - `imports` [EXTRACTED]
 - [[OverlapCheck]] - `contains` [EXTRACTED]
 - [[SignBy]] - `contains` [EXTRACTED]
 - [[api_test.cpp]] - `imports` [EXTRACTED]
+- [[brepcurvature.h]] - `imports` [EXTRACTED]
 - [[bricks.h]] - `imports` [EXTRACTED]
 - [[bricks_test.cpp]] - `imports` [EXTRACTED]
 - [[census.cpp]] - `imports` [EXTRACTED]
-- [[check_4]] - `imports` [EXTRACTED]
+- [[check_7]] - `imports` [EXTRACTED]
 - [[compile.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[curve_edges_test.cpp]] - `imports` [EXTRACTED]
@@ -241,6 +242,8 @@ Opening comment:
 - [[kernel.h]] - `imports` [EXTRACTED]
 - [[patch_test.cpp]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
+- [[recognise.h]] - `imports` [EXTRACTED]
+- [[recognise_test.cpp]] - `imports` [EXTRACTED]
 - [[reference.cpp]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[seam_free_test.cpp]] - `imports` [EXTRACTED]
@@ -252,6 +255,6 @@ Opening comment:
 - [[table.h]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_129]] - `imports` [EXTRACTED]
+- [[vector_155]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_185
+#graphify/code #graphify/EXTRACTED #community/Community_225

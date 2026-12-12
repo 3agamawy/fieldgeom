@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/ivec.h"
+source_file: "src/query/curvature.cpp"
 type: "code"
-community: "Community 22"
-location: "L116"
+community: "Community 56"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_56
 ---
 
 # .transposed()
@@ -14,10 +14,10 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::IAffine::transposed` · in [[ivec.h]] · [include/fieldgeom/core/ivec.h:116](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:116)
+in [[querycurvature.cpp]] · [src/query/curvature.cpp:52](vscode://file/C:/Users/3agamawy/fieldgeom/src/query/curvature.cpp:52)
 
 ```cpp
-  IVec3 transposed(const IVec3& v) const {
+  Vec3 transposed(const Vec3& v) const {
     return {m[0][0] * v.x + m[1][0] * v.y + m[2][0] * v.z,
             m[0][1] * v.x + m[1][1] * v.y + m[2][1] * v.z,
             m[0][2] * v.x + m[1][2] * v.y + m[2][2] * v.z};
@@ -26,9 +26,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[IAffine]] - `method` [EXTRACTED]
-- [[IVec3]] - `references` [EXTRACTED]
-- [[leaf_eval()]] - `calls` [INFERRED]
-- [[to_world()]] - `calls` [INFERRED]
+- [[dot-point_back()]] - `calls` [EXTRACTED]
+- [[dot-way_back()]] - `calls` [EXTRACTED]
+- [[Own]] - `method` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_56

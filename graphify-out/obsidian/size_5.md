@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bezier_test.cpp"
+source_file: "include/fieldgeom/view/cells.h"
 type: "code"
-community: "Community 219"
-location: "L114"
+community: "Community 246"
+location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_219
+  - community/Community_246
 ---
 
 # size
@@ -14,16 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier_test.cpp]] · [tests/bezier_test.cpp:114](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:114)
+in [[cells.h]] · [include/fieldgeom/view/cells.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/cells.h:42)
 
 ```cpp
-  std::vector<std::size_t> first;  // where the samples of each smooth part start, and the end
-  double size = 1.0;               // roughly how far the stretch reaches
+  // The side of a cell, mm. 0: the longest side of the shape's box, divided by 256.
+  double size = 0.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Ref]] - `defines` [EXTRACTED]
-- [[TEST()_16]] - `calls` [EXTRACTED]
+- [[CellOptions]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_219
+#graphify/code #graphify/EXTRACTED #community/Community_246

@@ -32,8 +32,11 @@ export function bound(v: number | null | undefined): string {
 
 ## Connections
 - [[Readout()_1]] - `calls` [EXTRACTED]
+- [[dfmLines()]] - `calls` [EXTRACTED]
+- [[doc.ts]] - `imports` [EXTRACTED]
 - [[look.test.ts]] - `imports` [EXTRACTED]
 - [[look.ts]] - `contains` [EXTRACTED]
+- [[readOutLines()]] - `calls` [EXTRACTED]
 - [[workspace.tsx]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_4

@@ -1,12 +1,12 @@
 ---
-source_file: "src/eval/reference.cpp"
+source_file: "include/fieldgeom/scan/compare.h"
 type: "code"
-community: "Community 51"
-location: "L131"
+community: "Community 395"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_51
+  - community/Community_395
 ---
 
 # samples
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reference.cpp]] · [src/eval/reference.cpp:131](vscode://file/C:/Users/3agamawy/fieldgeom/src/eval/reference.cpp:131)
+in [[compare.h]] · [include/fieldgeom/scan/compare.h:31](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/scan/compare.h:31)
 
 ```cpp
-  std::vector<LeafSample> samples;
+  std::uint64_t samples = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Scratch]] - `defines` [EXTRACTED]
+- [[ReadOut]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_51
+#graphify/code #graphify/EXTRACTED #community/Community_395

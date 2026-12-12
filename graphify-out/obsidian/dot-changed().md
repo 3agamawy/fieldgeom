@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 32"
-location: "L144"
+community: "Community 188"
+location: "L159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_188
 ---
 
 # .changed()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[__init__.py]] · [python/fieldgeom/__init__.py:144](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:144)
+in [[__init__.py]] · [python/fieldgeom/__init__.py:159](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:159)
 
 ```python
     def changed(self, **sizes) -> "Scene":
@@ -36,4 +36,4 @@ in [[__init__.py]] · [python/fieldgeom/__init__.py:144](vscode://file/C:/Users/
 - [[The same design with other sizes.]] - `rationale_for` [EXTRACTED]
 - [[_said()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_188

@@ -2,7 +2,7 @@
 source_file: "apps/fg/features.cpp"
 type: "code"
 community: "Community 53"
-location: "L278"
+location: "L346"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[features.cpp]] · [apps/fg/features.cpp:278](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/features.cpp:278)
+in [[features.cpp]] · [apps/fg/features.cpp:346](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/features.cpp:346)
 
 ```cpp
 int features(const std::vector<std::string>& args, std::string& out, std::string& err) {
@@ -51,17 +51,7 @@ int features(const std::vector<std::string>& args, std::string& out, std::string
   }
 
   const graph::Shape shape{scene.graph, scene.root, scene.features};
-  Report report{scene,
-                shape,
-                model.edits,
-                feature::check(shape, scene.program.get()),
-                false,
-                {},
-                graph::count_references(shape.features, shape.graph)};
-  if (scene.program != nullptr) {
-    report.counted = true;
-    report.coverage = feature::coverage(shape, *scene.program);
-  }
+  const Report report = report_of(model.scene, shape, model.edits, nullptr);
   if (json) {
     write_json(report, out);
   } else {
@@ -80,12 +70,13 @@ int features(const std::vector<std::string>& args, std::string& out, std::string
 ## Connections
 - [[dot-has_errors()]] - `calls` [INFERRED]
 - [[dot-items()]] - `calls` [INFERRED]
-- [[coverage_1]] - `calls` [EXTRACTED]
 - [[features.cpp]] - `contains` [EXTRACTED]
 - [[load_model()]] - `calls` [INFERRED]
-- [[string_99]] - `references` [EXTRACTED]
-- [[vector_104]] - `references` [EXTRACTED]
-- [[write_json()]] - `calls` [EXTRACTED]
-- [[write_text()_1]] - `calls` [EXTRACTED]
+- [[report_of()]] - `calls` [EXTRACTED]
+- [[run()_4]] - `calls` [INFERRED]
+- [[string_119]] - `references` [EXTRACTED]
+- [[vector_133]] - `references` [EXTRACTED]
+- [[write_json()_3]] - `calls` [EXTRACTED]
+- [[write_text()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_53

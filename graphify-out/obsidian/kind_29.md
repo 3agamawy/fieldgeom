@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "tests/seam_free_test.cpp"
 type: "code"
-community: "Community 40"
-location: "L96"
+community: "Community 279"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_279
 ---
 
 # kind
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:96)
+in [[seam_free_test.cpp]] · [tests/seam_free_test.cpp:110](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:110)
 
 ```cpp
-  DatumKind kind = DatumKind::Point;
+  Kind kind;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Datum]] - `defines` [EXTRACTED]
+- [[Primitive]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_279

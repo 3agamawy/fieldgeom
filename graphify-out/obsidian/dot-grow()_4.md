@@ -64,11 +64,11 @@ tags:
 - [[dot-around()_2]] - `calls` [EXTRACTED]
 - [[dot-down()_1]] - `calls` [EXTRACTED]
 - [[dot-grow()_4]] - `calls` [EXTRACTED]
-- [[dot-run()_12]] - `calls` [EXTRACTED]
+- [[dot-run()_16]] - `calls` [EXTRACTED]
 - [[dot-up()_1]] - `calls` [EXTRACTED]
 - [[PatchExport]] - `method` [EXTRACTED]
-- [[size_t_32]] - `references` [EXTRACTED]
-- [[span_19]] - `references` [EXTRACTED]
-- [[uint32_t_50]] - `references` [EXTRACTED]
+- [[size_t_37]] - `references` [EXTRACTED]
+- [[span_24]] - `references` [EXTRACTED]
+- [[uint32_t_55]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/prim_support.h"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 14"
-location: "L32"
+community: "Community 214"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_14
+  - community/Community_214
 ---
 
 # size
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_support.h]] · [tests/prim_support.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:32)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:67)
 
 ```cpp
-  double size;  // roughly how far the surface reaches from the origin
+  float rest[3];          // what float32 leaves of `at`
+  float size;             // about how large it is
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Case]] - `defines` [EXTRACTED]
+- [[Step]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_14
+#graphify/code #graphify/EXTRACTED #community/Community_214

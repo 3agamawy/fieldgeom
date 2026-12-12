@@ -47,6 +47,7 @@ bool prepare_sphere(const FaceSet::Data& d, PFace& f) {
 - [[Data_1]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
+- [[norm()_2]] - `calls` [INFERRED]
 - [[round_edges()]] - `calls` [EXTRACTED]
 - [[side_by_nearest()]] - `calls` [EXTRACTED]
 - [[to_world()]] - `calls` [INFERRED]

@@ -15,26 +15,26 @@ Where its members come from:
 
 ## Members
 - [[PartOfFace]] - code - src/brep/patch_pieces.h
-- [[Piece_7]] - code
+- [[Piece_10]] - code
 - [[Pieces]] - code - src/brep/patch_pieces.h
 - [[TrimNode]] - code - include/fieldgeom/brep/brick_patch.h
-- [[all_2]] - code - src/brep/patch_pieces.h
-- [[band_3]] - code - include/fieldgeom/brep/brick_patch.h
-- [[box_15]] - code - src/brep/patch_pieces.h
-- [[child_4]] - code - include/fieldgeom/brep/brick_patch.h
-- [[count_8]] - code - include/fieldgeom/brep/brick_patch.h
-- [[error_4]] - code - src/brep/patch_pieces.h
-- [[first_7]] - code - include/fieldgeom/brep/brick_patch.h
-- [[hi_13]] - code - include/fieldgeom/brep/brick_patch.h
-- [[lo_14]] - code - include/fieldgeom/brep/brick_patch.h
-- [[nodes_2]] - code - src/brep/patch_pieces.h
+- [[all_1]] - code - src/brep/patch_pieces.h
+- [[band_4]] - code - include/fieldgeom/brep/brick_patch.h
+- [[box_13]] - code - src/brep/patch_pieces.h
+- [[child_5]] - code - include/fieldgeom/brep/brick_patch.h
+- [[count_10]] - code - include/fieldgeom/brep/brick_patch.h
+- [[error_5]] - code - src/brep/patch_pieces.h
+- [[first_11]] - code - include/fieldgeom/brep/brick_patch.h
+- [[hi_16]] - code - include/fieldgeom/brep/brick_patch.h
+- [[lo_17]] - code - include/fieldgeom/brep/brick_patch.h
+- [[nodes_3]] - code - src/brep/patch_pieces.h
 - [[parts_3]] - code - src/brep/patch_pieces.h
 - [[rest_3]] - code - src/brep/patch_pieces.h
-- [[sides_1]] - code - src/brep/patch_pieces.h
+- [[sides_2]] - code - src/brep/patch_pieces.h
 - [[tree_1]] - code - src/brep/patch_pieces.h
 - [[tree_2]] - code - src/brep/patch_pieces.h
-- [[uint32_t_51]] - code
-- [[vector_68]] - code
+- [[uint32_t_56]] - code
+- [[vector_81]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -45,14 +45,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_Community 60]]
-- 3 edges to [[_COMMUNITY_Community 26]]
 - 2 edges to [[_COMMUNITY_Community 246]]
 - 2 edges to [[_COMMUNITY_Community 185]]
-- 1 edge to [[_COMMUNITY_Community 157]]
 - 1 edge to [[_COMMUNITY_Community 235]]
 - 1 edge to [[_COMMUNITY_Community 132]]
 
 ## Top bridge nodes
-- [[Pieces]] - degree 18, connects to 5 communities
+- [[Pieces]] - degree 14, connects to 3 communities
 - [[TrimNode]] - degree 12, connects to 3 communities
 - [[PartOfFace]] - degree 7, connects to 2 communities

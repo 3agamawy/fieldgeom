@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 288"
+community: "Community 448"
 location: "L480"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_288
+  - community/Community_448
 ---
 
 # Near
@@ -30,10 +30,10 @@ struct Near {
 ## Connections
 - [[V]] - `references` [EXTRACTED]
 - [[e_3]] - `defines` [EXTRACTED]
-- [[face_21]] - `defines` [EXTRACTED]
+- [[face_36]] - `defines` [EXTRACTED]
 - [[hair]] - `defines` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
-- [[to_5]] - `defines` [EXTRACTED]
-- [[uint32_t_59]] - `references` [EXTRACTED]
+- [[to_9]] - `defines` [EXTRACTED]
+- [[uint32_t_21]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_288
+#graphify/code #graphify/EXTRACTED #community/Community_448

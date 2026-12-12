@@ -1,11 +1,11 @@
 ---
 source_file: "CMakeLists.txt"
 type: "document"
-community: "Community 36"
+community: "Community 184"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_36
+  - community/Community_184
 ---
 
 # CMakeLists.txt
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 101 lines
+File [CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/CMakeLists.txt) · 115 lines
 
 Recent commits:
 
+- 2026-12-11 · `e7fd5d6b8` · Phase 1.5: three surface paths, scan read-outs, curvature, making checks, round features and their edits
 - 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-08 · `a2c00703d` · mesh: cut triangles where one face runs smoothly into the next
 - 2026-12-08 · `0845ddc94` · io: read STL scans, text and binary
@@ -26,10 +27,9 @@ Recent commits:
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `890eb22b3` · A design is answered by its formula first, and its table is made when needed
 - 2026-12-07 · `6a9ea8b64` · The formula of a design runs on the GPU, many designs at once
-- 2026-12-07 · `eea70728e` · Boundary: the faces, edges and corners of a designed part
-- and 24 earlier
+- and 25 earlier
 
-> [!abstract]- Full source (101 lines)
+> [!abstract]- Full source (115 lines)
 > ```cmake
 > cmake_minimum_required(VERSION 3.24)
 >
@@ -67,6 +67,7 @@ Recent commits:
 >   src/brep/check.cpp
 >   src/brep/tessellate.cpp
 >   src/brep/kernel.cpp
+>   src/brep/curvature.cpp
 >   src/brep/patch.cpp
 >   src/brep/patch_ray.cpp
 >   src/brep/patch_pieces.cpp
@@ -84,10 +85,21 @@ Recent commits:
 >   src/compile/formula_edges.cpp
 >   src/eval/reference.cpp
 >   src/query/query.cpp
+>   src/query/curvature.cpp
+>   src/view/camera.cpp
+>   src/view/cells.cpp
+>   src/view/spans.cpp
+>   src/view/direct.cpp
+>   src/view/witness.cpp
 >   src/feature/check.cpp
+>   src/feature/recognise.cpp
+>   src/feature/edit.cpp
 >   src/mesh/elements.cpp
 >   src/mesh/faces.cpp
 >   src/mesh/surface.cpp
+>   src/mesh/export.cpp
+>   src/scan/compare.cpp
+>   src/dfm/dfm.cpp
 >   src/boundary/curves.cpp
 >   src/boundary/table.cpp
 >   src/io/source.cpp
@@ -104,6 +116,8 @@ Recent commits:
 >   src/api/formula_evaluator.cpp
 >   src/api/gpu_evaluator.cpp
 >   src/api/scene.cpp
+>   src/api/document.cpp
+>   src/api/checks.cpp
 >   src/api/simulator.cpp
 >   src/api/engine.cpp)
 > add_library(fieldgeom::fieldgeom ALIAS fieldgeom)
@@ -144,4 +158,4 @@ Recent commits:
 - [[benchCMakeLists.txt]] - `references` [EXTRACTED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_36
+#graphify/document #graphify/EXTRACTED #community/Community_184

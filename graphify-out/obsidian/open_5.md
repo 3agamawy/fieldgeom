@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cu"
+source_file: "src/view/witness.cpp"
 type: "code"
-community: "Community 291"
-location: "L138"
+community: "Community 14"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_291
+  - community/Community_14
 ---
 
 # open
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cu]] · [bench/freeform_trial.cu:138](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:138)
+in [[witness.cpp]] · [src/view/witness.cpp:33](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/witness.cpp:33)
 
-```text
-  bool open = false;
+```cpp
+  std::vector<Cell> open;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[State]] - `defines` [EXTRACTED]
+- [[Made]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_291
+#graphify/code #graphify/EXTRACTED #community/Community_14

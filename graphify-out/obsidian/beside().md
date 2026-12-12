@@ -52,16 +52,16 @@ FG_HOT float beside(const Step& l, V q, std::uint32_t face) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[Step]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[around_low_end()]] - `calls` [EXTRACTED]
-- [[beyond()]] - `calls` [EXTRACTED]
+- [[beyond()_1]] - `calls` [EXTRACTED]
 - [[length()_1]] - `calls` [EXTRACTED]
 - [[min_of()]] - `calls` [EXTRACTED]
 - [[outline()]] - `calls` [EXTRACTED]
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[read()_2]] - `calls` [EXTRACTED]
-- [[uint32_t_59]] - `references` [EXTRACTED]
+- [[uint32_t_21]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_147

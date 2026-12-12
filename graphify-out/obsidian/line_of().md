@@ -1,12 +1,12 @@
 ---
 source_file: "tests/seam_free_test.cpp"
 type: "code"
-community: "Community 307"
+community: "Community 301"
 location: "L371"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_307
+  - community/Community_301
 ---
 
 # line_of()
@@ -24,10 +24,10 @@ std::uint64_t line_of(const brep::Model& m, std::uint32_t face) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_26]] - `references` [EXTRACTED]
+- [[Model_25]] - `references` [EXTRACTED]
 - [[compare()_1]] - `calls` [EXTRACTED]
 - [[seam_free_test.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_60]] - `references` [EXTRACTED]
-- [[uint64_t_30]] - `references` [EXTRACTED]
+- [[uint32_t_66]] - `references` [EXTRACTED]
+- [[uint64_t_39]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_307
+#graphify/code #graphify/EXTRACTED #community/Community_301

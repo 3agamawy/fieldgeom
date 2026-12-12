@@ -26,7 +26,7 @@ IVec3 divide(const IVec3& v, const Interval& by) { return {v.x / by, v.y / by, v
 - [[Interval]] - `references` [EXTRACTED]
 - [[add_box()]] - `calls` [EXTRACTED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
-- [[end_of()_1]] - `calls` [EXTRACTED]
+- [[end_of()_2]] - `calls` [EXTRACTED]
 - [[nearest_on()_2]] - `calls` [EXTRACTED]
 - [[point_at()_4]] - `calls` [EXTRACTED]
 - [[short_arc()]] - `calls` [EXTRACTED]

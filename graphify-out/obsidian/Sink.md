@@ -45,10 +45,10 @@ struct Sink {
 ## Connections
 - [[dot-put()_4]] - `method` [EXTRACTED]
 - [[dot-put_word()]] - `method` [EXTRACTED]
-- [[dot-set()_1]] - `method` [EXTRACTED]
+- [[dot-set()_2]] - `method` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
 - [[size_1]] - `defines` [EXTRACTED]
 - [[to]] - `defines` [EXTRACTED]
-- [[uint32_t_3]] - `references` [EXTRACTED]
+- [[uint32_t_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_106

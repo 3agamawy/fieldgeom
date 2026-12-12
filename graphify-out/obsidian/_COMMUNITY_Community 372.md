@@ -15,10 +15,10 @@ Where its members come from:
 
 ## Members
 - [[XDiag]] - code - tests/reader_test.cpp
-- [[code_5]] - code - tests/reader_test.cpp
+- [[code_4]] - code - tests/reader_test.cpp
 - [[id_16]] - code - tests/reader_test.cpp
-- [[line_5]] - code - tests/reader_test.cpp
-- [[n_6]] - code - tests/reader_test.cpp
+- [[line_6]] - code - tests/reader_test.cpp
+- [[n_8]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -31,7 +31,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 287]]
 - 1 edge to [[_COMMUNITY_Community 125]]
 - 1 edge to [[_COMMUNITY_Community 197]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 80]]
 
 ## Top bridge nodes
 - [[XDiag]] - degree 8, connects to 4 communities

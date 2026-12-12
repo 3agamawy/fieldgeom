@@ -17,7 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[JsonError]] - `references` [EXTRACTED]
-- [[JsonValue]] - `references` [EXTRACTED]
+- [[EditPlan]] - `references` [EXTRACTED]
+- [[RoundStatus]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_141

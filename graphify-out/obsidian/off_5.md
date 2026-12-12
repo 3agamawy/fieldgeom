@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "include/fieldgeom/query/curvature.h"
 type: "code"
-community: "Community 259"
-location: "L94"
+community: "Community 299"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_259
+  - community/Community_299
 ---
 
 # off
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:94)
+in [[querycurvature.h]] · [include/fieldgeom/query/curvature.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/curvature.h:58)
 
 ```cpp
-  R len;  // of a line
-  R fat;  // a link: it and its edge are within this of the segment between its ends
-  R off;  // a link: how far its edge may be off
+  double off = 0.0;  // how far the point asked about was from the surface, mm
 ```
 <!-- context:end -->
 
 ## Connections
-- [[CurveT]] - `defines` [EXTRACTED]
+- [[Curvature]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_259
+#graphify/code #graphify/EXTRACTED #community/Community_299

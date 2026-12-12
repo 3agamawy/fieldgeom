@@ -1,12 +1,12 @@
 ---
-source_file: "bench/face_work.cpp"
+source_file: "include/fieldgeom/feature/edit.h"
 type: "code"
-community: "Community 211"
-location: "L39"
+community: "Community 141"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_141
 ---
 
 # last
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_work.cpp]] · [bench/face_work.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/bench/face_work.cpp:39)
+in [[edit.h]] · [include/fieldgeom/feature/edit.h:71](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/edit.h:71)
 
 ```cpp
-  mutable fg::eval::EvalOptions last;
+  graph::NodeId below;  // what stood for the solid before this feature was edited
+  graph::NodeId first;  // the two nodes that wrap it: `first` takes `below`, `last` takes `first`
+  graph::NodeId last;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Watch]] - `defines` [EXTRACTED]
+- [[EditedRound]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_141

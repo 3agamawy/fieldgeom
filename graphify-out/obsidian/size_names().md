@@ -1,12 +1,12 @@
 ---
 source_file: "apps/service/face.cpp"
 type: "code"
-community: "Community 324"
+community: "Community 57"
 location: "L262"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_324
+  - community/Community_57
 ---
 
 # size_names()
@@ -48,10 +48,10 @@ std::span<const std::string_view> size_names(graph::Kind kind) {
 <!-- context:end -->
 
 ## Connections
-- [[Kind_25]] - `references` [EXTRACTED]
+- [[Kind_40]] - `references` [EXTRACTED]
 - [[face.cpp]] - `contains` [EXTRACTED]
 - [[sizes_json()]] - `calls` [EXTRACTED]
-- [[span_28]] - `references` [EXTRACTED]
-- [[string_view_24]] - `references` [EXTRACTED]
+- [[span_40]] - `references` [EXTRACTED]
+- [[string_view_36]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_324
+#graphify/code #graphify/EXTRACTED #community/Community_57

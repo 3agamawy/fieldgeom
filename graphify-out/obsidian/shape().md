@@ -54,10 +54,11 @@ int shape(const api::Scene& scene, bool equation, bool checking, std::string& ou
 
 ## Connections
 - [[Graph]] - `references` [INFERRED]
-- [[Scene_11]] - `references` [EXTRACTED]
-- [[any_place()]] - `calls` [EXTRACTED]
+- [[Scene_14]] - `references` [EXTRACTED]
+- [[any_place()_1]] - `calls` [EXTRACTED]
 - [[fgfingerprint.cpp]] - `contains` [EXTRACTED]
-- [[fingerprint()_2]] - `calls` [EXTRACTED]
-- [[string_41]] - `references` [EXTRACTED]
+- [[fingerprint()_1]] - `calls` [EXTRACTED]
+- [[fingerprint_lines()]] - `calls` [EXTRACTED]
+- [[string_45]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_186

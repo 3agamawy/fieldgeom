@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bezier.h"
+source_file: "include/fieldgeom/brep/brick_scene.h"
 type: "code"
-community: "Community 219"
-location: "L96"
+community: "Community 223"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_219
+  - community/Community_223
 ---
 
 # turn
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:96)
+in [[brick_scene.h]] · [include/fieldgeom/brep/brick_scene.h:25](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_scene.h:25)
 
 ```cpp
-  double turn = 0.0;  // the part never runs at more than this angle to the way from `from` to `to`
+  double turn[9];  // from the world to the solid's own frame: turn * p + move
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ShortArc]] - `defines` [EXTRACTED]
+- [[Placed_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_219
+#graphify/code #graphify/EXTRACTED #community/Community_223

@@ -38,6 +38,7 @@ void sample(Ref& r, int per_span) {
 
 ## Connections
 - [[Ref]] - `references` [EXTRACTED]
+- [[TEST()_32]] - `calls` [INFERRED]
 - [[bezier_test.cpp]] - `contains` [EXTRACTED]
 - [[hyperbola_ref()]] - `calls` [EXTRACTED]
 - [[parabola_ref()]] - `calls` [EXTRACTED]

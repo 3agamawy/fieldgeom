@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 190"
+community: "Community 116"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_116
 ---
 
 # to_pieces()
@@ -55,7 +55,7 @@ void to_pieces(const Control* line, std::size_t step, std::size_t count, int deg
 - [[mix()]] - `calls` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
 - [[profile_of()]] - `calls` [EXTRACTED]
-- [[size_t_17]] - `references` [EXTRACTED]
-- [[vector_45]] - `references` [EXTRACTED]
+- [[size_t_6]] - `references` [EXTRACTED]
+- [[vector_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_116

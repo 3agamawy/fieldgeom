@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "src/brep/patch_ray.cpp"
 type: "code"
-community: "Fixture Part Writers"
+community: "Community 158"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_158
 ---
 
 # Found
@@ -13,10 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[patch_ray.cpp]] · [src/brep/patch_ray.cpp:84](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_ray.cpp:84)
+
+```cpp
+  enum class Look { Nothing, Found, Unsure, Cut };
+```
 <!-- context:end -->
 
 ## Connections
-- [[found_name()]] - `references` [EXTRACTED]
+- [[Look]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_158

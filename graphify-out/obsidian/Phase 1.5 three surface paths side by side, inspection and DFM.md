@@ -2,7 +2,7 @@
 source_file: "docs/ROADMAP.md"
 type: "document"
 community: "Community 311"
-location: "L447"
+location: "L467"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -18,10 +18,13 @@ tags:
 > **Phase 1.5: three surface paths side by side, inspection and DFM**
 >
 > Added on 2026-12-10. It sits between Gate 1 and Phase 2. All ten of its steps are added steps:
-> #8 to #12 on 2026-12-10, and #23 to #27 on 2026-12-11 ([[docsDECISIONS|DECISIONS.md]], U47 and
-> U49). Every
-> step of this phase is **Planned / Roadmap (Modelled, not yet measured)** until it is built and
-> tested, and none starts before Gate 1 is passed and its pass marks are confirmed.
+> #8 to #12 on 2026-12-10, and #23 to #27 on 2026-12-11 ([[docsDECISIONS|DECISIONS.md]], U47 and U49).
+>
+> **Implemented & Measured, 2026-12-11.** The owner ordered all ten steps on 2026-12-11 ([[docsDECISIONS|DECISIONS.md]], U51),
+> and all ten are built and measured: [[reportsPHASE_1_5|reports/PHASE_1_5.md]]. The pass marks, 94 to 141, are in [[specsPHASE_1_5|specs/PHASE_1_5.md]]. The writer wrote
+> them before each step, as the order asks, and the owner has not reviewed them yet: every "pass"
+> below is against a mark the writer set. Nothing of this phase has run on Linux yet. What is still
+> **Planned / Roadmap (Modelled, not yet measured)** is named under each step.
 >
 > **#8. Three surface paths side by side: today's triangles, Plan A and Plan B**
 >
@@ -33,57 +36,54 @@ tags:
 >   turns of the camera, parameter edits and error tolerances.
 >   - **Current surface path (Built & Measured):** a triangle surface derived from the field and
 >     checked against it (`src/mesh/surface.cpp`), drawn from a cache. Its figures are below.
-> - **Planned / Roadmap (Modelled, not yet measured):** two more ways to form the surface are built
->   and measured beside it on the same GPU:
->   - **Plan A, direct field:** nothing is kept between views. Empty space is skipped with an
->     occupancy structure, and each view is evaluated from the field: exact ray spans for planes and
->     quadrics, and interval evaluation elsewhere.
->   - **Plan B, surface witnesses:** a cache of 3D surface points in object space. Each point holds
->     its position, its normal, the provenance record of step #1 (`PatchId`), its bound and status,
->     and its footprint. The page turns and cuts them at once. The cache is refilled only where an
->     edit or a newly exposed view changed something: after an edit `fg_service` refills the boxes
->     that the changed parameters can reach, `AABB_old U AABB_new`, and the regions that come into
->     view.
+> - **Planned / Roadmap (Modelled, not yet measured):**
+>   - **The choice.** Which path the page starts with, and the targets for the time from an edit to
+>     the picture and for memory, are set with the owner. Nothing is chosen, and no path is removed.
+>   - **Plan A with the page's hidden faces.** The direct picture does not follow them yet. The
+>     page says so and offers the other two paths for that. It follows the cut since 2026-12-11
+>     (marks 144 and 145, below).
+>   - **Pieces of plan B that bend with the surface.** A point is drawn as a flat piece. On a wire
+>     about as thin as the points are apart the flat pieces stand off the surface and draw gaps
+>     closed (mark 143, below). A piece of second order is not built.
+>   - **Refill where a region comes into view.** Plan B's cache holds points for the whole part,
+>     so a turn of the camera shows nothing that is missing and needs no request. A cache of only
+>     what is seen, refilled as the view moves, is not built.
+>   - **The single-hit method of Kensler 2006** as a second way to combine the leaves along a ray.
+>     Built are ray spans from the equations of the pieces, and steps that the field proves free.
+>   - **The benchmark with perspective cameras, larger pictures and another GPU.** It ran with
+>     orthographic cameras on the GTX 1080 here.
+> - **Implemented & Measured, since 2026-12-11** ([[reportsPHASE_1_5|reports/PHASE_1_5.md]], marks 94 to 102 and 142 to 145; module `view`; [[docsDECISIONS|DECISIONS.md]], G68 to
+>   G71, G83 and G84). Two more ways to form the surface are built beside the triangles. Each is a request of
+>   the engine (`Engine::view_direct`, `Engine::witnesses`), a request of the service (`/direct`,
+>   `/witnesses`) and a position of the page's switch: triangles, direct, points.
+>   - **Plan A, direct field:** nothing is kept between views except the list of coarse cells that
+>     may hold surface. A cell is cleared only when the field's answer at its middle, with its
+>     bound, proves that no surface is in it. A ray skips the cleared cells. Where a design is made
+>     of planes, balls, boxes, cylinders, capsules and cones, the place a ray enters comes from
+>     their equations, and the field confirms it. Elsewhere the ray moves in steps that the field
+>     proves free. Every pixel says what it knows: certified, not proven, open, or nothing.
+>   - **Plan B, surface witnesses:** a cache of 3D surface points in object space, one for every
+>     cell that may hold surface. Each point holds its position, its normal, the provenance record
+>     of step #1 (`PatchId`), its bound and status, its footprint, and up to two straight lines at
+>     which its piece of the surface ends (below). The page turns and cuts them at once. After an edit only the cells that the boxes of the changed pieces touch,
+>     `AABB_old U AABB_new`, are filled again.
+>   - **Plan A on the test parts** (marks 95 to 97): seven parts, four cameras each, one of them in
+>     perspective, 4,800 pixels a part. 0 pixels where the reference's ray certainly hits and plan
+>     A shows nothing, 0 where it certainly misses and plan A certifies a hit, 0 certified hits
+>     farther from the surface than their bound. A plate 0.01 mm thick inside one coarse cell is
+>     hit by every ray through it.
+>   - **Plan B on the test parts** (marks 98 and 99): five parts, 13,096 to 24,056 points each. 0
+>     points off their bound, 0 with another record or another normal than the reference gives
+>     there. On one plate 2 of 575 certified ray hits lie in cells that the cache lists as open: 56
 >
->   Both are run on two cases: a hole dragged across the edge of a drilled plate until it breaks out
->   (time from the edit to the picture), and a freeform spring (gaps between coils seen at a grazing
->   angle).
-> - **Implemented & Measured:** the picture is a triangle mesh that the engine draws from the field
->   and checks against it ([[docsDECISIONS|DECISIONS.md]], V1 to V4). A click is a ray through the
->   field itself: of 2,000 rays the worst lands 3.3e-8 mm off, and none goes through a wall
->   ([[reportsP4|reports/P4.md]], mark 44). What the mesh costs:
->   - 839 ms for the picture of a STEP part on the GPU, average of 8 designs, against 11 ms for Open
->     CASCADE, which lays triangles on the faces it knows ([[RACE|reports/RACE.md]]).
->   - Flat faces take 40 to 79% of the points asked and 45 to 82% of the triangles on four public
->     parts drawn on the processor ([[docsOPEN_QUESTIONS|OPEN_QUESTIONS.md]], A11).
->   - Through the viewer: outline after 0.76 to 0.82 s and solid after 2.94 to 3.05 s on three demo
->     parts (mark 50). For an assembly of 6,391 faces, 1.53 s to the solid and 1.62 s for a cut of
->     442,400 points ([[reportsP6|reports/P6.md]]).
->
->   A parameter can be changed from the command line (`--set`) and from Python, not in the viewer.
-> - **How it would be checked (proposal):** edit-to-picture time on the drag. On the spring no gap is
->   closed or opened wrongly, judged against certified probes along the outline. Memory on the GPU.
->   The targets are set with the owner.
-> - **Open (our note):** where Plan A is evaluated. In the engine, every view still has to reach the
->   page: colour alone is 0.50 GB a second at 1080p and 60 Hz, by the arithmetic of X1. In the page,
->   it would be a second evaluator in float32, which V1 decided against. The shootout has to settle
->   it.
-> - **From the reading of 2026-12-10 (our notes,** [[refsREADING_LIST|refs/READING_LIST.md]]**):**
->   - Plan A has two ways to combine the leaves along a ray, and the shootout should try both. Ray
->     spans (Roth 1982, not read yet) need every crossing of every leaf, kept and ordered for each
->     ray. The single-hit method of Kensler 2006 asks each leaf only for its nearest hit beyond a
->     given distance and stores nothing. It is a different method, not a variant of spans. Its
->     condition is that every solid is closed and does not pass through itself: the 10 coil springs
->     of the P6 census do not meet it.
->
-> *… 256 more lines in the source.*
+> *… 405 more lines in the source.*
 
-Open in VS Code: [docs/ROADMAP.md:447](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:447)
+Open in VS Code: [docs/ROADMAP.md:467](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:467)
 <!-- context:end -->
 
 ## Connections
 - [[10. Principal curvature on the winning leaf, and crease checks by Face ID]] - `contains` [EXTRACTED]
-- [[11. Relations between bodies, and DFM queries]] - `contains` [EXTRACTED]
+- [[11. Relations between bodies, and DFM queries_2]] - `contains` [EXTRACTED]
 - [[12. Dual contouring with sharp edges from Face IDs (for utility and export meshes only)]] - `contains` [EXTRACTED]
 - [[23. Round features recognised on an imported part holes, bores and cones]] - `contains` [EXTRACTED]
 - [[24. Edits of a recognised feature as field operations, with undo resize, move, remove]] - `contains` [EXTRACTED]

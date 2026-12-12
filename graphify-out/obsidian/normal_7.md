@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set_data.h"
+source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 91"
-location: "L49"
+community: "Community 315"
+location: "L303"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_91
+  - community/Community_315
 ---
 
 # normal
@@ -14,17 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_data.h]] · [src/brep/face_set_data.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set_data.h:49)
+in [[brep_support.h]] · [tests/brep_support.h:303](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:303)
 
 ```cpp
-  // The sum of the outward normals of the faces around the vertex, each weighted by the angle
-  // the face takes up there. A point whose nearest surface point is this vertex is outside
-  // exactly when it lies on the side this vector points to.
-  IVec3 normal;
+  Vec3 normal;         // of the surface there
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PVertex]] - `defines` [EXTRACTED]
+- [[FacePoint]] - `defines` [EXTRACTED]
+- [[TEST()_25]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_91
+#graphify/code #graphify/EXTRACTED #community/Community_315

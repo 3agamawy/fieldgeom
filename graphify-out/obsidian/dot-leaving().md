@@ -29,13 +29,13 @@ in [[table.cpp]] · [src/boundary/table.cpp:637](vscode://file/C:/Users/3agamawy
 <!-- context:end -->
 
 ## Connections
-- [[dot-at()]] - `calls` [INFERRED]
+- [[dot-at()_1]] - `calls` [INFERRED]
 - [[dot-join()_2]] - `calls` [EXTRACTED]
 - [[dot-speed()]] - `calls` [INFERRED]
 - [[dot-use_of()]] - `calls` [EXTRACTED]
 - [[Builder_1]] - `method` [EXTRACTED]
 - [[Half]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[unit()_7]] - `calls` [INFERRED]
+- [[unit()_3]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

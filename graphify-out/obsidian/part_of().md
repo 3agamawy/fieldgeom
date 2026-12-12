@@ -31,8 +31,8 @@ Part part_of(const std::string& name) {
 <!-- context:end -->
 
 ## Connections
-- [[Part_4]] - `references` [EXTRACTED]
-- [[TEST()_21]] - `calls` [EXTRACTED]
+- [[Part_8]] - `references` [EXTRACTED]
+- [[TEST()_19]] - `calls` [EXTRACTED]
 - [[parts()]] - `calls` [EXTRACTED]
 - [[shape_fingerprint_test.cpp]] - `contains` [EXTRACTED]
 - [[string_69]] - `references` [EXTRACTED]

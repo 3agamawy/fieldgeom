@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 99"
-location: "L83"
+community: "Community 143"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_143
 ---
 
 # patch_of()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:83](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:83)
+in [[program.h]] · [include/fieldgeom/compile/program.h:84](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:84)
 
 ```cpp
 // The record that a result carries for face number `face` of the leaf (fieldgeom/core/patch_id.h).
@@ -39,6 +39,6 @@ inline PatchId patch_of(const Leaf& leaf, std::uint32_t face) {
 - [[PatchId]] - `references` [EXTRACTED]
 - [[named()]] - `calls` [EXTRACTED]
 - [[program.h]] - `contains` [EXTRACTED]
-- [[uint32_t_89]] - `references` [EXTRACTED]
+- [[uint32_t_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/Community_143

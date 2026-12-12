@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "src/view/direct.cpp"
 type: "code"
-community: "Community 45"
-location: "L67"
+community: "Community 345"
+location: "L127"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_345
 ---
 
 # to
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:67)
+in [[direct.cpp]] · [src/view/direct.cpp:127](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/direct.cpp:127)
 
 ```cpp
-  FeatureId to;
+  double from = 0.0;  // where the ray enters the side of the cut that is kept
+  double to = kInf;   // ... and where it leaves it
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Relation]] - `defines` [EXTRACTED]
+- [[Walker]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_345

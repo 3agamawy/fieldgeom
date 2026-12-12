@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 122"
-location: "L636"
+location: "L1159"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,30 +14,28 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::look` · in [[service.cpp]] · [apps/service/service.cpp:636](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:636)
+`fg::service::Service::Impl::look` · in [[service.cpp]] · [apps/service/service.cpp:1159](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:1159)
 
 ```cpp
   std::shared_ptr<Work> look(const std::shared_ptr<Model>& m, const char* kind,
                              std::vector<Vec3> points) {
-    auto work = std::make_shared<Work>();
-    work->kind = kind;
-    work->model = m;
+    std::shared_ptr<Work> work = begin(m, kind);
     eval::EvalOptions options;
     options.within_mm = kLookWithin;
-    work->eval = engine->evaluate(m->solid(), std::move(points), options);
+    work->eval = engine->evaluate(work->scene, std::move(points), options);
     return work;
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-deviation()]] - `calls` [EXTRACTED]
+- [[dot-begin()_1]] - `calls` [EXTRACTED]
 - [[dot-slice()]] - `calls` [EXTRACTED]
 - [[Model_2]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[Work]] - `references` [EXTRACTED]
 - [[impl_]] - `method` [EXTRACTED]
 - [[shared_ptr_2]] - `references` [EXTRACTED]
-- [[vector_36]] - `references` [EXTRACTED]
+- [[vector_111]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 45"
-location: "L74"
+community: "Community 30"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_30
 ---
 
 # kind
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:74](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:74)
+in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:80](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:80)
 
 ```cpp
-  std::string name;             // for people: "H1"
-  std::string kind;             // a kind of the catalogue below: "hole"
+  SurfaceKind kind = SurfaceKind::Plane;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Feature]] - `defines` [EXTRACTED]
+- [[SurfaceGeom]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_30

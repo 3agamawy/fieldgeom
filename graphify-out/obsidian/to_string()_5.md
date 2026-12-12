@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/model.cpp"
+source_file: "src/api/checks.cpp"
 type: "code"
-community: "Community 94"
-location: "L5"
+community: "Community 423"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_423
 ---
 
 # to_string()
@@ -14,38 +14,30 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.cpp]] · [src/brep/model.cpp:5](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/model.cpp:5)
+in [[apichecks.cpp]] · [src/api/checks.cpp:162](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/checks.cpp:162)
 
 ```cpp
-const char* to_string(SurfaceKind k) noexcept {
-  switch (k) {
-    case SurfaceKind::Plane:
-      return "plane";
-    case SurfaceKind::Cylinder:
-      return "cylinder";
-    case SurfaceKind::Cone:
-      return "cone";
-    case SurfaceKind::Sphere:
-      return "sphere";
-    case SurfaceKind::Torus:
-      return "torus";
-    case SurfaceKind::BSpline:
-      return "b_spline";
-    case SurfaceKind::Revolution:
-      return "revolution";
-    case SurfaceKind::Extrusion:
-      return "extrusion";
-    case SurfaceKind::Unsupported:
-      return "unsupported";
+// --------------------------------------------------------------------------------------- dfm
+const char* to_string(DfmCheck c) noexcept {
+  switch (c) {
+    case DfmCheck::Walls:
+      return "walls";
+    case DfmCheck::Corners:
+      return "corners";
+    case DfmCheck::Reach:
+      return "reach";
+    case DfmCheck::Clearance:
+      return "clearance";
   }
-  return "unknown";
+  return "walls";
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[CurveKind]] - `references` [EXTRACTED]
-- [[SurfaceKind]] - `references` [EXTRACTED]
-- [[brepmodel.cpp]] - `contains` [EXTRACTED]
+- [[DfmCheck]] - `references` [EXTRACTED]
+- [[apichecks.cpp]] - `contains` [EXTRACTED]
+- [[dfm_check()]] - `calls` [EXTRACTED]
+- [[write_json()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Community_423

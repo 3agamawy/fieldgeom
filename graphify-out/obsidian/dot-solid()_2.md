@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 122"
-location: "L119"
+location: "L144"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:119](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:119)
+in [[service.cpp]] · [apps/service/service.cpp:144](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:144)
 
 ```cpp
   std::shared_ptr<const api::Scene> solid() {
@@ -27,7 +27,7 @@ in [[service.cpp]] · [apps/service/service.cpp:119](vscode://file/C:/Users/3aga
 
 ## Connections
 - [[dot-Refused()]] - `calls` [EXTRACTED]
-- [[dot-scene()_1]] - `calls` [EXTRACTED]
+- [[dot-scene()_2]] - `calls` [EXTRACTED]
 - [[Model_2]] - `method` [EXTRACTED]
 - [[Scene_3]] - `references` [EXTRACTED]
 - [[shared_ptr_2]] - `references` [EXTRACTED]

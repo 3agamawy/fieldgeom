@@ -19,7 +19,7 @@ Where its members come from:
 - [[dot-beats_ring()]] - code - include/fieldgeom/brep/brick_parts.h
 - [[dot-offer()_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[dot-start()_2]] - code - include/fieldgeom/brep/brick_parts.h
-- [[Corners]] - code - include/fieldgeom/brep/brick_parts.h
+- [[Corners_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[FG_HD]] - code
 - [[P]] - code - include/fieldgeom/brep/brick_parts.h
 - [[across()]] - code - include/fieldgeom/brep/brick_parts.h
@@ -67,7 +67,7 @@ SORT file.name ASC
 - 6 edges to [[_COMMUNITY_Community 269]]
 - 5 edges to [[_COMMUNITY_Community 259]]
 - 4 edges to [[_COMMUNITY_Community 66]]
-- 3 edges to [[_COMMUNITY_Community 182]]
+- 4 edges to [[_COMMUNITY_Community 182]]
 - 3 edges to [[_COMMUNITY_Community 318]]
 - 2 edges to [[_COMMUNITY_Community 198]]
 - 2 edges to [[_COMMUNITY_Community 339]]
@@ -75,7 +75,6 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_Community 160]]
 - 1 edge to [[_COMMUNITY_Community 381]]
 - 1 edge to [[_COMMUNITY_Community 205]]
-- 1 edge to [[_COMMUNITY_Community 223]]
 - 1 edge to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 344]]
 - 1 edge to [[_COMMUNITY_Community 86]]

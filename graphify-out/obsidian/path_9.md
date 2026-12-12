@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 77"
-location: "L158"
+community: "Community 300"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_77
+  - community/Community_300
 ---
 
 # path
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[scene.h]] · [include/fieldgeom/api/scene.h:158](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:158)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:91](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:91)
 
 ```cpp
-  std::uint32_t root = kNoComponent;  // the root component the patch is under, when there is one
-  std::vector<std::uint32_t> path;    // indices into Scene::occurrences, from the root down
+  const char* path;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchInfo]] - `defines` [EXTRACTED]
+- [[XOcc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_77
+#graphify/code #graphify/EXTRACTED #community/Community_300

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "include/fieldgeom/view/witness.h"
 type: "code"
-community: "Community 153"
-location: "L83"
+community: "Community 138"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_138
 ---
 
 # normal
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:83](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:83)
+in [[witness.h]] · [include/fieldgeom/view/witness.h:57](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/witness.h:57)
 
 ```cpp
-  Vec3 at;      // the nearest place found. It is inside the face when `hi` is finite
-  Vec3 normal;  // the surface's normal there, of length 1, or zero where it has none
+  Vec3 normal;          // out of the material, of unit length. On an edge: of `patch`
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchFoot]] - `defines` [EXTRACTED]
+- [[Witness]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_138

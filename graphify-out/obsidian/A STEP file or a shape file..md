@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/__init__.py"
 type: "rationale"
-community: "Community 32"
-location: "L312"
+community: "Community 188"
+location: "L327"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_188
 ---
 
 # A STEP file or a shape file.
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[__init__.py|python/fieldgeom/__init__.py]] · [python/fieldgeom/__init__.py:312-313](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:312)
+From [[__init__.py|python/fieldgeom/__init__.py]] · [python/fieldgeom/__init__.py:327-328](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:327)
 
 ```python
         """A STEP file or a shape file."""
@@ -25,4 +25,4 @@ From [[__init__.py|python/fieldgeom/__init__.py]] · [python/fieldgeom/__init__.
 ## Connections
 - [[dot-load()_4]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_32
+#graphify/rationale #graphify/EXTRACTED #community/Community_188

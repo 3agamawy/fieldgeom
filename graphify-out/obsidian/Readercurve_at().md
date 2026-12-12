@@ -108,7 +108,7 @@ std::uint32_t Reader::curve_at(Inst c, const std::string& edge_text) {
 - [[dot-frame()]] - `calls` [EXTRACTED]
 - [[dot-get()_4]] - `calls` [EXTRACTED]
 - [[dot-is()]] - `calls` [EXTRACTED]
-- [[dot-label()]] - `calls` [EXTRACTED]
+- [[dot-label()_1]] - `calls` [EXTRACTED]
 - [[dot-number()_1]] - `calls` [EXTRACTED]
 - [[dot-placeholder_curve()]] - `calls` [EXTRACTED]
 - [[dot-point3()]] - `calls` [EXTRACTED]
@@ -123,7 +123,7 @@ std::uint32_t Reader::curve_at(Inst c, const std::string& edge_text) {
 - [[Reader]] - `method` [EXTRACTED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
 - [[reader_geometry.cpp]] - `contains` [EXTRACTED]
-- [[string_109]] - `references` [EXTRACTED]
-- [[uint32_t_79]] - `references` [EXTRACTED]
+- [[string_130]] - `references` [EXTRACTED]
+- [[uint32_t_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_7

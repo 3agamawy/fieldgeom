@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/probe.cpp"
+source_file: "include/fieldgeom/feature/edit.h"
 type: "code"
-community: "Community 206"
-location: "L108"
+community: "Community 141"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_206
+  - community/Community_141
 ---
 
 # feature
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:108](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:108)
+in [[edit.h]] · [include/fieldgeom/feature/edit.h:60](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/edit.h:60)
 
 ```cpp
-  const graph::Node* node = nullptr;  // the primitive, where the surface is not an imported one
-  const graph::Feature* feature = nullptr;  // the feature the surface belongs to, if any
+  RoundFeature imported;           // the feature as it was recognised
+  std::vector<RoundFeature> with;  // a hole: the countersinks that go with it
+  graph::FeatureId feature;        // the record of the edit among the shape's features
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Named]] - `defines` [EXTRACTED]
+- [[EditedRound]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_206
+#graphify/code #graphify/EXTRACTED #community/Community_141

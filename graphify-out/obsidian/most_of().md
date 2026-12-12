@@ -22,7 +22,7 @@ FG_HOT float most_of(V way) { return 1.000001F * length(way); }
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[close_look()]] - `calls` [EXTRACTED]
 - [[finish()]] - `calls` [EXTRACTED]

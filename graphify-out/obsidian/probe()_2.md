@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 202"
+community: "Community 136"
 location: "L1147"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_202
+  - community/Community_136
 ---
 
 # probe()
@@ -77,7 +77,7 @@ static bool probe(IntervalOp op, std::span<const Bounds<R>> a, std::span<const B
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[card_there()]] - `calls` [EXTRACTED]
 - [[interval_probe()]] - `calls` [EXTRACTED]
-- [[span_34]] - `references` [EXTRACTED]
-- [[string_106]] - `references` [EXTRACTED]
+- [[span_41]] - `references` [EXTRACTED]
+- [[string_18]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_202
+#graphify/code #graphify/EXTRACTED #community/Community_136

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "concept"
-community: "Community 73"
+community: "Community 9"
 location: "L171"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_73
+  - community/Community_9
 ---
 
 # P1 criterion 11: a clean build on MSVC and clang-cl
@@ -26,4 +26,4 @@ Open in VS Code: [docs/specs/P1.md:171](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[P1 pass criteria (twelve checks)]] - `references` [EXTRACTED]
 - [[toolsbuild.ps1]] - `implements` [INFERRED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_73
+#graphify/concept #graphify/EXTRACTED #community/Community_9

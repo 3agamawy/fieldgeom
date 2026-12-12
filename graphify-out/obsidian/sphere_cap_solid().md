@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Community 23"
-location: "L752"
+location: "L886"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:752](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:752)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:886](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:886)
 
 ```python
 def sphere_cap_solid(name):
@@ -40,7 +40,7 @@ def sphere_cap_solid(name):
 - [[dot-v()]] - `calls` [INFERRED]
 - [[Solid_3]] - `calls` [EXTRACTED]
 - [[The part of a ball above a plane a face of a sphere bounded by one circle,…]] - `rationale_for` [EXTRACTED]
-- [[add()_1]] - `calls` [EXTRACTED]
+- [[add()_3]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]
 - [[mul()]] - `calls` [EXTRACTED]

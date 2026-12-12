@@ -1,12 +1,12 @@
 ---
-source_file: "tests/assembly_test.cpp"
+source_file: "tests/reader_test.cpp"
 type: "code"
-community: "Community 75"
-location: "L56"
+community: "Community 300"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_75
+  - community/Community_300
 ---
 
 # part
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[assembly_test.cpp]] · [tests/assembly_test.cpp:56](vscode://file/C:/Users/3agamawy/fieldgeom/tests/assembly_test.cpp:56)
+in [[reader_test.cpp]] · [tests/reader_test.cpp:92](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:92)
 
 ```cpp
-  std::uint32_t part = 0;
+  const char* part;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[RefPart]] - `defines` [EXTRACTED]
+- [[XOcc]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_75
+#graphify/code #graphify/EXTRACTED #community/Community_300

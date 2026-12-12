@@ -1,12 +1,12 @@
 ---
-source_file: "tests/ray_test.cpp"
+source_file: "tests/seam_free_test.cpp"
 type: "code"
-community: "Community 315"
-location: "L32"
+community: "Community 279"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_315
+  - community/Community_279
 ---
 
 # reach
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ray_test.cpp]] · [tests/ray_test.cpp:32](vscode://file/C:/Users/3agamawy/fieldgeom/tests/ray_test.cpp:32)
+in [[seam_free_test.cpp]] · [tests/seam_free_test.cpp:112](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:112)
 
 ```cpp
-  double reach;  // a ball of this radius around the centre holds the part
+  double reach;  // points are asked this far from its middle, in mm
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Known]] - `defines` [EXTRACTED]
+- [[Primitive]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_315
+#graphify/code #graphify/EXTRACTED #community/Community_279

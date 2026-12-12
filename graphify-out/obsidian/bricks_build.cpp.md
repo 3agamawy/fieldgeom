@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 185"
+community: "Community 44"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_185
+  - community/Community_44
 ---
 
 # bricks_build.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/bricks_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp) · 1,025 lines
+File [src/brep/bricks_build.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp) · 1,024 lines
 
 Recent commits:
 
+- 2026-12-11 · `0749edafe` · Linux: the build runs on GitHub and passes, with the engine's own length of (x, y)
 - 2026-12-10 · `bf23d964c` · GPU: building the bricks takes half the memory it took
 - 2026-12-09 · `03d2f4833` · bricks: buffers grow by an eighth more than they need, and the bits of the test parts are kept
 - 2026-12-09 · `7a4fac69d` · Take the bricks to the GPU a part of space at a time
@@ -27,7 +28,7 @@ Recent commits:
 - 2026-12-07 · `7bd63ef99` · bricks: several solids answered as one, and a second look in float64
 - 2026-12-07 · `165e0bdd0` · bricks: far fewer points left over, and each says how far the surface is at least
 - 2026-12-07 · `91951d363` · bricks: built level by level in small steps, on the processor or on the graphics card
-- 2026-12-07 · `e0c3e662c` · bricks: one solid as float32 cells with a stated error, on the processor and on the graphics card
+- and 1 earlier
 
 Opening comment:
 
@@ -64,7 +65,7 @@ Opening comment:
 // line for D. tests/bricks_test.cpp measures how much of that is used.
 ```
 
-> [!abstract]- Full source (1,025 lines)
+> [!abstract]- Full source (1,024 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -189,7 +190,7 @@ Opening comment:
 >         grows = travel_at(d.curves[e.pieces], end == 1);
 >       } else {
 >         const Dir2 at = end == 0 ? e.st.d0 : e.st.d1;
->         const double len = std::hypot(at.c, at.s);
+>         const double len = hypot2(at.c, at.s);
 >         grows = unit((-e.st.a * at.s / len) * e.st.frame.x + (e.st.b * at.c / len) * e.st.frame.y);
 >       }
 >       ends.push_back({end == 0 ? e.v0 : e.v1, i, end, left_of(f, f.trim[i].along, x, grows),
@@ -224,7 +225,7 @@ Opening comment:
 > // How fast the normal of a surface may turn within L of a point of it, in radians per mm.
 > double bend(const SurfaceGeom& g, const Vec3& x, double L) {
 >   const Vec3 l = to_local(g.frame, x);
->   const double least = std::hypot(l.x, l.y) - L;
+>   const double least = hypot2(l.x, l.y) - L;
 >   switch (g.kind) {
 >     case SurfaceKind::Plane:
 >       return 0.0;
@@ -509,8 +510,7 @@ Opening comment:
 >     };
 >     const Vec3 one = turned(st.d0);
 >     const Vec3 two = turned({-st.d0.s, st.d0.c});
->     const bool steady =
->         norm(one - two) < 1e-5 && std::fabs(std::hypot(one.x, one.y) - one.z) < 1e-5;
+>     const bool steady = norm(one - two) < 1e-5 && std::fabs(hypot2(one.x, one.y) - one.z) < 1e-5;
 >     return steady ? Vec3{one.x, one.y, 0.0} : Vec3{};
 >   }
 >
@@ -1097,7 +1097,7 @@ Opening comment:
 ## Connections
 - [[Bricksbytes()]] - `contains` [EXTRACTED]
 - [[Bricksview()]] - `contains` [EXTRACTED]
-- [[Corner_1]] - `contains` [EXTRACTED]
+- [[Corner_2]] - `contains` [EXTRACTED]
 - [[Filler]] - `contains` [EXTRACTED]
 - [[Link]] - `contains` [EXTRACTED]
 - [[OnThreads]] - `contains` [EXTRACTED]
@@ -1121,7 +1121,7 @@ Opening comment:
 - [[functional]] - `imports` [EXTRACTED]
 - [[grows_at()]] - `contains` [EXTRACTED]
 - [[left_of()]] - `contains` [EXTRACTED]
-- [[mutex_16]] - `imports` [EXTRACTED]
+- [[mutex_17]] - `imports` [EXTRACTED]
 - [[part_bricks()]] - `contains` [EXTRACTED]
 - [[part_bytes()]] - `contains` [EXTRACTED]
 - [[part_of()_1]] - `contains` [EXTRACTED]
@@ -1129,10 +1129,10 @@ Opening comment:
 - [[patches_of()_1]] - `contains` [EXTRACTED]
 - [[plain()]] - `contains` [EXTRACTED]
 - [[split_bricks()]] - `contains` [EXTRACTED]
-- [[string_122]] - `imports` [EXTRACTED]
-- [[thread_4]] - `imports` [EXTRACTED]
-- [[unit()]] - `contains` [EXTRACTED]
-- [[unordered_map_5]] - `imports` [EXTRACTED]
+- [[string_141]] - `imports` [EXTRACTED]
+- [[thread_5]] - `imports` [EXTRACTED]
+- [[unit()_1]] - `contains` [EXTRACTED]
+- [[unordered_map_8]] - `imports` [EXTRACTED]
 - [[word_ends()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_185
+#graphify/code #graphify/EXTRACTED #community/Community_44

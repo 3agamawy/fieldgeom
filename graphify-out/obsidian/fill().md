@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/simulator.cpp"
 type: "code"
-community: "Community 309"
+community: "Community 28"
 location: "L354"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_309
+  - community/Community_28
 ---
 
 # fill()
@@ -49,7 +49,7 @@ double fill(double radius, double from, double to, double miss, bool foot,
     }
     if (corner * r <= miss) break;
   }
-  return std::hypot(radius, 0.5 * (high - low) / steps) - radius * (kSmaller - 1e-6);
+  return hypot2(radius, 0.5 * (high - low) / steps) - radius * (kSmaller - 1e-6);
 }
 ```
 <!-- context:end -->
@@ -57,7 +57,8 @@ double fill(double radius, double from, double to, double miss, bool foot,
 ## Connections
 - [[Ball]] - `references` [EXTRACTED]
 - [[balls()]] - `calls` [EXTRACTED]
+- [[hypot2()]] - `calls` [INFERRED]
 - [[simulator.cpp]] - `contains` [EXTRACTED]
-- [[vector_81]] - `references` [EXTRACTED]
+- [[vector_98]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_309
+#graphify/code #graphify/EXTRACTED #community/Community_28

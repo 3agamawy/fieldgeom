@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bezier_test.cpp"
+source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 219"
-location: "L264"
+community: "Community 237"
+location: "L439"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_219
+  - community/Community_237
 ---
 
 # distance
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier_test.cpp]] · [tests/bezier_test.cpp:264](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:264)
+in [[brep_support.h]] · [tests/brep_support.h:439](vscode://file/C:/Users/3agamawy/fieldgeom/tests/brep_support.h:439)
 
 ```cpp
-  double distance = 0.0;
+  double distance = std::numeric_limits<double>::infinity();  // to the nearest sample
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Brute_1]] - `defines` [EXTRACTED]
+- [[NearestFace]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_219
+#graphify/code #graphify/EXTRACTED #community/Community_237

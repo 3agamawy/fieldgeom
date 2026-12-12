@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 74"
+community: "Community 20"
 location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_20
 ---
 
 # parallel()
@@ -23,9 +23,11 @@ bool parallel(const Vec3& a, const Vec3& b) { return norm(cross(a, b)) < kSame; 
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
+- [[cross()_4]] - `calls` [INFERRED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
-- [[meet()_1]] - `calls` [EXTRACTED]
+- [[meet()]] - `calls` [EXTRACTED]
+- [[norm()_2]] - `calls` [INFERRED]
 - [[outline()_1]] - `calls` [EXTRACTED]
-- [[same()_3]] - `calls` [EXTRACTED]
+- [[same()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_20

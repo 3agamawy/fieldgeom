@@ -2,7 +2,7 @@
 source_file: "apps/service/service.h"
 type: "code"
 community: "Community 38"
-location: "L38"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Config` · in [[service.h]] · [apps/service/service.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:38)
+`fg::service::Config` · in [[service.h]] · [apps/service/service.h:69](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:69)
 
 ```cpp
 struct Config {
@@ -46,13 +46,13 @@ struct Config {
 - [[impl_]] - `references` [EXTRACTED]
 - [[listen]] - `defines` [EXTRACTED]
 - [[most_bytes]] - `defines` [EXTRACTED]
-- [[overlap_check_1]] - `defines` [EXTRACTED]
+- [[overlap_check]] - `defines` [EXTRACTED]
 - [[port_1]] - `defines` [EXTRACTED]
 - [[service.h]] - `contains` [EXTRACTED]
-- [[size_t_43]] - `references` [EXTRACTED]
-- [[string_92]] - `references` [EXTRACTED]
-- [[threads_4]] - `defines` [EXTRACTED]
-- [[uint64_t_36]] - `references` [EXTRACTED]
+- [[size_t_50]] - `references` [EXTRACTED]
+- [[string_102]] - `references` [EXTRACTED]
+- [[threads_6]] - `defines` [EXTRACTED]
+- [[uint64_t_45]] - `references` [EXTRACTED]
 - [[web_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

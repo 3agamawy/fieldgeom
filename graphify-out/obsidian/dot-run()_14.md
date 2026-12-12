@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch.cpp"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 153"
-location: "L636"
+community: "Community 54"
+location: "L352"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_54
 ---
 
 # .run()
@@ -14,43 +14,32 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchSolver::run` · in [[patch.cpp]] · [src/brep/patch.cpp:636](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:636)
+`fg::api::SurfaceJob::Impl::run` · in [[engine.cpp]] · [src/api/engine.cpp:352](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:352)
 
 ```cpp
-  PatchFoot run() {
-    found().clear();
-    if (f_.nodes_.empty()) {
-      return {};
+  JobState run() {
+    if (scene == nullptr || scene->program == nullptr) {
+      failure = scene == nullptr ? "there is no scene to draw" : "the scene has no field to draw";
+      return JobState::Failed;
     }
-    std::uint32_t stack[64];
-    int depth = 0;
-    stack[depth++] = 0;
-    while (depth > 0) {
-      const PatchFace::Node& node = f_.nodes_[stack[--depth]];
-      if (away(node.box) > best_) {
-        continue;
-      }
-      if (node.child[0] == kNoIndex) {
-        for (std::uint32_t i = 0; i < node.count; ++i) {
-          leaf(f_.leaves_[node.first + i]);
-        }
-        continue;
-      }
-      const bool left = away(f_.nodes_[node.child[0]].box) <= away(f_.nodes_[node.child[1]].box);
-      stack[depth++] = node.child[left ? 1 : 0];
-      stack[depth++] = node.child[left ? 0 : 1];
+    if (scene->faces == nullptr || simple(*scene->program)) {
+      draw(Way::Formula, *scene->program);
+      const bool good = surface.suspect == 0 && surface.open == 0 && !surface.triangles.empty();
+      if (cancelled() || good || scene->field() == scene->program) return end();
     }
-    return answer();
+    draw(Way::Faces, *scene->field());
+    return end();
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-answer()]] - `calls` [EXTRACTED]
-- [[dot-away()]] - `calls` [EXTRACTED]
-- [[dot-found()]] - `calls` [INFERRED]
-- [[dot-leaf()_4]] - `calls` [EXTRACTED]
-- [[PatchFoot]] - `references` [EXTRACTED]
-- [[PatchSolver]] - `method` [EXTRACTED]
+- [[dot-cancelled()_5]] - `calls` [EXTRACTED]
+- [[dot-draw()]] - `calls` [EXTRACTED]
+- [[dot-end()_1]] - `calls` [EXTRACTED]
+- [[dot-field()_1]] - `calls` [INFERRED]
+- [[dot-simple()]] - `calls` [EXTRACTED]
+- [[JobState]] - `references` [EXTRACTED]
+- [[SurfaceJobImpl]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_54

@@ -32,9 +32,9 @@ __global__ void keep_nearest(Poses poses, unsigned base, unsigned n, Board board
 
 ## Connections
 - [[Board]] - `references` [EXTRACTED]
-- [[Poses_5]] - `references` [EXTRACTED]
+- [[Poses]] - `references` [EXTRACTED]
 - [[Score]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
-- [[key()_1]] - `calls` [EXTRACTED]
+- [[key()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_82

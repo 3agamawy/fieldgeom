@@ -2,7 +2,7 @@
 source_file: "apps/fg/probe.cpp"
 type: "code"
 community: "Community 130"
-location: "L132"
+location: "L136"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:132](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:132)
+in [[probe.cpp]] · [apps/fg/probe.cpp:136](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:136)
 
 ```cpp
 void write_text(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
@@ -70,13 +70,12 @@ void write_text(const api::Scene& scene, const Vec3& p, const eval::Sample& s,
 - [[Scene_4]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[name()]] - `calls` [EXTRACTED]
-- [[optional_2]] - `references` [EXTRACTED]
+- [[optional]] - `references` [EXTRACTED]
 - [[probe()_1]] - `calls` [EXTRACTED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
 - [[role_name()]] - `calls` [INFERRED]
 - [[side_of()]] - `calls` [EXTRACTED]
-- [[string_16]] - `references` [EXTRACTED]
-- [[text_of()_1]] - `calls` [EXTRACTED]
-- [[to_text()_1]] - `calls` [INFERRED]
+- [[string_15]] - `references` [EXTRACTED]
+- [[text_of()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_130

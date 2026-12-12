@@ -17,10 +17,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[ask()_4]] - `calls` [EXTRACTED]
+- [[ask()_6]] - `calls` [EXTRACTED]
 - [[fetch_refs.py]] - `imports` [EXTRACTED]
 - [[main()_10]] - `calls` [EXTRACTED]
-- [[main()_11]] - `calls` [EXTRACTED]
+- [[main()_7]] - `calls` [EXTRACTED]
 - [[middle()]] - `calls` [EXTRACTED]
 - [[race.py]] - `imports` [EXTRACTED]
 - [[samples_census.py]] - `imports` [EXTRACTED]

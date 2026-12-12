@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/simulator.cpp"
 type: "code"
-community: "Community 309"
+community: "Community 92"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_309
+  - community/Community_92
 ---
 
 # simulator.cpp
@@ -18,6 +18,7 @@ File [src/api/simulator.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/s
 
 Recent commits:
 
+- 2026-12-11 · `0749edafe` · Linux: the build runs on GitHub and passes, with the engine's own length of (x, y)
 - 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-08 · `3dae35261` · Exact distances at edges from a design's formula, and a map of which shapes matter where
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
@@ -413,7 +414,7 @@ Opening comment:
 >     }
 >     if (corner * r <= miss) break;
 >   }
->   return std::hypot(radius, 0.5 * (high - low) / steps) - radius * (kSmaller - 1e-6);
+>   return hypot2(radius, 0.5 * (high - low) / steps) - radius * (kSmaller - 1e-6);
 > }
 >
 > }  // namespace
@@ -439,7 +440,7 @@ Opening comment:
 >   constexpr int kSteps = 60;
 >   const double up = std::min(big, tool.holder_length) / kSteps;
 >   const double in = (big - r) / kSteps;
->   const double between = 0.5 * std::hypot(2.0 * std::numbers::pi / kTurns * big, std::max(up, in));
+>   const double between = 0.5 * hypot2(2.0 * std::numbers::pi / kTurns * big, std::max(up, in));
 >   const auto look = [&](double x, double y, double z) {
 >     double least = 1e30;
 >     for (std::size_t i = out.holder; i < out.balls.size(); ++i) {
@@ -473,8 +474,8 @@ Opening comment:
 - [[dot-prepare()]] - `contains` [EXTRACTED]
 - [[dot-run()_1]] - `contains` [EXTRACTED]
 - [[dot-simulate()_1]] - `contains` [EXTRACTED]
-- [[Clock_4]] - `contains` [EXTRACTED]
-- [[Formula_2]] - `imports` [EXTRACTED]
+- [[Clock_15]] - `contains` [EXTRACTED]
+- [[Formula_12]] - `imports` [EXTRACTED]
 - [[Numbers_2]] - `imports` [EXTRACTED]
 - [[Version_1]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
@@ -488,8 +489,8 @@ Opening comment:
 - [[frame_of()_2]] - `contains` [EXTRACTED]
 - [[make_version()]] - `contains` [EXTRACTED]
 - [[simulator.h]] - `imports` [EXTRACTED]
-- [[since()_5]] - `contains` [EXTRACTED]
-- [[thread_4]] - `imports` [EXTRACTED]
+- [[since()_3]] - `contains` [EXTRACTED]
+- [[thread_5]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_309
+#graphify/code #graphify/EXTRACTED #community/Community_92

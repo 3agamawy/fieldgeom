@@ -28,6 +28,6 @@ in [[shapes.py]] · [python/fieldgeom/shapes.py:158](vscode://file/C:/Users/3aga
 - [[Design_2]] - `method` [EXTRACTED]
 - [[Diameters at the z- end and at the z+ end. 0 gives a tip.]] - `rationale_for` [EXTRACTED]
 - [[Shape_4]] - `references` [EXTRACTED]
-- [[build()_3]] - `calls` [INFERRED]
+- [[build()_2]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_47

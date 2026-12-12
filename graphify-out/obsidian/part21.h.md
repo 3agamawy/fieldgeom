@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/step/part21.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h) · 153 lines
+File [include/fieldgeom/step/part21.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h) · 155 lines
 
 Recent commits:
 
+- 2026-12-11 · `0749edafe` · Linux: the build runs on GitHub and passes, with the engine's own length of (x, y)
 - 2026-12-03 · `a617feb57` · P1.2: exchange-file parser
 
 Opening comment:
@@ -34,7 +35,7 @@ Opening comment:
 // reports it, skips to the end of that instance and continues.
 ```
 
-> [!abstract]- Full source (153 lines)
+> [!abstract]- Full source (155 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -80,6 +81,11 @@ Opening comment:
 > //   Enum     aux: index into ExchangeFile::names
 > //   List     span: first element and element count in ExchangeFile::values
 > //   Typed    aux: index of the keyword in names. span.first: index of its parameter in values
+> struct ValueSpan {
+>   std::uint32_t first;
+>   std::uint32_t count;
+> };
+>
 > struct Value {
 >   ValueKind kind = ValueKind::Omitted;
 >   std::uint32_t aux = 0;
@@ -87,10 +93,7 @@ Opening comment:
 >     std::int64_t integer;
 >     double real;
 >     std::uint64_t ref;
->     struct {
->       std::uint32_t first;
->       std::uint32_t count;
->     } span;
+>     ValueSpan span;
 >   };
 >   Value() : ref(0) {}
 > };
@@ -201,6 +204,7 @@ Opening comment:
 - [[Record]] - `contains` [EXTRACTED]
 - [[Value]] - `contains` [EXTRACTED]
 - [[ValueKind]] - `contains` [EXTRACTED]
+- [[ValueSpan]] - `contains` [EXTRACTED]
 - [[cstddef]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
@@ -209,10 +213,10 @@ Opening comment:
 - [[part21_test.cpp]] - `imports` [EXTRACTED]
 - [[reader_impl.h]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
-- [[span_37]] - `imports` [EXTRACTED]
-- [[string_122]] - `imports` [EXTRACTED]
-- [[string_view_40]] - `imports` [EXTRACTED]
+- [[span_45]] - `imports` [EXTRACTED]
+- [[string_141]] - `imports` [EXTRACTED]
+- [[string_view_44]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_129]] - `imports` [EXTRACTED]
+- [[vector_155]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_344

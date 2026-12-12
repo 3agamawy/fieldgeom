@@ -2,7 +2,7 @@
 source_file: "python/native.cpp"
 type: "code"
 community: "Community 85"
-location: "L198"
+location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[native.cpp]] · [python/native.cpp:198](vscode://file/C:/Users/3agamawy/fieldgeom/python/native.cpp:198)
+in [[native.cpp]] · [python/native.cpp:209](vscode://file/C:/Users/3agamawy/fieldgeom/python/native.cpp:209)
 
 ```cpp
 // `runs` motions of `steps` places each. `turns`: a quaternion w x y z for each place, or null.
@@ -55,6 +55,6 @@ FG_OUT void* fg_motions(const float* balls, std::uint32_t ball_count, const doub
 - [[FG_OUT]] - `references` [EXTRACTED]
 - [[guarded()]] - `calls` [EXTRACTED]
 - [[native.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_84]] - `references` [EXTRACTED]
+- [[uint32_t_108]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_85

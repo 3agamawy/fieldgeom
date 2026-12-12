@@ -128,7 +128,7 @@ class Parser {
 - [[dot-parse_record()]] - `method` [EXTRACTED]
 - [[dot-parse_string()]] - `method` [EXTRACTED]
 - [[dot-peek()]] - `method` [EXTRACTED]
-- [[dot-push()]] - `method` [EXTRACTED]
+- [[dot-push()_1]] - `method` [EXTRACTED]
 - [[dot-read_keyword()]] - `method` [EXTRACTED]
 - [[dot-read_uint()]] - `method` [EXTRACTED]
 - [[dot-read_word()]] - `method` [EXTRACTED]
@@ -170,11 +170,11 @@ class Parser {
 - [[pending_word_]] - `defines` [EXTRACTED]
 - [[prev_line_]] - `defines` [EXTRACTED]
 - [[stack_]] - `defines` [EXTRACTED]
-- [[string_60]] - `references` [EXTRACTED]
+- [[string_28]] - `references` [EXTRACTED]
 - [[token_]] - `defines` [EXTRACTED]
 - [[truncation_reported_]] - `defines` [EXTRACTED]
-- [[uint32_t_18]] - `references` [EXTRACTED]
+- [[uint32_t_34]] - `references` [EXTRACTED]
 - [[unordered_map]] - `references` [EXTRACTED]
-- [[vector]] - `references` [EXTRACTED]
+- [[vector_29]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_0

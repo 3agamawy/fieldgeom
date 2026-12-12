@@ -103,7 +103,7 @@ class PatchExport {
 
 ## Connections
 - [[dot-across()_1]] - `method` [EXTRACTED]
-- [[dot-add()_13]] - `method` [EXTRACTED]
+- [[dot-add()_14]] - `method` [EXTRACTED]
 - [[dot-around()_1]] - `method` [EXTRACTED]
 - [[dot-cut()]] - `method` [EXTRACTED]
 - [[dot-derived()_1]] - `method` [EXTRACTED]
@@ -124,6 +124,6 @@ class PatchExport {
 - [[kFit]] - `defines` [EXTRACTED]
 - [[kMost_2]] - `defines` [EXTRACTED]
 - [[kUneven]] - `defines` [EXTRACTED]
-- [[size_t_58]] - `references` [EXTRACTED]
+- [[size_t_66]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_210

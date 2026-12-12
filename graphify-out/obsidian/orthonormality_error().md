@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/vec.cpp"
 type: "code"
-community: "Community 223"
-location: "L43"
+community: "Community 28"
+location: "L44"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_223
+  - graphify/INFERRED
+  - community/Community_28
 ---
 
 # orthonormality_error()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[vec.cpp]] · [src/core/vec.cpp:43](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/vec.cpp:43)
+in [[vec.cpp]] · [src/core/vec.cpp:44](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/vec.cpp:44)
 
 ```cpp
 double orthonormality_error(const Frame3& f) {
@@ -29,7 +29,9 @@ double orthonormality_error(const Frame3& f) {
 ## Connections
 - [[dot-transform_of()]] - `calls` [INFERRED]
 - [[Frame3]] - `references` [EXTRACTED]
-- [[placed()]] - `calls` [INFERRED]
+- [[dot()_5]] - `calls` [INFERRED]
+- [[norm()_2]] - `calls` [INFERRED]
+- [[placed()_1]] - `calls` [INFERRED]
 - [[vec.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_223
+#graphify/code #graphify/INFERRED #community/Community_28

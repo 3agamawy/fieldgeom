@@ -34,6 +34,6 @@ void CardBudget::take(const void* who, std::uint64_t bytes) {
 - [[dot-get()_1]] - `calls` [INFERRED]
 - [[CardBudget]] - `method` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_21]] - `references` [EXTRACTED]
+- [[uint64_t_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_207

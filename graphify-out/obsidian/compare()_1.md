@@ -36,9 +36,9 @@ void compare(const Answer& a, const Answer& b, double rounding, Tally& t) {
 <!-- context:end -->
 
 ## Connections
-- [[Answer_7]] - `references` [EXTRACTED]
+- [[Answer_9]] - `references` [EXTRACTED]
 - [[Built]] - `references` [EXTRACTED]
-- [[TEST()_23]] - `calls` [EXTRACTED]
+- [[TEST()_21]] - `calls` [EXTRACTED]
 - [[Tally]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[line_of()]] - `calls` [EXTRACTED]

@@ -21,6 +21,6 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[Checker]] - `references` [EXTRACTED]
 - [[check()_3]] - `references` [EXTRACTED]
 - [[coverage()]] - `references` [EXTRACTED]
-- [[shape_of()_2]] - `references` [EXTRACTED]
+- [[shape_of()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_334

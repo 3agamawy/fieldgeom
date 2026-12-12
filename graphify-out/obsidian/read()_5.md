@@ -1,12 +1,12 @@
 ---
-source_file: "tests/far_from_origin_test.cpp"
+source_file: "src/step/reader.cpp"
 type: "code"
-community: "Community 67"
-location: "L48"
+community: "Community 64"
+location: "L600"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_64
 ---
 
 # read()
@@ -14,19 +14,32 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[far_from_origin_test.cpp]] · [tests/far_from_origin_test.cpp:48](vscode://file/C:/Users/3agamawy/fieldgeom/tests/far_from_origin_test.cpp:48)
+in [[reader.cpp]] · [src/step/reader.cpp:600](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:600)
 
 ```cpp
-std::string read(const std::string& folder, const std::string& name) {
-  std::ifstream in(std::string(FG_TEST_DATA_DIR) + "/" + folder + "/" + name, std::ios::binary);
-  return std::string(std::istreambuf_iterator<char>(in), {});
+io::ImportResult read(std::string_view bytes, std::string_view name, JobContext& job) {
+  io::ImportResult out;
+  out.file.name = std::string(io::base_name(name));
+  out.file.format = "STEP";
+  out.file.bytes = bytes.size();
+  const ExchangeFile file = parse_exchange_file(bytes, out.diagnostics, job);
+  if (file.cancelled) {
+    out.cancelled = true;
+    return out;
+  }
+  Reader reader(file, out, job);
+  reader.run();
+  return out;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_38]] - `calls` [EXTRACTED]
-- [[far_from_origin_test.cpp]] - `contains` [EXTRACTED]
-- [[string_107]] - `references` [EXTRACTED]
+- [[dot-import()_3]] - `calls` [EXTRACTED]
+- [[ImportResult]] - `references` [EXTRACTED]
+- [[JobContext]] - `references` [EXTRACTED]
+- [[parse_exchange_file()]] - `calls` [INFERRED]
+- [[reader.cpp]] - `contains` [EXTRACTED]
+- [[string_view_39]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_64

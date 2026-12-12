@@ -2,7 +2,7 @@
 source_file: "tests/cli_test.cpp"
 type: "code"
 community: "Community 289"
-location: "L571"
+location: "L580"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:571](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:571)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:580](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:580)
 
 ```cpp
 template <typename T>
@@ -27,9 +27,9 @@ T number_at(const std::vector<unsigned char>& bytes, std::size_t index) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_7]] - `calls` [EXTRACTED]
+- [[TEST()_6]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_36]] - `references` [EXTRACTED]
-- [[vector_76]] - `references` [EXTRACTED]
+- [[size_t_44]] - `references` [EXTRACTED]
+- [[vector_92]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_289

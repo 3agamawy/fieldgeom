@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/importer.h"
+source_file: "include/fieldgeom/brep/kernel.h"
 type: "code"
-community: "Community 62"
-location: "L87"
+community: "Community 322"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_62
+  - community/Community_322
 ---
 
 # kind
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[importer.h]] · [include/fieldgeom/io/importer.h:87](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/importer.h:87)
+in [[kernel.h]] · [include/fieldgeom/brep/kernel.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/kernel.h:38)
 
 ```cpp
-  std::string type;  // for an instance written with several type names: the names joined by '+'
-  Treatment treatment = Treatment::Unknown;  // what the importer does with this type as a rule
-  std::string kind;  // what the type is, in a few words: "tessellated geometry". May be empty
+  CurveKind kind = CurveKind::Line;  // Line, Circle or Ellipse
 ```
 <!-- context:end -->
 
 ## Connections
-- [[CensusEntry]] - `defines` [EXTRACTED]
+- [[Stretch]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_62
+#graphify/code #graphify/EXTRACTED #community/Community_322

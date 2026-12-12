@@ -1,11 +1,11 @@
 ---
 type: community
-members: 24
+members: 16
 ---
 
 # Community 139
 
-**Members:** 24 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -23,21 +23,13 @@ Where its members come from:
 - [[Boundary_1]] - code
 - [[EdgesWithoutAClosedFormAreFitted]] - code
 - [[EveryDesignAgreesWithItsFormula]] - code
-- [[FaceSet_4]] - code
 - [[ManyDesignsAreScoredByTheirFormulas]] - code
-- [[Model_6]] - code
-- [[TEST()_5]] - code - tests/boundary_test.cpp
-- [[Table]] - code - include/fieldgeom/boundary/table.h
-- [[agrees_with_its_formula()]] - code - tests/boundary_test.cpp
-- [[model_7]] - code - include/fieldgeom/boundary/table.h
+- [[TEST()_4]] - code - tests/boundary_test.cpp
+- [[design()]] - code - tests/boundary_test.cpp
 - [[points_around()]] - code - tests/boundary_test.cpp
-- [[program_2]] - code - include/fieldgeom/boundary/table.h
-- [[seconds]] - code - include/fieldgeom/boundary/table.h
-- [[shared_ptr_5]] - code
-- [[solid_4]] - code - include/fieldgeom/boundary/table.h
-- [[string_19]] - code
-- [[vector_19]] - code
-- [[why_1]] - code - include/fieldgeom/boundary/table.h
+- [[shared_ptr_6]] - code
+- [[string_20]] - code
+- [[vector_18]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -47,23 +39,20 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 195]]
-- 3 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 69]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 344]]
-- 2 edges to [[_COMMUNITY_Community 246]]
-- 2 edges to [[_COMMUNITY_Community 17]]
-- 2 edges to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 332]]
-- 1 edge to [[_COMMUNITY_Community 28]]
+- 3 edges to [[_COMMUNITY_Community 294]]
+- 3 edges to [[_COMMUNITY_Community 22]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 195]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 407]]
+- 1 edge to [[_COMMUNITY_Community 17]]
 - 1 edge to [[_COMMUNITY_Community 35]]
+- 1 edge to [[_COMMUNITY_Community 246]]
 - 1 edge to [[_COMMUNITY_Community 219]]
 
 ## Top bridge nodes
-- [[TEST()_5]] - degree 18, connects to 6 communities
-- [[Table]] - degree 18, connects to 5 communities
-- [[agrees_with_its_formula()]] - degree 9, connects to 5 communities
-- [[points_around()]] - degree 7, connects to 3 communities
-- [[vector_19]] - degree 2, connects to 1 community
+- [[TEST()_4]] - degree 18, connects to 6 communities
+- [[points_around()]] - degree 7, connects to 5 communities
+- [[design()]] - degree 5, connects to 2 communities
+- [[string_20]] - degree 3, connects to 2 communities
+- [[vector_18]] - degree 2, connects to 1 community

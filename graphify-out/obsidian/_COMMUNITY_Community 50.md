@@ -1,11 +1,11 @@
 ---
 type: community
-members: 57
+members: 51
 ---
 
 # Community 50
 
-**Members:** 57 nodes
+**Members:** 51 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -16,11 +16,6 @@ Where its members come from:
 ## Members
 - [[ImportResult]] - code - include/fieldgeom/io/importer.h
 - [[ModelExtent]] - code - include/fieldgeom/io/report.h
-- [[P1.11 fg inspect and its stored reports, with bounding boxes in mm]] - concept - docs/TASKS.md
-- [[R6 the JSON report has a fixed layout and is compared byte for byte with a stored copy]] - rationale - docs/DECISIONS.md
-- [[Side panel from the inspect report status, model, units, bounding box, tolerance, drawing, not converted, diagnostics, parts, entity census]] - concept - apps/fg/view_page.html
-- [[StoredReport]] - code - tests/report_test.cpp
-- [[TestWithParamstdstring]] - code
 - [[The inspection tool fg inspect file --json]] - concept - docs/specs/P1.md
 - [[accounting_1]] - code - include/fieldgeom/io/importer.h
 - [[assembly_1]] - code - include/fieldgeom/io/importer.h
@@ -36,10 +31,8 @@ Where its members come from:
 - [[diagnostics_5]] - code - include/fieldgeom/io/importer.h
 - [[edges_by_kind()]] - code - src/io/report.cpp
 - [[faces_by_kind()]] - code - src/io/report.cpp
-- [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - concept - tests/CMakeLists.txt
 - [[file_6]] - code - include/fieldgeom/io/importer.h
-- [[function_9]] - code
-- [[importer.cpp]] - code - src/io/importer.cpp
+- [[function_11]] - code
 - [[kinds()_1]] - code - src/io/report.cpp
 - [[many()]] - code - src/io/report.cpp
 - [[measure()_1]] - code - src/io/report.cpp
@@ -51,25 +44,26 @@ Where its members come from:
 - [[report_json()]] - code - src/io/report.cpp
 - [[report_text()]] - code - src/io/report.cpp
 - [[small()]] - code - src/io/report.cpp
-- [[solids_10]] - code - include/fieldgeom/io/report.h
+- [[solids_9]] - code - include/fieldgeom/io/report.h
 - [[source()]] - code - src/io/report.cpp
-- [[string_98]] - code
-- [[string_view_30]] - code
+- [[string_118]] - code
+- [[string_view_33]] - code
 - [[surface_name()]] - code - src/io/report.cpp
 - [[tight]] - code - include/fieldgeom/io/report.h
-- [[to_string()_2]] - code - src/io/importer.cpp
+- [[to_string()_7]] - code - src/io/importer.cpp
 - [[total_2]] - code - include/fieldgeom/io/report.h
 - [[totals_of()]] - code - src/io/report.cpp
-- [[uint64_t_41]] - code
-- [[uint64_t_42]] - code
+- [[uint64_t_61]] - code
+- [[uint64_t_62]] - code
 - [[vec()_1]] - code - src/io/report.cpp
-- [[vector_101]] - code
+- [[vector_129]] - code
 - [[visit()]] - code - src/io/importer.cpp
 - [[write_assembly()_1]] - code - src/io/report.cpp
 - [[write_census()]] - code - src/io/report.cpp
 - [[write_diagnostics()]] - code - src/io/report.cpp
 - [[write_file()]] - code - src/io/report.cpp
 - [[write_parts()_1]] - code - src/io/report.cpp
+- [[write_shell()]] - code - src/io/report.cpp
 - [[write_summary()]] - code - src/io/report.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -80,52 +74,48 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 19]]
-- 7 edges to [[_COMMUNITY_Community 129]]
+- 13 edges to [[_COMMUNITY_Community 19]]
 - 6 edges to [[_COMMUNITY_Community 135]]
-- 5 edges to [[_COMMUNITY_Community 280]]
+- 5 edges to [[_COMMUNITY_Community 129]]
 - 4 edges to [[_COMMUNITY_Community 76]]
 - 4 edges to [[_COMMUNITY_Community 108]]
-- 4 edges to [[_COMMUNITY_Community 80]]
-- 4 edges to [[_COMMUNITY_Community 344]]
 - 4 edges to [[_COMMUNITY_Community 113]]
+- 4 edges to [[_COMMUNITY_Community 184]]
 - 3 edges to [[_COMMUNITY_Community 62]]
+- 3 edges to [[_COMMUNITY_Community 212]]
 - 3 edges to [[_COMMUNITY_Community 75]]
 - 3 edges to [[_COMMUNITY_Community 197]]
 - 3 edges to [[_COMMUNITY_Community 83]]
-- 2 edges to [[_COMMUNITY_Community 138]]
+- 3 edges to [[_COMMUNITY_Community 344]]
+- 3 edges to [[_COMMUNITY_Community 380]]
 - 2 edges to [[_COMMUNITY_Community 64]]
 - 2 edges to [[_COMMUNITY_Community 128]]
-- 2 edges to [[_COMMUNITY_Community 246]]
-- 2 edges to [[_COMMUNITY_Community 117]]
-- 2 edges to [[_COMMUNITY_Community 284]]
+- 2 edges to [[_COMMUNITY_Community 124]]
+- 2 edges to [[_COMMUNITY_Community 61]]
+- 2 edges to [[_COMMUNITY_Community 21]]
+- 2 edges to [[_COMMUNITY_Community 28]]
+- 2 edges to [[_COMMUNITY_Community 59]]
 - 1 edge to [[_COMMUNITY_Community 8]]
-- 1 edge to [[_COMMUNITY_Community 183]]
-- 1 edge to [[_COMMUNITY_Community 88]]
+- 1 edge to [[_COMMUNITY_Community 232]]
+- 1 edge to [[_COMMUNITY_Community 403]]
 - 1 edge to [[_COMMUNITY_Community 175]]
 - 1 edge to [[_COMMUNITY_Diagnostics Counts]]
 - 1 edge to [[_COMMUNITY_Community 170]]
-- 1 edge to [[_COMMUNITY_Community 77]]
+- 1 edge to [[_COMMUNITY_Community 183]]
 - 1 edge to [[_COMMUNITY_Diagnostic Severity]]
-- 1 edge to [[_COMMUNITY_Community 124]]
-- 1 edge to [[_COMMUNITY_Community 212]]
-- 1 edge to [[_COMMUNITY_Community 309]]
+- 1 edge to [[_COMMUNITY_Community 211]]
+- 1 edge to [[_COMMUNITY_Community 80]]
 - 1 edge to [[_COMMUNITY_Community 3]]
-- 1 edge to [[_COMMUNITY_Community 9]]
-- 1 edge to [[_COMMUNITY_Community 21]]
-- 1 edge to [[_COMMUNITY_Community 61]]
-- 1 edge to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 377]]
+- 1 edge to [[_COMMUNITY_Community 168]]
+- 1 edge to [[_COMMUNITY_Community 279]]
+- 1 edge to [[_COMMUNITY_Community 280]]
 - 1 edge to [[_COMMUNITY_Community 225]]
 - 1 edge to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 294]]
-- 1 edge to [[_COMMUNITY_Community 173]]
-- 1 edge to [[_COMMUNITY_Community 36]]
 - 1 edge to [[_COMMUNITY_Community 73]]
 
 ## Top bridge nodes
-- [[ImportResult]] - degree 53, connects to 25 communities
-- [[report.cpp]] - degree 31, connects to 7 communities
+- [[ImportResult]] - degree 53, connects to 23 communities
+- [[report.cpp]] - degree 31, connects to 5 communities
 - [[ModelExtent]] - degree 18, connects to 3 communities
 - [[write_summary()]] - degree 10, connects to 3 communities
-- [[fg inspect run as a user starts it on four test models the output equals the stored report byte for byte and the exit code says whether there are errors]] - degree 5, connects to 3 communities
+- [[visit()]] - degree 7, connects to 3 communities

@@ -2,7 +2,7 @@
 source_file: "python/native.cpp"
 type: "code"
 community: "Community 85"
-location: "L272"
+location: "L283"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[native.cpp]] · [python/native.cpp:272](vscode://file/C:/Users/3agamawy/fieldgeom/python/native.cpp:272)
+in [[native.cpp]] · [python/native.cpp:283](vscode://file/C:/Users/3agamawy/fieldgeom/python/native.cpp:283)
 
 ```cpp
 // Six floats (clearance, bound, at_least, the way out), six whole numbers (pose, ball, what, face,
@@ -36,7 +36,7 @@ FG_OUT void fg_result_read(void* result, float* floats, std::uint32_t* counts,
 ## Connections
 - [[FG_OUT]] - `references` [EXTRACTED]
 - [[native.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_84]] - `references` [EXTRACTED]
-- [[uint64_t_51]] - `references` [EXTRACTED]
+- [[uint32_t_108]] - `references` [EXTRACTED]
+- [[uint64_t_70]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_85

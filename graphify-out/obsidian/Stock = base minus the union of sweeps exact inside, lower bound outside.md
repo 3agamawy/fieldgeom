@@ -17,7 +17,7 @@ tags:
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 3. Field graph › 3.2 Distance classes
 > | Node | Outside | Inside | Why |
 > |---|---|---|---|
-> | R-function Boolean (M7) | U | U | `lipschitz` = (2 + sqrt 2) x the larger child value (my derivation, to be tested) |
+> | Union (min) of A, B, including an assembly of instances | weaker(A.out, B.out) | L at best | distance to a union is the smaller distance; inside, min only gives the deeper penetration |
 
 Open in VS Code: [docs/ARCHITECTURE.md:226](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:226)
 <!-- context:end -->

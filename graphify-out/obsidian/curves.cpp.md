@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 74"
+community: "Community 20"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_20
 ---
 
 # curves.cpp
@@ -18,6 +18,7 @@ File [src/boundary/curves.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/bou
 
 Recent commits:
 
+- 2026-12-11 · `0749edafe` · Linux: the build runs on GitHub and passes, with the engine's own length of (x, y)
 - 2026-12-07 · `eea70728e` · Boundary: the faces, edges and corners of a designed part
 
 Opening comment:
@@ -119,7 +120,7 @@ Opening comment:
 >   if (!a.round) {
 >     const double t = wp * a.dp + wz * a.dz;
 >     const Flat foot{a.p + t * a.dp, a.z + t * a.dz};
->     const double h = std::hypot(b.p - foot.p, b.z - foot.z);
+>     const double h = hypot2(b.p - foot.p, b.z - foot.z);
 >     if (h > b.r + kTouch) return;
 >     if (h > b.r - kTouch) {
 >       out.push_back(foot);
@@ -130,7 +131,7 @@ Opening comment:
 >     out.push_back({foot.p - s * a.dp, foot.z - s * a.dz});
 >     return;
 >   }
->   const double d = std::hypot(wp, wz);
+>   const double d = hypot2(wp, wz);
 >   const double apart = std::fabs(a.r - b.r);
 >   if (d < kSame || d > a.r + b.r + kTouch || d < apart - kTouch) return;
 >   const double up = wp / d;
@@ -869,10 +870,10 @@ Opening comment:
 
 ## Connections
 - [[dot-along()]] - `contains` [EXTRACTED]
-- [[dot-at()]] - `contains` [EXTRACTED]
+- [[dot-at()_1]] - `contains` [EXTRACTED]
 - [[dot-radius()]] - `contains` [EXTRACTED]
 - [[dot-speed()]] - `contains` [EXTRACTED]
-- [[Array_13]] - `imports` [EXTRACTED]
+- [[Array_14]] - `imports` [EXTRACTED]
 - [[Flat]] - `contains` [EXTRACTED]
 - [[Outline]] - `contains` [EXTRACTED]
 - [[Walk]] - `contains` [EXTRACTED]
@@ -881,32 +882,32 @@ Opening comment:
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[common_point()]] - `contains` [EXTRACTED]
-- [[crossings()_2]] - `contains` [EXTRACTED]
+- [[crossings()]] - `contains` [EXTRACTED]
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[curves.h]] - `imports` [EXTRACTED]
 - [[fit()]] - `contains` [EXTRACTED]
-- [[follow()_1]] - `contains` [EXTRACTED]
+- [[follow()]] - `contains` [EXTRACTED]
 - [[followed()]] - `contains` [EXTRACTED]
 - [[frame_about()]] - `contains` [EXTRACTED]
 - [[grown()_3]] - `contains` [EXTRACTED]
-- [[holds()_1]] - `contains` [EXTRACTED]
-- [[meet()_1]] - `contains` [EXTRACTED]
+- [[holds()]] - `contains` [EXTRACTED]
+- [[meet()]] - `contains` [EXTRACTED]
 - [[meet_flat()]] - `contains` [EXTRACTED]
 - [[normal()]] - `contains` [EXTRACTED]
 - [[outline()_1]] - `contains` [EXTRACTED]
 - [[parallel()]] - `contains` [EXTRACTED]
 - [[pipe_and_bend()]] - `contains` [EXTRACTED]
-- [[place()_3]] - `contains` [EXTRACTED]
+- [[place()_2]] - `contains` [EXTRACTED]
 - [[plane_cylinder()]] - `contains` [EXTRACTED]
 - [[ring()]] - `contains` [EXTRACTED]
 - [[roundness()]] - `contains` [EXTRACTED]
-- [[same()_3]] - `contains` [EXTRACTED]
-- [[settle()_2]] - `contains` [EXTRACTED]
+- [[same()_2]] - `contains` [EXTRACTED]
+- [[settle()_1]] - `contains` [EXTRACTED]
 - [[size_of()]] - `contains` [EXTRACTED]
 - [[solve()]] - `contains` [EXTRACTED]
 - [[to_chord()]] - `contains` [EXTRACTED]
 - [[touching_point()]] - `contains` [EXTRACTED]
-- [[unit()_7]] - `contains` [EXTRACTED]
-- [[value()_1]] - `contains` [EXTRACTED]
+- [[unit()_3]] - `contains` [EXTRACTED]
+- [[value()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_20

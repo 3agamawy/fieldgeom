@@ -1,11 +1,12 @@
 ---
-source_file: ""
-type: "concept"
-community: "Community 225"
+source_file: "include/fieldgeom/api/checks.h"
+type: "code"
+community: "Community 392"
+location: "L76"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_392
 ---
 
 # check
@@ -13,23 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`<check>`, a header or library from outside this repository, included by the files in the connections below.
+in [[checks.h]] · [include/fieldgeom/api/checks.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/checks.h:76)
+
+```cpp
+  DfmCheck check = DfmCheck::Walls;
+```
 <!-- context:end -->
 
 ## Connections
-- [[brepcheck.cpp]] - `imports` [EXTRACTED]
-- [[brep_support.h]] - `imports` [EXTRACTED]
-- [[bricks_test.cpp]] - `imports` [EXTRACTED]
-- [[face_set.h]] - `imports` [EXTRACTED]
-- [[featurecheck.cpp]] - `imports` [EXTRACTED]
-- [[feature_test.cpp]] - `imports` [EXTRACTED]
-- [[fingerprint_test.cpp]] - `imports` [EXTRACTED]
-- [[fingerprint_text.cpp]] - `imports` [EXTRACTED]
-- [[kernel_test.cpp]] - `imports` [EXTRACTED]
-- [[reader.cpp]] - `imports` [EXTRACTED]
-- [[reader_topology.cpp]] - `imports` [EXTRACTED]
-- [[real_files_test.cpp]] - `imports` [EXTRACTED]
-- [[seam_free_test.cpp]] - `imports` [EXTRACTED]
-- [[tessellate.cpp]] - `imports` [EXTRACTED]
+- [[DfmReport]] - `defines` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_392

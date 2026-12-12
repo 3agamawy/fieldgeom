@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/app.tsx"
 type: "code"
-community: "Community 248"
+community: "Community 240"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_248
+  - community/Community_240
 ---
 
 # app.tsx
@@ -169,4 +169,4 @@ Opening comment:
 - [[react-dom]] - `imports_from` [EXTRACTED]
 - [[workspace.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_248
+#graphify/code #graphify/EXTRACTED #community/Community_240

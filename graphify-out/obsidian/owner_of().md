@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/feature.cpp"
 type: "code"
-community: "Fixture Part Writers"
-location: "L341"
+community: "Community 35"
+location: "L342"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_35
 ---
 
 # owner_of()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.cpp]] · [src/graph/feature.cpp:341](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/feature.cpp:341)
+in [[feature.cpp]] · [src/graph/feature.cpp:342](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/feature.cpp:342)
 
 ```cpp
 Owner owner_of(const Features& features, const Graph& graph, const FaceOrigin& face) {
@@ -39,10 +39,10 @@ Owner owner_of(const Features& features, const Graph& graph, const FaceOrigin& f
 
 ## Connections
 - [[FaceOrigin]] - `references` [EXTRACTED]
-- [[Features_7]] - `references` [EXTRACTED]
+- [[Features_8]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[Owner]] - `references` [EXTRACTED]
 - [[feature.cpp]] - `contains` [EXTRACTED]
 - [[reaches()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_35

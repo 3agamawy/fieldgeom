@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 35"
+community: "Community 149"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_149
 ---
 
 # graph.cpp
@@ -503,14 +503,14 @@ Opening comment:
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[check_node()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[describe()_2]] - `contains` [EXTRACTED]
+- [[describe()]] - `contains` [EXTRACTED]
 - [[error()]] - `contains` [EXTRACTED]
 - [[graph.h]] - `imports` [EXTRACTED]
 - [[info()]] - `contains` [EXTRACTED]
 - [[is_boolean()]] - `contains` [EXTRACTED]
 - [[kind_name()]] - `contains` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[map_16]] - `imports` [EXTRACTED]
+- [[map_20]] - `imports` [EXTRACTED]
 - [[no_promise()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_149

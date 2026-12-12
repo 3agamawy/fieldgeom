@@ -40,6 +40,7 @@ tags:
 - [[Cubic]] - `references` [EXTRACTED]
 - [[PatchExport_1]] - `method` [EXTRACTED]
 - [[Range_3]] - `references` [EXTRACTED]
-- [[dot()_3]] - `calls` [INFERRED]
+- [[dot()_4]] - `calls` [INFERRED]
+- [[dot()_5]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_210

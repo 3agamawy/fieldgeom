@@ -2,7 +2,7 @@
 source_file: "src/brep/patch.cpp"
 type: "code"
 community: "Community 153"
-location: "L762"
+location: "L761"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchSolver::middle` · in [[patch.cpp]] · [src/brep/patch.cpp:762](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:762)
+`fg::brep::PatchSolver::middle` · in [[patch.cpp]] · [src/brep/patch.cpp:761](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:761)
 
 ```cpp
   // How far the middle of the part's corners is, squared.
@@ -31,5 +31,6 @@ tags:
 - [[dot-leaf()_4]] - `calls` [EXTRACTED]
 - [[Control]] - `references` [EXTRACTED]
 - [[PatchSolver]] - `method` [EXTRACTED]
+- [[dot()_5]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_153

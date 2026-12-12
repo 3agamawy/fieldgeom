@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 294"
+community: "Community 344"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_294
+  - community/Community_344
 ---
 
 # engine.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/api/engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h) · 264 lines
+File [include/fieldgeom/api/engine.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h) · 373 lines
 
 Recent commits:
 
+- 2026-12-11 · `e7fd5d6b8` · Phase 1.5: three surface paths, scan read-outs, curvature, making checks, round features and their edits
 - 2026-12-10 · `885821cf0` · bricks: a point the placed solids do not settle together is not called outside
 - 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-09 · `f04381115` · engine: a file alone may take three quarters of the memory for bricks
@@ -27,8 +28,7 @@ Recent commits:
 - 2026-12-09 · `7a4fac69d` · Take the bricks to the GPU a part of space at a time
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 - 2026-12-07 · `2f4425a7a` · Engine: the GPU answers where an error is allowed, and draws the surface
-- 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
-- and 2 earlier
+- and 3 earlier
 
 Opening comment:
 
@@ -45,7 +45,7 @@ Opening comment:
 // engine must outlive the jobs it started, and importers are added before jobs are started.
 ```
 
-> [!abstract]- Full source (264 lines)
+> [!abstract]- Full source (373 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -63,8 +63,10 @@ Opening comment:
 > #include <memory>
 > #include <span>
 > #include <string>
+> #include <string_view>
 > #include <vector>
 >
+> #include "fieldgeom/api/checks.h"
 > #include "fieldgeom/api/scene.h"
 > #include "fieldgeom/api/simulate.h"
 > #include "fieldgeom/core/vec.h"
@@ -72,6 +74,9 @@ Opening comment:
 > #include "fieldgeom/io/importer.h"
 > #include "fieldgeom/io/source.h"
 > #include "fieldgeom/mesh/surface.h"
+> #include "fieldgeom/view/camera.h"
+> #include "fieldgeom/view/direct.h"
+> #include "fieldgeom/view/witness.h"
 >
 > namespace fg::api {
 >
@@ -237,6 +242,100 @@ Opening comment:
 >   explicit SurfaceJob(std::unique_ptr<Impl> impl);
 > };
 >
+> // The three ways a surface is formed for the eye (docs/specs/PHASE_1_5.md, #8). They stand side
+> // by side: none replaces another, and a client chooses one for each picture.
+> enum class SurfacePath : std::uint8_t {
+>   Mesh,       // today's: triangles made from the field and checked against it (Engine::surface)
+>   Direct,     // plan A: the field is asked along the rays of one view (Engine::view_direct)
+>   Witnesses,  // plan B: points on the surface with their records, kept (Engine::witnesses)
+> };
+> const char* to_string(SurfacePath p) noexcept;
+> // Reads "mesh", "direct" or "witnesses". False for anything else, and `out` is untouched.
+> bool surface_path(std::string_view text, SurfacePath& out);
+>
+> // Plan A: one picture from one camera.
+> struct DirectRequest {
+>   view::Camera camera;
+>   view::DirectOptions options;
+>   // The coarse cells of the same scene, from an earlier picture of it (DirectJob::occupancy):
+>   // a turn of the camera does not make them again. Null: they are made first.
+>   std::shared_ptr<const view::Occupancy> occupancy;
+> };
+> class DirectJob final : public Job {
+>  public:
+>   // After wait(): the picture. Empty unless the job succeeded. One without pixels says why.
+>   const view::DirectView& view() const;
+>   // After wait(): the coarse cells that were used, for the next picture of the same scene.
+>   std::shared_ptr<const view::Occupancy> occupancy() const;
+>   double seconds_cells() const;  // after wait(): making the coarse cells. 0 when they were given
+>   double seconds_rays() const;   // after wait(): the rays
+>   const GpuUse& gpu() const;     // after wait()
+>
+>  private:
+>   friend class Engine;
+>   struct Impl;
+>   explicit DirectJob(std::unique_ptr<Impl> impl);
+> };
+>
+> // Plan B: the cache of points on the surface.
+> struct WitnessRequest {
+>   view::WitnessOptions options;
+>   // A cache of the scene `before`, which differs from this one by an edit. It is filled again
+>   // only where the two differ (view::dirty_boxes), and nothing else of it is touched. Null: the
+>   // cache is made from nothing.
+>   std::shared_ptr<const view::WitnessCache> from;
+>   std::shared_ptr<const Scene> before;
+> };
+> class WitnessJob final : public Job {
+>  public:
+>   // After wait(): the cache. Null unless the job succeeded. One without points says why.
+>   std::shared_ptr<const view::WitnessCache> cache() const;
+>   // After wait(): what a refill did. done == false: the cache was made from nothing.
+>   const view::Refilled& refilled() const;
+>   std::span<const Box3> dirty() const;  // after wait(): where a refill looked
+>   double seconds() const;               // after wait()
+>   const GpuUse& gpu() const;            // after wait()
+>
+>  private:
+>   friend class Engine;
+>   struct Impl;
+>   explicit WitnessJob(std::unique_ptr<Impl> impl);
+> };
+>
+> // A scan against the scene (docs/specs/PHASE_1_5.md, #9): the deviation at every point of the
+> // scan, read out by status, and how much of each face of the part the scan shows.
+> struct ScanRequest {
+>   io::TriangleMesh mesh;      // the scan as it is compared. The caller refines it if it wants to
+>   eval::EvalOptions options;  // within_mm above 0 lets the GPU answer
+>   ScanOptions report;
+>   // Points of this scene's surface, when the caller has them (WitnessJob::cache). Null: made.
+>   std::shared_ptr<const view::WitnessCache> points;
+> };
+> class ScanJob final : public Job {
+>  public:
+>   std::span<const eval::Sample> samples() const;  // after wait(): one per point of the mesh
+>   const ScanReport& report() const;               // after wait()
+>   const io::TriangleMesh& mesh() const;
+>   std::shared_ptr<const view::WitnessCache> points() const;  // after wait(): the ones used
+>   const GpuUse& gpu() const;                                 // after wait()
+>
+>  private:
+>   friend class Engine;
+>   struct Impl;
+>   explicit ScanJob(std::unique_ptr<Impl> impl);
+> };
+>
+> // A question about making the part (#11): fieldgeom/api/checks.h.
+> class DfmJob final : public Job {
+>  public:
+>   const DfmReport& report() const;  // after wait(). One without an answer says why in its note
+>
+>  private:
+>   friend class Engine;
+>   struct Impl;
+>   explicit DfmJob(std::unique_ptr<Impl> impl);
+> };
+>
 > // Simulated motions around a part and its fixture.
 > class SimulateJob final : public Job {
 >  public:
@@ -291,6 +390,16 @@ Opening comment:
 >   std::unique_ptr<SurfaceJob> surface(std::shared_ptr<const Scene> scene,
 >                                       const mesh::SurfaceOptions& options = {});
 >
+>   // The other two ways to a picture (SurfacePath). Each starts and returns at once, and asks the
+>   // same field as surface() does, on the GPU when options.within_mm allows it.
+>   std::unique_ptr<DirectJob> view_direct(std::shared_ptr<const Scene> scene, DirectRequest request);
+>   std::unique_ptr<WitnessJob> witnesses(std::shared_ptr<const Scene> scene,
+>                                         WitnessRequest request = {});
+>
+>   // The checks of fieldgeom/api/checks.h as jobs. Each starts and returns at once.
+>   std::unique_ptr<ScanJob> scan(std::shared_ptr<const Scene> scene, ScanRequest request);
+>   std::unique_ptr<DfmJob> dfm(std::shared_ptr<const Scene> scene, DfmRequest request);
+>
 >   // Starts scoring simulated motions and returns at once. Jobs of one engine take turns, and what
 >   // stands around the part stays ready from one to the next. Processor and graphics card give the
 >   // same scores.
@@ -316,6 +425,9 @@ Opening comment:
 
 ## Connections
 - [[ApiVersion]] - `contains` [EXTRACTED]
+- [[DfmJob]] - `contains` [EXTRACTED]
+- [[DirectJob]] - `contains` [EXTRACTED]
+- [[DirectRequest]] - `contains` [EXTRACTED]
 - [[Engine_1]] - `contains` [EXTRACTED]
 - [[EngineConfig]] - `contains` [EXTRACTED]
 - [[EvalJob]] - `contains` [EXTRACTED]
@@ -330,18 +442,28 @@ Opening comment:
 - [[Memory_5]] - `imports` [EXTRACTED]
 - [[MemoryUse]] - `contains` [EXTRACTED]
 - [[Module api (fgapi) engine facade, job system, importer and exporter registry]] - `implements` [INFERRED]
+- [[ScanJob]] - `contains` [EXTRACTED]
+- [[ScanRequest]] - `contains` [EXTRACTED]
 - [[SimulateJob]] - `contains` [EXTRACTED]
 - [[Simulator_1]] - `contains` [EXTRACTED]
 - [[SurfaceJob]] - `contains` [EXTRACTED]
+- [[SurfacePath]] - `contains` [EXTRACTED]
+- [[WitnessJob]] - `contains` [EXTRACTED]
+- [[WitnessRequest]] - `contains` [EXTRACTED]
 - [[api_test.cpp]] - `imports` [EXTRACTED]
 - [[benchmain.cpp]] - `imports` [EXTRACTED]
 - [[boundary_test.cpp]] - `imports` [EXTRACTED]
+- [[camera.h]] - `imports` [EXTRACTED]
 - [[census.cpp]] - `imports` [EXTRACTED]
+- [[checks.h]] - `imports` [EXTRACTED]
 - [[cli.cpp]] - `imports` [EXTRACTED]
 - [[cli_test.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
+- [[curvature_test.cpp]] - `imports` [EXTRACTED]
 - [[determinism_test.cpp]] - `imports` [EXTRACTED]
+- [[direct.h]] - `imports` [EXTRACTED]
 - [[draw_check.cpp]] - `imports` [EXTRACTED]
+- [[edit_test.cpp]] - `imports` [EXTRACTED]
 - [[engine.cpp]] - `imports` [EXTRACTED]
 - [[engine_race.cpp]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
@@ -349,6 +471,7 @@ Opening comment:
 - [[far_from_origin_test.cpp]] - `imports` [EXTRACTED]
 - [[feature_test.cpp]] - `imports` [EXTRACTED]
 - [[features.cpp]] - `imports` [EXTRACTED]
+- [[fgchecks.cpp]] - `imports` [EXTRACTED]
 - [[fgfingerprint.cpp]] - `imports` [EXTRACTED]
 - [[fgmodel.h]] - `imports` [EXTRACTED]
 - [[field_apart_test.cpp]] - `imports` [EXTRACTED]
@@ -362,6 +485,7 @@ Opening comment:
 - [[probe.cpp]] - `imports` [EXTRACTED]
 - [[ray_test.cpp]] - `imports` [EXTRACTED]
 - [[real_files_test.cpp]] - `imports` [EXTRACTED]
+- [[recognise_test.cpp]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[seam_free_test.cpp]] - `imports` [EXTRACTED]
 - [[service.cpp]] - `imports` [EXTRACTED]
@@ -369,13 +493,17 @@ Opening comment:
 - [[simulate_1]] - `imports` [EXTRACTED]
 - [[simulate.cpp]] - `imports` [EXTRACTED]
 - [[source.h]] - `imports` [EXTRACTED]
-- [[span_37]] - `imports` [EXTRACTED]
+- [[span_45]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
-- [[string_122]] - `imports` [EXTRACTED]
+- [[string_141]] - `imports` [EXTRACTED]
+- [[string_view_44]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[surface_golden_test.cpp]] - `imports` [EXTRACTED]
+- [[surface_paths.cpp]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_129]] - `imports` [EXTRACTED]
+- [[vector_155]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
+- [[view_test.cpp]] - `imports` [EXTRACTED]
+- [[witness.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_294
+#graphify/code #graphify/EXTRACTED #community/Community_344

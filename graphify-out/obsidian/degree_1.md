@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch.cpp"
+source_file: "tests/spline_test.cpp"
 type: "code"
-community: "Community 190"
-location: "L172"
+community: "Community 127"
+location: "L533"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_127
 ---
 
 # degree
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.cpp]] · [src/brep/patch.cpp:172](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:172)
+in [[spline_test.cpp]] · [tests/spline_test.cpp:533](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:533)
 
 ```cpp
-  int degree = 1;
+  std::uint32_t degree;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Profile_1]] - `defines` [EXTRACTED]
+- [[Form]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_127

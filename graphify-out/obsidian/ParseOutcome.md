@@ -27,11 +27,11 @@ struct ParseOutcome {
 
 ## Connections
 - [[Options]] - `references` [EXTRACTED]
-- [[error_5]] - `defines` [EXTRACTED]
+- [[error_6]] - `defines` [EXTRACTED]
 - [[harness.cpp]] - `contains` [EXTRACTED]
 - [[help]] - `defines` [EXTRACTED]
-- [[options_1]] - `defines` [EXTRACTED]
+- [[options_3]] - `defines` [EXTRACTED]
 - [[parse_arguments()]] - `references` [EXTRACTED]
-- [[string_70]] - `references` [EXTRACTED]
+- [[string_76]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_266

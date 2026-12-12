@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 34"
+community: "Community 237"
 location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_237
 ---
 
 # Twin
@@ -35,7 +35,7 @@ struct Twin {
 - [[face_cloud()]] - `references` [EXTRACTED]
 - [[g_4]] - `defines` [EXTRACTED]
 - [[on_twin_surface()]] - `references` [EXTRACTED]
-- [[root_7]] - `defines` [EXTRACTED]
+- [[root_4]] - `defines` [EXTRACTED]
 - [[twin_of()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_237

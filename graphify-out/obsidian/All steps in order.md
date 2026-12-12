@@ -2,7 +2,7 @@
 source_file: "docs/ROADMAP.md"
 type: "document"
 community: "Community 292"
-location: "L42"
+location: "L46"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -33,34 +33,39 @@ tags:
 > | P6 | Hardening on real files | run on 2026-12-09 and 2026-12-10. Two of seven items are open |
 > | #1 | Face ID and tool-role provenance record | done, 2026-12-10: one record of 64 bits on every answer, marks 60 to 65 pass. The owner kept the 64 bits for now (U46) |
 > | #2 | Local-frame float32 precision guard | done, 2026-12-10: checked 2,000 mm from the origin, 0 of 46,000 points outside the bound. The engine needed no change |
-> | #3 | Directed rounding behind a trait, and Linux CI | built, 2026-12-10: marks 70 to 73 pass on the processor and on the GPU. The Linux build is written and has not run |
+> | #3 | Directed rounding behind a trait, and Linux CI | built, 2026-12-10: marks 70 to 73 pass on the processor and on the GPU. The Linux build ran on GitHub on 2026-12-11: 551 of 551 tests (mark 74) |
 > | #4 | Seam-free canonical primitives | done, 2026-12-10: marks 75 to 77 pass. The answers had no seam. The equation text of a design had one, and it is fixed |
 > | #5 | `.shape.json` frozen as a wire format | done, 2026-12-10: `schema_version` 1, a published schema, marks 78 to 82 pass. What the format promises waits for the owner at Gate 1 (U44) |
 > | #20, first part | Shapes written in Python, saved as `.shape.json` | done, 2026-12-10: `python/fieldgeom/shapes.py`, marks 83 to 87 pass. The rest of #20 stays in Phase 3 |
 > | #6 | Field certification apart from process data and motion | done, 2026-12-10: marks 88 to 90 pass. The build check holds the names `process` and `motion`, and no engine code had to change |
 > | #7 | Onboarding and reproducibility | done, 2026-12-10, without a licence, which the owner dropped (U45): marks 91 to 93 pass |
-> | Gate 1 | The owner's review of Phase 1 | **reached on 2026-12-10: waiting for the owner** |
-> | **Phase 1.5** | **Three surface paths side by side, inspection and DFM** | **planned** |
-> | #8 | Three surface paths side by side: today's checked triangles, Plan A and Plan B | planned. Built today: a triangle surface drawn from the field and checked against it, clicks cast through the field |
-> | #9 | Scan read-outs by status, coverage per face | planned. Built today: the map from an STL scan to the part |
-> | #10 | Curvature on the winning leaf, crease checks by Face ID | planned. Built today: gradient and face on every answer |
-> | #11 | Relations between bodies, DFM queries | planned. Built today: least clearance of a tool against part and fixture |
-> | #12 | Dual contouring with sharp edges from Face IDs | planned. Built today: dual contouring, checked against the field |
-> | #23 | Round features recognised on an imported part: holes, bores and cones | planned, added on 2026-12-11. Built today: every face of an imported part with its surface, edges and neighbours, and feature states for designs |
-> | #24 | Edits of a recognised feature as field operations, with undo: resize, move, remove | planned, added on 2026-12-11. Built today: named sizes and edit commands with undo, for designs only |
-> | #25 | Viewer and service surface for the engine controls that exist: sizes, features with their state, undo and redo, the provenance record, the fingerprint check, datums and notes | planned, added on 2026-12-11. Built today: each of these in the engine, and in the viewer the sizes of the shape behind a clicked face |
-> | #26 | Warm re-evaluation in place when a parameter changes | planned, added on 2026-12-11. Built today: the same design with other sizes, from Python and C++, with only the changed faces worked out again |
-> | #27 | A "dirty, re-check needed" mark on earlier results after an edit | planned, added on 2026-12-11. Built today: feature states are worked out anew after every edit. Nothing marks an earlier result as stale |
+> | Gate 1 | The owner's review of Phase 1 | reached on 2026-12-10. On 2026-12-11 the owner ordered Phase 1.5 built, which is read as the gate passed (U51) |
+> | **Phase 1.5** | **Three surface paths side by side, inspection and DFM** | **built, 2026-12-11: marks 94 to 141. The marks wait for the owner's review (U51)** |
+> | #8 | Three surface paths side by side: today's checked triangles, Plan A and Plan B | built, 2026-12-11: all three are requests of one engine and a switch in the page, marks 94 to 100 pass, and marks 101 and 102 are measured side by side. No path is removed. The targets are open with the owner |
+> | #9 | Scan read-outs by status, coverage per face | built, 2026-12-11: marks 103 to 106 pass. Certified apart from bound-only, and coverage from each face to the scan, with faces at 0% flagged |
+> | #10 | Curvature on the winning leaf, crease checks by Face ID | built, 2026-12-11: marks 107 to 111 pass. Closed forms to 1.9e-16, the local evaluation to 1.2e-8, creases by record |
+> | #11 | Relations between bodies, DFM queries | built, 2026-12-11: marks 112 to 117 pass. Clearance and interference, wall thickness, corner radius against a tool, reach from a direction. Geometry only |
+> | #12 | Dual contouring with sharp edges from Face IDs | built, 2026-12-11: marks 118 to 121 pass. `fg mesh` puts its corners on the edges where two records meet. The display mesh is untouched |
+> | #23 | Round features recognised on an imported part: holes, bores and cones | built, 2026-12-11: marks 122 to 125, with two stated gaps (no test part for a bore next to a rim and a ring of holes; the true feature lists of the public files are open) |
+> | #24 | Edits of a recognised feature as field operations, with undo: resize, move, remove | built, 2026-12-11: marks 126 to 130 pass. An edit joins a plug on and takes a cutter away. The STEP file is never written |
+> | #25 | Viewer and service surface for the engine controls that exist: sizes, features with their state, undo and redo, the provenance record, the fingerprint check, datums and notes | built, 2026-12-11: marks 131 to 134 |
+> | #26 | Warm re-evaluation in place when a parameter changes | built, 2026-12-11: marks 135 to 137. A change of sizes through the service took 0.0011 s against 0.053 s for the same file opened cold |
+> | #27 | A "dirty, re-check needed" mark on earlier results after an edit | built, 2026-12-11: marks 138 to 141 pass. A result stays marked after an undo (U50) |
 > | **Phase 2** | **Cuts, and CAM for the shop floor** | **planned** |
+> | #31 | Stock state during sweeps and cuts, with exact against lower-bound status kept honest | planned (U56). Built today: the status of every answer for parts. How the stock is held is written, not built |
+> | #32 | Frames of several bodies: explicit transforms and precision rules from machine zero to the tool | planned (U56). Built today: the local-frame guard for one part (#2) |
 > | C1 | Cusp test and the tool-sweep tests | planned. The spec is written |
 > | C2 | Guaranteed interval culling for tool sweeps, 500,000 cutter locations | planned |
+> | #33 | GPU memory and time limits: large parts and heavy sweeps are tiled or fall back, and say so | planned (U56). Built today: a part that does not fit is answered on the processor, and the page says so |
 > | C3 | Cut playback, 3-axis and 3+2 | planned |
 > | #13 | Calibrated tool twin with two envelopes | planned. Built today: tools as sets of balls, in simulations |
 > | #14 | G-code certifier before cycle start | planned |
 > | C4 | Simple toolpath generators | planned |
 > | #15 | Cutter offsets by support functions | planned |
-> | #16 | Integrals with bounds | planned |
+> | #16 | Integrals with bounds, and cutter engagement from 1D rays and arcs | planned. Named again by the owner on 2026-12-11 (U56) |
 > | #17 | Tools that do not spin, and force per flute | planned |
+> | #29 | A trigonometry of the engine's own: the same bits and the same fingerprint on every operating system | planned (U55). Today: 2 of 32 stored results have bits of their own on Linux |
+> | #30 | One panel for both kinds of part: an imported part lists the sizes of its recognised features as a design does | planned (U55). Built today: named sizes on a design, and resize, move and remove on an import, in two panels |
 > | Gate G1 | Thesis check: the GPU against the processor at equal error | planned |
 > | **Phase 3** | **Deeper engine** | **planned** |
 > | M4 | Continuous 5-axis swept volumes | planned |
@@ -70,15 +75,10 @@ tags:
 > | M6 | Accessibility and sequencing | planned |
 > | M7 | CAD modelling layer | planned. Built today: the feature layer of P2 |
 > | #20, the rest | Python authoring layer: sub-assemblies, constraints, bindings to processes | planned. Its first part runs in Phase 1, after #5 |
-> | **Phase 4** | **The CAD/CAM product, built last** | **plan only** |
-> | Q1 | CAD application | planned |
-> | Q2 | CAM application | planned |
-> | Q3 | Post-processors and G-code output | planned |
-> | Q4 | Drawings and 2D import | planned |
 >
-> *… 7 more lines in the source.*
+> *… 13 more lines in the source.*
 
-Open in VS Code: [docs/ROADMAP.md:42](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:42)
+Open in VS Code: [docs/ROADMAP.md:46](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:46)
 <!-- context:end -->
 
 ## Connections

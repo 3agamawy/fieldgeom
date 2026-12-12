@@ -1,12 +1,12 @@
 ---
 source_file: "tests/seam_free_test.cpp"
 type: "code"
-community: "Community 307"
+community: "Community 301"
 location: "L357"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_307
+  - community/Community_301
 ---
 
 # Built
@@ -25,13 +25,13 @@ struct Built {
 <!-- context:end -->
 
 ## Connections
-- [[FaceSet_16]] - `references` [EXTRACTED]
-- [[Model_26]] - `references` [EXTRACTED]
+- [[FaceSet_14]] - `references` [EXTRACTED]
+- [[Model_25]] - `references` [EXTRACTED]
 - [[built()]] - `references` [EXTRACTED]
 - [[compare()_1]] - `references` [EXTRACTED]
-- [[model_25]] - `defines` [EXTRACTED]
+- [[model_24]] - `defines` [EXTRACTED]
 - [[seam_free_test.cpp]] - `contains` [EXTRACTED]
 - [[set_6]] - `defines` [EXTRACTED]
-- [[shared_ptr_29]] - `references` [EXTRACTED]
+- [[shared_ptr_24]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_307
+#graphify/code #graphify/EXTRACTED #community/Community_301

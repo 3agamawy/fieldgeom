@@ -41,7 +41,7 @@ bool point_on(const Model& m, const Edge& e, double t, Vec3& out) noexcept {
 ## Connections
 - [[dot-freeform()_1]] - `calls` [INFERRED]
 - [[Edge_19]] - `references` [EXTRACTED]
-- [[Model_35]] - `references` [EXTRACTED]
+- [[Model_36]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[boundary_points()]] - `calls` [INFERRED]
 - [[check()]] - `calls` [INFERRED]
@@ -52,6 +52,6 @@ bool point_on(const Model& m, const Edge& e, double t, Vec3& out) noexcept {
 - [[point_at()_3]] - `calls` [EXTRACTED]
 - [[rewrite()]] - `calls` [INFERRED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
-- [[usable()]] - `calls` [EXTRACTED]
+- [[usable()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_55

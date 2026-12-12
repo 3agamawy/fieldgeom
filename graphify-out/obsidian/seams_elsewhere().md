@@ -1,12 +1,12 @@
 ---
 source_file: "tests/seam_free_test.cpp"
 type: "code"
-community: "Community 293"
+community: "Community 279"
 location: "L324"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_293
+  - community/Community_279
 ---
 
 # seams_elsewhere()
@@ -56,13 +56,13 @@ brep::Model seams_elsewhere(brep::Model m, std::mt19937_64& rng, std::size_t& tu
 <!-- context:end -->
 
 ## Connections
-- [[Model_26]] - `references` [EXTRACTED]
-- [[TEST()_23]] - `calls` [EXTRACTED]
+- [[Model_25]] - `references` [EXTRACTED]
+- [[TEST()_21]] - `calls` [EXTRACTED]
 - [[any_place()_3]] - `calls` [EXTRACTED]
 - [[mt19937_64_9]] - `references` [EXTRACTED]
 - [[refit()]] - `calls` [EXTRACTED]
 - [[seam_free_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_39]] - `references` [EXTRACTED]
+- [[size_t_42]] - `references` [EXTRACTED]
 - [[turned_about_own_z()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_293
+#graphify/code #graphify/EXTRACTED #community/Community_279

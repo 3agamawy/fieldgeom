@@ -30,7 +30,7 @@ void cut_into_pieces(const PatchFace& face, double sense, const Vec3& mid, doubl
 - [[dot-PatchExport()]] - `calls` [EXTRACTED]
 - [[dot-freeform()]] - `calls` [INFERRED]
 - [[PatchFace]] - `references` [EXTRACTED]
-- [[Pieces]] - `references` [EXTRACTED]
+- [[Pieces_10]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[patch_pieces.cpp]] - `contains` [EXTRACTED]
 

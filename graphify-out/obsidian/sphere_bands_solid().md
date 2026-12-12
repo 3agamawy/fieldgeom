@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 23"
-location: "L908"
+community: "Community 90"
+location: "L1042"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_90
 ---
 
 # sphere_bands_solid()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:908](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:908)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1042](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1042)
 
 ```python
 def sphere_bands_solid(name, c, r, z0, z1, elevate=0, split=False):
@@ -58,7 +58,7 @@ def sphere_bands_solid(name, c, r, z0, z1, elevate=0, split=False):
 - [[dot-v()]] - `calls` [INFERRED]
 - [[A ball in three faces of one sphere below a level circle, between two, and…]] - `rationale_for` [EXTRACTED]
 - [[Solid_3]] - `calls` [EXTRACTED]
-- [[add()_1]] - `calls` [EXTRACTED]
+- [[add()_3]] - `calls` [EXTRACTED]
 - [[circle_as_spline()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]
@@ -66,4 +66,4 @@ def sphere_bands_solid(name, c, r, z0, z1, elevate=0, split=False):
 - [[spline_point()]] - `calls` [EXTRACTED]
 - [[write_parts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_90

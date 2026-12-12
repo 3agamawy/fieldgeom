@@ -448,7 +448,7 @@ Opening comment:
 - [[cstdio]] - `imports` [EXTRACTED]
 - [[cylinder_foot()]] - `contains` [EXTRACTED]
 - [[eval()]] - `contains` [EXTRACTED]
-- [[face_count()_1]] - `contains` [EXTRACTED]
+- [[face_count()]] - `contains` [EXTRACTED]
 - [[face_name()]] - `contains` [EXTRACTED]
 - [[first_error()]] - `contains` [EXTRACTED]
 - [[foot()_2]] - `contains` [EXTRACTED]

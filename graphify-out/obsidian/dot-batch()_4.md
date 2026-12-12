@@ -5,7 +5,7 @@ community: "Community 211"
 location: "L84"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
+  - graphify/INFERRED
   - community/Community_211
 ---
 
@@ -25,6 +25,11 @@ tags:
 ## Connections
 - [[dot-batch()_2]] - `calls` [INFERRED]
 - [[Evaluator]] - `method` [EXTRACTED]
-- [[size_t_24]] - `references` [EXTRACTED]
+- [[ask()_1]] - `calls` [INFERRED]
+- [[ask()_2]] - `calls` [INFERRED]
+- [[descend()]] - `calls` [INFERRED]
+- [[direct_view()]] - `calls` [INFERRED]
+- [[make()]] - `calls` [INFERRED]
+- [[size_t_29]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/INFERRED #community/Community_211

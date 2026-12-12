@@ -37,14 +37,14 @@ struct Undo {
 <!-- context:end -->
 
 ## Connections
-- [[dot-Undo()_1]] - `method` [EXTRACTED]
-- [[dot-operator()()_5]] - `method` [EXTRACTED]
+- [[dot-Undo()_2]] - `method` [EXTRACTED]
+- [[dot-operator()()_6]] - `method` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
 - [[box_21]] - `defines` [EXTRACTED]
-- [[pieces_8]] - `defines` [EXTRACTED]
-- [[points_17]] - `defines` [EXTRACTED]
-- [[size_t_51]] - `references` [EXTRACTED]
+- [[pieces_13]] - `defines` [EXTRACTED]
+- [[points_32]] - `defines` [EXTRACTED]
+- [[size_t_59]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

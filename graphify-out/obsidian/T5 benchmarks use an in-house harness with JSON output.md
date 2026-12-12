@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | T4 | **Property tests: a small in-house seeded generator, no property-testing library** | The properties need domain-specific generators (random field graphs) and domain-specific failure output (the scene). A library would add a dependency for little | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:70](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:70)
+Open in VS Code: [docs/DECISIONS.md:76](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:76)
 <!-- context:end -->
 
 ## Connections

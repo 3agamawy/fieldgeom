@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/FORMULA.md"
 type: "document"
-community: "Community 333"
+community: "Community 84"
 location: "L11"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_333
+  - community/Community_84
 ---
 
 # Simulated toolpaths
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[FORMULA_15|docs/reports/FORMULA.md]] › The formula of a design on the GPU
+> [!quote] `docs/reports/FORMULA.md` › The formula of a design on the GPU
 > **Simulated toolpaths**
 >
 > 1,000 toolpaths of 1,024 tool places each, a 6 mm ball-nosed tool in a holder (32 balls). At each
@@ -46,4 +46,4 @@ Open in VS Code: [docs/reports/FORMULA.md:11](vscode://file/C:/Users/3agamawy/fi
 ## Connections
 - [[The formula of a design on the GPU]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_333
+#graphify/document #graphify/EXTRACTED #community/Community_84

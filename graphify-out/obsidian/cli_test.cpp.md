@@ -1,12 +1,12 @@
 ---
 source_file: "tests/cli_test.cpp"
 type: "code"
-community: "Community 80"
+community: "Community 344"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_80
+  - community/Community_344
 ---
 
 # cli_test.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/cli_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp) · 950 lines
+File [tests/cli_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp) · 1,198 lines
 
 Recent commits:
 
+- 2026-12-11 · `e7fd5d6b8` · Phase 1.5: three surface paths, scan read-outs, curvature, making checks, round features and their edits
 - 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-09 · `712331290` · fg view test: the processor line now says why the card was not used
@@ -27,8 +28,7 @@ Recent commits:
 - 2026-12-07 · `a17c305d6` · fg view and fg probe use the GPU
 - 2026-12-07 · `0663b9c53` · fg view: the fingerprint of every solid, with its equation
 - 2026-12-07 · `8a876e348` · fg fingerprint
-- 2026-12-06 · `abbea34a8` · fg view: where only the side of a sample is known, the slice shows the side
-- and 10 earlier
+- and 11 earlier
 
 Opening comment:
 
@@ -36,12 +36,15 @@ Opening comment:
 // The `fg` tool: its commands, its exit codes, and the page that `fg view` writes.
 ```
 
-> [!abstract]- Full source (950 lines)
+> [!abstract]- Full source (1,198 lines)
 > ```cpp
 > // The `fg` tool: its commands, its exit codes, and the page that `fg view` writes.
 > #include <gtest/gtest.h>
 >
 > #include <algorithm>
+> #include <bit>
+> #include <cmath>
+> #include <cstdint>
 > #include <cstring>
 > #include <filesystem>
 > #include <fstream>
@@ -52,11 +55,17 @@ Opening comment:
 > #include <vector>
 >
 > #include "cli.h"
+> #include "fieldgeom/api/checks.h"
+> #include "fieldgeom/api/document.h"
 > #include "fieldgeom/api/engine.h"
 > #include "fieldgeom/brep/fingerprint.h"
+> #include "fieldgeom/core/job.h"
 > #include "fieldgeom/core/json.h"
 > #include "fieldgeom/core/json_value.h"
+> #include "fieldgeom/eval/evaluator.h"
 > #include "fieldgeom/io/report.h"
+> #include "fieldgeom/io/stl.h"
+> #include "fieldgeom/mesh/export.h"
 > #include "fieldgeom/query/query.h"
 > #include "fieldgeom/step/reader.h"
 > #include "view.h"
@@ -987,6 +996,245 @@ Opening comment:
 >   EXPECT_NE(r.err.find("prat"), std::string::npos) << r.err;
 > }
 >
+> // ------------------------------------------------------------------------------------------
+> // Phase 1.5 on the command line (docs/specs/PHASE_1_5.md).
+>
+> fg::JsonValue parsed(const std::string& text) {
+>   fg::JsonValue v;
+>   fg::JsonError bad;
+>   EXPECT_TRUE(fg::parse_json(text, v, bad)) << bad.message << "\n" << text.substr(0, 300);
+>   return v;
+> }
+>
+> // Mark 111: `fg probe --curvature` gives the two curvatures the API gives.
+> TEST(Cli, ProbeGivesTheTwoCurvaturesOfTheSurface) {
+>   // On the wall of the hole of radius 3 at (12, 12) of the plate.
+>   Ran r = run({"probe", data("plate_features.stp"), "15", "12", "5", "--curvature", "--json"});
+>   ASSERT_EQ(r.code, 0) << r.err;
+>   const fg::JsonValue v = parsed(r.out);
+>   const fg::JsonValue* c = v.get("curvature");
+>   ASSERT_NE(c, nullptr);
+>   const auto engine = fg::api::Engine::create();
+>   const auto job = engine->load_file(data("plate_features.stp"));
+>   ASSERT_EQ(job->wait(), fg::api::JobState::Succeeded);
+>   fg::JsonWriter w;
+>   fg::api::write_json(fg::api::curvature(*job->scene(), {15.0, 12.0, 5.0}), w);
+>   const fg::JsonValue own = parsed(w.take());
+>   ASSERT_TRUE(c->get("found")->flag);
+>   for (const char* number : {"k1", "k2"}) {
+>     EXPECT_EQ(std::bit_cast<std::uint64_t>(c->get(number)->number),
+>               std::bit_cast<std::uint64_t>(own.get(number)->number))
+>         << number;
+>   }
+>   EXPECT_EQ(c->get("by")->text, own.get("by")->text);
+>   EXPECT_EQ(c->get("by")->text, "closed form");
+>   EXPECT_EQ(c->get("face")->text, own.get("face")->text);
+>   const double k1 = std::abs(c->get("k1")->number);
+>   const double k2 = std::abs(c->get("k2")->number);
+>   EXPECT_NEAR(std::max(k1, k2), 1.0 / 3.0, 1e-12);
+>   EXPECT_EQ(std::min(k1, k2), 0.0);
+>   // In words too. And it is for one point only.
+>   r = run({"probe", data("plate_features.stp"), "15", "12", "5", "--curvature"});
+>   EXPECT_EQ(r.code, 0) << r.err;
+>   EXPECT_NE(r.out.find("curvature  k1"), std::string::npos) << r.out;
+>   const fs::path dir = fresh_folder("curvature");
+>   fs::create_directories(dir);
+>   std::ofstream(dir / "points.txt") << "1 2 3\n4 5 6\n";
+>   r = run({"probe", data("plate_features.stp"), "--points", (dir / "points.txt").string(),
+>            "--curvature"});
+>   EXPECT_EQ(r.code, 1);
+> }
+>
+> // Mark 117: `fg dfm` prints the API's own answer, and its exit code says whether it found
+> // something.
+> TEST(Cli, DfmAsksTheFourQuestionsAboutMakingAPart) {
+>   const auto engine = fg::api::Engine::create();
+>   const auto job = engine->load_file(data("plate_features.stp"));
+>   const auto other = engine->load_file(data("box.stp"));
+>   ASSERT_EQ(job->wait(), fg::api::JobState::Succeeded);
+>   ASSERT_EQ(other->wait(), fg::api::JobState::Succeeded);
+>   struct Case {
+>     std::vector<std::string> args;
+>     fg::api::DfmRequest asked;
+>   };
+>   std::vector<Case> cases(5);
+>   cases[0].args = {"walls", "--under", "4.5"};
+>   cases[0].asked.check = fg::api::DfmCheck::Walls;
+>   cases[0].asked.under = 4.5;
+>   cases[1].args = {"walls", "--under", "0.5"};
+>   cases[1].asked.check = fg::api::DfmCheck::Walls;
+>   cases[1].asked.under = 0.5;
+>   cases[2].args = {"corners", "--tool-radius", "3.2"};
+>   cases[2].asked.check = fg::api::DfmCheck::Corners;
+>   cases[2].asked.tool_radius = 3.2;
+>   cases[3].args = {"reach", "--way", "0", "0", "1"};
+>   cases[3].asked.check = fg::api::DfmCheck::Reach;
+>   cases[4].args = {"clearance", "--against", data("box.stp")};
+>   cases[4].asked.check = fg::api::DfmCheck::Clearance;
+>   cases[4].asked.other = other->scene();
+>   for (Case& c : cases) {
+>     std::vector<std::string> args = {"dfm", data("plate_features.stp")};
+>     args.insert(args.end(), c.args.begin(), c.args.end());
+>     if (c.asked.check != fg::api::DfmCheck::Clearance) {
+>       // Coarser than the default, to keep the test short.
+>       args.insert(args.end(), {"--spacing", "1.5"});
+>       c.asked.spacing = 1.5;
+>     }
+>     const Ran words = run(args);
+>     args.push_back("--json");
+>     const Ran r = run(args);
+>     const fg::api::DfmReport report =
+>         fg::api::dfm(*job->scene(), c.asked, 1, fg::null_job_context());
+>     fg::JsonWriter w;
+>     fg::api::write_json(report, w);
+>     EXPECT_EQ(r.out, w.take()) << c.args[0];
+>     bool found = false;
+>     switch (c.asked.check) {
+>       case fg::api::DfmCheck::Walls:
+>         found = !report.walls.thin.empty();
+>         break;
+>       case fg::api::DfmCheck::Corners:
+>         found = report.corners.refused != 0;
+>         break;
+>       case fg::api::DfmCheck::Reach:
+>         found = report.reach.unreached != 0;
+>         break;
+>       case fg::api::DfmCheck::Clearance:
+>         found = report.clearance.relation != fg::dfm::Relation::Apart;
+>         break;
+>     }
+>     EXPECT_EQ(r.code, found ? 2 : 0) << c.args[0] << " " << r.err;
+>     EXPECT_EQ(words.code, r.code);
+>     EXPECT_FALSE(words.out.empty());
+>     std::cout << "[ measured ] fg dfm plate_features.stp";
+>     for (const std::string& a : c.args) std::cout << " " << (a.size() > 40 ? "box.stp" : a);
+>     std::cout << ": exit " << r.code << ", the API's own text\n";
+>   }
+>   // The plate is 10 thick and its blind hole leaves 4: a wall under 4.5 is found, none under 0.5.
+>   EXPECT_EQ(
+>       run({"dfm", data("plate_features.stp"), "walls", "--under", "4.5", "--spacing", "1.5"}).code,
+>       2);
+>   EXPECT_EQ(
+>       run({"dfm", data("plate_features.stp"), "walls", "--under", "0.5", "--spacing", "1.5"}).code,
+>       0);
+>   // The box stands in the plate: they cut each other.
+>   const Ran cut =
+>       run({"dfm", data("plate_features.stp"), "clearance", "--against", data("box.stp")});
+>   EXPECT_EQ(cut.code, 2);
+>   EXPECT_NE(cut.out.find("cutting"), std::string::npos) << cut.out;
+>   for (const std::vector<std::string>& bad :
+>        {std::vector<std::string>{"dfm"},
+>         {"dfm", data("plate_features.stp")},
+>         {"dfm", data("plate_features.stp"), "strength"},
+>         {"dfm", data("plate_features.stp"), "walls"},
+>         {"dfm", data("plate_features.stp"), "corners"},
+>         {"dfm", data("plate_features.stp"), "clearance"},
+>         {"dfm", data("plate_features.stp"), "reach", "--way", "0", "0", "0"},
+>         {"dfm", data("no_such_file.stp"), "walls", "--under", "1"}}) {
+>     const Ran r = run(bad);
+>     EXPECT_EQ(r.code, 1);
+>     EXPECT_FALSE(r.err.empty());
+>   }
+> }
+>
+> // Mark 120: the STL that `fg mesh` writes reads back with the same triangles, each triangle has
+> // its record beside it, and the parts have no open edge.
+> TEST(Cli, MeshWritesAnStlWithTheRecordOfEveryTriangle) {
+>   const fs::path dir = fresh_folder("mesh");
+>   fs::create_directories(dir);
+>   const auto engine = fg::api::Engine::create();
+>   for (const std::string& file : {data("box.stp"), shape("block_with_hole.shape.json")}) {
+>     const std::string to = (dir / "part.stl").string();
+>     const Ran r = run({"mesh", file, "--out", to, "--json"});
+>     ASSERT_EQ(r.code, 0) << r.err;
+>     const fg::JsonValue v = parsed(r.out);
+>     const std::uint64_t triangles = v.get("triangles")->count;
+>     EXPECT_GT(triangles, 10U);
+>     EXPECT_EQ(v.get("open_sides")->count, 0U);
+>     EXPECT_GT(v.get("on_edges")->count, 0U);
+>     EXPECT_EQ(v.get("not_refined")->count, 0U);
+>
+>     // The same mesh from the API.
+>     const auto job = engine->load_file(file);
+>     ASSERT_EQ(job->wait(), fg::api::JobState::Succeeded);
+>     const auto program = job->scene()->program;
+>     const auto evaluator = fg::eval::make_reference_evaluator(program, 1);
+>     const fg::mesh::ExportMesh made =
+>         fg::mesh::export_mesh(*program, *evaluator, {}, fg::null_job_context());
+>     ASSERT_EQ(made.triangles.size() / 3, triangles);
+>
+>     // The file read back: the same triangles, corner by corner, as the single-precision
+>     // numbers an STL holds.
+>     fg::io::TriangleMesh back;
+>     std::string why;
+>     ASSERT_TRUE(fg::io::read_stl(read_file(to), back, why)) << why;
+>     ASSERT_EQ(back.triangles.size(), made.triangles.size());
+>     std::uint64_t differ = 0;
+>     for (std::size_t i = 0; i < made.triangles.size(); ++i) {
+>       const fg::Vec3& a = made.points[made.triangles[i]];
+>       const fg::Vec3& b = back.points[back.triangles[i]];
+>       const bool same = static_cast<float>(a.x) == static_cast<float>(b.x) &&
+>                         static_cast<float>(a.y) == static_cast<float>(b.y) &&
+>                         static_cast<float>(a.z) == static_cast<float>(b.z);
+>       differ += same ? 0 : 1;
+>     }
+>     EXPECT_EQ(differ, 0U);
+>     // One record a triangle: 16 hexadecimal digits, those of the API.
+>     const std::string records = read_file(to + ".records");
+>     EXPECT_EQ(records, fg::mesh::records_text(made));
+>     EXPECT_EQ(count(records, "\n"), triangles);
+>     EXPECT_EQ(records.size(), 17 * triangles);
+>     EXPECT_EQ(records.find_first_not_of("0123456789abcdef\n"), std::string::npos);
+>     std::cout << "[ measured ] fg mesh " << fs::path(file).filename().string() << ": " << triangles
+>               << " triangles read back, " << differ << " corners differ, "
+>               << v.get("on_edges")->count << " corners on an edge of the part, "
+>               << v.get("on_corners")->count << " on a corner, " << v.get("open_sides")->count
+>               << " open sides\n";
+>   }
+>   const Ran words = run({"mesh", data("box.stp"), "--out", (dir / "words.stl").string()});
+>   EXPECT_EQ(words.code, 0) << words.err;
+>   EXPECT_NE(words.out.find("0 open sides"), std::string::npos) << words.out;
+>   EXPECT_EQ(run({"mesh", data("box.stp")}).code, 1);
+>   EXPECT_EQ(run({"mesh", "--out", (dir / "none.stl").string()}).code, 1);
+>   EXPECT_EQ(run({"mesh", data("box.stp"), "--out", (dir / "x.stl").string(), "--cell", "0"}).code,
+>             1);
+> }
+>
+> // Mark 125 on the command line: `fg features` lists the round features of an imported part,
+> // and its list is the API's.
+> TEST(Cli, FeaturesListsTheRoundFeaturesOfAnImportedPart) {
+>   Ran r = run({"features", data("plate_features.stp")});
+>   EXPECT_EQ(r.code, 0) << r.err;
+>   EXPECT_NE(r.out.find("round features of the imported solids:"), std::string::npos) << r.out;
+>   r = run({"features", data("plate_features.stp"), "--json"});
+>   ASSERT_EQ(r.code, 0) << r.err;
+>   const fg::JsonValue v = parsed(r.out);
+>   const fg::JsonValue* round = v.get("round");
+>   ASSERT_NE(round, nullptr);
+>   const auto engine = fg::api::Engine::create();
+>   const auto job = engine->load_file(data("plate_features.stp"));
+>   ASSERT_EQ(job->wait(), fg::api::JobState::Succeeded);
+>   const auto doc = fg::api::Document::open(job->scene());
+>   const fg::JsonValue own = parsed(doc->round_features_json());
+>   ASSERT_EQ(round->get("features")->items.size(), own.get("features")->items.size());
+>   for (const char* number : {"recognized", "ambiguous", "unsupported"}) {
+>     EXPECT_EQ(round->get(number)->count, own.get(number)->count) << number;
+>   }
+>   for (std::size_t i = 0; i < own.get("features")->items.size(); ++i) {
+>     const fg::JsonValue& a = round->get("features")->items[i];
+>     const fg::JsonValue& b = own.get("features")->items[i];
+>     for (const char* text : {"kind", "state", "reason"}) {
+>       EXPECT_EQ(a.get(text)->text, b.get(text)->text) << i << " " << text;
+>     }
+>     EXPECT_EQ(std::bit_cast<std::uint64_t>(a.get("radius")->number),
+>               std::bit_cast<std::uint64_t>(b.get("radius")->number));
+>     EXPECT_EQ(a.get("now")->get("state")->text, "ok");
+>   }
+>   // A design has no imported solid: no such list.
+>   r = run({"features", shape("block_with_hole_feature.shape.json"), "--json"});
+>   EXPECT_EQ(parsed(r.out).get("round"), nullptr);
+> }
+>
 > }  // namespace
 > ```
 <!-- context:end -->
@@ -998,20 +1246,28 @@ Opening comment:
 - [[P1 criterion 9 fg inspect --json equals the stored report]] - `implements` [INFERRED]
 - [[P1 tests by module]] - `implements` [INFERRED]
 - [[Ran]] - `contains` [EXTRACTED]
-- [[TEST()_7]] - `contains` [EXTRACTED]
+- [[TEST()_6]] - `contains` [EXTRACTED]
 - [[The commands of fg are a library (cli, probe, features, the model loader, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
+- [[bit]] - `imports` [EXTRACTED]
+- [[checks.h]] - `imports` [EXTRACTED]
 - [[cli.h]] - `imports` [EXTRACTED]
+- [[cmath]] - `imports` [EXTRACTED]
 - [[count()]] - `contains` [EXTRACTED]
+- [[cstdint]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
 - [[data()_2]] - `contains` [EXTRACTED]
+- [[document.h]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
+- [[evaluator.h]] - `imports` [EXTRACTED]
+- [[export.h]] - `imports` [EXTRACTED]
 - [[fg_tests smoke, core, part21, reader, reader fuzz, real files, spline, API, report, CLI, interval, primitive, graph, compile, evaluator, kernel, face set, solid leaf, assembly, determinism, s_6b2dce06]] - `references` [EXTRACTED]
 - [[filesystem]] - `imports` [EXTRACTED]
 - [[fresh_folder()]] - `contains` [EXTRACTED]
 - [[fstream]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[iostream]] - `imports` [EXTRACTED]
+- [[job.h]] - `imports` [EXTRACTED]
 - [[json.h]] - `imports` [EXTRACTED]
 - [[json_number()]] - `contains` [EXTRACTED]
 - [[json_value.h]] - `imports` [EXTRACTED]
@@ -1019,17 +1275,19 @@ Opening comment:
 - [[load_path()]] - `contains` [EXTRACTED]
 - [[next_text()]] - `contains` [EXTRACTED]
 - [[number_at()]] - `contains` [EXTRACTED]
+- [[parsed()]] - `contains` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
-- [[read_file()_2]] - `contains` [EXTRACTED]
+- [[read_file()_4]] - `contains` [EXTRACTED]
 - [[reader.h]] - `imports` [EXTRACTED]
 - [[report.h]] - `imports` [EXTRACTED]
 - [[run()_5]] - `contains` [EXTRACTED]
 - [[shape()_1]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_122]] - `imports` [EXTRACTED]
+- [[stl.h]] - `imports` [EXTRACTED]
+- [[string_141]] - `imports` [EXTRACTED]
 - [[unbase64()]] - `contains` [EXTRACTED]
-- [[vector_129]] - `imports` [EXTRACTED]
+- [[vector_155]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 - [[without_a_box()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_80
+#graphify/code #graphify/EXTRACTED #community/Community_344

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
 community: "Community 241"
-location: "L73"
+location: "L78"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::GpuUse::LeftBy` · in [[engine.h]] · [include/fieldgeom/api/engine.h:73](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:73)
+`fg::api::GpuUse::LeftBy` · in [[engine.h]] · [include/fieldgeom/api/engine.h:78](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:78)
 
 ```cpp
   // Why, for each of `left` one reason.
@@ -48,20 +48,20 @@ tags:
 - [[dot-operator+=()]] - `method` [EXTRACTED]
 - [[GpuUse]] - `contains` [EXTRACTED]
 - [[GpuUseLeftByoperator+=()]] - `references` [EXTRACTED]
-- [[box_14]] - `defines` [EXTRACTED]
+- [[box_12]] - `defines` [EXTRACTED]
 - [[count_left()]] - `references` [EXTRACTED]
 - [[dark]] - `defines` [EXTRACTED]
 - [[each()]] - `references` [EXTRACTED]
-- [[exact_5]] - `defines` [EXTRACTED]
+- [[exact_4]] - `defines` [EXTRACTED]
 - [[failed]] - `defines` [EXTRACTED]
 - [[no_list]] - `defines` [EXTRACTED]
 - [[nothing_1]] - `defines` [EXTRACTED]
-- [[outside]] - `defines` [EXTRACTED]
+- [[outside_1]] - `defines` [EXTRACTED]
 - [[side_13]] - `defines` [EXTRACTED]
 - [[together]] - `defines` [EXTRACTED]
 - [[trim_1]] - `defines` [EXTRACTED]
-- [[uint64_t_25]] - `references` [EXTRACTED]
-- [[unknown_4]] - `defines` [EXTRACTED]
+- [[uint64_t_31]] - `references` [EXTRACTED]
+- [[unknown_5]] - `defines` [EXTRACTED]
 - [[wide_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_241

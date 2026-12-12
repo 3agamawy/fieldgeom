@@ -2,7 +2,7 @@
 source_file: "apps/web/src/data.ts"
 type: "code"
 community: "Community 248"
-location: "L200"
+location: "L301"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[data.ts]] · [apps/web/src/data.ts:200](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:200)
+in [[data.ts]] · [apps/web/src/data.ts:301](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:301)
 
 ```text
 // Follows a job, takes its result, and has the service forget it. Null: it was cancelled, here by
@@ -51,10 +51,11 @@ export async function finished(started: Promise<{ id: number }>, signal: AbortSi
 
 ## Connections
 - [[Workspace()]] - `calls` [EXTRACTED]
-- [[ask()_1]] - `calls` [EXTRACTED]
+- [[ask()_3]] - `calls` [EXTRACTED]
 - [[data.ts]] - `contains` [EXTRACTED]
 - [[drawingOf()]] - `calls` [EXTRACTED]
-- [[pause()_1]] - `calls` [EXTRACTED]
+- [[pause()]] - `calls` [EXTRACTED]
+- [[runCheck()]] - `calls` [EXTRACTED]
 - [[unpack()]] - `calls` [EXTRACTED]
 - [[workspace.tsx]] - `imports` [EXTRACTED]
 

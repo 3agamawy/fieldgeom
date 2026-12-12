@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 122"
-location: "L80"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:80](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:80)
+in [[service.cpp]] · [apps/service/service.cpp:86](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:86)
 
 ```cpp
 JsonValue body_of(const Request& q) {
@@ -29,10 +29,16 @@ JsonValue body_of(const Request& q) {
 
 ## Connections
 - [[dot-Refused()]] - `calls` [EXTRACTED]
+- [[dot-curvature()]] - `calls` [EXTRACTED]
+- [[dot-dfm()_1]] - `calls` [EXTRACTED]
+- [[dot-direct()]] - `calls` [EXTRACTED]
+- [[dot-edit()_2]] - `calls` [EXTRACTED]
 - [[dot-pick()]] - `calls` [EXTRACTED]
-- [[dot-probe()_3]] - `calls` [EXTRACTED]
+- [[dot-probe()_4]] - `calls` [EXTRACTED]
+- [[dot-set()_3]] - `calls` [EXTRACTED]
 - [[dot-slice()]] - `calls` [EXTRACTED]
 - [[dot-surface()_6]] - `calls` [EXTRACTED]
+- [[dot-witnesses()_1]] - `calls` [EXTRACTED]
 - [[JsonValue]] - `references` [EXTRACTED]
 - [[Request]] - `references` [EXTRACTED]
 - [[parse_json()]] - `calls` [INFERRED]

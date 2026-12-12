@@ -56,7 +56,7 @@ bool edge_polyline(const Model& m, const Edge& e, double tol, std::vector<Vec3>&
 
 ## Connections
 - [[Edge_19]] - `references` [EXTRACTED]
-- [[Model_35]] - `references` [EXTRACTED]
+- [[Model_36]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[conic_polyline()]] - `calls` [EXTRACTED]
 - [[holds_apex()]] - `calls` [EXTRACTED]
@@ -64,7 +64,7 @@ bool edge_polyline(const Model& m, const Edge& e, double tol, std::vector<Vec3>&
 - [[reach_of()_1]] - `calls` [EXTRACTED]
 - [[spline_polyline()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
-- [[usable()]] - `calls` [EXTRACTED]
-- [[vector_105]] - `references` [EXTRACTED]
+- [[usable()_1]] - `calls` [EXTRACTED]
+- [[vector_134]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_55

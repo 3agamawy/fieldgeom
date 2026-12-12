@@ -14,20 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/specs/STEPS_23_24.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/STEPS_23_24.md) · 109 lines
+File [docs/specs/STEPS_23_24.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/STEPS_23_24.md) · 111 lines
 
 Recent commits:
 
+- 2026-12-11 · `7df99710b` · Documents: the report of Phase 1.5, and the steps added to the plan on 2026-12-11
 - 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 
 ### Full text
 
 #### Steps #23 and #24: draft pass marks
 
-**Status: a draft, not confirmed.** The owner added both steps to Phase 1.5 on 2026-12-11
-([[ROADMAP|ROADMAP.md]]; `DECISIONS.md`, U47). Both are **Planned / Roadmap (Modelled, not yet
-measured)**. Neither starts before Gate 1 is passed and the marks below are confirmed. The marks
-get their numbers when they are confirmed.
+**Status: taken over by [[specsPHASE_1_5|PHASE_1_5.md]].** The owner added both steps to Phase 1.5
+on 2026-12-11 ([[ROADMAP|ROADMAP.md]]; `DECISIONS.md`, U47) and ordered them built the same
+day (U51). The marks of this draft became marks 122 to 130 there, with the writer's choices for
+the five open questions, and the results are in
+[[reportsPHASE_1_5|reports/PHASE_1_5.md]]. This page is kept as the draft it was: what it
+calls planned below was written before the steps were built.
 
 **Sign convention: NEGATIVE inside (union = min). Units: millimetres.**
 
@@ -136,5 +139,7 @@ boundary reasons of #24 close.
 ## Connections
 - [[ROADMAP]] - `references` [EXTRACTED]
 - [[Steps 23 and 24 draft pass marks]] - `contains` [EXTRACTED]
+- [[reportsPHASE_1_5]] - `references` [EXTRACTED]
+- [[specsPHASE_1_5]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_84

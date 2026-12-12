@@ -107,7 +107,7 @@ in [[faces.cpp]] · [src/mesh/faces.cpp:28](vscode://file/C:/Users/3agamawy/fiel
 - [[dot-eval()_4]] - `calls` [EXTRACTED]
 - [[dot-inwards()]] - `calls` [EXTRACTED]
 - [[dot-key()_2]] - `calls` [EXTRACTED]
-- [[dot-label()_1]] - `calls` [EXTRACTED]
+- [[dot-label()_2]] - `calls` [EXTRACTED]
 - [[dot-own()]] - `calls` [EXTRACTED]
 - [[dot-write()]] - `calls` [EXTRACTED]
 - [[Cutter]] - `method` [EXTRACTED]

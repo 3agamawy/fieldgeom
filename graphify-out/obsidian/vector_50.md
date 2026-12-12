@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 21"
+community: "Community 20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_21
+  - community/Community_20
 ---
 
 # vector
@@ -17,12 +17,14 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[BSplineCurve]] - `references` [EXTRACTED]
-- [[BSplineSurface]] - `references` [EXTRACTED]
-- [[Face]] - `references` [EXTRACTED]
-- [[Loop]] - `references` [EXTRACTED]
-- [[Model]] - `references` [EXTRACTED]
-- [[Shell]] - `references` [EXTRACTED]
-- [[Solid]] - `references` [EXTRACTED]
+- [[Walk]] - `references` [EXTRACTED]
+- [[add_line()]] - `references` [EXTRACTED]
+- [[add_round()]] - `references` [EXTRACTED]
+- [[crossings()]] - `references` [EXTRACTED]
+- [[followed()]] - `references` [EXTRACTED]
+- [[meet()]] - `references` [EXTRACTED]
+- [[meet_flat()]] - `references` [EXTRACTED]
+- [[pipe_and_bend()]] - `references` [EXTRACTED]
+- [[plane_cylinder()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_21
+#graphify/code #graphify/EXTRACTED #community/Community_20

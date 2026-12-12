@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 167"
-location: "L137"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,11 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:137](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:137)
+in [[service.cpp]] · [apps/service/service.cpp:169](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:169)
 
 ```cpp
   api::Job& job() const {
-    return surface != nullptr ? static_cast<api::Job&>(*surface) : static_cast<api::Job&>(*eval);
+    if (surface != nullptr) return *surface;
+    if (scan != nullptr) return *scan;
+    if (direct != nullptr) return *direct;
+    if (witness != nullptr) return *witness;
+    if (dfm != nullptr) return *dfm;
+    return *eval;
   }
 ```
 <!-- context:end -->

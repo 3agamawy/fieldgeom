@@ -1,12 +1,12 @@
 ---
 source_file: "tests/CMakeLists.txt"
 type: "concept"
-community: "Community 50"
+community: "Community 380"
 location: "L51"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_50
+  - community/Community_380
 ---
 
 # fg inspect run as a user starts it on four test models: the output equals the stored report byte for byte and the exit code says whether there are errors
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:51-72](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:51)
+From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:51-75](vscode://file/C:/Users/3agamawy/fieldgeom/tests/CMakeLists.txt:51)
 
 ```cmake
   interval_math_test.cpp
@@ -22,6 +22,13 @@ From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:51-72
   shape_v1_test.cpp
   field_apart_test.cpp
   surface_golden_test.cpp
+  view_test.cpp
+  curvature_test.cpp
+  export_test.cpp
+  scan_test.cpp
+  dfm_test.cpp
+  recognise_test.cpp
+  edit_test.cpp
   oracle_test.cpp
   cli_test.cpp)
 target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom fg_cli fg_service_lib GTest::gtest_main)
@@ -35,10 +42,6 @@ target_compile_definitions(
           FG_SAMPLES_DIR="${PROJECT_SOURCE_DIR}/samples"
           FG_TEST_DATA_DIR="${CMAKE_CURRENT_SOURCE_DIR}/data")
 fg_set_compiler_flags(fg_tests)
-if(TARGET fg_bench_harness)
-  target_sources(fg_tests PRIVATE bench_harness_test.cpp)
-  target_link_libraries(fg_tests PRIVATE fg_bench_harness)
-endif()
 ```
 
 Groups it belongs to:
@@ -53,4 +56,4 @@ Groups it belongs to:
 - [[fgmain.cpp]] - `references` [INFERRED]
 - [[testsCMakeLists.txt]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_50
+#graphify/concept #graphify/INFERRED #community/Community_380

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/simulate.h"
+source_file: "tests/seam_free_test.cpp"
 type: "code"
-community: "Community 194"
-location: "L42"
+community: "Community 279"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_194
+  - community/Community_279
 ---
 
 # sizes
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/simulate.h:42)
+in [[seam_free_test.cpp]] · [tests/seam_free_test.cpp:111](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:111)
 
 ```cpp
-  // Versions of a designed part: values for these parameters, one row after the other. With no
-  // names the part is taken as it is.
-  std::vector<std::string> sizes;
+  std::vector<double> sizes;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Simulation]] - `defines` [EXTRACTED]
+- [[Primitive]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_194
+#graphify/code #graphify/EXTRACTED #community/Community_279

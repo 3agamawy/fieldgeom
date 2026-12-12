@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "Community 184"
+community: "Community 344"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_344
 ---
 
 # charconv
@@ -20,6 +20,7 @@ tags:
 - [[brepcheck.cpp]] - `imports` [EXTRACTED]
 - [[cli.cpp]] - `imports` [EXTRACTED]
 - [[features.cpp]] - `imports` [EXTRACTED]
+- [[fgchecks.cpp]] - `imports` [EXTRACTED]
 - [[fgfingerprint.cpp]] - `imports` [EXTRACTED]
 - [[fgmodel.cpp]] - `imports` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `imports` [EXTRACTED]
@@ -32,4 +33,4 @@ tags:
 - [[service.cpp]] - `imports` [EXTRACTED]
 - [[stl.cpp]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_184
+#graphify/concept #graphify/EXTRACTED #community/Community_344

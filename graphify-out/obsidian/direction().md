@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/ivec.h"
 type: "code"
-community: "Community 22"
+community: "Community 322"
 location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_22
+  - community/Community_322
 ---
 
 # direction()
@@ -42,6 +42,6 @@ inline bool direction(const IVec3& v, IVec3& out) {
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[ivec.h]] - `contains` [EXTRACTED]
-- [[norm()_2]] - `calls` [EXTRACTED]
+- [[norm()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_22
+#graphify/code #graphify/EXTRACTED #community/Community_322

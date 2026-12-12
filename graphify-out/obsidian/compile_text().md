@@ -28,9 +28,9 @@ std::vector<fg::Diagnostic> compile_text(const std::string& text) {
 
 ## Connections
 - [[Diagnostic]] - `references` [EXTRACTED]
-- [[TEST()_18]] - `calls` [EXTRACTED]
+- [[TEST()_17]] - `calls` [EXTRACTED]
 - [[patch_id_test.cpp]] - `contains` [EXTRACTED]
-- [[string_57]] - `references` [EXTRACTED]
-- [[vector_58]] - `references` [EXTRACTED]
+- [[string_60]] - `references` [EXTRACTED]
+- [[vector_64]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_230

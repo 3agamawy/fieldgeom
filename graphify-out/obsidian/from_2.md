@@ -1,12 +1,12 @@
 ---
-source_file: "tests/mesh_test.cpp"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 211"
-location: "L365"
+community: "Community 143"
+location: "L72"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_143
 ---
 
 # from
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[mesh_test.cpp]] · [tests/mesh_test.cpp:365](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:365)
+in [[program.h]] · [include/fieldgeom/compile/program.h:72](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:72)
 
 ```cpp
-  double from;                 // the x where the slow side begins
+  // A solid that was worked out from a design (fieldgeom/boundary): where each face comes from.
+  std::shared_ptr<const std::vector<FaceFrom>> from;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[SlowOnOneSide]] - `defines` [EXTRACTED]
+- [[Leaf]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_143

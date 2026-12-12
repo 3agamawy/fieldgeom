@@ -2,7 +2,7 @@
 source_file: "src/graph/feature.cpp"
 type: "code"
 community: "Fixture Part Writers"
-location: "L397"
+location: "L398"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.cpp]] · [src/graph/feature.cpp:397](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/feature.cpp:397)
+in [[feature.cpp]] · [src/graph/feature.cpp:398](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/feature.cpp:398)
 
 ```cpp
 std::string_view found_name(Found f) {
@@ -34,8 +34,8 @@ std::string_view found_name(Found f) {
 <!-- context:end -->
 
 ## Connections
-- [[Found_6]] - `references` [EXTRACTED]
+- [[Found_10]] - `references` [EXTRACTED]
 - [[feature.cpp]] - `contains` [EXTRACTED]
-- [[string_view_29]] - `references` [EXTRACTED]
+- [[string_view_32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

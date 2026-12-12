@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/step/part21.h"
 type: "code"
 community: "Community 239"
-location: "L88"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::ExchangeFile` · in [[part21.h]] · [include/fieldgeom/step/part21.h:88](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:88)
+`fg::step::ExchangeFile` · in [[part21.h]] · [include/fieldgeom/step/part21.h:90](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:90)
 
 ```cpp
 class ExchangeFile {
@@ -106,12 +106,12 @@ class ExchangeFile {
 - [[parse_exchange_file()]] - `references` [EXTRACTED]
 - [[part21.h]] - `contains` [EXTRACTED]
 - [[records]] - `defines` [EXTRACTED]
-- [[string_78]] - `references` [EXTRACTED]
+- [[string_84]] - `references` [EXTRACTED]
 - [[text_3]] - `defines` [EXTRACTED]
 - [[to_text()]] - `references` [EXTRACTED]
-- [[uint32_t_44]] - `references` [EXTRACTED]
-- [[uint64_t_23]] - `references` [EXTRACTED]
-- [[values_1]] - `defines` [EXTRACTED]
-- [[vector_79]] - `references` [EXTRACTED]
+- [[uint32_t_46]] - `references` [EXTRACTED]
+- [[uint64_t_29]] - `references` [EXTRACTED]
+- [[values]] - `defines` [EXTRACTED]
+- [[vector_96]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_239

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/stl_test.cpp"
+source_file: "tests/field_apart_test.cpp"
 type: "code"
-community: "Community 104"
-location: "L53"
+community: "Community 105"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_104
+  - community/Community_105
 ---
 
 # TEST()
@@ -14,22 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[stl_test.cpp]] · [tests/stl_test.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stl_test.cpp:53)
+in [[field_apart_test.cpp]] · [tests/field_apart_test.cpp:129](vscode://file/C:/Users/3agamawy/fieldgeom/tests/field_apart_test.cpp:129)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Stl.ReadsTextAndBinaryTheSame`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stl_test.cpp:53)
-- [`Stl.RefusesWhatItIsNot`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stl_test.cpp:70)
-- [`Stl.CuttingTrianglesKeepsTheSurface`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/stl_test.cpp:91)
+- [`FieldApart.AnAnswerHoldsGeometryAndItsRecordAndNothingElse`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/field_apart_test.cpp:129): Mark 90. Five members: with a sixth, the line that takes them apart does not compile.
+- [`FieldApart.NoNumberOfAnAnswerDependsOnTheIdsOfTheNodes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/field_apart_test.cpp:148): Mark 89, the reference.
+- [`FieldApart.NoNumberOfAGpuAnswerDependsOnTheIdsOfTheNodes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/field_apart_test.cpp:199): Mark 89, the GPU.
 <!-- context:end -->
 
 ## Connections
-- [[CuttingTrianglesKeepsTheSurface]] - `references` [EXTRACTED]
-- [[ReadsTextAndBinaryTheSame]] - `references` [EXTRACTED]
-- [[RefusesWhatItIsNot]] - `references` [EXTRACTED]
-- [[Stl]] - `references` [EXTRACTED]
-- [[area()]] - `calls` [EXTRACTED]
-- [[binary()]] - `calls` [EXTRACTED]
-- [[stl_test.cpp]] - `contains` [EXTRACTED]
+- [[AnAnswerHoldsGeometryAndItsRecordAndNothingElse]] - `references` [EXTRACTED]
+- [[FieldApart]] - `references` [EXTRACTED]
+- [[NoNumberOfAGpuAnswerDependsOnTheIdsOfTheNodes]] - `references` [EXTRACTED]
+- [[NoNumberOfAnAnswerDependsOnTheIdsOfTheNodes]] - `references` [EXTRACTED]
+- [[field_apart_test.cpp]] - `contains` [EXTRACTED]
+- [[loaded()]] - `calls` [EXTRACTED]
+- [[read()]] - `calls` [EXTRACTED]
+- [[renumbered()]] - `calls` [EXTRACTED]
+- [[same_numbers()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_104
+#graphify/code #graphify/EXTRACTED #community/Community_105

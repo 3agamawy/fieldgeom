@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 23"
-location: "L791"
+community: "Community 90"
+location: "L925"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_90
 ---
 
 # fitted_closed_spline()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:791](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:791)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:925](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:925)
 
 ```python
 def fitted_closed_spline(point, slope, n):
@@ -34,10 +34,10 @@ def fitted_closed_spline(point, slope, n):
 
 ## Connections
 - [[A closed cubic B-spline curve through n points of a closed curve, with the…]] - `rationale_for` [EXTRACTED]
-- [[add()_1]] - `calls` [EXTRACTED]
+- [[add()_3]] - `calls` [EXTRACTED]
 - [[cross_hole_solid()]] - `calls` [EXTRACTED]
 - [[div()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[sub()]] - `calls` [EXTRACTED]
+- [[sub()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_90

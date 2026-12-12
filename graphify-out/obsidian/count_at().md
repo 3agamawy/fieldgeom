@@ -30,9 +30,9 @@ std::uint64_t count_at(const fg::io::ImportResult& r, const std::string& code, s
 ## Connections
 - [[dot-items()]] - `calls` [INFERRED]
 - [[ImportResult]] - `references` [EXTRACTED]
-- [[TEST()_39]] - `calls` [EXTRACTED]
+- [[TEST()_46]] - `calls` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
-- [[string_4]] - `references` [EXTRACTED]
+- [[string_2]] - `references` [EXTRACTED]
 - [[uint64_t_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_108

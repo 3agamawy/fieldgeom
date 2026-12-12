@@ -112,7 +112,7 @@ bool design_face_json(const api::Scene& scene, const eval::PatchId& patch, JsonW
 - [[Graph]] - `references` [INFERRED]
 - [[JsonWriter]] - `references` [EXTRACTED]
 - [[PatchId]] - `references` [EXTRACTED]
-- [[Scene_23]] - `references` [EXTRACTED]
+- [[Scene_35]] - `references` [EXTRACTED]
 - [[basic()]] - `calls` [EXTRACTED]
 - [[edge_json()]] - `calls` [EXTRACTED]
 - [[face.cpp]] - `contains` [EXTRACTED]

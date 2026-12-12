@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "src/view/spans.h"
 type: "code"
-community: "Community 99"
-location: "L65"
+community: "Community 249"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_249
 ---
 
 # params
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:65)
+in [[spans.h]] · [src/view/spans.h:20](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/spans.h:20)
 
 ```cpp
-  prim::Params params{};       // primitives: the sizes, in the leaf's own frame
+  prim::Params params{};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Leaf]] - `defines` [EXTRACTED]
+- [[Piece_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/Community_249

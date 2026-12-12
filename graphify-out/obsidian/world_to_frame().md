@@ -35,7 +35,7 @@ inline IAffine world_to_frame(const Frame3& f) {
 
 ## Connections
 - [[dot-IVec3()]] - `calls` [EXTRACTED]
-- [[dot-linear()_1]] - `calls` [INFERRED]
+- [[dot-linear()_2]] - `calls` [INFERRED]
 - [[dot-transform_of()]] - `calls` [INFERRED]
 - [[Frame3]] - `references` [EXTRACTED]
 - [[IAffine]] - `references` [EXTRACTED]

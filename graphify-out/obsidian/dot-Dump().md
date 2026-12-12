@@ -28,6 +28,6 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1140](vscode://file/C:
 ## Connections
 - [[dot-u8()]] - `calls` [EXTRACTED]
 - [[Dump]] - `method` [EXTRACTED]
-- [[Model_9]] - `references` [EXTRACTED]
+- [[Model_7]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

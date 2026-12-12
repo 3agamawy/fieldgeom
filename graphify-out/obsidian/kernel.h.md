@@ -176,6 +176,7 @@ Opening comment:
 - [[Sweep]] - `contains` [EXTRACTED]
 - [[Tri]] - `contains` [EXTRACTED]
 - [[bezier.h]] - `imports` [EXTRACTED]
+- [[brepcurvature.h]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
@@ -183,10 +184,10 @@ Opening comment:
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.cpp]] - `imports` [EXTRACTED]
 - [[kernel_test.cpp]] - `imports` [EXTRACTED]
-- [[model_36]] - `imports` [EXTRACTED]
+- [[model_37]] - `imports` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]
-- [[span_37]] - `imports` [EXTRACTED]
+- [[span_45]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_129]] - `imports` [EXTRACTED]
+- [[vector_155]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_185

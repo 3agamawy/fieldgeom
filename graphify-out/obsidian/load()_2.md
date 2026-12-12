@@ -34,12 +34,12 @@ std::unique_ptr<Solid> load(const std::string& file) {
 
 ## Connections
 - [[Solid_2]] - `references` [EXTRACTED]
-- [[TEST()_32]] - `calls` [EXTRACTED]
+- [[TEST()_36]] - `calls` [EXTRACTED]
 - [[face_cloud()]] - `calls` [INFERRED]
 - [[import_step()]] - `calls` [INFERRED]
 - [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
-- [[string_93]] - `references` [EXTRACTED]
+- [[string_110]] - `references` [EXTRACTED]
 - [[twin_of()]] - `calls` [INFERRED]
-- [[unique_ptr_14]] - `references` [EXTRACTED]
+- [[unique_ptr_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

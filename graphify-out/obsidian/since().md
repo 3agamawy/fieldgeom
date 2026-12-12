@@ -27,7 +27,7 @@ double since(Clock::time_point from) {
 - [[run()_1]] - `calls` [EXTRACTED]
 - [[simulate()]] - `calls` [EXTRACTED]
 - [[speed_check.cpp]] - `contains` [EXTRACTED]
-- [[time_point]] - `references` [EXTRACTED]
+- [[time_point_2]] - `references` [EXTRACTED]
 - [[timed()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_162

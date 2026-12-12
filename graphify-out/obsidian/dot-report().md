@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/job.h"
 type: "code"
-community: "Community 309"
+community: "Community 211"
 location: "L17"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_309
+  - community/Community_211
 ---
 
 # .report()
@@ -29,6 +29,10 @@ tags:
 - [[dot-run()_2]] - `calls` [INFERRED]
 - [[dot-simulate()_1]] - `calls` [INFERRED]
 - [[JobContext]] - `method` [EXTRACTED]
+- [[clearance()]] - `calls` [INFERRED]
+- [[descend()]] - `calls` [INFERRED]
+- [[direct_view()]] - `calls` [INFERRED]
+- [[export_mesh()]] - `calls` [INFERRED]
 - [[shape_scene()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_309
+#graphify/code #graphify/INFERRED #community/Community_211

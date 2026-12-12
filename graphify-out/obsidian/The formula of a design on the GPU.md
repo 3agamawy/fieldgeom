@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/FORMULA.md"
 type: "document"
-community: "Community 333"
+community: "Community 84"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_333
+  - community/Community_84
 ---
 
 # The formula of a design on the GPU
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[FORMULA_15|docs/reports/FORMULA.md]]
+> [!quote] `docs/reports/FORMULA.md`
 > **The formula of a design on the GPU**
 >
 > 2026-12-07, GTX 1080 and i7-8700K (8 threads). First part of "small changes, with a fixture"
@@ -82,12 +82,12 @@ Open in VS Code: [docs/reports/FORMULA.md:1](vscode://file/C:/Users/3agamawy/fie
 <!-- context:end -->
 
 ## Connections
-- [[FORMULA_15]] - `contains` [EXTRACTED]
+- [[FORMULA_17]] - `contains` [EXTRACTED]
 - [[How it works]] - `contains` [EXTRACTED]
 - [[Simulated toolpaths]] - `contains` [EXTRACTED]
 - [[Single distances]] - `contains` [EXTRACTED]
 - [[The last 1%, 2026-12-08]] - `contains` [EXTRACTED]
 - [[The same test on an RTX 5070]] - `contains` [EXTRACTED]
-- [[What it does not do]] - `contains` [EXTRACTED]
+- [[What it does not do_2]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_333
+#graphify/document #graphify/EXTRACTED #community/Community_84

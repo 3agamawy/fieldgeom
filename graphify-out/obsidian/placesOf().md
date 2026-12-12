@@ -2,7 +2,7 @@
 source_file: "apps/web/src/panels.tsx"
 type: "code"
 community: "Community 107"
-location: "L101"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[panels.tsx]] · [apps/web/src/panels.tsx:101](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/panels.tsx:101)
+in [[panels.tsx]] · [apps/web/src/panels.tsx:117](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/panels.tsx:117)
 
 ```text
 // The places of a branch and of the branches under it.

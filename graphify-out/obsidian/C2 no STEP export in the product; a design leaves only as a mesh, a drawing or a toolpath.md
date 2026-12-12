@@ -1,12 +1,12 @@
 ---
 source_file: "docs/OPEN_QUESTIONS.md"
 type: "concept"
-community: "Community 84"
+community: "Community 73"
 location: "L169"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_73
 ---
 
 # C2: no STEP export in the product; a design leaves only as a mesh, a drawing or a toolpath
@@ -22,7 +22,7 @@ tags:
 > because the B-rep kernel stays ruled out. Recorded here so it is a choice and not a surprise. No
 > action needed now.
 
-Open in VS Code: [docs/OPEN_QUESTIONS.md:448](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:448)
+Open in VS Code: [docs/OPEN_QUESTIONS.md:469](vscode://file/C:/Users/3agamawy/fieldgeom/docs/OPEN_QUESTIONS.md:469)
 <!-- context:end -->
 
 ## Connections
@@ -31,4 +31,4 @@ Open in VS Code: [docs/OPEN_QUESTIONS.md:448](vscode://file/C:/Users/3agamawy/fi
 - [[Q1 CAD application]] - `references` [INFERRED]
 - [[docsOPEN_QUESTIONS]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_84
+#graphify/concept #graphify/EXTRACTED #community/Community_73

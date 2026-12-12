@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/simulator.cpp"
 type: "code"
-community: "Community 309"
+community: "Community 28"
 location: "L389"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_309
+  - community/Community_28
 ---
 
 # balls()
@@ -38,7 +38,7 @@ ToolBalls balls(const BallNoseTool& tool) {
   constexpr int kSteps = 60;
   const double up = std::min(big, tool.holder_length) / kSteps;
   const double in = (big - r) / kSteps;
-  const double between = 0.5 * std::hypot(2.0 * std::numbers::pi / kTurns * big, std::max(up, in));
+  const double between = 0.5 * hypot2(2.0 * std::numbers::pi / kTurns * big, std::max(up, in));
   const auto look = [&](double x, double y, double z) {
     double least = 1e30;
     for (std::size_t i = out.holder; i < out.balls.size(); ++i) {
@@ -69,6 +69,8 @@ ToolBalls balls(const BallNoseTool& tool) {
 - [[BallNoseTool]] - `references` [EXTRACTED]
 - [[ToolBalls]] - `references` [EXTRACTED]
 - [[fill()]] - `calls` [EXTRACTED]
+- [[hypot2()]] - `calls` [INFERRED]
+- [[norm()_2]] - `calls` [INFERRED]
 - [[simulator.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_309
+#graphify/code #graphify/EXTRACTED #community/Community_28

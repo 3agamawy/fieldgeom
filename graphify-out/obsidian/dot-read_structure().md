@@ -118,7 +118,7 @@ void Reader::read_structure() {
 - [[dot-get()_4]] - `calls` [EXTRACTED]
 - [[dot-is()]] - `calls` [EXTRACTED]
 - [[dot-is_view()]] - `calls` [EXTRACTED]
-- [[dot-label()]] - `calls` [EXTRACTED]
+- [[dot-label()_1]] - `calls` [EXTRACTED]
 - [[dot-loose_solids()]] - `calls` [EXTRACTED]
 - [[dot-placement_from_mapped_item()]] - `calls` [EXTRACTED]
 - [[dot-placement_from_relationship()]] - `calls` [EXTRACTED]

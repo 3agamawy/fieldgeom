@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 30"
-location: "L55"
+community: "Community 279"
+location: "L63"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_30
+  - community/Community_279
 ---
 
 # compose()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[vec.h]] · [include/fieldgeom/core/vec.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:55)
+in [[vec.h]] · [include/fieldgeom/core/vec.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:63)
 
 ```cpp
 // The transform "first b, then a".
@@ -36,4 +36,4 @@ constexpr Frame3 compose(const Frame3& a, const Frame3& b) {
 - [[vec.h]] - `contains` [EXTRACTED]
 - [[visit()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_30
+#graphify/code #graphify/INFERRED #community/Community_279

@@ -33,9 +33,9 @@ double sweep(const brep::Model& m, const brep::Edge& e, const brep::Curve& c) {
 <!-- context:end -->
 
 ## Connections
-- [[Curve_15]] - `references` [EXTRACTED]
-- [[Edge_16]] - `references` [EXTRACTED]
-- [[Model_24]] - `references` [EXTRACTED]
+- [[Curve_16]] - `references` [EXTRACTED]
+- [[Edge_14]] - `references` [EXTRACTED]
+- [[Model_23]] - `references` [EXTRACTED]
 - [[edge_json()]] - `calls` [EXTRACTED]
 - [[face.cpp]] - `contains` [EXTRACTED]
 

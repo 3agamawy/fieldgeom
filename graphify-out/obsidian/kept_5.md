@@ -22,6 +22,6 @@ in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:142](vscode://file/C:/Users/3
 <!-- context:end -->
 
 ## Connections
-- [[Held]] - `defines` [EXTRACTED]
+- [[Held_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_169

@@ -105,7 +105,7 @@ ModelCheck check(Model& model, double stated_tolerance, Diagnostics& diags) {
 - [[Checks at import every edge used twice, Euler characteristic, outward normals]] - `implements` [INFERRED]
 - [[Diagnostics]] - `references` [EXTRACTED]
 - [[Layer 3 building and checking the B-rep (topology and geometry checks, measured tolerance, assembly tree)]] - `implements` [INFERRED]
-- [[Model_3]] - `references` [EXTRACTED]
+- [[Model_4]] - `references` [EXTRACTED]
 - [[ModelCheck]] - `references` [EXTRACTED]
 - [[P1.7 validation and measured tolerance]] - `implements` [INFERRED]
 - [[PatchFace]] - `references` [INFERRED]

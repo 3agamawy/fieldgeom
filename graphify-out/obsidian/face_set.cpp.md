@@ -801,9 +801,9 @@ Opening comment:
 - [[interval_math.h]] - `imports` [EXTRACTED]
 - [[near_of()]] - `contains` [EXTRACTED]
 - [[scratch_for()]] - `contains` [EXTRACTED]
-- [[sign_of()_1]] - `contains` [EXTRACTED]
+- [[sign_of()]] - `contains` [EXTRACTED]
 - [[try_edges()]] - `contains` [EXTRACTED]
-- [[vector_129]] - `imports` [EXTRACTED]
+- [[vector_155]] - `imports` [EXTRACTED]
 - [[vertex_sign()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

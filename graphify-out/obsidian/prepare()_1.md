@@ -1,12 +1,12 @@
 ---
-source_file: "bench/design_speed.cpp"
+source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 69"
-location: "L304"
+community: "Community 30"
+location: "L381"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_30
 ---
 
 # prepare()
@@ -14,52 +14,42 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[design_speed.cpp]] · [bench/design_speed.cpp:304](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:304)
+in [[kernel.cpp]] · [src/brep/kernel.cpp:381](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:381)
 
 ```cpp
-bool prepare(const std::string& file, std::size_t runs, unsigned threads, Case& c,
-             std::string& why) {
-  const std::size_t from = file.find_last_of("/\\") + 1;
-  c.name = file.substr(from, file.find(".shape", from) - from);
-  std::ifstream in(file, std::ios::binary);
-  const std::string text((std::istreambuf_iterator<char>(in)), std::istreambuf_iterator<char>());
-  fg::Diagnostics diagnostics;
-  why = "not a design";
-  if (!fg::graph::from_json(text, c.shape, diagnostics)) {
-    return false;
+bool prepare(const Surface& s, SurfaceGeom& out) {
+  out.kind = s.kind;
+  out.frame = s.frame;
+  out.r = out.big = out.k = 0.0;
+  const auto positive = [](double v) { return v > 0.0 && std::isfinite(v); };
+  switch (s.kind) {
+    case SurfaceKind::Plane:
+      return true;
+    case SurfaceKind::Sphere:
+    case SurfaceKind::Cylinder:
+      out.r = s.params[0];
+      return positive(out.r);
+    case SurfaceKind::Cone:
+      out.r = s.params[0];
+      // The one place a tangent is taken: once, when the solid is prepared. From here on the
+      // cone is the surface whose radius at height v is r + k v.
+      out.k = std::tan(s.params[1]);
+      return out.r >= 0.0 && std::isfinite(out.r) && s.params[1] > 0.0 && positive(out.k);
+    case SurfaceKind::Torus:
+      out.big = s.params[0];
+      out.r = s.params[1];
+      return positive(out.r) && std::isfinite(out.big) && out.big > out.r;
+    default:
+      return false;
   }
-  const auto program = fg::compile::compile(c.shape.graph, c.shape.root).program;
-  if (program == nullptr || !fg::compile::make_formula(*program, c.formula, why)) {
-    return false;
-  }
-  fg::compile::make_edges(*program, c.formula);
-  c.table = fg::boundary::build(*program);
-  if (c.table.solid == nullptr) {
-    why = c.table.why;
-    return false;
-  }
-  const auto bricks = fg::brep::build_bricks(c.table.solid, fg::brep::motion_options());
-  if (bricks == nullptr) {
-    why = "no bricks";
-    return false;
-  }
-  c.poses = passes(*bricks, runs / 2, false, threads);
-  std::vector<brick::Pose> rest = passes(*bricks, runs - runs / 2, true, threads);
-  for (brick::Pose& p : rest) {
-    p.run += static_cast<std::uint32_t>(runs / 2);
-  }
-  c.poses.insert(c.poses.end(), rest.begin(), rest.end());
-  return true;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Case_2]] - `references` [EXTRACTED]
-- [[compare()_4]] - `calls` [EXTRACTED]
-- [[design_speed.cpp]] - `contains` [EXTRACTED]
-- [[passes()]] - `calls` [EXTRACTED]
-- [[size_t_53]] - `references` [EXTRACTED]
-- [[string_108]] - `references` [EXTRACTED]
+- [[Surface_19]] - `references` [EXTRACTED]
+- [[SurfaceGeom]] - `references` [EXTRACTED]
+- [[TEST()_23]] - `calls` [INFERRED]
+- [[kernel.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_30

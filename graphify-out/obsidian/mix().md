@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 190"
+community: "Community 116"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_116
 ---
 
 # mix()
@@ -29,4 +29,4 @@ Control mix(const Control& a, const Control& b, double t) {
 - [[patch.cpp]] - `contains` [EXTRACTED]
 - [[to_pieces()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_116

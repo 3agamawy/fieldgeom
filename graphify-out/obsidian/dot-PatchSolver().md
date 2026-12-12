@@ -2,7 +2,7 @@
 source_file: "src/brep/patch.cpp"
 type: "code"
 community: "Community 153"
-location: "L627"
+location: "L626"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchSolver::PatchSolver` · in [[patch.cpp]] · [src/brep/patch.cpp:627](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:627)
+`fg::brep::PatchSolver::PatchSolver` · in [[patch.cpp]] · [src/brep/patch.cpp:626](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:626)
 
 ```cpp
   PatchSolver(const PatchFace& f, const Vec3& p, double limit, bool trimmed)

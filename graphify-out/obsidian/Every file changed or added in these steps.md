@@ -2,7 +2,7 @@
 source_file: "docs/reports/STEPS_1_TO_7.md"
 type: "document"
 community: "Community 143"
-location: "L260"
+location: "L278"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -27,7 +27,7 @@ tags:
 > **Added, the 70 case files of step #5:** `tests/data/shape_cases/good` (8),
 > `tests/data/shape_cases/refused` (53) and `tests/data/shape_cases/refused_by_reader` (9).
 
-Open in VS Code: [docs/reports/STEPS_1_TO_7.md:260](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/STEPS_1_TO_7.md:260)
+Open in VS Code: [docs/reports/STEPS_1_TO_7.md:278](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/STEPS_1_TO_7.md:278)
 <!-- context:end -->
 
 ## Connections

@@ -37,11 +37,11 @@ From [[testsCMakeLists.txt|tests/CMakeLists.txt]] · [tests/CMakeLists.txt:36-60
   shape_v1_test.cpp
   field_apart_test.cpp
   surface_golden_test.cpp
-  oracle_test.cpp
-  cli_test.cpp)
-target_link_libraries(fg_tests PRIVATE fieldgeom::fieldgeom fg_cli fg_service_lib GTest::gtest_main)
-target_include_directories(fg_tests PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/data ${PROJECT_SOURCE_DIR}/src/brep)
-target_compile_definitions(
+  view_test.cpp
+  curvature_test.cpp
+  export_test.cpp
+  scan_test.cpp
+  dfm_test.cpp
 ```
 <!-- context:end -->
 

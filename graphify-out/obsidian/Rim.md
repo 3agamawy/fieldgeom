@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/trim.cpp"
+source_file: "src/feature/recognise.cpp"
 type: "code"
-community: "Community 315"
-location: "L22"
+community: "Community 238"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_315
+  - community/Community_238
 ---
 
 # Rim
@@ -14,15 +14,27 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[trim.cpp]] · [src/brep/trim.cpp:22](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/trim.cpp:22)
+in [[recognise.cpp]] · [src/feature/recognise.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/recognise.cpp:65)
 
 ```cpp
-  // Arc: on a sphere. Tube and Rim: arcs on a torus, about the tube and about the axis.
-  enum class Kind : std::uint8_t { Ray, Ruling, Arc, Tube, Rim };
+struct Rim {
+  double w = 0.0;     // where on the axis
+  double span = 0.0;  // the angle its edges cover together
+  std::vector<std::uint32_t> edges;
+  std::vector<std::uint32_t> beyond;  // the faces on the other side
+};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Kind_1]] - `case_of` [EXTRACTED]
+- [[dot-end()]] - `references` [EXTRACTED]
+- [[Wall_1]] - `references` [EXTRACTED]
+- [[beyond]] - `defines` [EXTRACTED]
+- [[edges_3]] - `defines` [EXTRACTED]
+- [[recognise.cpp]] - `contains` [EXTRACTED]
+- [[span_43]] - `defines` [EXTRACTED]
+- [[uint32_t_45]] - `references` [EXTRACTED]
+- [[vector_68]] - `references` [EXTRACTED]
+- [[w_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_315
+#graphify/code #graphify/EXTRACTED #community/Community_238

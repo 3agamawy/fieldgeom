@@ -2,7 +2,7 @@
 source_file: "tests/cli_test.cpp"
 type: "code"
 community: "Community 234"
-location: "L53"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli_test.cpp]] · [tests/cli_test.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:53)
+in [[cli_test.cpp]] · [tests/cli_test.cpp:62](vscode://file/C:/Users/3agamawy/fieldgeom/tests/cli_test.cpp:62)
 
 ```cpp
 // A folder of its own for one test, empty at the start.
@@ -27,9 +27,9 @@ fs::path fresh_folder(const std::string& name) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_7]] - `calls` [EXTRACTED]
+- [[TEST()_6]] - `calls` [EXTRACTED]
 - [[cli_test.cpp]] - `contains` [EXTRACTED]
-- [[path_5]] - `references` [EXTRACTED]
-- [[string_59]] - `references` [EXTRACTED]
+- [[path_7]] - `references` [EXTRACTED]
+- [[string_62]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_234

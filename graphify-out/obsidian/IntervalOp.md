@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/gpu/interval_probe.h"
 type: "code"
-community: "Community 202"
+community: "Community 95"
 location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_202
+  - community/Community_95
 ---
 
 # IntervalOp
@@ -38,4 +38,4 @@ enum class IntervalOp : std::uint32_t { Add = 0, Sub = 1, Mul = 2, Div = 3, Sqrt
 - [[operands()]] - `references` [EXTRACTED]
 - [[probe()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_202
+#graphify/code #graphify/EXTRACTED #community/Community_95

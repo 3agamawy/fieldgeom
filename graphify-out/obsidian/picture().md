@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/test/browser.mjs"
 type: "code"
-community: "Community 112"
-location: "L77"
+community: "Community 444"
+location: "L80"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_112
+  - community/Community_444
 ---
 
 # picture()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[browser.mjs]] · [apps/web/test/browser.mjs:77](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs:77)
+in [[browser.mjs]] · [apps/web/test/browser.mjs:80](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs:80)
 
 ```text
 const picture = async (name) => {
@@ -26,8 +26,8 @@ const picture = async (name) => {
 
 ## Connections
 - [[browser.mjs]] - `contains` [EXTRACTED]
-- [[pause()]] - `calls` [EXTRACTED]
+- [[pause()_1]] - `calls` [EXTRACTED]
 - [[send()]] - `calls` [EXTRACTED]
 - [[until()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_112
+#graphify/code #graphify/EXTRACTED #community/Community_444

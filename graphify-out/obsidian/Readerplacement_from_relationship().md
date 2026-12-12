@@ -93,7 +93,7 @@ bool Reader::placement_from_relationship(Inst rr, std::uint32_t child_group,
 - [[dot-diag()]] - `calls` [EXTRACTED]
 - [[dot-follow()]] - `calls` [EXTRACTED]
 - [[dot-is()]] - `calls` [EXTRACTED]
-- [[dot-label()]] - `calls` [EXTRACTED]
+- [[dot-label()_1]] - `calls` [EXTRACTED]
 - [[dot-not_a_representation()]] - `calls` [EXTRACTED]
 - [[dot-placement_frame()]] - `calls` [EXTRACTED]
 - [[dot-rep_has_item()]] - `calls` [EXTRACTED]

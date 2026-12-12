@@ -2,7 +2,7 @@
 source_file: "python/fieldgeom/__init__.py"
 type: "rationale"
 community: "Community 32"
-location: "L105"
+location: "L106"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[__init__.py|python/fieldgeom/__init__.py]] · [python/fieldgeom/__init__.py:105-106](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:105)
+From [[__init__.py|python/fieldgeom/__init__.py]] · [python/fieldgeom/__init__.py:106-107](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:106)
 
 ```python
     """One record as the engine writes it in JSON: 16 hexadecimal digits."""

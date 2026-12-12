@@ -14,13 +14,13 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Tally_3]] - code - tests/bricks_test.cpp
+- [[Tally_4]] - code - tests/bricks_test.cpp
 - [[compare()]] - code - tests/bricks_test.cpp
 - [[in_gaps]] - code - tests/bricks_test.cpp
-- [[points_3]] - code - tests/bricks_test.cpp
+- [[points_6]] - code - tests/bricks_test.cpp
 - [[redone]] - code - tests/bricks_test.cpp
 - [[report()_1]] - code - tests/bricks_test.cpp
-- [[string_11]] - code
+- [[string_9]] - code
 - [[unknown_2]] - code - tests/bricks_test.cpp
 - [[used]] - code - tests/bricks_test.cpp
 - [[worst_bound]] - code - tests/bricks_test.cpp
@@ -38,9 +38,9 @@ SORT file.name ASC
 - 4 edges to [[_COMMUNITY_Community 48]]
 - 3 edges to [[_COMMUNITY_Community 225]]
 - 2 edges to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 246]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 
 ## Top bridge nodes
 - [[compare()]] - degree 7, connects to 4 communities
 - [[report()_1]] - degree 5, connects to 3 communities
-- [[Tally_3]] - degree 12, connects to 2 communities
+- [[Tally_4]] - degree 12, connects to 2 communities

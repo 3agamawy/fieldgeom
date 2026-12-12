@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "include/fieldgeom/view/cells.h"
 type: "code"
-community: "Community 45"
-location: "L79"
+community: "Community 246"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_246
 ---
 
 # note
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:79](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:79)
+in [[cells.h]] · [include/fieldgeom/view/cells.h:60](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/cells.h:60)
 
 ```cpp
-  std::string note;  // the intent, in words
+  std::uint64_t asked = 0;         // points the field was asked about
+  bool limited = false;            // more than CellOptions::most: there is no grid
+  std::string note;                // no grid: why
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Feature]] - `defines` [EXTRACTED]
+- [[SurfaceCells]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_246

@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "include/fieldgeom/graph/feature.h"
 type: "code"
-community: "Community 82"
-location: "L425"
+community: "Community 40"
+location: "L103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_40
 ---
 
 # list
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:425](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:425)
+in [[feature.h]] · [include/fieldgeom/graph/feature.h:103](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:103)
 
-```text
-  unsigned* list;
+```cpp
+  std::vector<Feature> list;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Again]] - `defines` [EXTRACTED]
+- [[Features]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_40

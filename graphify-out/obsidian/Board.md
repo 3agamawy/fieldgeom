@@ -41,11 +41,11 @@ struct Board {
 - [[look_at_designs()]] - `references` [EXTRACTED]
 - [[low_1]] - `defines` [EXTRACTED]
 - [[nearest_9]] - `defines` [EXTRACTED]
-- [[open_9]] - `defines` [EXTRACTED]
+- [[open_17]] - `defines` [EXTRACTED]
 - [[open_count]] - `defines` [EXTRACTED]
 - [[open_room]] - `defines` [EXTRACTED]
 - [[post()_2]] - `references` [EXTRACTED]
 - [[score_poses()]] - `references` [EXTRACTED]
-- [[unsure_3]] - `defines` [EXTRACTED]
+- [[unsure_5]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_82

@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[Refused_2]] - code - apps/service/service.cpp
 - [[runtime_error]] - code
-- [[status_7]] - code - apps/service/service.cpp
+- [[status_9]] - code - apps/service/service.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -26,7 +26,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 - 1 edge to [[_COMMUNITY_Community 122]]
 
 ## Top bridge nodes

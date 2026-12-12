@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Community 23"
-location: "L872"
+location: "L1006"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:872](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:872)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1006](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1006)
 
 ```python
 def cut_cone_solid(name, r0, height, d, zc):
@@ -66,11 +66,11 @@ def cut_cone_solid(name, r0, height, d, zc):
 - [[dot-v()]] - `calls` [INFERRED]
 - [[A cone, base radius r0 at z = 0 and apex at `height`, cut by two planes. The…]] - `rationale_for` [EXTRACTED]
 - [[Solid_3]] - `calls` [EXTRACTED]
-- [[dot()_4]] - `calls` [EXTRACTED]
+- [[dot()_7]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]
 - [[neg()]] - `calls` [EXTRACTED]
-- [[sub()]] - `calls` [EXTRACTED]
+- [[sub()_1]] - `calls` [EXTRACTED]
 - [[write_parts()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_23

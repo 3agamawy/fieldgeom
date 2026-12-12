@@ -35,7 +35,7 @@ MemoryUse CardBudget::use() const {
 <!-- context:end -->
 
 ## Connections
-- [[dot-memory()_2]] - `calls` [EXTRACTED]
+- [[dot-memory()_3]] - `calls` [EXTRACTED]
 - [[CardBudget]] - `method` [EXTRACTED]
 - [[MemoryUse_2]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]

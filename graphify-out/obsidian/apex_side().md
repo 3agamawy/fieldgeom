@@ -54,7 +54,7 @@ ApexSide apex_side(const Model& m, const FaceSet::Data& d,
         bool fits = box_distance(box, apex) > 0.0;
         for (const Vec3& p : points) {
           const Vec3 off = p - apex;
-          fits = fits && std::hypot(dot(off, f.x), dot(off, f.y)) > 1e-9 * (1.0 + norm(off));
+          fits = fits && hypot2(dot(off, f.x), dot(off, f.y)) > 1e-9 * (1.0 + norm(off));
           last = std::remainder(angle(p) - first, 2.0 * kPi);
           lo = std::min(lo, last);
           hi = std::max(hi, last);
@@ -105,16 +105,20 @@ ApexSide apex_side(const Model& m, const FaceSet::Data& d,
 - [[dot-run()_4]] - `calls` [EXTRACTED]
 - [[ApexSide]] - `references` [EXTRACTED]
 - [[Data_1]] - `references` [EXTRACTED]
-- [[Face_5]] - `references` [EXTRACTED]
-- [[Model_9]] - `references` [EXTRACTED]
+- [[Face_7]] - `references` [EXTRACTED]
+- [[Model_7]] - `references` [EXTRACTED]
 - [[SurfaceGeom]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[add_ellipse()]] - `calls` [INFERRED]
 - [[box_distance()]] - `calls` [INFERRED]
+- [[dot()_5]] - `calls` [INFERRED]
+- [[end_of()_2]] - `calls` [INFERRED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[grown()]] - `calls` [EXTRACTED]
-- [[hull()]] - `calls` [INFERRED]
-- [[uint32_t_17]] - `references` [EXTRACTED]
-- [[vector_27]] - `references` [EXTRACTED]
+- [[grown()_1]] - `calls` [EXTRACTED]
+- [[hypot2()]] - `calls` [INFERRED]
+- [[norm()_2]] - `calls` [INFERRED]
+- [[start_of()_1]] - `calls` [INFERRED]
+- [[uint32_t_22]] - `references` [EXTRACTED]
+- [[vector_28]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_151

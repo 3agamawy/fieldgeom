@@ -54,7 +54,7 @@ void read_bspline(Line& line, Model& m, Surface& s) {
 
 ## Connections
 - [[Line]] - `references` [EXTRACTED]
-- [[Model_23]] - `references` [EXTRACTED]
+- [[Model_22]] - `references` [EXTRACTED]
 - [[Surface_15]] - `references` [EXTRACTED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
 - [[knots_ok()]] - `calls` [EXTRACTED]

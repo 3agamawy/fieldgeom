@@ -1,11 +1,11 @@
 ---
 source_file: "docs/specs/P1.md"
 type: "document"
-community: "Community 173"
+community: "Community 73"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_173
+  - community/Community_73
 ---
 
 # specs/P1.md
@@ -218,4 +218,4 @@ verified.
 - [[U15 GATE 0 passed on 2026-12-03; approved covers ARCHITECTURE and the P1 and P2 pass criteria]] - `references` [EXTRACTED]
 - [[reportsP1]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_173
+#graphify/document #graphify/EXTRACTED #community/Community_73

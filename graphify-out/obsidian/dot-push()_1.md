@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/compile.cpp"
+source_file: "src/step/part21.cpp"
 type: "code"
-community: "Community 27"
-location: "L413"
+community: "Community 152"
+location: "L199"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_27
+  - community/Community_152
 ---
 
 # .push()
@@ -14,23 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:413](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:413)
+in [[part21.cpp]] · [src/step/part21.cpp:199](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/part21.cpp:199)
 
 ```cpp
-  Slot push(const Leaf& leaf) {
-    out_.leaves.push_back(leaf);
-    out_.tape.push_back(
-        {Op::Leaf, static_cast<std::uint32_t>(out_.leaves.size() - 1), 0, Interval(0.0)});
-    return {static_cast<std::uint32_t>(out_.tape.size() - 1), leaf.bounds};
-  }
+  void push(const Value& v) { stack_.push_back(v); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-face_set()]] - `calls` [EXTRACTED]
-- [[dot-primitive()]] - `calls` [EXTRACTED]
-- [[Leaf_15]] - `references` [EXTRACTED]
-- [[Lowering]] - `method` [EXTRACTED]
-- [[Slot_1]] - `references` [EXTRACTED]
+- [[dot-parse_binary()]] - `calls` [EXTRACTED]
+- [[dot-parse_enum()]] - `calls` [EXTRACTED]
+- [[dot-parse_number()]] - `calls` [EXTRACTED]
+- [[dot-parse_param()]] - `calls` [EXTRACTED]
+- [[dot-parse_string()]] - `calls` [EXTRACTED]
+- [[Parser_1]] - `method` [EXTRACTED]
+- [[Value]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_27
+#graphify/code #graphify/EXTRACTED #community/Community_152

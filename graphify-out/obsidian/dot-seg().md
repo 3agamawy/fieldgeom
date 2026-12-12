@@ -36,9 +36,9 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:339](vscode://file/C:
 - [[cylinder_solid()]] - `calls` [INFERRED]
 - [[frustum_solid()]] - `calls` [INFERRED]
 - [[rounded_cylinder_solid()]] - `calls` [INFERRED]
-- [[sub()]] - `calls` [EXTRACTED]
+- [[sub()_1]] - `calls` [EXTRACTED]
 - [[torus_piece_solid()]] - `calls` [INFERRED]
-- [[unit()_3]] - `calls` [EXTRACTED]
+- [[unit()_13]] - `calls` [EXTRACTED]
 - [[wedge_solid()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_23

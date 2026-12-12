@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/distance_class.h"
+source_file: "src/view/direct.cpp"
 type: "code"
-community: "Community 79"
-location: "L17"
+community: "Community 345"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_79
+  - community/Community_345
 ---
 
 # outside
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[distance_class.h]] · [include/fieldgeom/core/distance_class.h:17](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/distance_class.h:17)
+in [[direct.cpp]] · [src/view/direct.cpp:118](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/direct.cpp:118)
 
 ```cpp
-  DistanceKind outside = DistanceKind::Exact;
+  double t = 0.0;         // where the field is asked next
+  double leave = 0.0;     // the end of the run of full cells it is in
+  double outside = -1.0;  // the last place that was certainly outside. Below 0: none yet
 ```
 <!-- context:end -->
 
 ## Connections
-- [[DistanceClass]] - `defines` [EXTRACTED]
+- [[Walker]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/EXTRACTED #community/Community_345

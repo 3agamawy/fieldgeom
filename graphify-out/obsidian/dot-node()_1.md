@@ -25,6 +25,7 @@ tags:
 ## Connections
 - [[dot-key()_2]] - `calls` [INFERRED]
 - [[dot-op_id()]] - `calls` [EXTRACTED]
+- [[dot-record()]] - `calls` [INFERRED]
 - [[dot-write()_2]] - `calls` [INFERRED]
 - [[PatchId]] - `method` [EXTRACTED]
 - [[PatchTableindex()]] - `calls` [INFERRED]
@@ -32,12 +33,13 @@ tags:
 - [[describe()_3]] - `calls` [INFERRED]
 - [[design_face_json()]] - `calls` [INFERRED]
 - [[feature_json()]] - `calls` [INFERRED]
-- [[key()]] - `calls` [INFERRED]
+- [[key()_1]] - `calls` [INFERRED]
 - [[name()]] - `calls` [INFERRED]
 - [[patch_json()]] - `calls` [INFERRED]
 - [[put_face()]] - `calls` [INFERRED]
 - [[same_face()]] - `calls` [INFERRED]
+- [[status()]] - `calls` [INFERRED]
 - [[to_model()]] - `calls` [INFERRED]
-- [[uint64_t_44]] - `references` [EXTRACTED]
+- [[uint64_t_63]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_57

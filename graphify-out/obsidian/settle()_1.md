@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bricks_score.cpp"
+source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 29"
-location: "L177"
+community: "Community 20"
+location: "L190"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_20
 ---
 
 # settle()
@@ -14,30 +14,34 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_score.cpp]] · [src/brep/bricks_score.cpp:177](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_score.cpp:177)
+in [[curves.cpp]] · [src/boundary/curves.cpp:190](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.cpp:190)
 
 ```cpp
-std::size_t settle(const FaceSet& set, std::span<const Ball> body, const Poses& poses,
-                   float tolerance, std::span<Score> runs, std::span<const Open> open,
-                   unsigned threads) {
-  const Stand alone{&set, Frame3{}};
-  return settle(std::span(&alone, 1), body, poses, tolerance, runs, open, threads);
+// The point of both surfaces that lies in the plane through `from` across `t`.
+bool settle(const Carrier& a, const Carrier& b, const Vec3& from, const Vec3& t, Vec3& p) {
+  p = from;
+  for (int i = 0; i < 20; ++i) {
+    const double fa = value(a, p);
+    const double fb = value(b, p);
+    Vec3 step;
+    if (!solve(normal(a, p), normal(b, p), t, {-fa, -fb, dot(t, from - p)}, step)) return false;
+    p = p + step;
+    if (norm(step) < 1e-13 * (1.0 + norm(p))) return true;
+  }
+  return std::fabs(value(a, p)) < 1e-11 && std::fabs(value(b, p)) < 1e-11;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Ball]] - `references` [EXTRACTED]
-- [[FaceSet_15]] - `references` [EXTRACTED]
-- [[Open]] - `references` [EXTRACTED]
-- [[Poses_5]] - `references` [EXTRACTED]
-- [[Stand]] - `references` [EXTRACTED]
-- [[ask()_3]] - `calls` [EXTRACTED]
-- [[bricks_score.cpp]] - `contains` [EXTRACTED]
-- [[on_threads()]] - `calls` [EXTRACTED]
-- [[score()]] - `references` [EXTRACTED]
-- [[settle()_1]] - `calls` [EXTRACTED]
-- [[size_t_38]] - `references` [EXTRACTED]
-- [[span_23]] - `references` [EXTRACTED]
+- [[Carrier]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[curves.cpp]] - `contains` [EXTRACTED]
+- [[dot()_5]] - `calls` [INFERRED]
+- [[follow()]] - `calls` [EXTRACTED]
+- [[norm()_2]] - `calls` [INFERRED]
+- [[normal()]] - `calls` [EXTRACTED]
+- [[solve()]] - `calls` [EXTRACTED]
+- [[value()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_20

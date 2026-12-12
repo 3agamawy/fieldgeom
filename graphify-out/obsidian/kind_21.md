@@ -1,12 +1,12 @@
 ---
-source_file: "tests/reader_test.cpp"
+source_file: "include/fieldgeom/feature/recognise.h"
 type: "code"
-community: "Community 300"
-location: "L43"
+community: "Community 258"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_300
+  - community/Community_258
 ---
 
 # kind
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_test.cpp]] · [tests/reader_test.cpp:43](vscode://file/C:/Users/3agamawy/fieldgeom/tests/reader_test.cpp:43)
+in [[recognise.h]] · [include/fieldgeom/feature/recognise.h:73](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/recognise.h:73)
 
 ```cpp
-  const char* kind;
+  RoundKind kind = RoundKind::RoundWall;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[XGeo]] - `defines` [EXTRACTED]
+- [[RoundFeature]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_300
+#graphify/code #graphify/EXTRACTED #community/Community_258

@@ -2,7 +2,7 @@
 source_file: "src/brep/patch.cpp"
 type: "code"
 community: "Community 153"
-location: "L694"
+location: "L693"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchSolver::away` · in [[patch.cpp]] · [src/brep/patch.cpp:694](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:694)
+`fg::brep::PatchSolver::away` · in [[patch.cpp]] · [src/brep/patch.cpp:693](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:693)
 
 ```cpp
   double away(const Box3& b) const {
@@ -28,7 +28,7 @@ tags:
 
 ## Connections
 - [[dot-leaf()_4]] - `calls` [EXTRACTED]
-- [[dot-run()_14]] - `calls` [EXTRACTED]
+- [[dot-run()_18]] - `calls` [EXTRACTED]
 - [[dot-settle()_1]] - `calls` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[PatchSolver]] - `method` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "bench/harness.h"
+source_file: "include/fieldgeom/feature/recognise.h"
 type: "code"
-community: "Community 266"
-location: "L77"
+community: "Community 258"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_266
+  - community/Community_258
 ---
 
 # list
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[harness.h]] · [bench/harness.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.h:77)
+in [[recognise.h]] · [include/fieldgeom/feature/recognise.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/recognise.h:96)
 
 ```cpp
-  bool list = false;
+  std::vector<RoundFeature> list;  // by the lowest face number of each wall
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Options]] - `defines` [EXTRACTED]
+- [[RoundFeatures]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_266
+#graphify/code #graphify/EXTRACTED #community/Community_258

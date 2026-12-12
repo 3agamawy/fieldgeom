@@ -2,7 +2,7 @@
 source_file: "python/native.cpp"
 type: "code"
 community: "Community 85"
-location: "L231"
+location: "L242"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[native.cpp]] · [python/native.cpp:231](vscode://file/C:/Users/3agamawy/fieldgeom/python/native.cpp:231)
+in [[native.cpp]] · [python/native.cpp:242](vscode://file/C:/Users/3agamawy/fieldgeom/python/native.cpp:242)
 
 ```cpp
 // `frames`: twelve numbers for each scene around the part: its origin and its x, y and z axes.
@@ -51,7 +51,7 @@ FG_OUT void* fg_simulate(void* engine, void* part, void* const* around, const do
 - [[guarded()]] - `calls` [EXTRACTED]
 - [[lines()]] - `calls` [EXTRACTED]
 - [[native.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_84]] - `references` [EXTRACTED]
-- [[uint64_t_51]] - `references` [EXTRACTED]
+- [[uint32_t_108]] - `references` [EXTRACTED]
+- [[uint64_t_70]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_85

@@ -2,7 +2,7 @@
 source_file: "tests/service_test.cpp"
 type: "code"
 community: "Community 43"
-location: "L137"
+location: "L146"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service_test.cpp]] · [tests/service_test.cpp:137](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:137)
+in [[service_test.cpp]] · [tests/service_test.cpp:146](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:146)
 
 ```cpp
   Unpacked result(const std::string& job) {
@@ -30,7 +30,7 @@ in [[service_test.cpp]] · [tests/service_test.cpp:137](vscode://file/C:/Users/3
 - [[ServiceTest]] - `method` [EXTRACTED]
 - [[TEST_F()]] - `calls` [EXTRACTED]
 - [[Unpacked]] - `references` [EXTRACTED]
-- [[string_94]] - `references` [EXTRACTED]
+- [[string_113]] - `references` [EXTRACTED]
 - [[unpack()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/shapes.py"
 type: "rationale"
-community: "Community 47"
+community: "Community 377"
 location: "L60"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_377
 ---
 
 # A named number of a design. Pass it wherever a size is wanted.
@@ -24,4 +24,4 @@ From [[shapes.py|python/fieldgeom/shapes.py]] · [python/fieldgeom/shapes.py:60]
 ## Connections
 - [[Param_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_47
+#graphify/rationale #graphify/EXTRACTED #community/Community_377

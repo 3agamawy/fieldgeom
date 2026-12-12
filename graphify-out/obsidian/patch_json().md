@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/view_slices.cpp"
 type: "code"
-community: "Community 57"
+community: "Community 144"
 location: "L157"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_144
 ---
 
 # patch_json()
@@ -75,8 +75,8 @@ void patch_json(const api::Scene& scene, const eval::PatchId& p, JsonWriter& j) 
 - [[Graph]] - `references` [INFERRED]
 - [[JsonWriter]] - `references` [EXTRACTED]
 - [[PatchId]] - `references` [EXTRACTED]
-- [[Scene_5]] - `references` [EXTRACTED]
+- [[Scene_7]] - `references` [EXTRACTED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]
 - [[view_slices_json()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_144

@@ -1,12 +1,12 @@
 ---
 source_file: "python/test_shapes.py"
 type: "code"
-community: "Community 32"
+community: "Community 109"
 location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_109
 ---
 
 # whole()
@@ -28,4 +28,4 @@ def whole(text):
 - [[rebuilt()]] - `indirect_call` [INFERRED]
 - [[test_shapes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_109

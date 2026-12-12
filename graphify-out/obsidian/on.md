@@ -1,12 +1,12 @@
 ---
-source_file: ".github/workflows/linux.yml"
+source_file: "src/feature/edit.cpp"
 type: "code"
-community: "Community 189"
-location: "L5"
+community: "Community 172"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_189
+  - community/Community_172
 ---
 
 # on
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[linux.yml]] · [.github/workflows/linux.yml:5](vscode://file/C:/Users/3agamawy/fieldgeom/.github/workflows/linux.yml:5)
+in [[edit.cpp]] · [src/feature/edit.cpp:132](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/edit.cpp:132)
 
-```yaml
-on:
+```cpp
+  double on = 0.0;  // a point this near to the surface counts as on it, bound not counted
 ```
 <!-- context:end -->
 
 ## Connections
-- [[linux.yml]] - `contains` [EXTRACTED]
-- [[pull_request]] - `contains` [EXTRACTED]
-- [[push]] - `contains` [EXTRACTED]
+- [[Local]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_189
+#graphify/code #graphify/EXTRACTED #community/Community_172

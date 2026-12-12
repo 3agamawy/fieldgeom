@@ -2,7 +2,7 @@
 source_file: "src/brep/patch.cpp"
 type: "code"
 community: "Community 153"
-location: "L712"
+location: "L711"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchSolver::leaf` · in [[patch.cpp]] · [src/brep/patch.cpp:712](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:712)
+`fg::brep::PatchSolver::leaf` · in [[patch.cpp]] · [src/brep/patch.cpp:711](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:711)
 
 ```cpp
   void leaf(const PatchFace::Leaf& l) {
@@ -69,13 +69,13 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_14]] - `calls` [EXTRACTED]
+- [[dot-add()_15]] - `calls` [EXTRACTED]
 - [[dot-away()]] - `calls` [EXTRACTED]
 - [[dot-middle()_1]] - `calls` [EXTRACTED]
 - [[dot-room()_2]] - `calls` [EXTRACTED]
-- [[dot-run()_14]] - `calls` [EXTRACTED]
+- [[dot-run()_18]] - `calls` [EXTRACTED]
 - [[dot-settle()_1]] - `calls` [EXTRACTED]
-- [[Leaf_4]] - `references` [EXTRACTED]
+- [[Leaf_3]] - `references` [EXTRACTED]
 - [[PatchFace]] - `references` [INFERRED]
 - [[PatchSolver]] - `method` [EXTRACTED]
 

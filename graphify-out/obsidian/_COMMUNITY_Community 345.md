@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 18
 ---
 
 # Community 345
 
-**Members:** 7 nodes
+**Members:** 18 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,24 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[SideNode]] - code - bench/freeform_trial.h
-- [[band_4]] - code - bench/freeform_trial.h
-- [[child_6]] - code - bench/freeform_trial.h
-- [[count_13]] - code - bench/freeform_trial.h
-- [[first_10]] - code - bench/freeform_trial.h
-- [[hi_21]] - code - bench/freeform_trial.h
-- [[lo_22]] - code - bench/freeform_trial.h
+- [[Ray_5]] - code
+- [[Walker]] - code - src/view/direct.cpp
+- [[entry]] - code - src/view/direct.cpp
+- [[from_9]] - code - src/view/direct.cpp
+- [[from_spans]] - code - src/view/direct.cpp
+- [[hi_25]] - code - src/view/direct.cpp
+- [[kept_6]] - code - src/view/direct.cpp
+- [[leave]] - code - src/view/direct.cpp
+- [[lo_26]] - code - src/view/direct.cpp
+- [[lo_outside]] - code - src/view/direct.cpp
+- [[mode_2]] - code - src/view/direct.cpp
+- [[next_run()]] - code - src/view/direct.cpp
+- [[outside_3]] - code - src/view/direct.cpp
+- [[pixel]] - code - src/view/direct.cpp
+- [[start]] - code - src/view/direct.cpp
+- [[steps_5]] - code - src/view/direct.cpp
+- [[t_10]] - code - src/view/direct.cpp
+- [[to_6]] - code - src/view/direct.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,10 +41,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 245]]
-- 1 edge to [[_COMMUNITY_Community 277]]
-- 1 edge to [[_COMMUNITY_Community 343]]
-- 1 edge to [[_COMMUNITY_Community 92]]
+- 3 edges to [[_COMMUNITY_Community 211]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 1 edge to [[_COMMUNITY_Community 386]]
+- 1 edge to [[_COMMUNITY_Community 246]]
+- 1 edge to [[_COMMUNITY_Community 411]]
 
 ## Top bridge nodes
-- [[SideNode]] - degree 10, connects to 4 communities
+- [[Walker]] - degree 21, connects to 4 communities
+- [[next_run()]] - degree 4, connects to 3 communities

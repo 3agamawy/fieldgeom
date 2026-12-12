@@ -46,5 +46,7 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:357](vscode://file/C:
 - [[Finder]] - `method` [EXTRACTED]
 - [[Surface_1]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[dot()_5]] - `calls` [INFERRED]
+- [[norm()_2]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

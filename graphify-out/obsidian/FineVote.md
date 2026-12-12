@@ -62,7 +62,7 @@ struct FineVote {
 <!-- context:end -->
 
 ## Connections
-- [[dot-operator()()_6]] - `method` [EXTRACTED]
+- [[dot-operator()()_7]] - `method` [EXTRACTED]
 - [[Fine]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[brick_fine.h]] - `contains` [EXTRACTED]

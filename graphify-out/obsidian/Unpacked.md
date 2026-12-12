@@ -2,7 +2,7 @@
 source_file: "tests/service_test.cpp"
 type: "code"
 community: "Community 43"
-location: "L51"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service_test.cpp]] · [tests/service_test.cpp:51](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:51)
+in [[service_test.cpp]] · [tests/service_test.cpp:60](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:60)
 
 ```cpp
 // A finished result, taken apart.
@@ -39,10 +39,10 @@ struct Unpacked {
 - [[dot-meta()]] - `method` [EXTRACTED]
 - [[dot-result()_2]] - `references` [EXTRACTED]
 - [[JsonValue]] - `references` [EXTRACTED]
-- [[data_2]] - `defines` [EXTRACTED]
+- [[data_3]] - `defines` [EXTRACTED]
 - [[header_3]] - `defines` [EXTRACTED]
 - [[service_test.cpp]] - `contains` [EXTRACTED]
-- [[string_94]] - `references` [EXTRACTED]
+- [[string_113]] - `references` [EXTRACTED]
 - [[unpack()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

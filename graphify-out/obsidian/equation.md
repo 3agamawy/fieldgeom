@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/fingerprint.h"
 type: "code"
-community: "Community 30"
+community: "Community 432"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_432
 ---
 
 # equation
@@ -26,4 +26,4 @@ in [[brepfingerprint.h]] · [include/fieldgeom/brep/fingerprint.h:24](vscode://f
 ## Connections
 - [[Fingerprint]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_432

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 150"
-location: "L38"
+community: "Community 241"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_150
+  - community/Community_241
 ---
 
 # EngineConfig
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::EngineConfig` · in [[engine.h]] · [include/fieldgeom/api/engine.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:38)
+`fg::api::EngineConfig` · in [[engine.h]] · [include/fieldgeom/api/engine.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:43)
 
 ```cpp
 struct EngineConfig {
@@ -46,8 +46,8 @@ struct EngineConfig {
 - [[engine.h]] - `contains` [EXTRACTED]
 - [[gpu]] - `defines` [EXTRACTED]
 - [[gpu_memory]] - `defines` [EXTRACTED]
-- [[overlap_check]] - `defines` [EXTRACTED]
-- [[threads]] - `defines` [EXTRACTED]
-- [[uint64_t_25]] - `references` [EXTRACTED]
+- [[overlap_check_1]] - `defines` [EXTRACTED]
+- [[threads_2]] - `defines` [EXTRACTED]
+- [[uint64_t_31]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_150
+#graphify/code #graphify/EXTRACTED #community/Community_241

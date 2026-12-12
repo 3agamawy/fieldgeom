@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_patch.h"
+source_file: "src/query/curvature.cpp"
 type: "code"
-community: "Community 60"
-location: "L33"
+community: "Community 56"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_60
+  - community/Community_56
 ---
 
 # stretch
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_patch.h]] · [include/fieldgeom/brep/brick_patch.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_patch.h:33)
+in [[querycurvature.cpp]] · [src/query/curvature.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/src/query/curvature.cpp:35)
 
 ```cpp
-  float stretch;       // a step of 1 in the plane of the parameters is at most this long
+  double stretch = 1.0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Piece_2]] - `defines` [EXTRACTED]
+- [[Own]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_60
+#graphify/code #graphify/EXTRACTED #community/Community_56

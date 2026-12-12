@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 23"
+community: "Community 90"
 location: "L181"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_90
 ---
 
 # curve_param()
@@ -36,10 +36,10 @@ def curve_param(c, p):
 
 ## Connections
 - [[The parameter of the curve point nearest to p, by the conventions of…]] - `rationale_for` [EXTRACTED]
-- [[dot()_4]] - `calls` [EXTRACTED]
+- [[dot()_7]] - `calls` [EXTRACTED]
 - [[edge_range()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]
-- [[sub()]] - `calls` [EXTRACTED]
+- [[sub()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_90

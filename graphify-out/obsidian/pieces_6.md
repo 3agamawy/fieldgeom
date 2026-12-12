@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.h"
+source_file: "tests/bezier_test.cpp"
 type: "code"
-community: "Community 343"
-location: "L59"
+community: "Community 219"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_343
+  - community/Community_219
 ---
 
 # pieces
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.h]] · [bench/freeform_trial.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.h:59)
+in [[bezier_test.cpp]] · [tests/bezier_test.cpp:108](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bezier_test.cpp:108)
 
 ```cpp
-  std::vector<Piece> pieces;
+  PieceCurve pieces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Part_1]] - `defines` [EXTRACTED]
+- [[Ref]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_343
+#graphify/code #graphify/EXTRACTED #community/Community_219

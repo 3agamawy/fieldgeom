@@ -1,11 +1,11 @@
 ---
 type: community
-members: 28
+members: 24
 ---
 
 # Community 112
 
-**Members:** 28 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -19,15 +19,11 @@ Where its members come from:
 - [[choose()]] - code - apps/web/test/browser.mjs
 - [[click()]] - code - apps/web/test/browser.mjs
 - [[complaints]] - code - apps/web/test/browser.mjs
-- [[cutDone()]] - code - apps/web/test/browser.mjs
 - [[data]] - code - apps/web/test/browser.mjs
 - [[gpuShares()]] - code - apps/web/test/browser.mjs
-- [[has()]] - code - apps/web/test/browser.mjs
 - [[mouse()]] - code - apps/web/test/browser.mjs
 - [[open()]] - code - apps/web/test/browser.mjs
 - [[out_1]] - code - apps/web/test/browser.mjs
-- [[pause()]] - code - apps/web/test/browser.mjs
-- [[picture()]] - code - apps/web/test/browser.mjs
 - [[press()]] - code - apps/web/test/browser.mjs
 - [[profile_2]] - code - apps/web/test/browser.mjs
 - [[readout()]] - code - apps/web/test/browser.mjs
@@ -39,7 +35,7 @@ Where its members come from:
 - [[spot()]] - code - apps/web/test/browser.mjs
 - [[started()]] - code - apps/web/test/browser.mjs
 - [[times()_1]] - code - apps/web/test/browser.mjs
-- [[until()]] - code - apps/web/test/browser.mjs
+- [[triangles()]] - code - apps/web/test/browser.mjs
 - [[waiting]] - code - apps/web/test/browser.mjs
 - [[web]] - code - apps/web/test/browser.mjs
 
@@ -51,8 +47,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 7 edges to [[_COMMUNITY_Community 444]]
 - 1 edge to [[_COMMUNITY_Community 240]]
-- 1 edge to [[_COMMUNITY_Community 93]]
+- 1 edge to [[_COMMUNITY_Community 437]]
 
 ## Top bridge nodes
-- [[browser.mjs]] - degree 29, connects to 2 communities
+- [[browser.mjs]] - degree 30, connects to 3 communities
+- [[run()]] - degree 9, connects to 1 community
+- [[send()]] - degree 5, connects to 1 community

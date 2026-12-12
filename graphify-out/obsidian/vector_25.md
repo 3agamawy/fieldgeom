@@ -18,6 +18,6 @@ tags:
 
 ## Connections
 - [[codes()]] - `references` [EXTRACTED]
-- [[has()_1]] - `references` [EXTRACTED]
+- [[has()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_146

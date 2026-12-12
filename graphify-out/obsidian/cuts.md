@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 190"
+community: "Community 116"
 location: "L173"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_116
 ---
 
 # cuts
@@ -24,4 +24,4 @@ in [[patch.cpp]] · [src/brep/patch.cpp:173](vscode://file/C:/Users/3agamawy/fie
 ## Connections
 - [[Profile_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_116

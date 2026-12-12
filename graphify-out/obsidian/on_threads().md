@@ -35,6 +35,6 @@ void on_threads(unsigned parts, const F& work) {
 ## Connections
 - [[bricks_score.cpp]] - `contains` [EXTRACTED]
 - [[score()]] - `calls` [EXTRACTED]
-- [[settle()_1]] - `calls` [EXTRACTED]
+- [[settle()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

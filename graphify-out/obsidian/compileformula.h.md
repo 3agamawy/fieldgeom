@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/compile/formula.h"
 type: "code"
-community: "Community 225"
+community: "Community 294"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_294
 ---
 
 # compile/formula.h
@@ -109,11 +109,10 @@ Opening comment:
 - [[boundary_test.cpp]] - `imports` [EXTRACTED]
 - [[design_speed.cpp]] - `imports` [EXTRACTED]
 - [[formula.cpp]] - `imports` [EXTRACTED]
-- [[formula_edges.cpp]] - `imports` [EXTRACTED]
 - [[formula_gaps.cpp]] - `imports` [EXTRACTED]
 - [[primformula.h]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
-- [[string_122]] - `imports` [EXTRACTED]
-- [[vector_129]] - `imports` [EXTRACTED]
+- [[string_141]] - `imports` [EXTRACTED]
+- [[vector_155]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_294

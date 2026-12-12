@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 294"
+community: "Community 185"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_294
+  - community/Community_185
 ---
 
 # program.h
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/compile/program.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h) · 153 lines
+File [include/fieldgeom/compile/program.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h) · 160 lines
 
 Recent commits:
 
+- 2026-12-11 · `e7fd5d6b8` · Phase 1.5: three surface paths, scan read-outs, curvature, making checks, round features and their edits
 - 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-07 · `eea70728e` · Boundary: the faces, edges and corners of a designed part
 - 2026-12-05 · `f6b0b014f` · compile: the graph becomes leaves and a tape
@@ -33,7 +34,7 @@ Opening comment:
 // immutable: an edit of the graph compiles a new one.
 ```
 
-> [!abstract]- Full source (153 lines)
+> [!abstract]- Full source (160 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -46,6 +47,7 @@ Opening comment:
 > #include <cstdint>
 > #include <functional>
 > #include <memory>
+> #include <span>
 > #include <vector>
 >
 > #include "fieldgeom/core/diagnostic.h"
@@ -185,7 +187,13 @@ Opening comment:
 > };
 > // Lowers the graph under `root`, with the parameter values the graph holds now. Reports what
 > // validate reports, and also sizes that describe no shape and frames that are not rigid.
-> Compiled compile(const graph::Graph& graph, graph::NodeId root, const Resources& resources = {});
+> //
+> // `placements`: the placement table of an earlier compile of the same model
+> // (Program::instances). Its paths keep their numbers and new paths follow them, so the record of
+> // a face that an edit did not touch stays the same bit for bit, in every placement of an
+> // assembly. Empty: numbered from nothing, in the order the graph is walked.
+> Compiled compile(const graph::Graph& graph, graph::NodeId root, const Resources& resources = {},
+>                  std::span<const InstanceInfo> placements = {});
 >
 > }  // namespace fg::compile
 > ```
@@ -207,16 +215,26 @@ Opening comment:
 - [[Program]] - `contains` [EXTRACTED]
 - [[Resources]] - `contains` [EXTRACTED]
 - [[assembly_test.cpp]] - `imports` [EXTRACTED]
+- [[cells.h]] - `imports` [EXTRACTED]
 - [[compile.cpp]] - `imports` [EXTRACTED]
 - [[compileformula.h]] - `imports` [EXTRACTED]
 - [[compile_test.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
+- [[curvature_test.cpp]] - `imports` [EXTRACTED]
 - [[curve_edges_test.cpp]] - `imports` [EXTRACTED]
+- [[dfm.h]] - `imports` [EXTRACTED]
+- [[dfm_test.cpp]] - `imports` [EXTRACTED]
 - [[diagnostic.h]] - `imports` [EXTRACTED]
+- [[direct.h]] - `imports` [EXTRACTED]
 - [[distance_class.h]] - `imports` [EXTRACTED]
+- [[document.cpp]] - `imports` [EXTRACTED]
+- [[edit.h]] - `imports` [EXTRACTED]
+- [[edit_test.cpp]] - `imports` [EXTRACTED]
 - [[elements.h]] - `imports` [EXTRACTED]
 - [[eval_test.cpp]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
+- [[export.h]] - `imports` [EXTRACTED]
+- [[export_test.cpp]] - `imports` [EXTRACTED]
 - [[face.cpp]] - `imports` [EXTRACTED]
 - [[face_set_test.cpp]] - `imports` [EXTRACTED]
 - [[far_from_origin_test.cpp]] - `imports` [EXTRACTED]
@@ -234,14 +252,20 @@ Opening comment:
 - [[patch_of()]] - `contains` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
+- [[querycurvature.h]] - `imports` [EXTRACTED]
+- [[scan_test.cpp]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[seam_free_test.cpp]] - `imports` [EXTRACTED]
 - [[shape_fingerprint_test.cpp]] - `imports` [EXTRACTED]
 - [[shape_test.cpp]] - `imports` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `imports` [EXTRACTED]
+- [[span_45]] - `imports` [EXTRACTED]
+- [[spans.h]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[table.h]] - `imports` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]
-- [[vector_129]] - `imports` [EXTRACTED]
+- [[vector_155]] - `imports` [EXTRACTED]
+- [[view_test.cpp]] - `imports` [EXTRACTED]
+- [[witness.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_294
+#graphify/code #graphify/EXTRACTED #community/Community_185

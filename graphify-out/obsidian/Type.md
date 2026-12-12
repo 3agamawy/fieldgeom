@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json_value.h"
 type: "code"
-community: "Community 249"
-location: "L19"
+community: "Community 18"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_249
+  - community/Community_18
 ---
 
 # Type
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::JsonValue::Type` · in [[json_value.h]] · [include/fieldgeom/core/json_value.h:19](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:19)
+`fg::JsonValue::Type` · in [[json_value.h]] · [include/fieldgeom/core/json_value.h:21](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:21)
 
 ```cpp
   enum class Type : std::uint8_t { Null, Bool, Number, String, Array, Object };
@@ -23,13 +23,13 @@ tags:
 
 ## Connections
 - [[dot-member()]] - `references` [EXTRACTED]
-- [[Array_12]] - `case_of` [EXTRACTED]
+- [[Array_13]] - `case_of` [EXTRACTED]
 - [[Bool]] - `case_of` [EXTRACTED]
 - [[JsonValue]] - `defines` [EXTRACTED]
 - [[Null]] - `case_of` [EXTRACTED]
 - [[Number]] - `case_of` [EXTRACTED]
 - [[Object]] - `case_of` [EXTRACTED]
-- [[String_121]] - `case_of` [EXTRACTED]
+- [[String_139]] - `case_of` [EXTRACTED]
 - [[type_name()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_249
+#graphify/code #graphify/EXTRACTED #community/Community_18

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 190"
+community: "Community 116"
 location: "L338"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_116
 ---
 
 # keep_one_stretch()
@@ -98,16 +98,20 @@ const char* keep_one_stretch(const Model& m, const Face& face, const Vec3& o, co
     from = to;
   }
 ```
-*… 55 more lines: [src/brep/patch.cpp:335-469](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:335)*
+*… 54 more lines: [src/brep/patch.cpp:335-468](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:335)*
 <!-- context:end -->
 
 ## Connections
-- [[Face_11]] - `references` [EXTRACTED]
-- [[Model_20]] - `references` [EXTRACTED]
+- [[Face_3]] - `references` [EXTRACTED]
+- [[Model_3]] - `references` [EXTRACTED]
 - [[Profile_1]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[boundary_points()]] - `calls` [EXTRACTED]
+- [[cross()_4]] - `calls` [INFERRED]
+- [[dot()_5]] - `calls` [INFERRED]
 - [[from_revolution()]] - `calls` [EXTRACTED]
+- [[hypot2()]] - `calls` [INFERRED]
+- [[norm()_2]] - `calls` [INFERRED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_116

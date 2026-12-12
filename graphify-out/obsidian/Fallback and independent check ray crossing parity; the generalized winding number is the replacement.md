@@ -15,15 +15,12 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.3 Is a surface point inside the face?
-> - **Sphere and torus: the known places** come from the boundary point nearest to a probe. The
->   probe is on the left or the right of the edge there, and that says inside or outside. On a torus
->   this is used only closer to the boundary than 0.9 of the smaller of the tube's radius and the
->   hole's, where a ball touches the torus in one place only. (My own argument.) The probes on a
->   torus are twelve fixed places and a short step to either side of the middle of every edge, so
->   that a small patch is found wherever it lies.
-> - **Torus: any boundary.** When the face is no rectangle in the two angles, three rings are used:
->   circles round the axis at three fixed tube angles. A point is carried along its tube circle to a
->   ring and along the ring to a known place, and its side changes with every crossing on the way.
+> **As built in part 2d: edges on B-spline curves, hyperbolas and parabolas** (`DECISIONS.md`, E1 to
+> E12). Where a path's plane cuts such an edge is again a root of a polynomial on each Bezier piece.
+> A crossing is counted only when it is certain: one simple root, strictly inside a piece. A place
+> that is not certain is settled by the two ends of the stretch, whose sides of the plane give the
+> parity of all crossings, or the path answers undecided and another path is tried. Two things
+> changed with these edges:
 
 Open in VS Code: [docs/ARCHITECTURE.md:415](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:415)
 <!-- context:end -->

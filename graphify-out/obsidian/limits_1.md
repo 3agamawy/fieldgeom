@@ -23,6 +23,8 @@ tags:
 - [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[compile.cpp]] - `imports` [EXTRACTED]
 - [[core_test.cpp]] - `imports` [EXTRACTED]
+- [[dfm.cpp]] - `imports` [EXTRACTED]
+- [[direct.h]] - `imports` [EXTRACTED]
 - [[elements.cpp]] - `imports` [EXTRACTED]
 - [[face.cpp]] - `imports` [EXTRACTED]
 - [[face_set_build.cpp]] - `imports` [EXTRACTED]
@@ -49,6 +51,7 @@ tags:
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[service_test.cpp]] - `imports` [EXTRACTED]
 - [[shell_test.cpp]] - `imports` [EXTRACTED]
+- [[spans.cpp]] - `imports` [EXTRACTED]
 - [[surface.cpp]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 

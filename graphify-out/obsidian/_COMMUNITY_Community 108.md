@@ -30,7 +30,7 @@ Where its members come from:
 - [[import_text()]] - code - tests/spline_test.cpp
 - [[read_file()]] - code - tests/spline_test.cpp
 - [[replace_all()]] - code - tests/spline_test.cpp
-- [[string_4]] - code
+- [[string_2]] - code
 - [[text_1]] - code - tests/spline_test.cpp
 - [[text_2]] - code - tests/spline_test.cpp
 - [[uint64_t_2]] - code
@@ -45,12 +45,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_Community 344]]
+- 9 edges to [[_COMMUNITY_Community 80]]
 - 7 edges to [[_COMMUNITY_Community 70]]
 - 4 edges to [[_COMMUNITY_Community 50]]
-- 2 edges to [[_COMMUNITY_Community 246]]
+- 2 edges to [[_COMMUNITY_Community 28]]
 - 2 edges to [[_COMMUNITY_Community 193]]
-- 2 edges to [[_COMMUNITY_Community 129]]
+- 2 edges to [[_COMMUNITY_Community 59]]
 - 1 edge to [[_COMMUNITY_Community 376]]
 
 ## Top bridge nodes

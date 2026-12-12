@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch_ray.cpp"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 158"
-location: "L51"
+community: "Community 403"
+location: "L684"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_158
+  - community/Community_403
 ---
 
 # .run()
@@ -14,43 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchRay::run` · in [[patch_ray.cpp]] · [src/brep/patch_ray.cpp:51](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_ray.cpp:51)
+`fg::api::SimulateJob::Impl::run` · in [[engine.cpp]] · [src/api/engine.cpp:684](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:684)
 
 ```cpp
-  bool run(std::vector<PatchCrossing>& out) {
-    out.clear();
-    std::uint32_t stack[64];
-    int depth = 0;
-    if (!f_.nodes_.empty()) {
-      stack[depth++] = 0;
+  JobState run() {
+    SimulationResult out;
+    if (!simulator->run(simulation, threads, *this, out, failure)) {
+      return failure.empty() ? JobState::Cancelled : JobState::Failed;
     }
-    while (depth > 0) {
-      const PatchFace::Node& node = f_.nodes_[stack[--depth]];
-      if (!ray_may_meet(node.box, p_, way_, margin_)) {
-        continue;
-      }
-      if (node.child[0] == kNoIndex) {
-        for (std::uint32_t i = 0; i < node.count; ++i) {
-          const PatchFace::Leaf& l = f_.leaves_[node.first + i];
-          if (ray_may_meet(l.box, p_, way_, margin_) && !leaf(l, out)) {
-            return false;
-          }
-        }
-        continue;
-      }
-      stack[depth++] = node.child[1];
-      stack[depth++] = node.child[0];
-    }
-    return true;
+    result = std::move(out);
+    return JobState::Succeeded;
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-leaf()_3]] - `calls` [EXTRACTED]
-- [[PatchCrossing]] - `references` [EXTRACTED]
-- [[PatchRay]] - `method` [EXTRACTED]
-- [[ray_may_meet()]] - `calls` [INFERRED]
-- [[vector_32]] - `references` [EXTRACTED]
+- [[dot-run()_13]] - `calls` [EXTRACTED]
+- [[JobState]] - `references` [EXTRACTED]
+- [[SimulateJobImpl]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_158
+#graphify/code #graphify/EXTRACTED #community/Community_403

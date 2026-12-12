@@ -37,8 +37,8 @@ struct Status {
 - [[featurecheck.h]] - `contains` [EXTRACTED]
 - [[remedy]] - `defines` [EXTRACTED]
 - [[state_6]] - `defines` [EXTRACTED]
-- [[string_7]] - `references` [EXTRACTED]
-- [[vector_7]] - `references` [EXTRACTED]
+- [[string_5]] - `references` [EXTRACTED]
+- [[vector_4]] - `references` [EXTRACTED]
 - [[what]] - `defines` [EXTRACTED]
 - [[where]] - `defines` [EXTRACTED]
 

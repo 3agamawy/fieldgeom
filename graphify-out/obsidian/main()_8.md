@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "tools/express_attrs.py"
 type: "code"
-community: "Community 317"
-location: "L1865"
+community: "Community 389"
+location: "L216"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_317
+  - community/Community_389
 ---
 
 # main()
@@ -14,31 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1865](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1865)
+in [[express_attrs.py]] · [tools/express_attrs.py:216](vscode://file/C:/Users/3agamawy/fieldgeom/tools/express_attrs.py:216)
 
 ```python
-def main(argv):
-    if len(argv) != 2:
-        sys.exit('usage: gen_step_fixtures.py <output directory>')
-    os.makedirs(argv[1], exist_ok=True)
-    out = Out(argv[1])
-    write_parts(out)
-    write_assembly(out, 'assembly_nauo.stp', 'nauo')
-    write_assembly(out, 'assembly_mapped.stp', 'mapped')
-    write_assembly(out, 'assembly_swapped.stp', 'nauo', swapped=True)
-    write_assembly(out, 'assembly_cycle.stp', 'nauo', cycle=True)
-    out.finish()
-    print('%d files written to %s' % (out.count, argv[1]))
+def main():
+    if len(sys.argv) < 3 or sys.argv[1] not in ('show', 'check'):
+        print(__doc__)
+        return 2
+    return cmd_show(sys.argv[2:]) if sys.argv[1] == 'show' else cmd_check(sys.argv[2:])
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-finish()_5]] - `calls` [INFERRED]
-- [[Out]] - `calls` [EXTRACTED]
-- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[os]] - `calls` [EXTRACTED]
-- [[sys]] - `calls` [EXTRACTED]
-- [[write_assembly()]] - `calls` [EXTRACTED]
-- [[write_parts()]] - `calls` [EXTRACTED]
+- [[cmd_check()]] - `calls` [EXTRACTED]
+- [[cmd_show()]] - `calls` [EXTRACTED]
+- [[express_attrs.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_317
+#graphify/code #graphify/EXTRACTED #community/Community_389

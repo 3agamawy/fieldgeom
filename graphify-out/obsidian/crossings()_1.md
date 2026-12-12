@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bezier.cpp"
+source_file: "tests/service_test.cpp"
 type: "code"
-community: "Community 6"
-location: "L977"
+community: "Community 43"
+location: "L358"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_43
 ---
 
 # crossings()
@@ -14,46 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.cpp]] · [src/brep/bezier.cpp:977](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:977)
+in [[service_test.cpp]] · [tests/service_test.cpp:358](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:358)
 
 ```cpp
-void crossings(const PieceCurve& c, const IVec3& a, const IVec3& m, std::vector<Crossing>& out) {
-  out.clear();
-  thread_local std::vector<Zero> zeros;
-  const auto count = static_cast<std::uint32_t>(c.pieces.size());
-  for (std::uint32_t index = 0; index < count; ++index) {
-    const Piece& piece = c.pieces[index];
-    // A piece whose box is clear of the plane does not meet it.
-    const Interval side = dot(IVec3(piece.box) - a, m);
-    if (side.lo() > 0.0 || side.hi() < 0.0) {
-      continue;
-    }
-    // The height above the plane, times the weight, is a polynomial of the piece's degree.
-    const int n = static_cast<int>(piece.degree);
-    Interval height[kTop + 1];
-    for (int j = 0; j <= n; ++j) {
-      const IVec3& x = c.xyz[piece.first + static_cast<std::uint32_t>(j)];
-      const Interval& w = c.w[piece.first + static_cast<std::uint32_t>(j)];
-      height[j] = dot(piece.rational ? x - w * a : x - a, m);
-    }
-    isolate(height, n, zeros);
-    for (const Zero& z : zeros) {
-      out.push_back({point_at(c, index, Interval(z.lo, z.hi)), z.simple, index});
-    }
+std::size_t crossings(const JsonValue& view) {
+  std::size_t n = 0;
+  for (const JsonValue& d : view.get("field")->get("diagnostics")->items) {
+    n += d.get("code")->text == "face_set.crossing" ? 1 : 0;
   }
+  return n;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-hi()]] - `calls` [INFERRED]
-- [[dot-lo()]] - `calls` [INFERRED]
-- [[Crossing_4]] - `references` [EXTRACTED]
-- [[IVec3]] - `references` [EXTRACTED]
-- [[PieceCurve]] - `references` [EXTRACTED]
-- [[bezier.cpp]] - `contains` [EXTRACTED]
-- [[isolate()]] - `calls` [EXTRACTED]
-- [[point_at()_4]] - `calls` [EXTRACTED]
-- [[vector_110]] - `references` [EXTRACTED]
+- [[dot-get()_6]] - `calls` [EXTRACTED]
+- [[JsonValue]] - `references` [EXTRACTED]
+- [[TEST_F()]] - `calls` [EXTRACTED]
+- [[service_test.cpp]] - `contains` [EXTRACTED]
+- [[size_t_53]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_43

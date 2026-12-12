@@ -52,10 +52,10 @@ std::string written_there(const std::string& text, std::size_t& moved) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_38]] - `calls` [EXTRACTED]
+- [[TEST()_45]] - `calls` [EXTRACTED]
 - [[far_from_origin_test.cpp]] - `contains` [EXTRACTED]
 - [[real()_1]] - `calls` [EXTRACTED]
-- [[size_t_52]] - `references` [EXTRACTED]
-- [[string_107]] - `references` [EXTRACTED]
+- [[size_t_60]] - `references` [EXTRACTED]
+- [[string_128]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_67

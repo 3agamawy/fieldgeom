@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/bezier.h"
 type: "code"
-community: "Community 219"
+community: "Community 408"
 location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_219
+  - community/Community_408
 ---
 
 # ShortArc
@@ -37,17 +37,17 @@ struct ShortArc {
 - [[Box3]] - `references` [EXTRACTED]
 - [[Link]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[axis_3]] - `defines` [EXTRACTED]
+- [[axis_4]] - `defines` [EXTRACTED]
 - [[bezier.h]] - `contains` [EXTRACTED]
-- [[box_13]] - `defines` [EXTRACTED]
-- [[centre_1]] - `defines` [EXTRACTED]
-- [[from_3]] - `defines` [EXTRACTED]
-- [[off_4]] - `defines` [EXTRACTED]
+- [[box_19]] - `defines` [EXTRACTED]
+- [[centre_7]] - `defines` [EXTRACTED]
+- [[from_10]] - `defines` [EXTRACTED]
+- [[off_7]] - `defines` [EXTRACTED]
 - [[on_stand_in()]] - `references` [EXTRACTED]
-- [[radius_2]] - `defines` [EXTRACTED]
+- [[radius_11]] - `defines` [EXTRACTED]
 - [[short_arc()]] - `references` [EXTRACTED]
-- [[to_2]] - `defines` [EXTRACTED]
+- [[to_7]] - `defines` [EXTRACTED]
 - [[to_stand_in()]] - `references` [EXTRACTED]
-- [[turn_4]] - `defines` [EXTRACTED]
+- [[turn_6]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_219
+#graphify/code #graphify/EXTRACTED #community/Community_408

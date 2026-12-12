@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 65"
+community: "Community 136"
 location: "L1231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_65
+  - community/Community_136
 ---
 
 # BrickEngine::empty()
@@ -35,7 +35,7 @@ std::unique_ptr<BrickEngine> BrickEngine::empty(std::string& why, int device) {
 - [[BrickEngine]] - `method` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 - [[card_there()]] - `calls` [EXTRACTED]
-- [[string_106]] - `references` [EXTRACTED]
-- [[unique_ptr_17]] - `references` [EXTRACTED]
+- [[string_18]] - `references` [EXTRACTED]
+- [[unique_ptr]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_65
+#graphify/code #graphify/EXTRACTED #community/Community_136

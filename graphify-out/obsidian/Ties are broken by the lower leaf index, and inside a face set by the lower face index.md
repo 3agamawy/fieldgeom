@@ -17,13 +17,10 @@ tags:
 **Why:** Makes the winner, the patch id and the gradient deterministic
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.10 Freeform faces (P5)
-> **One kind of surface.** Every freeform surface is turned into a grid of Bezier patches, with
-> weights where it has them. A B-spline surface is cut at its knots. A surface of linear extrusion is
-> its profile times a line. A surface of revolution is four quarter arcs times its profile. All three
-> are the same surface as the file's, up to rounding. An endless surface is cut at the box of the
-> face's boundary. A profile that meets its axis is cut there.
+> A trimmed B-spline face has no closed formula for its nearest point. As built in item 3
+> (`brep/patch.h`, `src/brep/patch.cpp`, `src/brep/patch_trim.cpp`, report: `reports/FREEFORM.md`):
 
-Open in VS Code: [docs/ARCHITECTURE.md:623](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:623)
+Open in VS Code: [docs/ARCHITECTURE.md:624](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:624)
 <!-- context:end -->
 
 ## Connections

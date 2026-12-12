@@ -1,8 +1,8 @@
 ---
-source_file: "bench/freeform_trial.cu"
+source_file: "bench/freeform_trial.cpp"
 type: "code"
 community: "Community 92"
-location: "L377"
+location: "L369"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[freeform_trial.cu]] · [bench/freeform_trial.cu:377](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:377)
+[bench/freeform_trial.cpp:369](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:369)
 
-```text
+```cpp
 using Clock = std::chrono::steady_clock;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[freeform_trial.cu]] - `contains` [EXTRACTED]
+- [[freeform_trial.cpp_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_92

@@ -17,6 +17,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[make_reference_evaluator()]] - `references` [EXTRACTED]
+- [[Bench]] - `references` [EXTRACTED]
+- [[Direct]] - `references` [EXTRACTED]
+- [[Mesh]] - `references` [EXTRACTED]
+- [[Points_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_313

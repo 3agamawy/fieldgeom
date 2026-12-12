@@ -1,12 +1,12 @@
 ---
-source_file: "tests/face_set_test.cpp"
+source_file: "include/fieldgeom/view/witness.h"
 type: "code"
-community: "Community 175"
-location: "L54"
+community: "Community 138"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_175
+  - community/Community_138
 ---
 
 # tolerance
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set_test.cpp]] · [tests/face_set_test.cpp:54](vscode://file/C:/Users/3agamawy/fieldgeom/tests/face_set_test.cpp:54)
+in [[witness.h]] · [include/fieldgeom/view/witness.h:100](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/witness.h:100)
 
 ```cpp
-  double tolerance = 0.0;
+  std::vector<Witness> points;  // in the order of their cells
+  std::vector<Cell> open;       // cells without a witness, sorted
+  double tolerance = 0.0;       // the one that was used
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Loaded]] - `defines` [EXTRACTED]
+- [[WitnessCache]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_175
+#graphify/code #graphify/EXTRACTED #community/Community_138

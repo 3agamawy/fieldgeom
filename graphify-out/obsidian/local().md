@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/kernel.cpp"
+source_file: "src/feature/edit.cpp"
 type: "code"
-community: "Community 322"
-location: "L15"
+community: "Community 172"
+location: "L135"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_172
 ---
 
 # local()
@@ -14,27 +14,29 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.cpp]] · [src/brep/kernel.cpp:15](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:15)
+in [[edit.cpp]] · [src/feature/edit.cpp:135](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/edit.cpp:135)
 
 ```cpp
-// A point in the frame's own coordinates. The frame is taken to be orthonormal, which the
-// reader's frames are to within rounding (FaceSet covers that rounding in its bound).
-IVec3 local(const Frame3& f, const IVec3& p) {
-  const IVec3 d = p - IVec3(f.origin);
-  return {dot(d, IVec3(f.x)), dot(d, IVec3(f.y)), dot(d, IVec3(f.z))};
+Local local(const graph::Shape& shape, NodeId root, const compile::Resources& resources) {
+  Local out;
+  out.program = compile::compile(shape.graph, root, resources).program;
+  if (out.program != nullptr) {
+    const Box3& b = out.program->bounds;
+    const double size = norm(b.hi - b.lo);
+    out.on = 1e-9 * (1.0 + (std::isfinite(size) ? size : 1.0));
+  }
+  return out;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Frame3]] - `references` [EXTRACTED]
-- [[IVec3]] - `references` [EXTRACTED]
-- [[foot()_3]] - `calls` [EXTRACTED]
-- [[kernel.cpp]] - `contains` [EXTRACTED]
-- [[nearest_on_circle()]] - `calls` [EXTRACTED]
-- [[nearest_on_ellipse()]] - `calls` [EXTRACTED]
-- [[nearest_on_line()]] - `calls` [EXTRACTED]
-- [[normal_at()]] - `calls` [EXTRACTED]
-- [[ray_hits()]] - `calls` [EXTRACTED]
+- [[Local]] - `references` [EXTRACTED]
+- [[NodeId]] - `references` [EXTRACTED]
+- [[Resources]] - `references` [EXTRACTED]
+- [[Shape_7]] - `references` [EXTRACTED]
+- [[edit.cpp]] - `contains` [EXTRACTED]
+- [[norm()_2]] - `calls` [INFERRED]
+- [[status()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/Community_172

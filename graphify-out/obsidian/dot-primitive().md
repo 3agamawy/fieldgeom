@@ -2,7 +2,7 @@
 source_file: "src/compile/compile.cpp"
 type: "code"
 community: "Community 27"
-location: "L323"
+location: "L329"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:323](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:323)
+in [[compile.cpp]] · [src/compile/compile.cpp:329](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:329)
 
 ```cpp
   Slot primitive(const Node& n, const Context& ctx) {
@@ -46,12 +46,12 @@ in [[compile.cpp]] · [src/compile/compile.cpp:323](vscode://file/C:/Users/3agam
 - [[dot-error()]] - `calls` [EXTRACTED]
 - [[dot-instance_of()]] - `calls` [EXTRACTED]
 - [[dot-lower()]] - `calls` [EXTRACTED]
-- [[dot-push()_1]] - `calls` [EXTRACTED]
+- [[dot-push()_2]] - `calls` [EXTRACTED]
 - [[dot-sizes()]] - `calls` [EXTRACTED]
 - [[dot-world_box()]] - `calls` [EXTRACTED]
 - [[Context_1]] - `references` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
-- [[Node_17]] - `references` [EXTRACTED]
+- [[Node_20]] - `references` [EXTRACTED]
 - [[Slot_1]] - `references` [EXTRACTED]
 - [[describe()_1]] - `calls` [EXTRACTED]
 - [[finish_placement()]] - `calls` [EXTRACTED]

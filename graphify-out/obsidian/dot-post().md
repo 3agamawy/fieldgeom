@@ -2,7 +2,7 @@
 source_file: "tests/service_test.cpp"
 type: "code"
 community: "Community 43"
-location: "L92"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service_test.cpp]] · [tests/service_test.cpp:92](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:92)
+in [[service_test.cpp]] · [tests/service_test.cpp:101](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:101)
 
 ```cpp
   std::string post(const std::string& path, const std::string& body, int expect = 200) {
@@ -28,9 +28,12 @@ in [[service_test.cpp]] · [tests/service_test.cpp:92](vscode://file/C:/Users/3a
 <!-- context:end -->
 
 ## Connections
+- [[dot-edit()_1]] - `calls` [EXTRACTED]
 - [[dot-load()_2]] - `calls` [EXTRACTED]
+- [[dot-load_text()]] - `calls` [EXTRACTED]
+- [[dot-probe()_3]] - `calls` [EXTRACTED]
 - [[ServiceTest]] - `method` [EXTRACTED]
 - [[TEST_F()]] - `calls` [EXTRACTED]
-- [[string_94]] - `references` [EXTRACTED]
+- [[string_113]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_43

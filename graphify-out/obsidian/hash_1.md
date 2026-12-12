@@ -1,12 +1,12 @@
 ---
-source_file: "tests/surface_golden_test.cpp"
+source_file: "include/fieldgeom/graph/graph.h"
 type: "code"
-community: "Community 294"
-location: "L72"
+community: "Community 278"
+location: "L58"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_294
+  - community/Community_278
 ---
 
 # hash
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface_golden_test.cpp]] · [tests/surface_golden_test.cpp:72](vscode://file/C:/Users/3agamawy/fieldgeom/tests/surface_golden_test.cpp:72)
+in [[graph.h]] · [include/fieldgeom/graph/graph.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/graph.h:58)
 
 ```cpp
-  const char* hash;
+  std::array<std::uint8_t, 32> hash{};
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Golden]] - `defines` [EXTRACTED]
+- [[ResourceId]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_294
+#graphify/code #graphify/EXTRACTED #community/Community_278

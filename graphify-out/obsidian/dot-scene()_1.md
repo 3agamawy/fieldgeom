@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/service.cpp"
+source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 122"
-location: "L113"
+community: "Community 167"
+location: "L158"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_167
 ---
 
 # .scene()
@@ -14,23 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:113](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:113)
+`fg::api::LoadJob::scene` · in [[engine.h]] · [include/fieldgeom/api/engine.h:158](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:158)
 
 ```cpp
-  std::shared_ptr<const api::Scene> scene() {
-    if (load->progress().state != api::JobState::Succeeded) throw Refused(409, "not loaded");
-    const std::lock_guard<std::mutex> lock(mutex);
-    load->wait();
-    return load->scene();
-  }
+  // After wait(): the scene. Null unless the job succeeded. A scene whose file holds nothing
+  // that can be evaluated is still a scene: its diagnostics say why it has no program.
+  std::shared_ptr<const Scene> scene() const;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-Refused()]] - `calls` [EXTRACTED]
-- [[dot-solid()_2]] - `calls` [EXTRACTED]
-- [[Model_2]] - `method` [EXTRACTED]
-- [[Scene_3]] - `references` [EXTRACTED]
-- [[shared_ptr_2]] - `references` [EXTRACTED]
+- [[LoadJob]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_167

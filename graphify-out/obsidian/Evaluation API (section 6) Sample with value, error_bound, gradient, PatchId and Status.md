@@ -14,17 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.10 Freeform faces (P5)
-> - The control points give a box and a plane that bound the distance to a piece from below. A place
->   found on the surface by a few Newton steps bounds it from above.
-> - Around its nearest place the squared distance minus a constant is itself a polynomial. When the
->   second differences of its control values prove it convex, the piece has one low point. If that
->   point lies in the face, the piece is done. If it lies outside, the piece's nearest place is on the
->   face's boundary, which the edges answer.
-> - Where neither holds, cutting goes on until the two bounds are within 5e-5 mm. The search stops
->   after 4,000 cuts and then says how far it got: the answer's error bound is what is left.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 13. The web application › 13.2 Rendering, picking and what the browser computes
+> - **Cross-sections.** The engine evaluates the field on a grid in the section plane and sends
+>   value, error bound and patch id per sample. The browser maps them to colours.
 
-Open in VS Code: [docs/ARCHITECTURE.md:629](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:629)
+Open in VS Code: [docs/ARCHITECTURE.md:1481](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1481)
 <!-- context:end -->
 
 ## Connections

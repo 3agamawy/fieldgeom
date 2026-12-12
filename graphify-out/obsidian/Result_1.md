@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 32"
-location: "L230"
+community: "Community 188"
+location: "L245"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_188
 ---
 
 # Result
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[__init__.py]] · [python/fieldgeom/__init__.py:230](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:230)
+in [[__init__.py]] · [python/fieldgeom/__init__.py:245](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:245)
 
 ```python
 class Result:
@@ -75,10 +75,10 @@ class Result:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_8]] - `method` [EXTRACTED]
+- [[dot-__init__()_2]] - `method` [EXTRACTED]
 - [[dot-clear()]] - `method` [EXTRACTED]
 - [[dot-simulate()_2]] - `calls` [EXTRACTED]
 - [[Scores of simulated motions. Every array is (versions, motions). clearance the…]] - `rationale_for` [EXTRACTED]
 - [[__init__.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_188

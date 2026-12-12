@@ -2,7 +2,7 @@
 source_file: "docs/ROADMAP.md"
 type: "document"
 community: "Community 292"
-location: "L970"
+location: "L1321"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -65,7 +65,7 @@ tags:
 > - **Implemented & Measured:** parameters have names and can be changed by command. 1,000 versions
 >   of a design are evaluated in one call from Python ([[SIMULATE|reports/SIMULATE.md]]).
 >   No derivative with respect to a parameter is computed.
-> - **Draws on:** Fayolle and Maltsev 2025 ([[REFERENCES_1|REFERENCES.md]]), read on 2026-12-10. It
+> - **Draws on:** Fayolle and Maltsev 2025 (REFERENCES.md (`docs/REFERENCES.md`)), read on 2026-12-10. It
 >   confirms that derivatives in space and derivatives by parameter are separate things. Three
 >   points for this step: the paper uses POSITIVE inside, the opposite of ours. Its fit minimises the
 >   squared value of the field, which is a distance only for a true distance function, so the
@@ -76,14 +76,15 @@ tags:
 > **#22. Meshes with a certified tolerance, and selective analytic STEP export**
 >
 >
-> *… 18 more lines in the source.*
+> *… 70 more lines in the source.*
 
-Open in VS Code: [docs/ROADMAP.md:970](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:970)
+Open in VS Code: [docs/ROADMAP.md:1321](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md:1321)
 <!-- context:end -->
 
 ## Connections
 - [[21. Derivatives by parameter, and Reynolds transport boundary integrals]] - `contains` [EXTRACTED]
 - [[22. Meshes with a certified tolerance, and selective analytic STEP export]] - `contains` [EXTRACTED]
+- [[28. A code for each feature, on designs and on imported parts]] - `contains` [EXTRACTED]
 - [[Q1. CAD application]] - `contains` [EXTRACTED]
 - [[Q2. CAM application]] - `contains` [EXTRACTED]
 - [[Q3. Output post-processors and G-code]] - `contains` [EXTRACTED]

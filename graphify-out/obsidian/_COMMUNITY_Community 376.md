@@ -15,8 +15,8 @@ Where its members come from:
 
 ## Members
 - [[Fault]] - code - tests/spline_test.cpp
-- [[at_28]] - code - tests/spline_test.cpp
-- [[code_6]] - code - tests/spline_test.cpp
+- [[at_26]] - code - tests/spline_test.cpp
+- [[code_5]] - code - tests/spline_test.cpp
 - [[name_36]] - code - tests/spline_test.cpp
 - [[written_1]] - code - tests/spline_test.cpp
 
@@ -29,7 +29,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_Community 108]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 80]]
 
 ## Top bridge nodes
 - [[Fault]] - degree 6, connects to 2 communities

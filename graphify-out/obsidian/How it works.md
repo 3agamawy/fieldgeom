@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/FORMULA.md"
 type: "document"
-community: "Community 333"
+community: "Community 84"
 location: "L42"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_333
+  - community/Community_84
 ---
 
 # How it works
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[FORMULA_15|docs/reports/FORMULA.md]] › The formula of a design on the GPU
+> [!quote] `docs/reports/FORMULA.md` › The formula of a design on the GPU
 > **How it works**
 >
 > - The design becomes a list of simple shapes. The GPU works out all of them at each point, in
@@ -33,4 +33,4 @@ Open in VS Code: [docs/reports/FORMULA.md:42](vscode://file/C:/Users/3agamawy/fi
 ## Connections
 - [[The formula of a design on the GPU]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_333
+#graphify/document #graphify/EXTRACTED #community/Community_84

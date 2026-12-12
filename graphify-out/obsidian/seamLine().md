@@ -29,7 +29,7 @@ export function seamLine(s: Seam, part?: string): string {
 <!-- context:end -->
 
 ## Connections
-- [[Report()]] - `calls` [EXTRACTED]
+- [[Prints()]] - `calls` [EXTRACTED]
 - [[look.test.ts]] - `imports` [EXTRACTED]
 - [[look.ts]] - `contains` [EXTRACTED]
 - [[panels.tsx]] - `imports` [EXTRACTED]

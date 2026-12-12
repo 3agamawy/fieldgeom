@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 168"
+community: "Community 9"
 location: "L619"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_168
+  - community/Community_9
 ---
 
 # MinRange and MaxRange take a contiguous run of leaves (assembly occurrences, stock moves)
@@ -14,13 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 5. From graph to program
-> - **`MinRange` / `MaxRange`** take a contiguous run of leaves. An assembly is one `MinRange` over
->   its occurrences. A stock with 500,000 moves (Phase 2) is one `MinRange` over 500,000 sweep
->   leaves, and the cache stores, per region, the short list of indices that matter there. This is
->   Sullivan's per-cell reference list.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.9 Assemblies
+> - an assembly that expands to more than 200,000 placed solids is refused
+>   (`scene.too_many_placements`), and an import without a solid has no field (`scene.empty`).
 
-Open in VS Code: [docs/ARCHITECTURE.md:745](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:745)
+Open in VS Code: [docs/ARCHITECTURE.md:619](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:619)
 <!-- context:end -->
 
 ## Connections
@@ -28,4 +26,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:745](vscode://file/C:/Users/3agamawy/fiel
 - [[From graph to program (section 5) compile gives an immutable program of leaves and a tape]] - `references` [EXTRACTED]
 - [[Sullivan et al. 2012 High Accuracy NC Milling Simulation Using Composite ADFs]] - `cites` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_168
+#graphify/concept #graphify/EXTRACTED #community/Community_9

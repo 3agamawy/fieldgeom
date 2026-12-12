@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/patch_id.h"
 type: "code"
-community: "Community 294"
+community: "Community 185"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_294
+  - community/Community_185
 ---
 
 # patch_id.h
@@ -209,20 +209,26 @@ Opening comment:
 ## Connections
 - [[PatchId]] - `contains` [EXTRACTED]
 - [[SurfaceRole]] - `contains` [EXTRACTED]
+- [[compare.h]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
+- [[dfm.h]] - `imports` [EXTRACTED]
+- [[edit.h]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
+- [[export.h]] - `imports` [EXTRACTED]
 - [[far_from_origin_test.cpp]] - `imports` [EXTRACTED]
 - [[field_apart_test.cpp]] - `imports` [EXTRACTED]
 - [[is_role()]] - `contains` [EXTRACTED]
-- [[optional_4]] - `imports` [EXTRACTED]
+- [[optional_5]] - `imports` [EXTRACTED]
 - [[patch_from_text()]] - `contains` [EXTRACTED]
 - [[patch_id_test.cpp]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
+- [[querycurvature.h]] - `imports` [EXTRACTED]
 - [[role_name()]] - `contains` [EXTRACTED]
 - [[seam_free_test.cpp]] - `imports` [EXTRACTED]
-- [[string_122]] - `imports` [EXTRACTED]
-- [[string_view_40]] - `imports` [EXTRACTED]
+- [[string_141]] - `imports` [EXTRACTED]
+- [[string_view_44]] - `imports` [EXTRACTED]
 - [[to_text()_1]] - `contains` [EXTRACTED]
 - [[type_traits]] - `imports` [EXTRACTED]
+- [[witness.h]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_294
+#graphify/code #graphify/EXTRACTED #community/Community_185

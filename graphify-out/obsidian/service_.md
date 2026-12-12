@@ -2,7 +2,7 @@
 source_file: "tests/service_test.cpp"
 type: "code"
 community: "Community 43"
-location: "L142"
+location: "L151"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service_test.cpp]] · [tests/service_test.cpp:142](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:142)
+in [[service_test.cpp]] · [tests/service_test.cpp:151](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:151)
 
 ```cpp
   std::unique_ptr<fg::service::Service> service_;

@@ -1,12 +1,12 @@
 ---
 source_file: "speedtest/README.md"
 type: "document"
-community: "Community 84"
+community: "Community 280"
 location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_280
 ---
 
 # Watching the GPU work
@@ -31,4 +31,4 @@ Open in VS Code: [speedtest/README.md:19](vscode://file/C:/Users/3agamawy/fieldg
 ## Connections
 - [[Speed test your GPU against the GTX 1080, old method against new]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_84
+#graphify/document #graphify/EXTRACTED #community/Community_280

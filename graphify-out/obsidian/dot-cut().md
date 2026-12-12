@@ -103,7 +103,7 @@ tags:
 
 ## Connections
 - [[dot-across()_1]] - `calls` [EXTRACTED]
-- [[dot-add()_13]] - `calls` [EXTRACTED]
+- [[dot-add()_14]] - `calls` [EXTRACTED]
 - [[dot-cut()]] - `calls` [EXTRACTED]
 - [[dot-derived()_1]] - `calls` [EXTRACTED]
 - [[dot-down()_2]] - `calls` [EXTRACTED]
@@ -112,12 +112,13 @@ tags:
 - [[dot-spread()_1]] - `calls` [EXTRACTED]
 - [[dot-up()_2]] - `calls` [EXTRACTED]
 - [[Box_2]] - `references` [EXTRACTED]
-- [[Leaf_8]] - `references` [EXTRACTED]
-- [[Part_9]] - `references` [EXTRACTED]
+- [[Leaf_6]] - `references` [EXTRACTED]
+- [[Part_12]] - `references` [EXTRACTED]
 - [[PatchExport_1]] - `method` [EXTRACTED]
 - [[PatchFace]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[uint32_t_37]] - `references` [EXTRACTED]
-- [[vector_51]] - `references` [EXTRACTED]
+- [[norm()_2]] - `calls` [INFERRED]
+- [[uint32_t_38]] - `references` [EXTRACTED]
+- [[vector_54]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_210

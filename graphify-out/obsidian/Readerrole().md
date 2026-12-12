@@ -58,6 +58,6 @@ Role Reader::role(Inst i, std::string_view* label) const {
 - [[Reader]] - `method` [EXTRACTED]
 - [[Role]] - `references` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[string_view_34]] - `references` [EXTRACTED]
+- [[string_view_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_64

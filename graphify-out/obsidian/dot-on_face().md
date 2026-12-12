@@ -31,7 +31,7 @@ in [[table.cpp]] · [src/boundary/table.cpp:817](vscode://file/C:/Users/3agamawy
 - [[Builder_1]] - `method` [EXTRACTED]
 - [[Side_2]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[value()_1]] - `calls` [INFERRED]
-- [[vector_48]] - `references` [EXTRACTED]
+- [[value()]] - `calls` [INFERRED]
+- [[vector_51]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

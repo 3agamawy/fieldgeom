@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/step/part21.h"
 type: "code"
 community: "Community 239"
-location: "L106"
+location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::ExchangeFile::params` · in [[part21.h]] · [include/fieldgeom/step/part21.h:106](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:106)
+`fg::step::ExchangeFile::params` · in [[part21.h]] · [include/fieldgeom/step/part21.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:108)
 
 ```cpp
   std::span<const Value> params(const Record& r) const {
@@ -29,7 +29,7 @@ tags:
 - [[Readerget()]] - `calls` [INFERRED]
 - [[Record]] - `references` [EXTRACTED]
 - [[Value]] - `references` [EXTRACTED]
-- [[span_17]] - `references` [EXTRACTED]
+- [[span_21]] - `references` [EXTRACTED]
 - [[to_text()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_239

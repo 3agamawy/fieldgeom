@@ -37,11 +37,11 @@ std::vector<double> some_knots(std::mt19937_64& rng, std::size_t count, std::uin
 
 ## Connections
 - [[draw()_1]] - `calls` [EXTRACTED]
-- [[mt19937_64_12]] - `references` [EXTRACTED]
+- [[mt19937_64_11]] - `references` [EXTRACTED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]
 - [[sheet()]] - `calls` [EXTRACTED]
-- [[size_t_42]] - `references` [EXTRACTED]
-- [[uint32_t_66]] - `references` [EXTRACTED]
-- [[vector_92]] - `references` [EXTRACTED]
+- [[size_t_48]] - `references` [EXTRACTED]
+- [[uint32_t_75]] - `references` [EXTRACTED]
+- [[vector_105]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_354

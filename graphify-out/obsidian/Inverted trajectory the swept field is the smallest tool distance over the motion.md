@@ -18,7 +18,7 @@ tags:
 > The swept field at `p` is the smallest tool distance over the motion, computed by following `p`
 > backward in the tool's frame (the inverted trajectory, as in Sullivan 2012 and Wang 2025).
 
-Open in VS Code: [docs/ARCHITECTURE.md:1004](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1004)
+Open in VS Code: [docs/ARCHITECTURE.md:1018](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1018)
 <!-- context:end -->
 
 ## Connections

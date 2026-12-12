@@ -34,22 +34,22 @@ Where its members come from:
 - [[dot-votes_from()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[dot-write()_3]] - code - include/fieldgeom/brep/brick_tree.h
 - [[Batch]] - code - include/fieldgeom/brep/brick_tree.h
-- [[Corners_4]] - code
+- [[Corners_5]] - code
 - [[FG_HD_5]] - code
 - [[Writer_2]] - code
-- [[cell_4]] - code - include/fieldgeom/brep/brick_tree.h
+- [[cell_12]] - code - include/fieldgeom/brep/brick_tree.h
 - [[centre_of()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[corner_of()]] - code - include/fieldgeom/brep/brick_tree.h
-- [[exact_8]] - code - include/fieldgeom/brep/brick_tree.h
-- [[face_29]] - code - include/fieldgeom/brep/brick_tree.h
-- [[face0]] - code - include/fieldgeom/brep/brick_tree.h
+- [[exact_9]] - code - include/fieldgeom/brep/brick_tree.h
+- [[face_30]] - code - include/fieldgeom/brep/brick_tree.h
+- [[face0_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[fate_1]] - code - include/fieldgeom/brep/brick_tree.h
 - [[half_of()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[item]] - code - include/fieldgeom/brep/brick_tree.h
 - [[item0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[item_of]] - code - include/fieldgeom/brep/brick_tree.h
 - [[keep]] - code - include/fieldgeom/brep/brick_tree.h
-- [[left_4]] - code - include/fieldgeom/brep/brick_tree.h
+- [[left_3]] - code - include/fieldgeom/brep/brick_tree.h
 - [[low()]] - code - include/fieldgeom/brep/brick_tree.h
 - [[new_face]] - code - include/fieldgeom/brep/brick_tree.h
 - [[new_limit]] - code - include/fieldgeom/brep/brick_tree.h
@@ -61,23 +61,23 @@ Where its members come from:
 - [[parent_2]] - code - include/fieldgeom/brep/brick_tree.h
 - [[parent_block]] - code - include/fieldgeom/brep/brick_tree.h
 - [[parent_upper]] - code - include/fieldgeom/brep/brick_tree.h
-- [[part_15]] - code - include/fieldgeom/brep/brick_tree.h
+- [[part_20]] - code - include/fieldgeom/brep/brick_tree.h
 - [[part0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[part_of]] - code - include/fieldgeom/brep/brick_tree.h
 - [[parts_6]] - code - include/fieldgeom/brep/brick_tree.h
-- [[patches_4]] - code - include/fieldgeom/brep/brick_tree.h
-- [[place_7]] - code - include/fieldgeom/brep/brick_tree.h
+- [[patches_5]] - code - include/fieldgeom/brep/brick_tree.h
+- [[place_10]] - code - include/fieldgeom/brep/brick_tree.h
 - [[plan_2]] - code - include/fieldgeom/brep/brick_tree.h
-- [[rim_1]] - code - include/fieldgeom/brep/brick_tree.h
+- [[rim_2]] - code - include/fieldgeom/brep/brick_tree.h
 - [[seg]] - code - include/fieldgeom/brep/brick_tree.h
 - [[seg0]] - code - include/fieldgeom/brep/brick_tree.h
 - [[seg_of]] - code - include/fieldgeom/brep/brick_tree.h
 - [[stay]] - code - include/fieldgeom/brep/brick_tree.h
 - [[u32]] - code - include/fieldgeom/brep/brick_tree.h
-- [[use_3]] - code - include/fieldgeom/brep/brick_tree.h
-- [[use0]] - code - include/fieldgeom/brep/brick_tree.h
-- [[vote_1]] - code - include/fieldgeom/brep/brick_tree.h
-- [[vote0]] - code - include/fieldgeom/brep/brick_tree.h
+- [[use_6]] - code - include/fieldgeom/brep/brick_tree.h
+- [[use0_1]] - code - include/fieldgeom/brep/brick_tree.h
+- [[vote_2]] - code - include/fieldgeom/brep/brick_tree.h
+- [[vote0_1]] - code - include/fieldgeom/brep/brick_tree.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -87,22 +87,24 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 23 edges to [[_COMMUNITY_Community 66]]
+- 20 edges to [[_COMMUNITY_Community 66]]
 - 9 edges to [[_COMMUNITY_Community 11]]
+- 4 edges to [[_COMMUNITY_Community 349]]
 - 4 edges to [[_COMMUNITY_Community 106]]
 - 3 edges to [[_COMMUNITY_Community 120]]
 - 2 edges to [[_COMMUNITY_Community 323]]
-- 2 edges to [[_COMMUNITY_Community 235]]
 - 2 edges to [[_COMMUNITY_Community 160]]
 - 2 edges to [[_COMMUNITY_Community 60]]
+- 1 edge to [[_COMMUNITY_Community 392]]
+- 1 edge to [[_COMMUNITY_Community 235]]
 - 1 edge to [[_COMMUNITY_Community 269]]
 - 1 edge to [[_COMMUNITY_Community 381]]
 - 1 edge to [[_COMMUNITY_Community 111]]
 - 1 edge to [[_COMMUNITY_Community 86]]
 
 ## Top bridge nodes
-- [[Batch]] - degree 67, connects to 7 communities
-- [[u32]] - degree 33, connects to 4 communities
+- [[Batch]] - degree 67, connects to 8 communities
+- [[u32]] - degree 33, connects to 5 communities
 - [[dot-use_stays()]] - degree 10, connects to 2 communities
 - [[dot-feet()]] - degree 8, connects to 2 communities
 - [[dot-pieces_of()]] - degree 8, connects to 2 communities

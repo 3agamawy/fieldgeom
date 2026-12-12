@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/step/part21.h"
 type: "code"
 community: "Community 239"
-location: "L112"
+location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::ExchangeFile::items` · in [[part21.h]] · [include/fieldgeom/step/part21.h:112](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:112)
+`fg::step::ExchangeFile::items` · in [[part21.h]] · [include/fieldgeom/step/part21.h:114](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:114)
 
 ```cpp
   // For a List value: its elements. For anything else: empty.
@@ -31,6 +31,6 @@ tags:
 - [[Readerlist()]] - `calls` [INFERRED]
 - [[Value]] - `references` [EXTRACTED]
 - [[append_value()]] - `calls` [INFERRED]
-- [[span_17]] - `references` [EXTRACTED]
+- [[span_21]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_239

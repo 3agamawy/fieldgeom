@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 54"
+community: "Community 211"
 location: "L80"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_54
+  - community/Community_211
 ---
 
 # .eval()
@@ -26,7 +26,12 @@ tags:
 - [[dot-eval()_7]] - `calls` [INFERRED]
 - [[dot-eval()]] - `calls` [INFERRED]
 - [[dot-eval()_6]] - `calls` [INFERRED]
-- [[dot-run()_9]] - `calls` [INFERRED]
+- [[dot-run()_11]] - `calls` [INFERRED]
 - [[Evaluator]] - `method` [EXTRACTED]
+- [[ask()_1]] - `calls` [INFERRED]
+- [[ask()_2]] - `calls` [INFERRED]
+- [[descend()]] - `calls` [INFERRED]
+- [[direct_view()]] - `calls` [INFERRED]
+- [[make()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_54
+#graphify/code #graphify/INFERRED #community/Community_211

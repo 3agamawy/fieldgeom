@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/ivec.h"
+source_file: "apps/web/src/doc.ts"
 type: "code"
-community: "Community 322"
-location: "L64"
+community: "Community 74"
+location: "L211"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_74
 ---
 
 # dot()
@@ -14,16 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[ivec.h]] · [include/fieldgeom/core/ivec.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/ivec.h:64)
+in [[doc.ts]] · [apps/web/src/doc.ts:211](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/doc.ts:211)
 
-```cpp
-inline Interval dot(const IVec3& a, const IVec3& b) { return a.x * b.x + a.y * b.y + a.z * b.z; }
+```text
+const dot = (a: Vec, b: Vec) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
 ```
 <!-- context:end -->
 
 ## Connections
-- [[IVec3]] - `references` [EXTRACTED]
-- [[Interval]] - `references` [EXTRACTED]
-- [[ivec.h]] - `contains` [EXTRACTED]
+- [[directCut()]] - `calls` [EXTRACTED]
+- [[directImage()]] - `calls` [EXTRACTED]
+- [[doc.ts]] - `contains` [EXTRACTED]
+- [[lit()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/Community_74

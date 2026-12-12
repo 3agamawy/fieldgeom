@@ -2,7 +2,7 @@
 source_file: "src/compile/compile.cpp"
 type: "code"
 community: "Community 27"
-location: "L80"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:80](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:80)
+in [[compile.cpp]] · [src/compile/compile.cpp:81](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:81)
 
 ```cpp
   Interval scale{1.0};  // the product of the Scale factors above

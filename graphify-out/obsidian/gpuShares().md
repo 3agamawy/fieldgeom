@@ -2,7 +2,7 @@
 source_file: "apps/web/test/browser.mjs"
 type: "code"
 community: "Community 112"
-location: "L109"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[browser.mjs]] · [apps/web/test/browser.mjs:109](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs:109)
+in [[browser.mjs]] · [apps/web/test/browser.mjs:112](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs:112)
 
 ```text
 // What the graphics card did, as the page says it: both shares, which add up to 100%.

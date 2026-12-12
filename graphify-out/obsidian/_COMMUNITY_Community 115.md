@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[Broken]] - code - include/fieldgeom/feature/check.h
 - [[Changed]] - code - include/fieldgeom/feature/check.h
-- [[Coverage]] - code - include/fieldgeom/feature/check.h
+- [[Coverage_1]] - code - include/fieldgeom/feature/check.h
 - [[Missing]] - code - include/fieldgeom/feature/check.h
 - [[NotChecked]] - code - include/fieldgeom/feature/check.h
 - [[Ok]] - code - include/fieldgeom/feature/check.h
@@ -28,9 +28,9 @@ Where its members come from:
 - [[in_features]] - code - include/fieldgeom/feature/check.h
 - [[remedy]] - code - include/fieldgeom/feature/check.h
 - [[state_6]] - code - include/fieldgeom/feature/check.h
-- [[string_7]] - code
+- [[string_5]] - code
 - [[unrecognised]] - code - include/fieldgeom/feature/check.h
-- [[vector_7]] - code
+- [[vector_4]] - code
 - [[what]] - code - include/fieldgeom/feature/check.h
 - [[where]] - code - include/fieldgeom/feature/check.h
 
@@ -45,9 +45,8 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_Community 344]]
 - 2 edges to [[_COMMUNITY_Community 45]]
 - 1 edge to [[_COMMUNITY_Community 218]]
-- 1 edge to [[_COMMUNITY_Community 53]]
 
 ## Top bridge nodes
 - [[Status]] - degree 12, connects to 3 communities
-- [[Coverage]] - degree 6, connects to 3 communities
+- [[Coverage_1]] - degree 5, connects to 2 communities
 - [[State_2]] - degree 8, connects to 1 community

@@ -2,7 +2,7 @@
 source_file: "src/compile/compile.cpp"
 type: "code"
 community: "Community 27"
-location: "L400"
+location: "L406"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:400](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:400)
+in [[compile.cpp]] · [src/compile/compile.cpp:406](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:406)
 
 ```cpp
   // A world box around a box of the leaf's own frame.
@@ -41,8 +41,7 @@ in [[compile.cpp]] · [src/compile/compile.cpp:400](vscode://file/C:/Users/3agam
 - [[dot-primitive()]] - `calls` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
-- [[Placement_2]] - `references` [EXTRACTED]
-- [[hull()]] - `calls` [INFERRED]
+- [[Placement_3]] - `references` [EXTRACTED]
 - [[to_world()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

@@ -69,6 +69,6 @@ Exact<R> exact(IntervalOp op, R x, R y) {
 - [[exact_high()]] - `calls` [EXTRACTED]
 - [[exact_low()]] - `calls` [EXTRACTED]
 - [[interval_math_test.cpp]] - `contains` [EXTRACTED]
-- [[usable()_1]] - `calls` [EXTRACTED]
+- [[usable()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_95

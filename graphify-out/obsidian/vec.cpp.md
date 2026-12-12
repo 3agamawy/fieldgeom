@@ -14,18 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/core/vec.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/vec.cpp) · 50 lines
+File [src/core/vec.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/vec.cpp) · 51 lines
 
 Recent commits:
 
+- 2026-12-11 · `0749edafe` · Linux: the build runs on GitHub and passes, with the engine's own length of (x, y)
 - 2026-12-03 · `d081c52d2` · P1.1: core types, B-rep data model, byte sources
 
-> [!abstract]- Full source (50 lines)
+> [!abstract]- Full source (51 lines)
 > ```cpp
 > #include "fieldgeom/core/vec.h"
 >
 > #include <algorithm>
 > #include <cmath>
+> #include <iterator>
 >
 > namespace fg {
 >
@@ -80,6 +82,7 @@ Recent commits:
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[any_perpendicular()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
+- [[iterator]] - `imports` [EXTRACTED]
 - [[make_frame()]] - `contains` [EXTRACTED]
 - [[orthonormality_error()]] - `contains` [EXTRACTED]
 - [[vec.h]] - `imports` [EXTRACTED]

@@ -103,7 +103,7 @@ class Builder {
 
 ## Connections
 - [[dot-Builder()_1]] - `method` [EXTRACTED]
-- [[dot-at()_1]] - `method` [EXTRACTED]
+- [[dot-at()_2]] - `method` [EXTRACTED]
 - [[dot-component()]] - `method` [EXTRACTED]
 - [[dot-count()_3]] - `method` [EXTRACTED]
 - [[dot-order()]] - `method` [EXTRACTED]
@@ -115,15 +115,15 @@ class Builder {
 - [[FaceSetOptions]] - `references` [EXTRACTED]
 - [[JobContext]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[Scene_26]] - `references` [EXTRACTED]
+- [[Scene_38]] - `references` [EXTRACTED]
 - [[options__2]] - `defines` [EXTRACTED]
 - [[part_nodes_]] - `defines` [EXTRACTED]
 - [[part_used_]] - `defines` [EXTRACTED]
 - [[placed__1]] - `defines` [EXTRACTED]
 - [[rank_]] - `defines` [EXTRACTED]
 - [[scene.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_82]] - `references` [EXTRACTED]
-- [[uint64_t_49]] - `references` [EXTRACTED]
-- [[vector_119]] - `references` [EXTRACTED]
+- [[uint32_t_106]] - `references` [EXTRACTED]
+- [[uint64_t_67]] - `references` [EXTRACTED]
+- [[vector_147]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_77

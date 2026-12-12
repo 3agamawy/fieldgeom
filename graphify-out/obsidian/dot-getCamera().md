@@ -2,7 +2,7 @@
 source_file: "apps/web/src/viewport.ts"
 type: "code"
 community: "Community 98"
-location: "L417"
+location: "L602"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[viewport.ts]] · [apps/web/src/viewport.ts:417](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:417)
+in [[viewport.ts]] · [apps/web/src/viewport.ts:602](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:602)
 
 ```text
   // Where the camera is, to come back to it.
@@ -26,6 +26,7 @@ in [[viewport.ts]] · [apps/web/src/viewport.ts:417](vscode://file/C:/Users/3aga
 <!-- context:end -->
 
 ## Connections
+- [[dot-directCamera()]] - `calls` [EXTRACTED]
 - [[dot-draw()_1]] - `calls` [EXTRACTED]
 - [[Viewport]] - `method` [EXTRACTED]
 

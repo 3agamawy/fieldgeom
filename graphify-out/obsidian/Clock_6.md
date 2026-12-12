@@ -1,12 +1,12 @@
 ---
-source_file: "bench/census.cpp"
+source_file: "bench/formula_gaps.cpp"
 type: "code"
-community: "Community 92"
-location: "L25"
+community: "Community 294"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_294
 ---
 
 # Clock
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[census.cpp]] · [bench/census.cpp:25](vscode://file/C:/Users/3agamawy/fieldgeom/bench/census.cpp:25)
+in [[formula_gaps.cpp]] · [bench/formula_gaps.cpp:28](vscode://file/C:/Users/3agamawy/fieldgeom/bench/formula_gaps.cpp:28)
 
 ```cpp
 using Clock = std::chrono::steady_clock;
@@ -22,6 +22,6 @@ using Clock = std::chrono::steady_clock;
 <!-- context:end -->
 
 ## Connections
-- [[census.cpp]] - `contains` [EXTRACTED]
+- [[formula_gaps.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_294

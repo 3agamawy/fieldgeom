@@ -24,9 +24,9 @@ tags:
 ## Connections
 - [[dot-total()]] - `calls` [EXTRACTED]
 - [[Diagnostics]] - `method` [EXTRACTED]
-- [[TEST()_20]] - `calls` [INFERRED]
-- [[TEST()_35]] - `calls` [INFERRED]
-- [[TEST_P()_2]] - `calls` [INFERRED]
+- [[TEST()_18]] - `calls` [INFERRED]
+- [[TEST()_42]] - `calls` [INFERRED]
+- [[TEST_P()]] - `calls` [INFERRED]
 - [[features()]] - `calls` [INFERRED]
 - [[inspect()]] - `calls` [INFERRED]
 - [[probe()_1]] - `calls` [INFERRED]

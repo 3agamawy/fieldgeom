@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 190"
-location: "L610"
+community: "Community 116"
+location: "L609"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_116
 ---
 
 # point_at()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.cpp]] · [src/brep/patch.cpp:610](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:610)
+in [[patch.cpp]] · [src/brep/patch.cpp:609](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:609)
 
 ```cpp
 SurfacePoint point_at(const PatchSurface& s, double u, double v) {
@@ -32,11 +32,11 @@ SurfacePoint point_at(const PatchSurface& s, double u, double v) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-size()_1]] - `calls` [INFERRED]
+- [[dot-size()_2]] - `calls` [INFERRED]
 - [[PatchFacemiddle()]] - `calls` [EXTRACTED]
 - [[PatchFacenormal_near()]] - `calls` [EXTRACTED]
 - [[PatchSurface]] - `references` [EXTRACTED]
 - [[SurfacePoint]] - `references` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_116

@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 157"
-location: "L587"
+location: "L586"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:587](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:587)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:586](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:586)
 
 ```cpp
   // The tip of a cone, when it is a point of the face. When that cannot be told, points near it

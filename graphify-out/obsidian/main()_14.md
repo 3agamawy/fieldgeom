@@ -1,8 +1,8 @@
 ---
-source_file: "bench/census.cpp"
+source_file: "apps/service/main.cpp"
 type: "code"
 community: "Community 92"
-location: "L38"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,95 +14,84 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[census.cpp]] · [bench/census.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/bench/census.cpp:38)
+in [[servicemain.cpp]] · [apps/service/main.cpp:47](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/main.cpp:47)
 
 ```cpp
 int main(int argc, char** argv) {
-  fg::api::EngineConfig config;
+  fg::service::Config config;
+  // Some processors stay free for everything else.
   const unsigned all = std::max(1U, std::thread::hardware_concurrency());
-  config.threads = std::min(8U, all > 4 ? all - 4 : 1U);
-  std::vector<std::string> files;
+  config.threads = std::clamp(all > 4 ? all - 4 : 1U, 1U, 8U);
+  config.gpu = true;
+  bool open = true;
   for (int i = 1; i < argc; ++i) {
     const std::string arg = argv[i];
-    if (arg == "--overlap-check" && i + 1 < argc) {
-      const std::string way = argv[++i];
-      if (way != "all" && way != "freeform") {
-        std::fputs("--overlap-check takes all or freeform\n", stderr);
-        return 1;
-      }
-      config.overlap_check =
-          way == "all" ? fg::brep::OverlapCheck::All : fg::brep::OverlapCheck::Freeform;
-    } else if (arg == "--threads" && i + 1 < argc) {
-      config.threads = static_cast<unsigned>(std::max(1, std::atoi(argv[++i])));
-    } else if (arg == "--list" && i + 1 < argc) {
-      std::ifstream in(argv[++i]);
-      for (std::string line; std::getline(in, line);) {
-        if (!line.empty() && line.back() == '\r') line.pop_back();
-        if (!line.empty()) files.push_back(line);
-      }
-    } else if (!arg.empty() && arg[0] == '-') {
-      std::fputs(
-          "fg_census [--overlap-check all|freeform] [--threads n] [--list file] <file> ...\n",
-          stderr);
-      return 1;
+    const bool more = i + 1 < argc;
+    if (arg == "--port" && more) {
+      config.port = std::atoi(argv[++i]);
+    } else if (arg == "--listen" && more) {
+      config.listen = argv[++i];
+    } else if (arg == "--threads" && more) {
+      config.threads = static_cast<unsigned>(std::clamp(std::atoi(argv[++i]), 1, 256));
+    } else if (arg == "--web" && more) {
+      config.web = argv[++i];
+    } else if (arg == "--gpu-memory" && more) {
+      const long long mb = std::clamp(std::atoll(argv[++i]), 1LL, 1LL << 30);
+      config.gpu_memory = static_cast<std::uint64_t>(mb) << 20;
+    } else if (arg == "--overlap-check" && more && std::string(argv[i + 1]) == "all") {
+      config.overlap_check = fg::brep::OverlapCheck::All;
+      ++i;
+    } else if (arg == "--overlap-check" && more && std::string(argv[i + 1]) == "freeform") {
+      config.overlap_check = fg::brep::OverlapCheck::Freeform;
+      ++i;
+    } else if (arg == "--no-gpu") {
+      config.gpu = false;
+    } else if (arg == "--no-open") {
+      open = false;
     } else {
-      files.push_back(arg);
+      std::fputs(kUsage, arg == "--help" ? stdout : stderr);
+      return arg == "--help" ? 0 : 1;
     }
   }
-  const auto engine = fg::api::Engine::create(config);
-  std::map<std::string, Kind> kinds;
-  std::map<std::string, std::uint64_t> codes;  // files with each diagnostic code
-  int failed = 0;
-  for (std::size_t k = 0; k < files.size(); ++k) {
-    const Clock::time_point start = Clock::now();
-    const auto load = engine->load_file(files[k]);
-    const fg::api::JobState state = load->wait();
-    const double seconds = since(start);
-    if (state != fg::api::JobState::Succeeded) {
-      std::printf("file %zu | %s | failed | %.3f s | %s\n", k + 1, files[k].c_str(), seconds,
-                  load->failure().c_str());
-      ++failed;
-      continue;
+  if (config.web.empty()) {
+    std::error_code none;
+    config.web = (std::filesystem::absolute(argv[0], none).parent_path() / "web").string();
+  }
+  if (!std::filesystem::exists(std::filesystem::path(config.web) / "index.html")) {
+    std::fprintf(stderr, "fg_service: the page is not in \"%s\" (docs/RUNBOOK.md)\n",
+                 config.web.c_str());
+    return 1;
+  }
+  if (!config.listen.empty()) {
+    const std::string problem = fg::service::listen_problem(config.listen);
+    if (!problem.empty()) {
+      std::fprintf(stderr, "fg_service: --listen %s: %s\n", config.listen.c_str(), problem.c_str());
+      return 1;
     }
-    const auto scene = load->scene();
-    std::size_t faces = 0;
-    std::size_t crossing = 0;
-    std::size_t freeform = 0;
-    for (const fg::api::SceneSolid& s : scene->solids) {
-      faces += s.set->info().faces;
-      crossing += s.set->info().crossing ? 1 : 0;
-      freeform += s.set->info().freeform != 0 ? 1 : 0;
+  }
+  fg::service::Service service(config);
+  if (!service.start()) {
+    if (config.listen.empty()) {
+      std::fprintf(stderr, "fg_service: port %d is taken\n", config.port);
+    } else {
+      std::fprintf(stderr,
+                   "fg_service: cannot listen at %s port %d: the port is taken, or the address is "
+                   "not one of this computer's\n",
+                   config.listen.c_str(), config.port);
     }
-    std::map<std::string, int> here;
-    for (const fg::Diagnostic& d : scene->diagnostics.items()) {
-      here[d.code] += 1;
-      // Where the surface was found to pass through itself, to be checked (plans/P6.md, item 4).
-      if (d.code == "face_set.crossing") {
-        std::printf("crossing | file %zu | %s\n", k + 1, d.message.c_str());
-      }
-    }
-    for (const fg::Diagnostic& d : scene->import.diagnostics.items()) here[d.code] += 1;
-    std::string list;
-    for (const auto& [code, n] : here) {
-      codes[code] += 1;
-      list += " " + code + "=" + std::to_string(n);
-    }
-    for (const fg::io::CensusEntry& e : scene->import.census) {
-      Kind& kind = kinds[e.type];
-      kind.treatment = fg::io::to_string(e.treatment);
-      kind.files += 1;
-      kind.count += e.count;
-      kind.used += e.used;
-      kind.ignored += e.ignored;
-      kind.reported += e.reported;
-    }
-    std::printf(
+    return 1;
+  }
+  std::fputs(service.banner().c_str(), stdout);
+  std::fflush(stdout);
+  if (open) open_browser(service.url());
+  service.wait();
+  return 0;
+}
 ```
-*… 20 more lines: [bench/census.cpp:38-137](vscode://file/C:/Users/3agamawy/fieldgeom/bench/census.cpp:38)*
 <!-- context:end -->
 
 ## Connections
-- [[census.cpp]] - `contains` [EXTRACTED]
-- [[since()_8]] - `calls` [EXTRACTED]
+- [[open_browser()]] - `calls` [EXTRACTED]
+- [[servicemain.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_92

@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/formula_edges.cpp"
+source_file: "include/fieldgeom/feature/recognise.h"
 type: "code"
-community: "Community 28"
-location: "L304"
+community: "Community 258"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_258
 ---
 
 # to
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:304](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula_edges.cpp:304)
+in [[recognise.h]] · [include/fieldgeom/feature/recognise.h:81](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/recognise.h:81)
 
 ```cpp
-    double from, to;
+  Vec3 to;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Piece_4]] - `defines` [EXTRACTED]
+- [[RoundFeature]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_258

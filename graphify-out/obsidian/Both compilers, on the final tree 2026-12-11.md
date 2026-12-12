@@ -2,7 +2,7 @@
 source_file: "docs/reports/STEPS_1_TO_7.md"
 type: "document"
 community: "Community 143"
-location: "L226"
+location: "L240"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -37,7 +37,7 @@ tags:
 > answers changed by other node ids (#6).
 >
 
-Open in VS Code: [docs/reports/STEPS_1_TO_7.md:226](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/STEPS_1_TO_7.md:226)
+Open in VS Code: [docs/reports/STEPS_1_TO_7.md:240](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/STEPS_1_TO_7.md:240)
 <!-- context:end -->
 
 ## Connections

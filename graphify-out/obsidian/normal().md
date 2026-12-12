@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 74"
+community: "Community 20"
 location: "L517"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_20
 ---
 
 # normal()
@@ -47,13 +47,14 @@ Vec3 normal(const Carrier& c, const Vec3& p) {
 - [[Carrier]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[common_point()]] - `calls` [EXTRACTED]
-- [[crossings()_2]] - `calls` [EXTRACTED]
+- [[crossings()]] - `calls` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
-- [[follow()_1]] - `calls` [EXTRACTED]
+- [[follow()]] - `calls` [EXTRACTED]
+- [[norm()_2]] - `calls` [INFERRED]
 - [[ring()]] - `calls` [EXTRACTED]
-- [[settle()_2]] - `calls` [EXTRACTED]
+- [[settle()_1]] - `calls` [EXTRACTED]
 - [[to_local_1]] - `calls` [INFERRED]
 - [[touching_point()]] - `calls` [EXTRACTED]
-- [[unit()_7]] - `calls` [EXTRACTED]
+- [[unit()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_20

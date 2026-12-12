@@ -23,6 +23,7 @@ export const glsl = (c: Rgb) => `vec3(${c.map((x) => x.toFixed(5)).join(',')})`;
 
 ## Connections
 - [[dot-setMap()]] - `calls` [EXTRACTED]
+- [[dot-setPoints()]] - `calls` [EXTRACTED]
 - [[dot-setSlice()]] - `calls` [EXTRACTED]
 - [[dot-setSolid()]] - `calls` [EXTRACTED]
 - [[look.ts]] - `contains` [EXTRACTED]

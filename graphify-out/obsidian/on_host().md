@@ -38,7 +38,7 @@ B<R> on_host(IntervalOp op, const B<R>& a, const B<R>& b) {
 <!-- context:end -->
 
 ## Connections
-- [[B_10]] - `references` [EXTRACTED]
+- [[B_16]] - `references` [EXTRACTED]
 - [[IntervalOp]] - `references` [EXTRACTED]
 - [[fallback_is_right()]] - `calls` [EXTRACTED]
 - [[gpu_is_right()]] - `calls` [EXTRACTED]

@@ -14,20 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/features.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/features.cpp) · 336 lines
+File [apps/fg/features.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/features.cpp) · 394 lines
 
 Recent commits:
 
+- 2026-12-11 · `e7fd5d6b8` · Phase 1.5: three surface paths, scan read-outs, curvature, making checks, round features and their edits
+- 2026-12-11 · `0749edafe` · Linux: the build runs on GitHub and passes, with the engine's own length of (x, y)
 - 2026-12-05 · `6e7df464a` · fg: the features command, --set, and the feature in probe's answer
 
-> [!abstract]- Full source (336 lines)
+> [!abstract]- Full source (394 lines)
 > ```cpp
-> #include "features.h"
+> #include "features_command.h"
 >
 > #include <algorithm>
 > #include <charconv>
 > #include <map>
+> #include <memory>
 >
+> #include "fieldgeom/api/document.h"
 > #include "fieldgeom/api/engine.h"
 > #include "fieldgeom/api/scene.h"
 > #include "fieldgeom/core/json.h"
@@ -41,7 +45,9 @@ Recent commits:
 >
 > const char* const kFeaturesUsage =
 >     "usage:\n"
->     "  fg features <file> [--set <name>=<value>]... [--json]\n";
+>     "  fg features <file> [--set <name>=<value>]... [--json]\n"
+>     "For an imported part it also lists the round features that are recognised on it: holes,\n"
+>     "countersinks, bosses and pins, each recognized, ambiguous or unsupported with the reason.\n";
 >
 > std::string text_of(double v) {
 >   char buffer[40];
@@ -127,7 +133,33 @@ Recent commits:
 >   bool counted = false;  // the surfaces: only a shape with a field has any to count
 >   feature::Coverage coverage;
 >   graph::ReferenceCount references;
+>   // An import with a field: its round features (fieldgeom/feature/recognise.h). Null otherwise.
+>   std::shared_ptr<api::Document> document;
 > };
+>
+> std::string point_text(const Vec3& p) {
+>   return "(" + text_of(p.x) + ", " + text_of(p.y) + ", " + text_of(p.z) + ")";
+> }
+>
+> // The round features of an imported part, one line each.
+> void write_round(const api::Document& document, std::string& out) {
+>   const std::vector<api::RoundEntry> list = document.round_features();
+>   std::size_t by_state[3] = {0, 0, 0};
+>   for (const api::RoundEntry& e : list) ++by_state[static_cast<std::size_t>(e.feature.state)];
+>   out += "round features of the imported solids: " + std::to_string(list.size()) + ", " +
+>          std::to_string(by_state[0]) + " recognized, " + std::to_string(by_state[1]) +
+>          " ambiguous, " + std::to_string(by_state[2]) + " unsupported\n";
+>   for (const api::RoundEntry& e : list) {
+>     const feature::RoundFeature& f = e.feature;
+>     out += "  solid " + std::to_string(e.solid) + " #" + std::to_string(e.index) + " " +
+>            std::string(feature::round_kind_name(f.kind)) + ", " +
+>            std::string(feature::recognition_name(f.state)) + ": radius " + text_of(f.radius) +
+>            (f.radius_to != f.radius ? " to " + text_of(f.radius_to) : "") + ", from " +
+>            point_text(f.from) + " to " + point_text(f.to) +
+>            (f.kind == feature::RoundKind::Hole ? (f.through ? ", through" : ", blind") : "") + "\n";
+>     if (!f.reason.empty()) out += label("why") + f.reason + "\n";
+>   }
+> }
 >
 > void write_text(const Report& r, std::string& out) {
 >   const graph::Graph& g = r.shape.graph;
@@ -199,6 +231,7 @@ Recent commits:
 >   } else {
 >     out += "surfaces: not counted, the shape has no field\n";
 >   }
+>   if (r.document != nullptr && !r.document->design()) write_round(*r.document, out);
 >   const graph::ReferenceCount& n = r.references;
 >   out += "references: " + std::to_string(n.total()) + ", " + std::to_string(n.by_name) +
 >          " by name, " + std::to_string(n.waiting) + " waiting, " + std::to_string(n.missing) +
@@ -293,11 +326,48 @@ Recent commits:
 >   w.key("waiting").count(r.references.waiting).key("missing").count(r.references.missing);
 >   w.key("not_found").count(r.references.not_found);
 >   w.end_object();
+>   // Round features are recognised on imported solids: a design has none to list.
+>   if (r.document != nullptr && !r.document->design()) {
+>     w.key("round");
+>     r.document->write_round_features(w);
+>   }
 >   w.end_object();
 >   out += w.take();
 > }
 >
+> // What both forms of the answer are written from. `document`: the open model with its edits,
+> // when the caller has one. Null: an import with a field gets one of its own, as it was read.
+> Report report_of(const std::shared_ptr<const api::Scene>& held, const graph::Shape& shape,
+>                  const std::vector<std::string>& edits,
+>                  const std::shared_ptr<api::Document>& document) {
+>   const api::Scene& scene = *held;
+>   Report report{scene,
+>                 shape,
+>                 edits,
+>                 feature::check(shape, scene.program.get()),
+>                 false,
+>                 {},
+>                 graph::count_references(shape.features, shape.graph),
+>                 document};
+>   if (scene.program != nullptr && scene.faces == nullptr && !scene.solids.empty() &&
+>       report.document == nullptr) {
+>     report.document = api::Document::open(held);
+>   }
+>   if (scene.program != nullptr) {
+>     report.counted = true;
+>     report.coverage = feature::coverage(shape, *scene.program);
+>   }
+>   return report;
+> }
+>
 > }  // namespace
+>
+> void features_json(const std::shared_ptr<const api::Scene>& scene,
+>                    const std::shared_ptr<api::Document>& document, std::string& out) {
+>   const graph::Shape shape{scene->graph, scene->root, scene->features};
+>   const std::vector<std::string> no_edits;
+>   write_json(report_of(scene, shape, no_edits, document), out);
+> }
 >
 > int features(const std::vector<std::string>& args, std::string& out, std::string& err) {
 >   const auto usage = [&](const std::string& why) {
@@ -333,17 +403,7 @@ Recent commits:
 >   }
 >
 >   const graph::Shape shape{scene.graph, scene.root, scene.features};
->   Report report{scene,
->                 shape,
->                 model.edits,
->                 feature::check(shape, scene.program.get()),
->                 false,
->                 {},
->                 graph::count_references(shape.features, shape.graph)};
->   if (scene.program != nullptr) {
->     report.counted = true;
->     report.coverage = feature::coverage(shape, *scene.program);
->   }
+>   const Report report = report_of(model.scene, shape, model.edits, nullptr);
 >   if (json) {
 >     write_json(report, out);
 >   } else {
@@ -362,33 +422,36 @@ Recent commits:
 <!-- context:end -->
 
 ## Connections
-- [[L13 fg features lists features, states, datums, unrecognised surfaces and reference counts; --set name=value tries an edit without writing the file]] - `rationale_for` [INFERRED]
+- [[Memory_5]] - `imports` [EXTRACTED]
 - [[Report]] - `contains` [EXTRACTED]
-- [[The commands of fg are a library (cli, probe, features, the model loader, view, its slices and the embedded page), so the tests can run them; both are clients of the facade]] - `references` [EXTRACTED]
-- [[What exists after part 2c features and datums in the shape file, eleven commands with undo, a state for every feature, coverage, fg features and --set]] - `references` [INFERRED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
+- [[check_7]] - `imports` [EXTRACTED]
 - [[count_of()]] - `contains` [EXTRACTED]
+- [[document.h]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[expect_key()]] - `contains` [EXTRACTED]
 - [[face_text()_1]] - `contains` [EXTRACTED]
 - [[feature.h]] - `imports` [EXTRACTED]
-- [[featurecheck.h]] - `imports` [EXTRACTED]
 - [[feature_text()]] - `contains` [EXTRACTED]
 - [[features()]] - `contains` [EXTRACTED]
-- [[features.h]] - `imports` [EXTRACTED]
+- [[features_command.h]] - `imports` [EXTRACTED]
+- [[features_json()]] - `contains` [EXTRACTED]
 - [[fgmodel.h]] - `imports` [EXTRACTED]
 - [[finding()]] - `contains` [EXTRACTED]
 - [[joined()]] - `contains` [EXTRACTED]
 - [[json.h]] - `imports` [EXTRACTED]
 - [[label()_1]] - `contains` [EXTRACTED]
-- [[map_16]] - `imports` [EXTRACTED]
+- [[map_20]] - `imports` [EXTRACTED]
 - [[node_text()_1]] - `contains` [EXTRACTED]
+- [[point_text()_1]] - `contains` [EXTRACTED]
+- [[report_of()]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[shape.h]] - `imports` [EXTRACTED]
 - [[spaced()]] - `contains` [EXTRACTED]
-- [[text_of()_4]] - `contains` [EXTRACTED]
-- [[write_json()]] - `contains` [EXTRACTED]
-- [[write_text()_1]] - `contains` [EXTRACTED]
+- [[text_of()_5]] - `contains` [EXTRACTED]
+- [[write_json()_3]] - `contains` [EXTRACTED]
+- [[write_round()]] - `contains` [EXTRACTED]
+- [[write_text()_2]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_53

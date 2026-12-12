@@ -42,6 +42,6 @@ in [[spline_test.cpp]] · [tests/spline_test.cpp:465](vscode://file/C:/Users/3ag
 ## Connections
 - [[Box]] - `method` [EXTRACTED]
 - [[replace_all()]] - `calls` [EXTRACTED]
-- [[string_4]] - `references` [EXTRACTED]
+- [[string_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_108

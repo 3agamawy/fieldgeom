@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 54"
-location: "L340"
+community: "Community 250"
+location: "L341"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_250
 ---
 
 # SurfaceJob::Impl
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::SurfaceJob::Impl` · in [[engine.cpp]] · [src/api/engine.cpp:340](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:340)
+`fg::api::SurfaceJob::Impl` · in [[engine.cpp]] · [src/api/engine.cpp:341](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:341)
 
 ```cpp
 // ------------------------------------------------------------------------------ surface
@@ -80,27 +80,27 @@ struct SurfaceJob::Impl final : Job::Core {
 
 ## Connections
 - [[dot-draw()]] - `method` [EXTRACTED]
-- [[dot-end()]] - `method` [EXTRACTED]
-- [[dot-run()_11]] - `method` [EXTRACTED]
+- [[dot-end()_1]] - `method` [EXTRACTED]
+- [[dot-run()_14]] - `method` [EXTRACTED]
 - [[dot-simple()]] - `method` [EXTRACTED]
-- [[Core_2]] - `inherits` [EXTRACTED]
+- [[Core_1]] - `inherits` [EXTRACTED]
 - [[GpuKeeper_2]] - `references` [EXTRACTED]
-- [[GpuUse_6]] - `references` [EXTRACTED]
-- [[Scene_28]] - `references` [EXTRACTED]
-- [[Surface_27]] - `references` [EXTRACTED]
+- [[GpuUse_7]] - `references` [EXTRACTED]
+- [[Scene_40]] - `references` [EXTRACTED]
+- [[Surface_30]] - `references` [EXTRACTED]
 - [[SurfaceOptions]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[keeper]] - `defines` [EXTRACTED]
-- [[mutex_5]] - `references` [EXTRACTED]
+- [[keeper_1]] - `defines` [EXTRACTED]
+- [[mutex_7]] - `references` [EXTRACTED]
 - [[options_2]] - `defines` [EXTRACTED]
-- [[picture]] - `defines` [EXTRACTED]
+- [[picture_1]] - `defines` [EXTRACTED]
 - [[picture_mutex]] - `defines` [EXTRACTED]
 - [[pictures]] - `defines` [EXTRACTED]
-- [[scene_22]] - `defines` [EXTRACTED]
-- [[shared_ptr_37]] - `references` [EXTRACTED]
-- [[surface_24]] - `defines` [EXTRACTED]
-- [[threads_5]] - `defines` [EXTRACTED]
-- [[uint64_t_43]] - `references` [EXTRACTED]
-- [[use_6]] - `defines` [EXTRACTED]
+- [[scene_21]] - `defines` [EXTRACTED]
+- [[shared_ptr_52]] - `references` [EXTRACTED]
+- [[surface_16]] - `defines` [EXTRACTED]
+- [[threads_3]] - `defines` [EXTRACTED]
+- [[uint64_t_35]] - `references` [EXTRACTED]
+- [[use_4]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_250

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 306"
+community: "Community 153"
 location: "L1366"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_306
+  - community/Community_153
 ---
 
 # CrossingSearch
@@ -108,19 +108,19 @@ class CrossingSearch {
 - [[dot-one_side()]] - `method` [EXTRACTED]
 - [[dot-walk()]] - `method` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
-- [[FaceSet_5]] - `references` [EXTRACTED]
-- [[Model_9]] - `references` [EXTRACTED]
+- [[FaceSet_3]] - `references` [EXTRACTED]
+- [[Model_7]] - `references` [EXTRACTED]
 - [[PatchFace]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[box__1]] - `defines` [EXTRACTED]
+- [[box_]] - `defines` [EXTRACTED]
 - [[exact__1]] - `defines` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
-- [[faces__3]] - `defines` [EXTRACTED]
+- [[faces__2]] - `defines` [EXTRACTED]
 - [[leaves_]] - `defines` [EXTRACTED]
 - [[on_exact_]] - `defines` [EXTRACTED]
 - [[on_faces_]] - `defines` [EXTRACTED]
-- [[size__4]] - `defines` [EXTRACTED]
-- [[size_t_40]] - `references` [EXTRACTED]
-- [[vector_27]] - `references` [EXTRACTED]
+- [[size_]] - `defines` [EXTRACTED]
+- [[size_t_14]] - `references` [EXTRACTED]
+- [[vector_28]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_306
+#graphify/code #graphify/EXTRACTED #community/Community_153

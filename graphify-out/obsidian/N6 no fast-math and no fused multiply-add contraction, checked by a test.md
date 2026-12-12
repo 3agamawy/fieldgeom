@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | N5 | **Kernels use only correctly rounded operations (add, subtract, multiply, divide, square root)** | Makes results reproducible across compilers and makes interval enclosures simple to prove. Trigonometry is confined to building transforms | Moderate |
 
-Open in VS Code: [docs/DECISIONS.md:128](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:128)
+Open in VS Code: [docs/DECISIONS.md:135](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:135)
 <!-- context:end -->
 
 ## Connections

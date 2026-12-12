@@ -2,7 +2,7 @@
 source_file: "apps/web/src/viewport.ts"
 type: "code"
 community: "Community 98"
-location: "L415"
+location: "L600"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[viewport.ts]] · [apps/web/src/viewport.ts:415](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:415)
+in [[viewport.ts]] · [apps/web/src/viewport.ts:600](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:600)
 
 ```text
   // The way the viewer looks, from the eye to the part.

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 21
 ---
 
 # Community 292
 
-**Members:** 20 nodes
+**Members:** 21 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -19,6 +19,7 @@ Where its members come from:
 - [[20, the rest. Composable Python layer geometry as code]] - document - docs/ROADMAP.md
 - [[21. Derivatives by parameter, and Reynolds transport boundary integrals]] - document - docs/ROADMAP.md
 - [[22. Meshes with a certified tolerance, and selective analytic STEP export]] - document - docs/ROADMAP.md
+- [[28. A code for each feature, on designs and on imported parts]] - document - docs/ROADMAP.md
 - [[All steps in order]] - document - docs/ROADMAP.md
 - [[M4. Continuous 5-axis swept volumes]] - document - docs/ROADMAP.md
 - [[M5. Curve tracing and 3D constant engagement]] - document - docs/ROADMAP.md

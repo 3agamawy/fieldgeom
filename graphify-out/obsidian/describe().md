@@ -1,12 +1,12 @@
 ---
-source_file: "tools/express_attrs.py"
+source_file: "src/graph/graph.cpp"
 type: "code"
-community: "Community 109"
-location: "L111"
+community: "Community 149"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_149
 ---
 
 # describe()
@@ -14,26 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[express_attrs.py]] · [tools/express_attrs.py:111](vscode://file/C:/Users/3agamawy/fieldgeom/tools/express_attrs.py:111)
+in [[graph.cpp]] · [src/graph/graph.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/graph.cpp:39)
 
-```python
-def describe(entities, name):
-    ent = entities.get(name)
-    if ent is None:
-        return None
-    return {
-        'supertypes': list(ent.supertypes),
-        'own': [a + ('?' if opt else '') for a, opt, _ in ent.own],
-        'types': [t for _, _, t in ent.own],
-        'full': [a for _, a in full_order(entities, name)],
-        'derived': sorted(set(ent.derived)),
-    }
+```cpp
+std::string describe(const Node& n) {
+  std::string s = std::string(kind_name(n.kind)) + " #" + std::to_string(n.id.v);
+  if (!n.name.empty()) {
+    s += " \"" + n.name + "\"";
+  }
+  return s;
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[cmd_show()]] - `calls` [EXTRACTED]
-- [[express_attrs.py]] - `contains` [EXTRACTED]
-- [[full_order()]] - `calls` [EXTRACTED]
+- [[Graphvalidate()]] - `calls` [EXTRACTED]
+- [[Node_5]] - `references` [EXTRACTED]
+- [[check_node()]] - `calls` [EXTRACTED]
+- [[graph.cpp]] - `contains` [EXTRACTED]
+- [[kind_name()]] - `calls` [EXTRACTED]
+- [[string_25]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_149

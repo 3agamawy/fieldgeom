@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [bench/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/bench/CMakeLists.txt) · 78 lines
+File [bench/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/bench/CMakeLists.txt) · 83 lines
 
 Recent commits:
 
+- 2026-12-11 · `e7fd5d6b8` · Phase 1.5: three surface paths, scan read-outs, curvature, making checks, round features and their edits
 - 2026-12-10 · `7d8a50b7c` · bench: fg_face_work counts the work of a drawing by kind of face; open question A11
 - 2026-12-09 · `12e58a19c` · bench: fg_census loads many files through one engine
 - 2026-12-09 · `2bbc8dd9c` · bench: fg_draw_check, a drawing as the viewer makes it and where its points went
@@ -26,7 +27,7 @@ Recent commits:
 - 2026-12-07 · `a3f72ff5c` · Bench: fieldgeom against Open CASCADE and CadQuery
 - 2026-12-07 · `986ce8b68` · bench: fg_speed_check, the graphics card against all cores at the same error
 - 2026-12-05 · `29f2f83ea` · bench: time per answer for the bracket and the assembly
-- 2026-12-03 · `f643d8ee6` · Build M0: CMake skeleton, test runner and empty benchmark harness
+- and 1 earlier
 
 Opening comment:
 
@@ -34,7 +35,7 @@ Opening comment:
 # The harness is a library so that it can be unit tested (tests/bench_harness_test.cpp).
 ```
 
-> [!abstract]- Full source (78 lines)
+> [!abstract]- Full source (83 lines)
 > ```cmake
 > # The harness is a library so that it can be unit tested (tests/bench_harness_test.cpp).
 > add_library(fg_bench_harness STATIC harness.cpp)
@@ -114,6 +115,11 @@ Opening comment:
 > add_executable(fg_face_work face_work.cpp)
 > target_link_libraries(fg_face_work PRIVATE fieldgeom::fieldgeom)
 > fg_set_compiler_flags(fg_face_work)
+>
+> # The three ways to a picture, side by side on the same parts (docs/specs/PHASE_1_5.md, #8).
+> add_executable(fg_surface_paths surface_paths.cpp)
+> target_link_libraries(fg_surface_paths PRIVATE fieldgeom::fieldgeom)
+> fg_set_compiler_flags(fg_surface_paths)
 > ```
 <!-- context:end -->
 

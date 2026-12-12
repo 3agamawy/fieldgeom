@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
 community: "Community 247"
-location: "L94"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:94)
+in [[program.h]] · [include/fieldgeom/compile/program.h:95](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:95)
 
 ```cpp
 // Operands a and b are the positions of earlier instructions, except for Leaf, where a is the

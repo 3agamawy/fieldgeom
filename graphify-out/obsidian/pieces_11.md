@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 89"
-location: "L122"
+community: "Community 277"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_277
 ---
 
 # pieces
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:122](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:122)
+in [[freeform_trial.cu]] · [bench/freeform_trial.cu:23](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cu:23)
 
 ```text
-    std::vector<std::pair<CUmemGenericAllocationHandle, std::size_t>> pieces;
+  const Piece* pieces;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Range_1]] - `defines` [EXTRACTED]
+- [[View_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_277

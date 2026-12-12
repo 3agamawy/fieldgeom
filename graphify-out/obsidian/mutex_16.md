@@ -1,11 +1,12 @@
 ---
-source_file: ""
-type: "concept"
-community: "Community 294"
+source_file: "src/api/engine.cpp"
+type: "code"
+community: "Community 54"
+location: "L239"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/Community_294
+  - community/Community_54
 ---
 
 # mutex
@@ -13,18 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`std::mutex` from the C++ standard library. It is not defined in this repository; the connections below show the code that uses it.
+in [[engine.cpp]] · [src/api/engine.cpp:239](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:239)
+
+```cpp
+  mutable std::mutex mutex;
+```
 <!-- context:end -->
 
 ## Connections
-- [[bricks_build.cpp]] - `imports` [EXTRACTED]
-- [[engine.cpp]] - `imports` [EXTRACTED]
-- [[face_work.cpp]] - `imports` [EXTRACTED]
-- [[formula_evaluator.h]] - `imports` [EXTRACTED]
-- [[gpu_evaluator.h]] - `imports` [EXTRACTED]
-- [[scene.h]] - `imports` [EXTRACTED]
-- [[service.cpp]] - `imports` [EXTRACTED]
-- [[simulator.h]] - `imports` [EXTRACTED]
-- [[table.cpp]] - `imports` [EXTRACTED]
+- [[JobCore]] - `defines` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_294
+#graphify/code #graphify/EXTRACTED #community/Community_54

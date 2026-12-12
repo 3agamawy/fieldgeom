@@ -17,11 +17,11 @@ tags:
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 15. What the reading changed, and what each source contributed
 > Sources for work that is planned and not built (Duff 1992, Knoll 2009, Roth 1982, Sharp and
 > Jacobson 2022, Müller 2022, Huang 2024, Fayolle and Maltsev 2025, Courter and Gradient Control
-> Laboratories) are in [[REFERENCES_1|REFERENCES.md]], with what is adopted from each and where
+> Laboratories) are in REFERENCES.md (`docs/REFERENCES.md`), with what is adopted from each and where
 > fieldgeom differs. Most of them have not been read by us yet, and that page says which.
 >
 
-Open in VS Code: [docs/ARCHITECTURE.md:1683](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1683)
+Open in VS Code: [docs/ARCHITECTURE.md:1697](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1697)
 <!-- context:end -->
 
 ## Connections

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/job.h"
 type: "code"
-community: "Community 309"
+community: "Community 211"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_309
+  - community/Community_211
 ---
 
 # JobContext
@@ -42,7 +42,7 @@ class JobContext {
 - [[dot-import()_3]] - `references` [EXTRACTED]
 - [[dot-import()_2]] - `references` [EXTRACTED]
 - [[dot-prepare()]] - `references` [EXTRACTED]
-- [[dot-read()_3]] - `references` [EXTRACTED]
+- [[dot-read()_4]] - `references` [EXTRACTED]
 - [[dot-report()]] - `method` [EXTRACTED]
 - [[dot-run()_1]] - `references` [EXTRACTED]
 - [[dot-simulate()_1]] - `references` [EXTRACTED]
@@ -61,15 +61,30 @@ class JobContext {
 - [[RecordingJob]] - `inherits` [EXTRACTED]
 - [[Share]] - `inherits` [EXTRACTED]
 - [[Spatial cache (section 7) the SpatialIndex interface; an octree first, hash grid or NanoVDB for the GPU]] - `references` [INFERRED]
-- [[TEST()_40]] - `references` [EXTRACTED]
+- [[TEST()_47]] - `references` [EXTRACTED]
 - [[Watched]] - `inherits` [EXTRACTED]
 - [[build_scene()]] - `references` [EXTRACTED]
+- [[clearance()]] - `references` [EXTRACTED]
 - [[cut_at_faces()]] - `references` [EXTRACTED]
+- [[descend()]] - `references` [EXTRACTED]
+- [[dfm()]] - `references` [EXTRACTED]
+- [[direct_view()]] - `references` [EXTRACTED]
+- [[export_mesh()]] - `references` [EXTRACTED]
 - [[extract()]] - `references` [EXTRACTED]
+- [[find_ends()]] - `references` [EXTRACTED]
+- [[follow()_1]] - `references` [EXTRACTED]
+- [[free_ways()]] - `references` [EXTRACTED]
 - [[job.h]] - `contains` [EXTRACTED]
+- [[make()]] - `references` [EXTRACTED]
 - [[null_job_context()]] - `references` [EXTRACTED]
 - [[parse_exchange_file()]] - `references` [EXTRACTED]
-- [[read()_4]] - `references` [EXTRACTED]
+- [[reach()]] - `references` [EXTRACTED]
+- [[read()_5]] - `references` [EXTRACTED]
+- [[refill()_1]] - `references` [EXTRACTED]
+- [[refill()]] - `references` [EXTRACTED]
 - [[shape_scene()]] - `references` [EXTRACTED]
+- [[surface_cells()]] - `references` [EXTRACTED]
+- [[thin_walls()]] - `references` [EXTRACTED]
+- [[witnesses()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_309
+#graphify/code #graphify/EXTRACTED #community/Community_211

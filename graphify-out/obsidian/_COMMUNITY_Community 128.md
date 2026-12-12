@@ -19,19 +19,19 @@ Where its members come from:
 - [[ABSplineSurfaceWhoseDataCannotBeUsedHasNoBox]] - code
 - [[AFileThatRepeatsOneFaceHitsTheWorkLimit]] - code
 - [[ARationalBSplineSurfaceIsReadWithItsWeights]] - code
-- [[Reader_2]] - code
+- [[Reader_3]] - code
 - [[Surface_6]] - code
 - [[SweptSurfacesAreReadWithTheirCurveAndWay]] - code
-- [[TEST()_3]] - code - tests/reader_test.cpp
+- [[TEST()_2]] - code - tests/reader_test.cpp
 - [[TestParamInfo]] - code
 - [[TheImporterRecognizesStepAndRefusesWhatIsTooLarge]] - code
 - [[UnitVariantsAreTheSamePart]] - code
 - [[file_label()]] - code - tests/reader_test.cpp
 - [[import()]] - code - tests/reader_test.cpp
-- [[read_file()_1]] - code - tests/reader_test.cpp
-- [[size_t_7]] - code
+- [[read_file()_2]] - code - tests/reader_test.cpp
+- [[size_t_8]] - code
 - [[spline_surface()]] - code - tests/reader_test.cpp
-- [[string_12]] - code
+- [[string_11]] - code
 - [[with_spline_surface()]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -42,15 +42,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 344]]
+- 6 edges to [[_COMMUNITY_Community 80]]
 - 3 edges to [[_COMMUNITY_Community 197]]
 - 2 edges to [[_COMMUNITY_Community 50]]
 - 2 edges to [[_COMMUNITY_Community 287]]
 - 1 edge to [[_COMMUNITY_Community 129]]
 
 ## Top bridge nodes
-- [[TEST()_3]] - degree 16, connects to 3 communities
+- [[TEST()_2]] - degree 16, connects to 3 communities
 - [[import()]] - degree 6, connects to 3 communities
 - [[file_label()]] - degree 5, connects to 2 communities
 - [[spline_surface()]] - degree 4, connects to 2 communities
-- [[string_12]] - degree 6, connects to 1 community
+- [[string_11]] - degree 6, connects to 1 community

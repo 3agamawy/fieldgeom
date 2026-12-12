@@ -2,7 +2,7 @@
 source_file: "apps/web/src/panels.tsx"
 type: "code"
 community: "Community 107"
-location: "L148"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[panels.tsx]] · [apps/web/src/panels.tsx:148](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/panels.tsx:148)
+in [[panels.tsx]] · [apps/web/src/panels.tsx:164](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/panels.tsx:164)
 
 ```text
 export function Tree({ view, patches, chosen, choose, off, setOff }: { view: View; patches: (Patch | null)[]; chosen: Choice; choose: (c: Choice) => void } & Switches) {

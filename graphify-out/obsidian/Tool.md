@@ -2,7 +2,7 @@
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
 community: "Community 32"
-location: "L156"
+location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[__init__.py]] · [python/fieldgeom/__init__.py:156](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:156)
+in [[__init__.py]] · [python/fieldgeom/__init__.py:171](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:171)
 
 ```python
 class Tool:
@@ -33,8 +33,8 @@ class Tool:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_7]] - `references` [EXTRACTED]
-- [[dot-__init__()_10]] - `method` [EXTRACTED]
+- [[dot-__init__()_1]] - `references` [EXTRACTED]
+- [[dot-__init__()_9]] - `method` [EXTRACTED]
 - [[A tool as balls x, y, z and radius, with the tip at 0 and the axis along z.…]] - `rationale_for` [EXTRACTED]
 - [[__init__.py]] - `contains` [EXTRACTED]
 - [[ball_nose()]] - `calls` [EXTRACTED]

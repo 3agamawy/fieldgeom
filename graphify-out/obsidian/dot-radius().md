@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.h"
 type: "code"
-community: "Community 74"
+community: "Community 20"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_20
 ---
 
 # .radius()
@@ -35,7 +35,7 @@ double Curve::radius() const {
 ## Connections
 - [[dot-stretch()]] - `calls` [INFERRED]
 - [[Curve]] - `method` [EXTRACTED]
-- [[crossings()_2]] - `calls` [INFERRED]
+- [[crossings()]] - `calls` [INFERRED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_20

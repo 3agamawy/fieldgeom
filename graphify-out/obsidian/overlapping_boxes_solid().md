@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 23"
-location: "L735"
+community: "Community 307"
+location: "L869"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_307
 ---
 
 # overlapping_boxes_solid()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:735](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:735)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:869](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:869)
 
 ```python
 def overlapping_boxes_solid(name, lo, hi, by):
@@ -37,9 +37,9 @@ def overlapping_boxes_solid(name, lo, hi, by):
 
 ## Connections
 - [[A box and a copy of it moved by `by`, in one shell. The shell is closed and…]] - `rationale_for` [EXTRACTED]
-- [[add()_1]] - `calls` [EXTRACTED]
+- [[add()_3]] - `calls` [EXTRACTED]
 - [[box_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[write_parts()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_307

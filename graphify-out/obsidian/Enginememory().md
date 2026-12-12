@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 212"
-location: "L565"
+location: "L876"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Engine::memory` · in [[engine.cpp]] · [src/api/engine.cpp:565](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:565)
+`fg::api::Engine::memory` · in [[engine.cpp]] · [src/api/engine.cpp:876](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:876)
 
 ```cpp
 MemoryUse Engine::memory() const {
@@ -29,7 +29,7 @@ MemoryUse Engine::memory() const {
 <!-- context:end -->
 
 ## Connections
-- [[dot-memory()_2]] - `calls` [INFERRED]
+- [[dot-memory()_3]] - `calls` [INFERRED]
 - [[Engine_1]] - `method` [EXTRACTED]
 - [[MemoryUse_4]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]

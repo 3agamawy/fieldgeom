@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/bezier.cpp"
+source_file: "src/brep/kernel.cpp"
 type: "code"
-community: "Community 6"
-location: "L827"
+community: "Community 322"
+location: "L289"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_6
+  - community/Community_322
 ---
 
 # end_of()
@@ -14,21 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.cpp]] · [src/brep/bezier.cpp:827](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bezier.cpp:827)
+in [[kernel.cpp]] · [src/brep/kernel.cpp:289](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:289)
 
 ```cpp
-IVec3 end_of(const PieceCurve& c) {
-  const Piece& piece = c.pieces.back();
-  return divide(c.xyz[piece.first + piece.degree], c.w[piece.first + piece.degree]);
+IVec3 end_of(const Stretch& st) {
+  return st.kind == CurveKind::Line ? point_at(st, Interval(st.t1))
+                                    : point_at(st, Interval(st.d1.c), Interval(st.d1.s));
 }
 ```
 <!-- context:end -->
 
 ## Connections
 - [[IVec3]] - `references` [EXTRACTED]
-- [[PieceCurve]] - `references` [EXTRACTED]
-- [[bezier.cpp]] - `contains` [EXTRACTED]
-- [[divide()]] - `calls` [EXTRACTED]
-- [[nearest_on()_2]] - `calls` [EXTRACTED]
+- [[Stretch]] - `references` [EXTRACTED]
+- [[box_of()_2]] - `calls` [EXTRACTED]
+- [[cross_edge()]] - `calls` [INFERRED]
+- [[ends_of()]] - `calls` [EXTRACTED]
+- [[kernel.cpp]] - `contains` [EXTRACTED]
+- [[point_at()_2]] - `calls` [EXTRACTED]
+- [[stretch_box()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_322

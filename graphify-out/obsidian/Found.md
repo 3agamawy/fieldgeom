@@ -2,7 +2,7 @@
 source_file: "src/brep/patch.cpp"
 type: "code"
 community: "Community 153"
-location: "L669"
+location: "L668"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.cpp]] · [src/brep/patch.cpp:669](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:669)
+in [[patch.cpp]] · [src/brep/patch.cpp:668](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:668)
 
 ```cpp
   // A place where the nearest point may be.
@@ -30,16 +30,16 @@ in [[patch.cpp]] · [src/brep/patch.cpp:669](vscode://file/C:/Users/3agamawy/fie
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_14]] - `references` [EXTRACTED]
+- [[dot-add()_15]] - `references` [EXTRACTED]
 - [[PatchSolver]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[at_8]] - `defines` [EXTRACTED]
-- [[hi_1]] - `defines` [EXTRACTED]
-- [[lo_1]] - `defines` [EXTRACTED]
-- [[normal_1]] - `defines` [EXTRACTED]
+- [[hi_4]] - `defines` [EXTRACTED]
+- [[lo_4]] - `defines` [EXTRACTED]
+- [[normal_2]] - `defines` [EXTRACTED]
 - [[side_9]] - `defines` [EXTRACTED]
 - [[u_4]] - `defines` [EXTRACTED]
-- [[v_6]] - `defines` [EXTRACTED]
-- [[vector_45]] - `references` [EXTRACTED]
+- [[v_7]] - `defines` [EXTRACTED]
+- [[vector_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_153

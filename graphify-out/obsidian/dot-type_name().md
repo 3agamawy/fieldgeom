@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/step/part21.h"
 type: "code"
 community: "Community 239"
-location: "L109"
+location: "L111"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::ExchangeFile::type_name` · in [[part21.h]] · [include/fieldgeom/step/part21.h:109](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:109)
+`fg::step::ExchangeFile::type_name` · in [[part21.h]] · [include/fieldgeom/step/part21.h:111](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:111)
 
 ```cpp
   std::string_view type_name(const Record& r) const { return names[r.type]; }
@@ -29,7 +29,7 @@ tags:
 - [[Record]] - `references` [EXTRACTED]
 - [[Value]] - `references` [EXTRACTED]
 - [[append_value()]] - `calls` [INFERRED]
-- [[string_view_15]] - `references` [EXTRACTED]
+- [[string_view_19]] - `references` [EXTRACTED]
 - [[to_text()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_239

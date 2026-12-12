@@ -34,7 +34,7 @@ tags:
 >   gives the changed leaves, and the union of their old and new bounds is the region the cache must
 >   rebuild.
 
-Open in VS Code: [docs/ARCHITECTURE.md:742](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:742)
+Open in VS Code: [docs/ARCHITECTURE.md:749](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:749)
 <!-- context:end -->
 
 ## Connections

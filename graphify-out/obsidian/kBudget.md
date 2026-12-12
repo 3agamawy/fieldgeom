@@ -2,7 +2,7 @@
 source_file: "src/brep/patch.cpp"
 type: "code"
 community: "Community 153"
-location: "L883"
+location: "L882"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.cpp]] · [src/brep/patch.cpp:883](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:883)
+in [[patch.cpp]] · [src/brep/patch.cpp:882](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:882)
 
 ```cpp
   static constexpr int kBudget = 4000;

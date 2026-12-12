@@ -25,6 +25,6 @@ using ScenePtr = std::shared_ptr<const fg::api::Scene>;
 - [[compare()_3]] - `references` [EXTRACTED]
 - [[far_from_origin_test.cpp]] - `contains` [EXTRACTED]
 - [[loaded()_3]] - `references` [EXTRACTED]
-- [[placed()_4]] - `references` [EXTRACTED]
+- [[placed()_5]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_67

@@ -1,12 +1,12 @@
 ---
 source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 82"
+community: "Community 136"
 location: "L457"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_82
+  - community/Community_136
 ---
 
 # ask_design()
@@ -31,8 +31,8 @@ __global__ __launch_bounds__(256, 2) void ask_design(const Formula* designs, uns
 <!-- context:end -->
 
 ## Connections
-- [[Answer_9]] - `references` [EXTRACTED]
-- [[Formula_14]] - `references` [EXTRACTED]
+- [[Answer_4]] - `references` [EXTRACTED]
+- [[Formula_3]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_82
+#graphify/code #graphify/EXTRACTED #community/Community_136

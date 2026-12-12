@@ -17,11 +17,17 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_36]] - `references` [EXTRACTED]
+- [[TEST()_43]] - `references` [EXTRACTED]
+- [[dfm.cpp]] - `imports` [EXTRACTED]
+- [[edit.cpp]] - `imports` [EXTRACTED]
+- [[export.cpp]] - `imports` [EXTRACTED]
+- [[export_test.cpp]] - `imports` [EXTRACTED]
 - [[face.cpp]] - `imports` [EXTRACTED]
 - [[featurecheck.cpp]] - `imports` [EXTRACTED]
 - [[feature_test.cpp]] - `imports` [EXTRACTED]
 - [[formula_edges.cpp]] - `imports` [EXTRACTED]
+- [[recognise.cpp]] - `imports` [EXTRACTED]
 - [[simulator.cpp]] - `imports` [EXTRACTED]
+- [[witness.cpp]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_225

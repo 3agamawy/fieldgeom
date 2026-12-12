@@ -1,12 +1,12 @@
 ---
-source_file: "tests/interval_math_test.cpp"
+source_file: "bench/surface_paths.cpp"
 type: "code"
-community: "Community 95"
-location: "L45"
+community: "Community 439"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_439
 ---
 
 # down
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[interval_math_test.cpp]] · [tests/interval_math_test.cpp:45](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_math_test.cpp:45)
+in [[surface_paths.cpp]] · [bench/surface_paths.cpp:70](vscode://file/C:/Users/3agamawy/fieldgeom/bench/surface_paths.cpp:70)
 
 ```cpp
-  R down = 0;
+  Vec3 across;  // one pixel to the right, mm
+  Vec3 down;    // one pixel down, mm
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Exact]] - `defines` [EXTRACTED]
+- [[Plane]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_439

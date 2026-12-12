@@ -1,12 +1,12 @@
 ---
-source_file: "bench/design_speed.cpp"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 69"
-location: "L43"
+community: "Community 65"
+location: "L37"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_69
+  - community/Community_65
 ---
 
 # since()
@@ -14,20 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[design_speed.cpp]] · [bench/design_speed.cpp:43](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:43)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:37](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:37)
 
-```cpp
-double since(Clock::time_point from) {
+```text
+inline double since(Clock::time_point from) {
   return std::chrono::duration<double>(Clock::now() - from).count();
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[check()_4]] - `calls` [EXTRACTED]
-- [[design_speed.cpp]] - `contains` [EXTRACTED]
-- [[steady()]] - `calls` [EXTRACTED]
-- [[time_point_7]] - `references` [EXTRACTED]
-- [[versions()]] - `calls` [EXTRACTED]
+- [[dot-evaluate()_2]] - `calls` [EXTRACTED]
+- [[dot-make()_1]] - `calls` [EXTRACTED]
+- [[dot-operator=()_5]] - `calls` [EXTRACTED]
+- [[dot-score()_1]] - `calls` [EXTRACTED]
+- [[brick_engine.cu]] - `contains` [EXTRACTED]
+- [[time_point_9]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_69
+#graphify/code #graphify/EXTRACTED #community/Community_65

@@ -118,7 +118,7 @@ FG_HD Answer evaluate(const View& view, const Cell& cell, V3 p, const Ask& ask =
 - [[second_look()]] - `calls` [INFERRED]
 - [[side_of()_1]] - `calls` [EXTRACTED]
 - [[sides()_1]] - `calls` [INFERRED]
-- [[size_of()_1]] - `calls` [EXTRACTED]
+- [[size_of()_2]] - `calls` [EXTRACTED]
 - [[size_of_face()]] - `calls` [EXTRACTED]
 - [[smaller()]] - `calls` [INFERRED]
 - [[vote()]] - `calls` [EXTRACTED]

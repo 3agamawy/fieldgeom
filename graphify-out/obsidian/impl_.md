@@ -2,7 +2,7 @@
 source_file: "apps/service/service.h"
 type: "code"
 community: "Community 122"
-location: "L71"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,13 +14,13 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.h]] · [apps/service/service.h:71](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:71)
+in [[service.h]] · [apps/service/service.h:104](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:104)
 
 ```cpp
   std::unique_ptr<Impl> impl_;
 ```
 
-Defined at [apps/service/service.cpp:356](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:356):
+Defined at [apps/service/service.cpp:566](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:566):
 
 ```cpp
 struct Service::Impl {
@@ -108,28 +108,40 @@ struct Service::Impl {
 
 ## Connections
 - [[dot-Impl()_1]] - `method` [EXTRACTED]
-- [[dot-add()_19]] - `method` [EXTRACTED]
+- [[dot-add()_20]] - `method` [EXTRACTED]
 - [[dot-address()]] - `method` [EXTRACTED]
+- [[dot-begin()_1]] - `method` [EXTRACTED]
 - [[dot-close()_2]] - `method` [EXTRACTED]
+- [[dot-curvature()]] - `method` [EXTRACTED]
 - [[dot-deviation()]] - `method` [EXTRACTED]
+- [[dot-dfm()_1]] - `method` [EXTRACTED]
+- [[dot-direct()]] - `method` [EXTRACTED]
+- [[dot-document()_1]] - `method` [EXTRACTED]
 - [[dot-drop()_2]] - `method` [EXTRACTED]
+- [[dot-edit()_2]] - `method` [EXTRACTED]
 - [[dot-face()_6]] - `method` [EXTRACTED]
 - [[dot-find()_8]] - `method` [EXTRACTED]
+- [[dot-fingerprint()]] - `method` [EXTRACTED]
 - [[dot-guard()]] - `method` [EXTRACTED]
 - [[dot-look()_2]] - `method` [EXTRACTED]
-- [[dot-open()_1]] - `method` [EXTRACTED]
+- [[dot-open()_2]] - `method` [EXTRACTED]
 - [[dot-patches()_2]] - `method` [EXTRACTED]
 - [[dot-pick()]] - `method` [EXTRACTED]
-- [[dot-picture()_2]] - `method` [EXTRACTED]
-- [[dot-probe()_3]] - `method` [EXTRACTED]
+- [[dot-picture()_3]] - `method` [EXTRACTED]
+- [[dot-probe()_4]] - `method` [EXTRACTED]
+- [[dot-record()]] - `method` [EXTRACTED]
 - [[dot-refuse()]] - `method` [EXTRACTED]
 - [[dot-result()_3]] - `method` [EXTRACTED]
 - [[dot-routes()]] - `method` [EXTRACTED]
+- [[dot-set()_3]] - `method` [EXTRACTED]
 - [[dot-slice()]] - `method` [EXTRACTED]
-- [[dot-state()]] - `method` [EXTRACTED]
+- [[dot-state()_2]] - `method` [EXTRACTED]
+- [[dot-stepped()]] - `method` [EXTRACTED]
 - [[dot-stop()_1]] - `method` [EXTRACTED]
 - [[dot-surface()_6]] - `method` [EXTRACTED]
-- [[dot-view()_2]] - `method` [EXTRACTED]
+- [[dot-undo()_3]] - `method` [EXTRACTED]
+- [[dot-view()_3]] - `method` [EXTRACTED]
+- [[dot-witnesses()_1]] - `method` [EXTRACTED]
 - [[Config]] - `references` [EXTRACTED]
 - [[Engine_4]] - `references` [EXTRACTED]
 - [[Model_2]] - `references` [EXTRACTED]
@@ -138,21 +150,23 @@ struct Service::Impl {
 - [[Work]] - `references` [EXTRACTED]
 - [[config_1]] - `defines` [EXTRACTED]
 - [[engine_5]] - `defines` [EXTRACTED]
-- [[key]] - `defines` [EXTRACTED]
-- [[map_2]] - `references` [EXTRACTED]
+- [[key_1]] - `defines` [EXTRACTED]
+- [[listed]] - `defines` [EXTRACTED]
+- [[map_1]] - `references` [EXTRACTED]
 - [[models]] - `defines` [EXTRACTED]
-- [[mutex_10]] - `defines` [EXTRACTED]
-- [[mutex]] - `references` [EXTRACTED]
+- [[mutex_11]] - `defines` [EXTRACTED]
+- [[mutex_3]] - `references` [EXTRACTED]
 - [[next]] - `defines` [EXTRACTED]
 - [[port]] - `defines` [EXTRACTED]
 - [[server]] - `defines` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[shared_ptr_2]] - `references` [EXTRACTED]
-- [[string_10]] - `references` [EXTRACTED]
-- [[thread_2]] - `defines` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
+- [[thread_3]] - `defines` [EXTRACTED]
 - [[thread]] - `references` [EXTRACTED]
 - [[uint64_t_6]] - `references` [EXTRACTED]
-- [[unique_ptr]] - `references` [EXTRACTED]
+- [[unique_ptr_4]] - `references` [EXTRACTED]
+- [[vector_111]] - `references` [EXTRACTED]
 - [[works]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

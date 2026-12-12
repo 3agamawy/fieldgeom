@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "include/fieldgeom/prim/primitive.h"
 type: "code"
-community: "Community 172"
-location: "L30"
+community: "Community 164"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_172
+  - community/Community_164
 ---
 
 # Plane
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:30)
+in [[primitive.h]] · [include/fieldgeom/prim/primitive.h:19](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/primitive.h:19)
 
 ```cpp
-  Plane,
+enum class Shape : std::uint8_t { Plane, Sphere, Box, Cylinder, Capsule, Cone, Torus };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[LeafKind]] - `case_of` [EXTRACTED]
+- [[Shape_2]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_172
+#graphify/code #graphify/EXTRACTED #community/Community_164

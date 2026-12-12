@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/formula.h"
+source_file: "include/fieldgeom/brep/bricks.h"
 type: "code"
-community: "Community 195"
-location: "L42"
+community: "Community 44"
+location: "L61"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_195
+  - graphify/EXTRACTED
+  - community/Community_44
 ---
 
 # .view()
@@ -14,30 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::compile::Formula::view` · in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:42)
+`fg::brep::Bricks::view` · in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:61)
 
 ```cpp
-  prim::formula::View view() const {
-    static constexpr prim::formula::Edge kNone{};
-    return {steps.data(),
-            static_cast<std::uint32_t>(steps.size()),
-            with_edges ? static_cast<std::uint32_t>(edges.size()) : 0U,
-            !with_edges ? nullptr : (edges.empty() ? &kNone : edges.data()),
-            {centre[0], centre[1], centre[2]},
-            spaces ? 1U : 0U,
-            grown ? 1U : 0U,
-            {cell[0], cell[1], cell[2]},
-            nullptr};
-  }
+  brick::View view() const;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-Quick()]] - `calls` [INFERRED]
-- [[dot-ask()_1]] - `calls` [INFERRED]
-- [[Formula]] - `method` [EXTRACTED]
-- [[View_8]] - `references` [EXTRACTED]
-- [[check()_4]] - `calls` [INFERRED]
-- [[look()]] - `calls` [INFERRED]
+- [[Bricks]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_195
+#graphify/code #graphify/EXTRACTED #community/Community_44

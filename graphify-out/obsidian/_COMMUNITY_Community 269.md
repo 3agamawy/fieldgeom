@@ -15,16 +15,16 @@ Where its members come from:
 
 ## Members
 - [[FaceT]] - code - include/fieldgeom/brep/brick_parts.h
-- [[big_1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[big_2]] - code - include/fieldgeom/brep/brick_parts.h
 - [[c1_1]] - code - include/fieldgeom/brep/brick_parts.h
-- [[count_9]] - code - include/fieldgeom/brep/brick_parts.h
+- [[count_11]] - code - include/fieldgeom/brep/brick_parts.h
 - [[err_3]] - code - include/fieldgeom/brep/brick_parts.h
-- [[first_8]] - code - include/fieldgeom/brep/brick_parts.h
-- [[hi_15]] - code - include/fieldgeom/brep/brick_parts.h
-- [[kind_18]] - code - include/fieldgeom/brep/brick_parts.h
-- [[lo_16]] - code - include/fieldgeom/brep/brick_parts.h
-- [[name_25]] - code - include/fieldgeom/brep/brick_parts.h
-- [[o_3]] - code - include/fieldgeom/brep/brick_parts.h
+- [[first_12]] - code - include/fieldgeom/brep/brick_parts.h
+- [[hi_18]] - code - include/fieldgeom/brep/brick_parts.h
+- [[kind_24]] - code - include/fieldgeom/brep/brick_parts.h
+- [[lo_19]] - code - include/fieldgeom/brep/brick_parts.h
+- [[name_26]] - code - include/fieldgeom/brep/brick_parts.h
+- [[o_2]] - code - include/fieldgeom/brep/brick_parts.h
 - [[r_2]] - code - include/fieldgeom/brep/brick_parts.h
 - [[s1_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[sense_1]] - code - include/fieldgeom/brep/brick_parts.h

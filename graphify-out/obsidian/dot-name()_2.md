@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/io/source.h"
 type: "code"
-community: "Community 215"
-location: "L32"
+community: "Community 320"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_215
+  - community/Community_320
 ---
 
 # .name()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::io::MemorySource::name` · in [[source.h]] · [include/fieldgeom/io/source.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/source.h:32)
+`fg::io::FileSource::name` · in [[source.h]] · [include/fieldgeom/io/source.h:50](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/source.h:50)
 
 ```cpp
   std::string name() const override { return name_; }
@@ -22,7 +22,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[MemorySource]] - `method` [EXTRACTED]
-- [[string_51]] - `references` [EXTRACTED]
+- [[FileSource]] - `method` [EXTRACTED]
+- [[string_91]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_215
+#graphify/code #graphify/EXTRACTED #community/Community_320

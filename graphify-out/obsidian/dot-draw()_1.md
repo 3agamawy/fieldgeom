@@ -2,7 +2,7 @@
 source_file: "apps/web/src/viewport.ts"
 type: "code"
 community: "Community 98"
-location: "L440"
+location: "L626"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[viewport.ts]] · [apps/web/src/viewport.ts:440](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:440)
+in [[viewport.ts]] · [apps/web/src/viewport.ts:626](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:626)
 
 ```text
   draw() {
@@ -22,6 +22,8 @@ in [[viewport.ts]] · [apps/web/src/viewport.ts:440](vscode://file/C:/Users/3aga
     this.asked = true;
     requestAnimationFrame(() => {
       this.asked = false;
+      const c = this.camera;
+      this.pointScale.value = (this.renderer.domElement.height * c.zoom) / (c.top - c.bottom);
       this.renderer.render(this.scene, this.camera);
       // For the browser test, and for anyone who asks the page where it looks from.
       const { position, target, up, zoom } = this.getCamera();

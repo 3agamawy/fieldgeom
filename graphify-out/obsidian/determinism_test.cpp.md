@@ -1,12 +1,12 @@
 ---
 source_file: "tests/determinism_test.cpp"
 type: "code"
-community: "Community 225"
+community: "Community 344"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_344
 ---
 
 # determinism_test.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/determinism_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/determinism_test.cpp) · 222 lines
+File [tests/determinism_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/determinism_test.cpp) · 250 lines
 
 Recent commits:
 
+- 2026-12-11 · `0749edafe` · Linux: the build runs on GitHub and passes, with the engine's own length of (x, y)
 - 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-06 · `9137e9217` · brep: faces with B-spline, hyperbola or parabola edges are evaluated
 - 2026-12-05 · `1d9810745` · tests: the field is the same bits on every run, thread count and compiler
@@ -32,7 +33,7 @@ Opening comment:
 // difference before committing it.
 ```
 
-> [!abstract]- Full source (222 lines)
+> [!abstract]- Full source (250 lines)
 > ```cpp
 > // P2 criterion 20 (docs/specs/P2.md): the same input gives the same bits, on every run, with any
 > // number of threads, and from both compilers. One digest per test model is stored in
@@ -237,6 +238,32 @@ Opening comment:
 >     }
 >   }
 >   ASSERT_EQ(stored.size(), now.size()) << "the stored digests are of another list of files";
+>   // The field takes tan, sin and atan from the C library, and the libraries do not round them
+>   // alike. Measured on 2026-12-11: for the angle of the cone in cone_two_cuts.stp the tan of the
+>   // Windows library is one bit off the correctly rounded value, and the Linux build gives other
+>   // bits for that one file. Its bits with glibc are stored beside the others, so that the Linux
+>   // build still sees every change. The other files give the Windows bits there too.
+>   int as_on_windows = 0;
+> #if defined(__GLIBC__)
+>   {
+>     std::ifstream more(stored_at.parent_path() / "field_glibc.txt", std::ios::binary);
+>     ASSERT_TRUE(more.good()) << "no stored digests for glibc";
+>     for (std::string line; std::getline(more, line);) {
+>       if (!line.empty() && line.back() == '\r') line.pop_back();
+>       if (line.empty() || line[0] == '#') continue;
+>       const std::string file = line.substr(0, line.find(' '));
+>       bool found = false;
+>       for (std::string& s : stored) {
+>         if (s.substr(0, s.find(' ')) != file) continue;
+>         as_on_windows -= 1;
+>         s = line;
+>         found = true;
+>       }
+>       EXPECT_TRUE(found) << "field_glibc.txt names a file that is not in the list: " << file;
+>     }
+>   }
+> #endif
+>   as_on_windows += static_cast<int>(stored.size());
 >   int same = 0;
 >   for (std::size_t i = 0; i < now.size(); ++i) {
 >     EXPECT_EQ(now[i], stored[i]) << "not the stored bits";
@@ -253,6 +280,8 @@ Opening comment:
 >             << " samples and " << (kPoints + 15) / 16
 >             << " closest points each give the stored bits with " << compiler
 >             << ", on two runs, with 1 and 4 threads\n";
+>   std::cout << "[ measured ] " << as_on_windows << " of " << now.size()
+>             << " models are held to the bits of the Windows build here\n";
 > }
 >
 > }  // namespace
@@ -263,7 +292,7 @@ Opening comment:
 - [[Criterion 35 passes the digests of five new models written by MSVC are what clang-cl computes]] - `references` [INFERRED]
 - [[F14 determinism is checked against stored digests, written by one compiler and checked by both]] - `rationale_for` [INFERRED]
 - [[Memory_5]] - `imports` [EXTRACTED]
-- [[TEST()_19]] - `contains` [EXTRACTED]
+- [[TEST()_38]] - `contains` [EXTRACTED]
 - [[bit]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[cstdlib]] - `imports` [EXTRACTED]
@@ -279,10 +308,10 @@ Opening comment:
 - [[random]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
-- [[span_37]] - `imports` [EXTRACTED]
+- [[span_45]] - `imports` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[string_122]] - `imports` [EXTRACTED]
-- [[update_wanted()]] - `contains` [EXTRACTED]
-- [[vector_129]] - `imports` [EXTRACTED]
+- [[string_141]] - `imports` [EXTRACTED]
+- [[update_wanted()_1]] - `contains` [EXTRACTED]
+- [[vector_155]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_344

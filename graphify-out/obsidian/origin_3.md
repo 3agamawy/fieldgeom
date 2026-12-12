@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader_impl.h"
+source_file: "include/fieldgeom/view/camera.h"
 type: "code"
-community: "Community 52"
-location: "L101"
+community: "Community 28"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_52
+  - community/Community_28
 ---
 
 # origin
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader_impl.h]] · [src/step/reader_impl.h:101](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:101)
+in [[camera.h]] · [include/fieldgeom/view/camera.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/camera.h:27)
 
 ```cpp
-    Inst map = kNoInst;         // its REPRESENTATION_MAP
-    Inst mapped_rep = kNoInst;  // the representation it places
-    Inst origin = kNoInst;
+  Vec3 origin;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Mapped]] - `defines` [EXTRACTED]
+- [[Ray]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_52
+#graphify/code #graphify/EXTRACTED #community/Community_28

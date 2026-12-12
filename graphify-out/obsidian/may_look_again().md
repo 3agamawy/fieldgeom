@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_fine.h"
 type: "code"
-community: "Community 223"
+community: "Community 182"
 location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_223
+  - community/Community_182
 ---
 
 # may_look_again()
@@ -25,13 +25,13 @@ FG_HD bool may_look_again(const View& view, const Answer& a) {
 <!-- context:end -->
 
 ## Connections
-- [[Answer_4]] - `references` [EXTRACTED]
+- [[Answer_6]] - `references` [EXTRACTED]
 - [[FG_HD_3]] - `references` [EXTRACTED]
-- [[TEST()_34]] - `calls` [INFERRED]
-- [[View_9]] - `references` [EXTRACTED]
-- [[ask()_5]] - `calls` [INFERRED]
+- [[TEST()_40]] - `calls` [INFERRED]
+- [[View_8]] - `references` [EXTRACTED]
+- [[ask()_8]] - `calls` [INFERRED]
 - [[brick_fine.h]] - `contains` [EXTRACTED]
 - [[lookup()]] - `calls` [INFERRED]
 - [[score_solid()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_223
+#graphify/code #graphify/EXTRACTED #community/Community_182

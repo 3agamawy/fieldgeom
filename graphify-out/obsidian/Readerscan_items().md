@@ -59,7 +59,7 @@ void Reader::scan_items(RepInfo& rep) {
 - [[dot-follow_item()]] - `calls` [EXTRACTED]
 - [[dot-get()_4]] - `calls` [EXTRACTED]
 - [[dot-is()]] - `calls` [EXTRACTED]
-- [[dot-label()]] - `calls` [EXTRACTED]
+- [[dot-label()_1]] - `calls` [EXTRACTED]
 - [[dot-reported()]] - `calls` [EXTRACTED]
 - [[dot-role()]] - `calls` [EXTRACTED]
 - [[Reader]] - `method` [EXTRACTED]

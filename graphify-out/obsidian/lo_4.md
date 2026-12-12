@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 190"
-location: "L285"
+community: "Community 153"
+location: "L669"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_153
 ---
 
 # lo
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.cpp]] · [src/brep/patch.cpp:285](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:285)
+in [[patch.cpp]] · [src/brep/patch.cpp:669](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:669)
 
 ```cpp
-  double lo = kInf;
+    double lo;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Range_2]] - `defines` [EXTRACTED]
+- [[Found]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_153

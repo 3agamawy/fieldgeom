@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/interval.h"
+source_file: "apps/service/pack.h"
 type: "code"
-community: "Community 322"
-location: "L62"
+community: "Community 344"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_344
 ---
 
 # up()
@@ -14,15 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[interval.h]] · [include/fieldgeom/core/interval.h:62](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/interval.h:62)
+in [[pack.h]] · [apps/service/pack.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/pack.h:27)
 
 ```cpp
-inline double up(double x) { return IntervalMath<double>::up(x); }
+// The nearest float32 that is not below the number: a bound stays a bound.
+inline float up(double v) {
+  const float f = static_cast<float>(v);
+  return static_cast<double>(f) < v ? std::nextafter(f, std::numeric_limits<float>::infinity()) : f;
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[interval.h]] - `contains` [EXTRACTED]
-- [[sqr()]] - `calls` [EXTRACTED]
+- [[pack.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/Community_344

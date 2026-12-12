@@ -41,7 +41,7 @@ std::set<std::uint64_t> nodes_under(const Graph& graph, NodeId top) {
 - [[NodeId]] - `references` [EXTRACTED]
 - [[coverage()]] - `calls` [EXTRACTED]
 - [[featurecheck.cpp]] - `contains` [EXTRACTED]
-- [[set]] - `references` [EXTRACTED]
-- [[uint64_t_33]] - `references` [EXTRACTED]
+- [[set_1]] - `references` [EXTRACTED]
+- [[uint64_t_42]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_334

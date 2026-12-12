@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 122"
-location: "L87"
+location: "L93"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:87](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:87)
+in [[service.cpp]] · [apps/service/service.cpp:93](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:93)
 
 ```cpp
 double number(const JsonValue* v, const char* what) {
@@ -28,8 +28,13 @@ double number(const JsonValue* v, const char* what) {
 
 ## Connections
 - [[dot-Refused()]] - `calls` [EXTRACTED]
+- [[dot-dfm()_1]] - `calls` [EXTRACTED]
+- [[dot-direct()]] - `calls` [EXTRACTED]
+- [[dot-edit()_2]] - `calls` [EXTRACTED]
+- [[dot-set()_3]] - `calls` [EXTRACTED]
 - [[dot-slice()]] - `calls` [EXTRACTED]
 - [[dot-surface()_6]] - `calls` [EXTRACTED]
+- [[dot-witnesses()_1]] - `calls` [EXTRACTED]
 - [[JsonValue]] - `references` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[vec()]] - `calls` [EXTRACTED]

@@ -28,7 +28,7 @@ in [[part21.cpp]] · [src/step/part21.cpp:193](vscode://file/C:/Users/3agamawy/f
 - [[dot-fail_eof()]] - `calls` [EXTRACTED]
 - [[dot-lenient()]] - `calls` [EXTRACTED]
 - [[dot-parse_param()]] - `calls` [EXTRACTED]
-- [[dot-push()]] - `calls` [EXTRACTED]
+- [[dot-push()_1]] - `calls` [EXTRACTED]
 - [[Parser_1]] - `method` [EXTRACTED]
 - [[append_utf8()]] - `calls` [EXTRACTED]
 - [[hex_value()]] - `calls` [EXTRACTED]

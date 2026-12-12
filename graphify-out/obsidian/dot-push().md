@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/part21.cpp"
+source_file: "include/fieldgeom/api/document.h"
 type: "code"
-community: "Community 152"
-location: "L199"
+community: "Community 267"
+location: "L98"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_152
+  - community/Community_267
 ---
 
 # .push()
@@ -14,20 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.cpp]] · [src/step/part21.cpp:199](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/part21.cpp:199)
+`fg::api::Document::push` · in [[document.h]] · [include/fieldgeom/api/document.h:98](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/document.h:98)
 
 ```cpp
-  void push(const Value& v) { stack_.push_back(v); }
+  void push(std::shared_ptr<const Scene> scene, feature::EditBook book);
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-parse_binary()]] - `calls` [EXTRACTED]
-- [[dot-parse_enum()]] - `calls` [EXTRACTED]
-- [[dot-parse_number()]] - `calls` [EXTRACTED]
-- [[dot-parse_param()]] - `calls` [EXTRACTED]
-- [[dot-parse_string()]] - `calls` [EXTRACTED]
-- [[Parser_1]] - `method` [EXTRACTED]
-- [[Value]] - `references` [EXTRACTED]
+- [[Document]] - `method` [EXTRACTED]
+- [[Documentedit()]] - `calls` [EXTRACTED]
+- [[Documentset()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_152
+#graphify/code #graphify/EXTRACTED #community/Community_267

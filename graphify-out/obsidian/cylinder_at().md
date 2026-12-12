@@ -32,7 +32,7 @@ inline NodeId cylinder_at(Graph& g, Vec3 base, Vec3 axis, double r, double h0, d
 ## Connections
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[TEST()_32]] - `calls` [INFERRED]
+- [[TEST()_36]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[any_perpendicular()]] - `calls` [INFERRED]
 - [[brep_support.h]] - `contains` [EXTRACTED]

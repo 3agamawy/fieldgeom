@@ -28,6 +28,6 @@ in [[shapes.py]] · [python/fieldgeom/shapes.py:220](vscode://file/C:/Users/3aga
 - [[Design_2]] - `method` [EXTRACTED]
 - [[Shape_4]] - `references` [EXTRACTED]
 - [[The first shape minus all the others.]] - `rationale_for` [EXTRACTED]
-- [[build()_2]] - `calls` [INFERRED]
+- [[build()_1]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_47

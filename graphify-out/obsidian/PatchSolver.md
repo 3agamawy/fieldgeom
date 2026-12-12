@@ -2,7 +2,7 @@
 source_file: "src/brep/patch.cpp"
 type: "code"
 community: "Community 153"
-location: "L625"
+location: "L624"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchSolver` · in [[patch.cpp]] · [src/brep/patch.cpp:625](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:625)
+`fg::brep::PatchSolver` · in [[patch.cpp]] · [src/brep/patch.cpp:624](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:624)
 
 ```cpp
 // Looks for the low points of the distance on the parts of one face.
@@ -98,20 +98,20 @@ class PatchSolver {
   double along(const Control* c, const Vec3& n) const {
     const double at = dot(p_, n);
 ```
-*… 189 more lines: [src/brep/patch.cpp:624-892](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:624)*
+*… 189 more lines: [src/brep/patch.cpp:623-891](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:623)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-PatchSolver()]] - `method` [EXTRACTED]
-- [[dot-add()_14]] - `method` [EXTRACTED]
-- [[dot-along()_3]] - `method` [EXTRACTED]
+- [[dot-add()_15]] - `method` [EXTRACTED]
+- [[dot-along()_4]] - `method` [EXTRACTED]
 - [[dot-answer()]] - `method` [EXTRACTED]
 - [[dot-away()]] - `method` [EXTRACTED]
 - [[dot-gap()]] - `method` [EXTRACTED]
 - [[dot-leaf()_4]] - `method` [EXTRACTED]
 - [[dot-middle()_1]] - `method` [EXTRACTED]
 - [[dot-room()_2]] - `method` [EXTRACTED]
-- [[dot-run()_14]] - `method` [EXTRACTED]
+- [[dot-run()_18]] - `method` [EXTRACTED]
 - [[dot-settle()_1]] - `method` [EXTRACTED]
 - [[Found]] - `method` [EXTRACTED]
 - [[Part_2]] - `contains` [EXTRACTED]
@@ -125,8 +125,8 @@ class PatchSolver {
 - [[kMostParts]] - `defines` [EXTRACTED]
 - [[p__1]] - `defines` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
-- [[size_]] - `defines` [EXTRACTED]
-- [[size_t_17]] - `references` [EXTRACTED]
+- [[size__1]] - `defines` [EXTRACTED]
+- [[size_t_6]] - `references` [EXTRACTED]
 - [[trimmed_]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_153

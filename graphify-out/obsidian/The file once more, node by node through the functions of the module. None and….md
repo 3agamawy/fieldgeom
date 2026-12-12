@@ -1,12 +1,12 @@
 ---
 source_file: "python/test_shapes.py"
 type: "rationale"
-community: "Community 32"
+community: "Community 109"
 location: "L58"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_109
 ---
 
 # The file once more, node by node through the functions of the module. None and…
@@ -47,4 +47,4 @@ From [[test_shapes.py|python/test_shapes.py]] · [python/test_shapes.py:58-81](v
 ## Connections
 - [[rebuilt()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_32
+#graphify/rationale #graphify/EXTRACTED #community/Community_109

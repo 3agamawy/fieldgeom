@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[REFERENCES_1|docs/REFERENCES.md]]
+> [!quote] `docs/REFERENCES.md`
 > **References: prior art, what fieldgeom takes from it, and where it differs**
 >
 > For each source this page says what fieldgeom adopts, whether that is in use today or planned, and
@@ -91,6 +91,6 @@ Open in VS Code: [docs/REFERENCES.md:1](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Citations corrected]] - `contains` [EXTRACTED]
 - [[Credit, and what is fieldgeom's own]] - `contains` [EXTRACTED]
 - [[Other systems named in the README's comparison]] - `contains` [EXTRACTED]
-- [[REFERENCES_1]] - `contains` [EXTRACTED]
+- [[REFERENCES]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_282

@@ -16,7 +16,7 @@ Where its members come from:
 ## Members
 - [[dot-put()_4]] - code - include/fieldgeom/brep/brick_parts.h
 - [[dot-put_word()]] - code - include/fieldgeom/brep/brick_parts.h
-- [[dot-set()_1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[dot-set()_2]] - code - include/fieldgeom/brep/brick_parts.h
 - [[PartsT]] - code - include/fieldgeom/brep/brick_parts.h
 - [[Sink]] - code - include/fieldgeom/brep/brick_parts.h
 - [[UseT]] - code - include/fieldgeom/brep/brick_parts.h
@@ -30,7 +30,7 @@ Where its members come from:
 - [[name_3]] - code - include/fieldgeom/brep/brick_parts.h
 - [[size_1]] - code - include/fieldgeom/brep/brick_parts.h
 - [[to]] - code - include/fieldgeom/brep/brick_parts.h
-- [[uint32_t_3]] - code
+- [[uint32_t_2]] - code
 - [[uses]] - code - include/fieldgeom/brep/brick_parts.h
 
 ## Live Query (requires Dataview plugin)
@@ -43,16 +43,16 @@ SORT file.name ASC
 ## Connections to other communities
 - 13 edges to [[_COMMUNITY_Community 11]]
 - 4 edges to [[_COMMUNITY_Community 39]]
-- 2 edges to [[_COMMUNITY_Community 235]]
+- 3 edges to [[_COMMUNITY_Community 66]]
 - 2 edges to [[_COMMUNITY_Community 269]]
 - 2 edges to [[_COMMUNITY_Community 259]]
-- 2 edges to [[_COMMUNITY_Community 66]]
+- 1 edge to [[_COMMUNITY_Community 235]]
 - 1 edge to [[_COMMUNITY_Community 182]]
 - 1 edge to [[_COMMUNITY_Community 132]]
 
 ## Top bridge nodes
-- [[PartsT]] - degree 15, connects to 7 communities
+- [[PartsT]] - degree 15, connects to 6 communities
 - [[UseT]] - degree 16, connects to 4 communities
-- [[uint32_t_3]] - degree 9, connects to 3 communities
+- [[uint32_t_2]] - degree 9, connects to 3 communities
 - [[Sink]] - degree 7, connects to 1 community
 - [[dot-put()_4]] - degree 5, connects to 1 community

@@ -2,7 +2,7 @@
 source_file: "apps/fg/features.cpp"
 type: "code"
 community: "Community 53"
-location: "L102"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[features.cpp]] · [apps/fg/features.cpp:102](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/features.cpp:102)
+in [[features.cpp]] · [apps/fg/features.cpp:106](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/features.cpp:106)
 
 ```cpp
   std::vector<feature::Status> states;

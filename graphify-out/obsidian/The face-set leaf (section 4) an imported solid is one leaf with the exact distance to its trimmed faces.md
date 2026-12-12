@@ -16,14 +16,12 @@ tags:
 
 **Why:** An imported solid is EXACT on both sides, unlike a Boolean expression of primitives
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 3. Field graph › 3.2 Distance classes
-> - **An offset of a field that is only a lower bound on the relevant side produces the wrong
->   shape**, not just wrong distances. `validate` rejects it and names the fix (a `Redistance` node,
->   or restructuring). The same rule covers shells and offset-based fillets in M7. `validate` also
->   rejects a node with `complete` = false as the input of any operation that needs a true shape,
->   and names the faces responsible.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 1. The design in one page
+> 8. **An imported solid is one leaf, a "face set".** Its value is the exact distance to the nearest
+>    point of its faces, found directly on the trimmed analytic surfaces. It is not converted to a
+>    Boolean expression and not tessellated (section 4).
 
-Open in VS Code: [docs/ARCHITECTURE.md:236](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:236)
+Open in VS Code: [docs/ARCHITECTURE.md:70](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:70)
 
 Groups it belongs to:
 

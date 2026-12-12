@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/patch_id.h"
 type: "code"
-community: "Community 100"
+community: "Community 57"
 location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Community_57
 ---
 
 # .from_bits()
@@ -27,7 +27,8 @@ tags:
 
 ## Connections
 - [[PatchId]] - `method` [EXTRACTED]
+- [[corners()]] - `calls` [EXTRACTED]
 - [[patch_from_text()]] - `calls` [EXTRACTED]
-- [[uint64_t_44]] - `references` [EXTRACTED]
+- [[uint64_t_63]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Community_57

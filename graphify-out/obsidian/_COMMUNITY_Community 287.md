@@ -14,20 +14,20 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Part_12]] - code
+- [[Part_16]] - code
 - [[XV3]] - code - tests/reader_test.cpp
 - [[by_entity()]] - code - tests/reader_test.cpp
 - [[expect_geometry()]] - code - tests/reader_test.cpp
 - [[expect_part()]] - code - tests/reader_test.cpp
 - [[expect_vec()]] - code - tests/reader_test.cpp
 - [[is_zero()]] - code - tests/reader_test.cpp
-- [[map_9]] - code
+- [[map_10]] - code
 - [[scale_of()]] - code - tests/reader_test.cpp
-- [[uint32_t_58]] - code
+- [[uint32_t_65]] - code
 - [[within_ulp()]] - code - tests/reader_test.cpp
-- [[x_13]] - code - tests/reader_test.cpp
-- [[y_10]] - code - tests/reader_test.cpp
-- [[z_12]] - code - tests/reader_test.cpp
+- [[x_15]] - code - tests/reader_test.cpp
+- [[y_12]] - code - tests/reader_test.cpp
+- [[z_15]] - code - tests/reader_test.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,13 +37,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_Community 344]]
+- 8 edges to [[_COMMUNITY_Community 80]]
 - 3 edges to [[_COMMUNITY_Community 197]]
 - 2 edges to [[_COMMUNITY_Community 126]]
 - 2 edges to [[_COMMUNITY_Community 300]]
 - 2 edges to [[_COMMUNITY_Community 125]]
 - 2 edges to [[_COMMUNITY_Community 128]]
-- 1 edge to [[_COMMUNITY_Community 246]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 134]]
 - 1 edge to [[_COMMUNITY_Community 351]]
 - 1 edge to [[_COMMUNITY_Community 372]]

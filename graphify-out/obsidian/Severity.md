@@ -26,11 +26,11 @@ enum class Severity : std::uint8_t { Info, Warning, Error };
 - [[Diagnostic]] - `references` [EXTRACTED]
 - [[Diagnosticsadd()]] - `references` [EXTRACTED]
 - [[Diagnosticsadd_once()]] - `references` [EXTRACTED]
-- [[Error_1]] - `case_of` [EXTRACTED]
+- [[Error_2]] - `case_of` [EXTRACTED]
 - [[Info]] - `case_of` [EXTRACTED]
 - [[Readerdiag()]] - `references` [EXTRACTED]
 - [[Warning]] - `case_of` [EXTRACTED]
 - [[diagnostic.h]] - `contains` [EXTRACTED]
-- [[to_string()_1]] - `references` [EXTRACTED]
+- [[to_string()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_129

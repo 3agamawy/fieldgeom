@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Community 199"
-location: "L1623"
+location: "L1757"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1623](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1623)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1757](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1757)
 
 ```python
     def rational_curve(w, k, a=s.verts[edge3[1]], b=s.verts[edge3[2]]):

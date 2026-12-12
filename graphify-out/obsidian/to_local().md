@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 246"
-location: "L48"
+community: "Community 28"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_246
+  - community/Community_28
 ---
 
 # to_local()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[vec.h]] · [include/fieldgeom/core/vec.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:48)
+in [[vec.h]] · [include/fieldgeom/core/vec.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:56)
 
 ```cpp
 // A world point in the frame's coordinates. As a transform: applies its inverse.
@@ -31,4 +31,4 @@ constexpr Vec3 to_local(const Frame3& f, Vec3 world) {
 - [[dot()_5]] - `calls` [EXTRACTED]
 - [[vec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_246
+#graphify/code #graphify/EXTRACTED #community/Community_28

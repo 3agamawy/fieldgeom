@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json.h"
 type: "code"
-community: "Community 294"
+community: "Community 344"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_294
+  - community/Community_344
 ---
 
 # json.h
@@ -96,16 +96,21 @@ Opening comment:
 
 ## Connections
 - [[JsonWriter]] - `contains` [EXTRACTED]
+- [[checks.h]] - `imports` [EXTRACTED]
 - [[cli_test.cpp]] - `imports` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
+- [[document.h]] - `imports` [EXTRACTED]
+- [[edit.h]] - `imports` [EXTRACTED]
 - [[face.h]] - `imports` [EXTRACTED]
 - [[features.cpp]] - `imports` [EXTRACTED]
+- [[fgchecks.cpp]] - `imports` [EXTRACTED]
 - [[json.cpp]] - `imports` [EXTRACTED]
 - [[native.cpp]] - `imports` [EXTRACTED]
 - [[pack.h]] - `imports` [EXTRACTED]
 - [[patch_id_test.cpp]] - `imports` [EXTRACTED]
 - [[probe.cpp]] - `imports` [EXTRACTED]
 - [[probe.h]] - `imports` [EXTRACTED]
+- [[recognise.h]] - `imports` [EXTRACTED]
 - [[report.cpp]] - `imports` [EXTRACTED]
 - [[report_test.cpp]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
@@ -114,11 +119,11 @@ Opening comment:
 - [[shape.cpp]] - `imports` [EXTRACTED]
 - [[shape_test.cpp]] - `imports` [EXTRACTED]
 - [[simulate.cpp]] - `imports` [EXTRACTED]
-- [[string_122]] - `imports` [EXTRACTED]
-- [[string_view_40]] - `imports` [EXTRACTED]
-- [[vector_129]] - `imports` [EXTRACTED]
+- [[string_141]] - `imports` [EXTRACTED]
+- [[string_view_44]] - `imports` [EXTRACTED]
+- [[vector_155]] - `imports` [EXTRACTED]
 - [[view.cpp]] - `imports` [EXTRACTED]
 - [[view.h]] - `imports` [EXTRACTED]
 - [[view_slices.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_294
+#graphify/code #graphify/EXTRACTED #community/Community_344

@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
 community: "Community 167"
-location: "L162"
+location: "L167"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::EvalJob` · in [[engine.h]] · [include/fieldgeom/api/engine.h:162](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:162)
+`fg::api::EvalJob` · in [[engine.h]] · [include/fieldgeom/api/engine.h:167](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:167)
 
 ```cpp
 // Evaluating a batch of points on a scene.
@@ -34,7 +34,7 @@ class EvalJob final : public Job {
 <!-- context:end -->
 
 ## Connections
-- [[dot-gpu()]] - `method` [EXTRACTED]
+- [[dot-gpu()_1]] - `method` [EXTRACTED]
 - [[dot-samples()]] - `method` [EXTRACTED]
 - [[Engineevaluate()]] - `references` [EXTRACTED]
 - [[EvalJobgpu()]] - `method` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "Community 349"
-location: "L138"
+community: "Community 0"
+location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_349
+  - community/Community_0
 ---
 
 # max_nesting
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21.h]] · [include/fieldgeom/step/part21.h:138](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:138)
+in [[part21.h]] · [include/fieldgeom/step/part21.h:140](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:140)
 
 ```cpp
   std::uint32_t max_nesting = 64;  // lists inside lists
@@ -24,4 +24,4 @@ in [[part21.h]] · [include/fieldgeom/step/part21.h:138](vscode://file/C:/Users/
 ## Connections
 - [[ParseLimits]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_349
+#graphify/code #graphify/EXTRACTED #community/Community_0

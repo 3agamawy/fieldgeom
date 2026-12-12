@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 76"
+community: "Community 43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_76
+  - community/Community_43
 ---
 
 # string
@@ -17,8 +17,27 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[html_text()_1]] - `references` [EXTRACTED]
-- [[view_model_json()]] - `references` [EXTRACTED]
-- [[view_page()]] - `references` [EXTRACTED]
+- [[dot-change()]] - `references` [EXTRACTED]
+- [[dot-drop()]] - `references` [EXTRACTED]
+- [[dot-edit()_1]] - `references` [EXTRACTED]
+- [[dot-ended()]] - `references` [EXTRACTED]
+- [[dot-get()_6]] - `references` [EXTRACTED]
+- [[dot-id_of()]] - `references` [EXTRACTED]
+- [[dot-listed()]] - `references` [EXTRACTED]
+- [[dot-load()_2]] - `references` [EXTRACTED]
+- [[dot-load_shape()]] - `references` [EXTRACTED]
+- [[dot-load_text()]] - `references` [EXTRACTED]
+- [[dot-post()]] - `references` [EXTRACTED]
+- [[dot-probe()_3]] - `references` [EXTRACTED]
+- [[dot-result()_2]] - `references` [EXTRACTED]
+- [[dot-shape_path()]] - `references` [EXTRACTED]
+- [[dot-step_path()]] - `references` [EXTRACTED]
+- [[Unpacked]] - `references` [EXTRACTED]
+- [[bricks_of()]] - `references` [EXTRACTED]
+- [[parse()]] - `references` [EXTRACTED]
+- [[slurp()]] - `references` [EXTRACTED]
+- [[step()_1]] - `references` [EXTRACTED]
+- [[stl()]] - `references` [EXTRACTED]
+- [[unpack()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_76
+#graphify/code #graphify/EXTRACTED #community/Community_43

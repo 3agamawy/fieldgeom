@@ -30,7 +30,7 @@ struct Relation {
 - [[FeatureId]] - `references` [EXTRACTED]
 - [[RelationKind]] - `references` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
-- [[kind_31]] - `defines` [EXTRACTED]
-- [[to_6]] - `defines` [EXTRACTED]
+- [[kind_39]] - `defines` [EXTRACTED]
+- [[to_10]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_45

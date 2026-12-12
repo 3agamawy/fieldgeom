@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/formula_edges.cpp"
+source_file: "src/brep/patch_pieces.cpp"
 type: "code"
-community: "Community 28"
-location: "L703"
+community: "Community 26"
+location: "L537"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_26
 ---
 
 # size_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:703](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula_edges.cpp:703)
+in [[patch_pieces.cpp]] · [src/brep/patch_pieces.cpp:537](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.cpp:537)
 
 ```cpp
-  double size_ = 0.0;
+  std::size_t size_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Finder]] - `defines` [EXTRACTED]
+- [[PatchExport]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_26

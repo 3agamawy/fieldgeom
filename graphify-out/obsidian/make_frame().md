@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/vec.cpp"
 type: "code"
-community: "Community 213"
-location: "L25"
+community: "Community 28"
+location: "L26"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_213
+  - community/Community_28
 ---
 
 # make_frame()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[vec.cpp]] · [src/core/vec.cpp:25](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/vec.cpp:25)
+in [[vec.cpp]] · [src/core/vec.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/vec.cpp:26)
 
 ```cpp
 bool make_frame(Vec3 origin, Vec3 axis, Vec3 ref, Frame3& out, double& skew) {
@@ -42,10 +42,14 @@ bool make_frame(Vec3 origin, Vec3 axis, Vec3 ref, Frame3& out, double& skew) {
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Readerframe()]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[any_place()]] - `calls` [INFERRED]
 - [[any_place()_1]] - `calls` [INFERRED]
+- [[any_place()]] - `calls` [INFERRED]
 - [[any_place()_3]] - `calls` [INFERRED]
 - [[any_place()_2]] - `calls` [INFERRED]
+- [[cross()_4]] - `calls` [INFERRED]
+- [[dot()_5]] - `calls` [INFERRED]
+- [[is_finite()]] - `calls` [INFERRED]
+- [[norm()_2]] - `calls` [INFERRED]
 - [[vec.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_213
+#graphify/code #graphify/INFERRED #community/Community_28

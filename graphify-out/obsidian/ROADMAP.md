@@ -14,10 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/ROADMAP.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md) · 1,074 lines
+File [docs/ROADMAP.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ROADMAP.md) · 1,483 lines
 
 Recent commits:
 
+- 2026-12-11 · `7df99710b` · Documents: the report of Phase 1.5, and the steps added to the plan on 2026-12-11
+- 2026-12-11 · `0749edafe` · Linux: the build runs on GitHub and passes, with the engine's own length of (x, y)
 - 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-10 · `98917dd85` · docs: STEP export and cutting force planned, first part of the Python layer moved to Phase 1
 - 2026-12-10 · `f8f420666` · docs: one roadmap of phases and steps, new sources in the one list
@@ -27,11 +29,12 @@ Recent commits:
 
 #### Roadmap: every phase and step of the plan
 
-**Status on 2026-12-10.** Phase 1 is built: P1 to P6, steps #1 to #7 and the first part of #20
-([[reportsSTEPS_1_TO_7|reports/STEPS_1_TO_7.md]]). It waits for the owner's review (Gate 1).
-Open in Phase 1: two items of P6 (A11) and the first run of the Linux build (#3). Nothing of Phases 1.5 to 4 is started.
-On 2026-12-11 the owner added five steps to Phase 1.5: #23 and #24 (U47), and #25, #26 and #27
-(U49). All five are planned.
+**Status on 2026-12-11.** Phase 1 is built: P1 to P6, steps #1 to #7 and the first part of #20
+([[reportsSTEPS_1_TO_7|reports/STEPS_1_TO_7.md]]). Open in Phase 1: two items of P6 (A11). The
+Linux build of #3 ran on GitHub on 2026-12-11. Phase 1.5 is built too, all ten of its steps, #8 to
+#12 and #23 to #27 ([[reportsPHASE_1_5|reports/PHASE_1_5.md]]): the owner ordered them in one go on 2026-12-11, which is read as Gate 1
+passed ([[docsDECISIONS|DECISIONS.md]], U51). Their pass marks, 94 to 141, were written by the writer before each step and
+wait for the owner's review. Nothing of Phases 2 to 4 is started.
 
 This page is the one plan of the project, in the order it is built. It holds two kinds of steps,
 and they are steps of the same plan:
@@ -41,7 +44,10 @@ and they are steps of the same plan:
 - the 22 steps that the owner added on 2026-12-10, numbered #1 to #22 as the owner gave them
   ([[docsDECISIONS|DECISIONS.md]], U34 and U38). Each stands in the phase it belongs to. Phase 1.5
   came with them. On 2026-12-11 the owner added five more to Phase 1.5: #23 and #24 (U47), and
-  #25, #26 and #27 (U49).
+  #25, #26 and #27 (U49), and one for later, #28, which stands in Phase 3 (U53). The same day
+  the owner added #29 and #30 at the end of Phase 2 (U55), and four engineering and safety items
+  to Phase 2 (U56): #31, #32 and #33 are new steps, and the fourth is step #16, which held it
+  already.
 
 Everything the plan held before 2026-12-10 still holds, done or not yet done. The additions take
 nothing away. Where they go beyond the brief is listed
@@ -62,7 +68,7 @@ Two labels are used on this page and in the [[README|README]]. They are never mi
 Related pages: [[docsTASKS|TASKS.md]] (the same steps as a checklist, with the status day by day),
 [[docsCOST_PLAN|COST_PLAN.md]] (the build order of Phase 1), [[docsPRODUCT_ROADMAP|PRODUCT_ROADMAP.md]]
 (the breakdown of Phase 4 and what the earlier phases must leave in place),
-[[REFERENCES_1|REFERENCES.md]] (the prior art each step draws on), and [[docsDECISIONS|DECISIONS.md]]
+REFERENCES.md (`docs/REFERENCES.md`) (the prior art each step draws on), and [[docsDECISIONS|DECISIONS.md]]
 (why things are built as they are, and X1 to X8: approaches that are ruled out, so that later work
 does not bring them back).
 
@@ -84,34 +90,39 @@ does not bring them back).
 | P6 | Hardening on real files | run on 2026-12-09 and 2026-12-10. Two of seven items are open |
 | #1 | Face ID and tool-role provenance record | done, 2026-12-10: one record of 64 bits on every answer, marks 60 to 65 pass. The owner kept the 64 bits for now (U46) |
 | #2 | Local-frame float32 precision guard | done, 2026-12-10: checked 2,000 mm from the origin, 0 of 46,000 points outside the bound. The engine needed no change |
-| #3 | Directed rounding behind a trait, and Linux CI | built, 2026-12-10: marks 70 to 73 pass on the processor and on the GPU. The Linux build is written and has not run |
+| #3 | Directed rounding behind a trait, and Linux CI | built, 2026-12-10: marks 70 to 73 pass on the processor and on the GPU. The Linux build ran on GitHub on 2026-12-11: 551 of 551 tests (mark 74) |
 | #4 | Seam-free canonical primitives | done, 2026-12-10: marks 75 to 77 pass. The answers had no seam. The equation text of a design had one, and it is fixed |
 | #5 | `.shape.json` frozen as a wire format | done, 2026-12-10: `schema_version` 1, a published schema, marks 78 to 82 pass. What the format promises waits for the owner at Gate 1 (U44) |
 | #20, first part | Shapes written in Python, saved as `.shape.json` | done, 2026-12-10: `python/fieldgeom/shapes.py`, marks 83 to 87 pass. The rest of #20 stays in Phase 3 |
 | #6 | Field certification apart from process data and motion | done, 2026-12-10: marks 88 to 90 pass. The build check holds the names `process` and `motion`, and no engine code had to change |
 | #7 | Onboarding and reproducibility | done, 2026-12-10, without a licence, which the owner dropped (U45): marks 91 to 93 pass |
-| Gate 1 | The owner's review of Phase 1 | **reached on 2026-12-10: waiting for the owner** |
-| **Phase 1.5** | **Three surface paths side by side, inspection and DFM** | **planned** |
-| #8 | Three surface paths side by side: today's checked triangles, Plan A and Plan B | planned. Built today: a triangle surface drawn from the field and checked against it, clicks cast through the field |
-| #9 | Scan read-outs by status, coverage per face | planned. Built today: the map from an STL scan to the part |
-| #10 | Curvature on the winning leaf, crease checks by Face ID | planned. Built today: gradient and face on every answer |
-| #11 | Relations between bodies, DFM queries | planned. Built today: least clearance of a tool against part and fixture |
-| #12 | Dual contouring with sharp edges from Face IDs | planned. Built today: dual contouring, checked against the field |
-| #23 | Round features recognised on an imported part: holes, bores and cones | planned, added on 2026-12-11. Built today: every face of an imported part with its surface, edges and neighbours, and feature states for designs |
-| #24 | Edits of a recognised feature as field operations, with undo: resize, move, remove | planned, added on 2026-12-11. Built today: named sizes and edit commands with undo, for designs only |
-| #25 | Viewer and service surface for the engine controls that exist: sizes, features with their state, undo and redo, the provenance record, the fingerprint check, datums and notes | planned, added on 2026-12-11. Built today: each of these in the engine, and in the viewer the sizes of the shape behind a clicked face |
-| #26 | Warm re-evaluation in place when a parameter changes | planned, added on 2026-12-11. Built today: the same design with other sizes, from Python and C++, with only the changed faces worked out again |
-| #27 | A "dirty, re-check needed" mark on earlier results after an edit | planned, added on 2026-12-11. Built today: feature states are worked out anew after every edit. Nothing marks an earlier result as stale |
+| Gate 1 | The owner's review of Phase 1 | reached on 2026-12-10. On 2026-12-11 the owner ordered Phase 1.5 built, which is read as the gate passed (U51) |
+| **Phase 1.5** | **Three surface paths side by side, inspection and DFM** | **built, 2026-12-11: marks 94 to 141. The marks wait for the owner's review (U51)** |
+| #8 | Three surface paths side by side: today's checked triangles, Plan A and Plan B | built, 2026-12-11: all three are requests of one engine and a switch in the page, marks 94 to 100 pass, and marks 101 and 102 are measured side by side. No path is removed. The targets are open with the owner |
+| #9 | Scan read-outs by status, coverage per face | built, 2026-12-11: marks 103 to 106 pass. Certified apart from bound-only, and coverage from each face to the scan, with faces at 0% flagged |
+| #10 | Curvature on the winning leaf, crease checks by Face ID | built, 2026-12-11: marks 107 to 111 pass. Closed forms to 1.9e-16, the local evaluation to 1.2e-8, creases by record |
+| #11 | Relations between bodies, DFM queries | built, 2026-12-11: marks 112 to 117 pass. Clearance and interference, wall thickness, corner radius against a tool, reach from a direction. Geometry only |
+| #12 | Dual contouring with sharp edges from Face IDs | built, 2026-12-11: marks 118 to 121 pass. `fg mesh` puts its corners on the edges where two records meet. The display mesh is untouched |
+| #23 | Round features recognised on an imported part: holes, bores and cones | built, 2026-12-11: marks 122 to 125, with two stated gaps (no test part for a bore next to a rim and a ring of holes; the true feature lists of the public files are open) |
+| #24 | Edits of a recognised feature as field operations, with undo: resize, move, remove | built, 2026-12-11: marks 126 to 130 pass. An edit joins a plug on and takes a cutter away. The STEP file is never written |
+| #25 | Viewer and service surface for the engine controls that exist: sizes, features with their state, undo and redo, the provenance record, the fingerprint check, datums and notes | built, 2026-12-11: marks 131 to 134 |
+| #26 | Warm re-evaluation in place when a parameter changes | built, 2026-12-11: marks 135 to 137. A change of sizes through the service took 0.0011 s against 0.053 s for the same file opened cold |
+| #27 | A "dirty, re-check needed" mark on earlier results after an edit | built, 2026-12-11: marks 138 to 141 pass. A result stays marked after an undo (U50) |
 | **Phase 2** | **Cuts, and CAM for the shop floor** | **planned** |
+| #31 | Stock state during sweeps and cuts, with exact against lower-bound status kept honest | planned (U56). Built today: the status of every answer for parts. How the stock is held is written, not built |
+| #32 | Frames of several bodies: explicit transforms and precision rules from machine zero to the tool | planned (U56). Built today: the local-frame guard for one part (#2) |
 | C1 | Cusp test and the tool-sweep tests | planned. The spec is written |
 | C2 | Guaranteed interval culling for tool sweeps, 500,000 cutter locations | planned |
+| #33 | GPU memory and time limits: large parts and heavy sweeps are tiled or fall back, and say so | planned (U56). Built today: a part that does not fit is answered on the processor, and the page says so |
 | C3 | Cut playback, 3-axis and 3+2 | planned |
 | #13 | Calibrated tool twin with two envelopes | planned. Built today: tools as sets of balls, in simulations |
 | #14 | G-code certifier before cycle start | planned |
 | C4 | Simple toolpath generators | planned |
 | #15 | Cutter offsets by support functions | planned |
-| #16 | Integrals with bounds | planned |
+| #16 | Integrals with bounds, and cutter engagement from 1D rays and arcs | planned. Named again by the owner on 2026-12-11 (U56) |
 | #17 | Tools that do not spin, and force per flute | planned |
+| #29 | A trigonometry of the engine's own: the same bits and the same fingerprint on every operating system | planned (U55). Today: 2 of 32 stored results have bits of their own on Linux |
+| #30 | One panel for both kinds of part: an imported part lists the sizes of its recognised features as a design does | planned (U55). Built today: named sizes on a design, and resize, move and remove on an import, in two panels |
 | Gate G1 | Thesis check: the GPU against the processor at equal error | planned |
 | **Phase 3** | **Deeper engine** | **planned** |
 | M4 | Continuous 5-axis swept volumes | planned |
@@ -121,6 +132,7 @@ does not bring them back).
 | M6 | Accessibility and sequencing | planned |
 | M7 | CAD modelling layer | planned. Built today: the feature layer of P2 |
 | #20, the rest | Python authoring layer: sub-assemblies, constraints, bindings to processes | planned. Its first part runs in Phase 1, after #5 |
+| #28 | A code for each feature, on designs and on imported parts | planned, for later (U53). Built today: the code of a whole part |
 | **Phase 4** | **The CAD/CAM product, built last** | **plan only** |
 | Q1 | CAD application | planned |
 | Q2 | CAM application | planned |
@@ -204,7 +216,7 @@ started. It was opened on 2026-12-05 ([[docsDECISIONS|DECISIONS.md]], U18 to U20
     takes 0.26 to 1.6 s on the GPU, against 7 to 63 s before. `fg view` and `fg probe` use the GPU,
     with every solid of a file.
   - Parts designed here ([[DESIGNS|reports/DESIGNS.md]],
-    [[FORMULA_15|reports/FORMULA.md]]): exact distances, also on the GPU, at 6,000 of 6,000
+    reports/FORMULA.md (`docs/reports/FORMULA.md`)): exact distances, also on the GPU, at 6,000 of 6,000
     test points on four designs.
   - Simulations of a tool against part and fixture, from Python and as `fg simulate`
     ([[SIMULATE|reports/SIMULATE.md]], 2026-12-08): 837 versions of a design a second
@@ -218,7 +230,7 @@ started. It was opened on 2026-12-05 ([[docsDECISIONS|DECISIONS.md]], U18 to U20
 - **What it is:** faces on trimmed B-spline surfaces, with certified bounds, and on surfaces of
   revolution and of extrusion.
 - **Implemented & Measured:**
-  - On the processor ([[FREEFORM_2|reports/FREEFORM.md]], 2026-12-08), its three marks
+  - On the processor (reports/FREEFORM.md (`docs/reports/FREEFORM.md`), 2026-12-08), its three marks
     pass: no wrong answer against a slow brute-force check, a stated error of at most 0.00035 mm on
     the 89 sound BenchCAD files with freeform faces, and 0.20% of the points of the BenchCAD edit
     set where inside or outside cannot be told.
@@ -319,10 +331,11 @@ each still needs from the owner is in [[docsOPEN_QUESTIONS|OPEN_QUESTIONS.md]], 
 ###### #3. Directed rounding behind a trait, and Linux CI
 
 - **Goes with:** P0 and P3.
-- **Planned / Roadmap (Modelled, not yet measured):** the headless Linux preset for Clang and CMake
-  and its workflow are written and have not run: there is no Linux on the development computer, so
-  the first run is on GitHub after a push. The engine's own GPU kernels do not use the trait yet:
-  interval gradients (#18) and the exact distance through cuts (#19) will.
+- **Planned / Roadmap (Modelled, not yet measured):** the engine's own GPU kernels do not use the
+  trait yet: interval gradients (#18) and the exact distance through cuts (#19) will. A
+  trigonometry of the engine's own, so that every stored result has the same bits on Linux and on
+  Windows, is not built: it is a question for the owner ([[docsOPEN_QUESTIONS|OPEN_QUESTIONS.md]],
+  section B).
 - **Implemented & Measured:** since 2026-12-10 CUDA's arithmetic with a chosen rounding direction
   (`__fadd_rd`, `__fmul_ru` and the like) is behind one portable header trait, `IntervalMath`
   (`include/fieldgeom/core/interval_math.h`; [[docsDECISIONS|DECISIONS.md]], G60). Without CUDA it
@@ -335,13 +348,19 @@ each still needs from the owner is in [[docsOPEN_QUESTIONS|OPEN_QUESTIONS.md]], 
   of the engine's GPU kernels come from one float32 kernel that gives the same bits on the GPU and
   on the processor, with an error budget per cell worked out in float64 (G1, G3, G11), and they
   are tested against the reference. The build has two presets on Windows, MSVC and clang-cl.
+  Since 2026-12-11 a third, `linux-clang`, builds with Clang on Ubuntu without a GPU and runs the
+  tests on GitHub at every push (mark 74): 551 of 551 pass. The first runs found four things the
+  Windows compilers accept and Clang on Linux does not, then one real difference: the C library's
+  length of (x, y) is not rounded alike everywhere, and surfaces came out with other bits. The
+  engine now takes its own, a square root of a sum of squares (G66). Two stored results still
+  differ, because the field takes `tan`, `sin` and `atan` from the C library: 24 of 25 models and 6
+  of 7 surfaces are held to the Windows bits on Linux, one model and one surface to Linux bits of
+  their own (G67).
 - **How it was checked:** on a seeded property test the two implementations of the trait enclose
   the same exact results, and the fallback is never narrower than the true result and at most one
-  unit in the last place wider per operation. Still to be checked: the Linux job builds without a
-  GPU, which the build already allows (G9), and runs the unit tests.
-- **Open:** the first run of the workflow (`.github/workflows/linux.yml`, GitHub's own service).
-  Expect it to find things: the second path of every `_WIN32` branch was never compiled. Sample
-  files are never in the repository, so nothing private can reach it.
+  unit in the last place wider per operation. The Linux job builds without a GPU and runs the
+  unit tests (`.github/workflows/linux.yml`, GitHub's own service). Sample files are never in the
+  repository, so nothing private can reach it.
 - **From the reading of 2026-12-10:** Knoll and others 2009 and Sharp and Jacobson 2022 both leave
   outward rounding out, and both say so. Their ranges are inclusions in exact arithmetic only.
   Ranges computed their way on the GPU count as bounds here only once this step is done
@@ -365,7 +384,7 @@ each still needs from the owner is in [[docsOPEN_QUESTIONS|OPEN_QUESTIONS.md]], 
   coordinates and never through inverse trigonometric functions
   ([[docsARCHITECTURE|ARCHITECTURE.md]], section 6.4). The fingerprint of a part ignores seams, the
   order in the file and its unit, and stays the same when the part is moved or turned: all four of
-  its marks pass ([[FINGERPRINT_5|reports/FINGERPRINT.md]];
+  its marks pass (reports/FINGERPRINT.md (`docs/reports/FINGERPRINT.md`);
   [[docsDECISIONS|DECISIONS.md]], G21 to G24). In STEP input the seams are those the file writes, and
   the reader handles them case by case. One such case gave 31 wrong sides on a public file before
   it was fixed (E9).
@@ -470,14 +489,20 @@ each still needs from the owner is in [[docsOPEN_QUESTIONS|OPEN_QUESTIONS.md]], 
 
 The owner's review of Phase 1. By the brief it follows P6. Since 2026-12-10 it also follows steps
 #1 to #7 (U36) and the first part of #20 (U40). Nothing of Phase 1.5 or of Phase 2 starts before the owner approves Phase 1.
+On 2026-12-11 the owner ordered Phase 1.5 built. The writer read that as this gate passed and said so
+([[docsDECISIONS|DECISIONS.md]], U51). The owner has not said it in those words, and the review of Phase 1 can still change
+what was built.
 
 ##### Phase 1.5: three surface paths side by side, inspection and DFM
 
 Added on 2026-12-10. It sits between Gate 1 and Phase 2. All ten of its steps are added steps:
-#8 to #12 on 2026-12-10, and #23 to #27 on 2026-12-11 ([[docsDECISIONS|DECISIONS.md]], U47 and
-U49). Every
-step of this phase is **Planned / Roadmap (Modelled, not yet measured)** until it is built and
-tested, and none starts before Gate 1 is passed and its pass marks are confirmed.
+#8 to #12 on 2026-12-10, and #23 to #27 on 2026-12-11 ([[docsDECISIONS|DECISIONS.md]], U47 and U49).
+
+**Implemented & Measured, 2026-12-11.** The owner ordered all ten steps on 2026-12-11 ([[docsDECISIONS|DECISIONS.md]], U51),
+and all ten are built and measured: [[reportsPHASE_1_5|reports/PHASE_1_5.md]]. The pass marks, 94 to 141, are in [[specsPHASE_1_5|specs/PHASE_1_5.md]]. The writer wrote
+them before each step, as the order asks, and the owner has not reviewed them yet: every "pass"
+below is against a mark the writer set. Nothing of this phase has run on Linux yet. What is still
+**Planned / Roadmap (Modelled, not yet measured)** is named under each step.
 
 ###### #8. Three surface paths side by side: today's triangles, Plan A and Plan B
 
@@ -489,22 +514,86 @@ tested, and none starts before Gate 1 is passed and its pass marks are confirmed
   turns of the camera, parameter edits and error tolerances.
   - **Current surface path (Built & Measured):** a triangle surface derived from the field and
     checked against it (`src/mesh/surface.cpp`), drawn from a cache. Its figures are below.
-- **Planned / Roadmap (Modelled, not yet measured):** two more ways to form the surface are built
-  and measured beside it on the same GPU:
-  - **Plan A, direct field:** nothing is kept between views. Empty space is skipped with an
-    occupancy structure, and each view is evaluated from the field: exact ray spans for planes and
-    quadrics, and interval evaluation elsewhere.
-  - **Plan B, surface witnesses:** a cache of 3D surface points in object space. Each point holds
-    its position, its normal, the provenance record of step #1 (`PatchId`), its bound and status,
-    and its footprint. The page turns and cuts them at once. The cache is refilled only where an
-    edit or a newly exposed view changed something: after an edit `fg_service` refills the boxes
-    that the changed parameters can reach, `AABB_old U AABB_new`, and the regions that come into
-    view.
+- **Planned / Roadmap (Modelled, not yet measured):**
+  - **The choice.** Which path the page starts with, and the targets for the time from an edit to
+    the picture and for memory, are set with the owner. Nothing is chosen, and no path is removed.
+  - **Plan A with the page's hidden faces.** The direct picture does not follow them yet. The
+    page says so and offers the other two paths for that. It follows the cut since 2026-12-11
+    (marks 144 and 145, below).
+  - **Pieces of plan B that bend with the surface.** A point is drawn as a flat piece. On a wire
+    about as thin as the points are apart the flat pieces stand off the surface and draw gaps
+    closed (mark 143, below). A piece of second order is not built.
+  - **Refill where a region comes into view.** Plan B's cache holds points for the whole part,
+    so a turn of the camera shows nothing that is missing and needs no request. A cache of only
+    what is seen, refilled as the view moves, is not built.
+  - **The single-hit method of Kensler 2006** as a second way to combine the leaves along a ray.
+    Built are ray spans from the equations of the pieces, and steps that the field proves free.
+  - **The benchmark with perspective cameras, larger pictures and another GPU.** It ran with
+    orthographic cameras on the GTX 1080 here.
+- **Implemented & Measured, since 2026-12-11** ([[reportsPHASE_1_5|reports/PHASE_1_5.md]], marks 94 to 102 and 142 to 145; module `view`; [[docsDECISIONS|DECISIONS.md]], G68 to
+  G71, G83 and G84). Two more ways to form the surface are built beside the triangles. Each is a request of
+  the engine (`Engine::view_direct`, `Engine::witnesses`), a request of the service (`/direct`,
+  `/witnesses`) and a position of the page's switch: triangles, direct, points.
+  - **Plan A, direct field:** nothing is kept between views except the list of coarse cells that
+    may hold surface. A cell is cleared only when the field's answer at its middle, with its
+    bound, proves that no surface is in it. A ray skips the cleared cells. Where a design is made
+    of planes, balls, boxes, cylinders, capsules and cones, the place a ray enters comes from
+    their equations, and the field confirms it. Elsewhere the ray moves in steps that the field
+    proves free. Every pixel says what it knows: certified, not proven, open, or nothing.
+  - **Plan B, surface witnesses:** a cache of 3D surface points in object space, one for every
+    cell that may hold surface. Each point holds its position, its normal, the provenance record
+    of step #1 (`PatchId`), its bound and status, its footprint, and up to two straight lines at
+    which its piece of the surface ends (below). The page turns and cuts them at once. After an edit only the cells that the boxes of the changed pieces touch,
+    `AABB_old U AABB_new`, are filled again.
+  - **Plan A on the test parts** (marks 95 to 97): seven parts, four cameras each, one of them in
+    perspective, 4,800 pixels a part. 0 pixels where the reference's ray certainly hits and plan
+    A shows nothing, 0 where it certainly misses and plan A certifies a hit, 0 certified hits
+    farther from the surface than their bound. A plate 0.01 mm thick inside one coarse cell is
+    hit by every ray through it.
+  - **Plan B on the test parts** (marks 98 and 99): five parts, 13,096 to 24,056 points each. 0
+    points off their bound, 0 with another record or another normal than the reference gives
+    there. On one plate 2 of 575 certified ray hits lie in cells that the cache lists as open: 56
+    of 13,320 cells, where the field could not be pinned down.
+  - **Where a point's piece ends** (mark 142, added on 2026-12-11 after the owner saw frayed
+    edges, U52): a point stands for the flat disc of its footprint, lying in the surface and cut
+    at the lines where its face ends. The lines come from the field. On a box and on a plate
+    with a hole, with points 1 mm and 0.37 mm apart, against the equations: 0 lines outside the
+    tolerance of an edge, 0 on a point far from every edge, 0 missing, among 1,472 to 5,316
+    lines.
+  - **The cut in plan A** (marks 144 and 145, added the same day, U52): a direct picture is asked
+    with the cut, and a ray that enters the kept side inside the material ends on the cut. On
+    three designs and two imports, two cuts and four cameras each, against certified rays: 0
+    pixels missed, 0 made up, 0 wrongly on the cut.
+  - **Refill after an edit** (mark 100): seven steps of a hole dragged across the edge of a
+    plate. After each, the refilled cache equals a cache made from nothing, 0 points differ, the
+    ends of the pieces included, with
+    392 to 1,136 of about 12,000 cells made again (3.3% to 9.5%). On an imported part with one
+    hole resized: 1,136 of 20,988 cells (5.4%), every point within its bound of the edited field.
+  - **Side by side** (marks 101 and 102, `fg_surface_paths`, GTX 1080, 4 threads, orthographic
+    pictures of 160 x 120 pixels, every picture judged pixel by pixel against rays that the
+    float64 reference follows):
+    - **A hole dragged across the edge of a plate**, a design, seven steps. From the edit to the
+      picture, on average: triangles 0.039 s, direct 0.013 s, points 0.015 s refilled (0.025 s
+      from nothing). The edit itself took 0.0001 s. A turn of the camera: direct 0.009 s,
+      triangles and points no request. Wrong pixels in 12 pictures of 19,200: direct 0;
+      triangles 1 pixel drawn closed in one picture; points, drawn by their pieces (mark 143),
+      22 in all and at most 3 in a picture, none of them a gap drawn closed. Drawn as round
+      dots, as they were before, 160 to 287 pixels a picture were drawn closed.
+    - **A public torsion spring with freeform faces**, from the side and at 30 and 12 degrees to
+      its axis. First picture: triangles 2.490 s (83,484 triangles, 956,064 points of the field),
+      direct 0.146 s, points 0.140 s (9,707 points). A view at a grazing angle: direct 0.214 s
+      and 0.314 s. Wrong pixels: direct 0 in all three pictures, every hit certified; triangles 2
+      pixels of material drawn open in one picture and 1 pixel from behind the first wall in
+      another; points 188 to 265 pixels drawn closed, where 792 to 1,066 pixels meet the part
+      (as round dots 457 to 565). Mark 143 asks for under 1 in 100 and is not met on the spring.
+    - **Memory.** On the GPU: nothing for the plate, which its formula answers, and 112.7 MB of
+      bricks for the spring, the same for the three paths. In the page: 0.07, 0.46 and 0.83 MB
+      for the plate (triangles, one direct picture, points), 2.08, 0.46 and 0.53 MB for the
+      spring.
+    - **Not measured:** a public coil spring, the first choice. Its triangles were not finished
+      after 24 minutes, and the runs were stopped.
 
-  Both are run on two cases: a hole dragged across the edge of a drilled plate until it breaks out
-  (time from the edit to the picture), and a freeform spring (gaps between coils seen at a grazing
-  angle).
-- **Implemented & Measured:** the picture is a triangle mesh that the engine draws from the field
+  From before, and unchanged: the picture is a triangle mesh that the engine draws from the field
   and checks against it ([[docsDECISIONS|DECISIONS.md]], V1 to V4). A click is a ray through the
   field itself: of 2,000 rays the worst lands 3.3e-8 mm off, and none goes through a wall
   ([[reportsP4|reports/P4.md]], mark 44). What the mesh costs:
@@ -516,14 +605,16 @@ tested, and none starts before Gate 1 is passed and its pass marks are confirmed
     parts (mark 50). For an assembly of 6,391 faces, 1.53 s to the solid and 1.62 s for a cut of
     442,400 points ([[reportsP6|reports/P6.md]]).
 
-  A parameter can be changed from the command line (`--set`) and from Python, not in the viewer.
-- **How it would be checked (proposal):** edit-to-picture time on the drag. On the spring no gap is
-  closed or opened wrongly, judged against certified probes along the outline. Memory on the GPU.
-  The targets are set with the owner.
-- **Open (our note):** where Plan A is evaluated. In the engine, every view still has to reach the
-  page: colour alone is 0.50 GB a second at 1080p and 60 Hz, by the arithmetic of X1. In the page,
-  it would be a second evaluator in float32, which V1 decided against. The shootout has to settle
-  it.
+  A parameter is changed from the command line (`--set`), from Python, and since #25 and #26 in
+  the viewer.
+- **How it was checked:** marks 94 to 102 of [[specsPHASE_1_5|specs/PHASE_1_5.md]]. Time from the edit to the picture on the drag.
+  Wrong pixels of every picture against rays that the float64 reference follows. Memory on the
+  GPU. No path has to win. The targets are set with the owner.
+- **Open (our note):** where Plan A is evaluated. It is built in the engine, so every view still
+  has to reach the page: colour alone is 0.50 GB a second at 1080p and 60 Hz, by the arithmetic
+  of X1. In the page, it would be a second evaluator in float32, which V1 decided against. The
+  benchmark gives the size of one picture and the time of one view, and the owner's targets have
+  to settle it.
 - **From the reading of 2026-12-10 (our notes,** [[refsREADING_LIST|refs/READING_LIST.md]]**):**
   - Plan A has two ways to combine the leaves along a ray, and the shootout should try both. Ray
     spans (Roth 1982, not read yet) need every crossing of every leaf, kept and ordered for each
@@ -543,37 +634,59 @@ tested, and none starts before Gate 1 is passed and its pass marks are confirmed
     others 2024 keep a disc seen edge-on alive with a blur on the screen. The coverage of the
     witnesses has to be proven from the field, not assumed.
 - **Draws on:** Roth 1982, Kensler 2006, BRL-CAD, Keeter 2020, Hart 1996, Knoll 2009, Müller 2022,
-  Huang 2024 ([[REFERENCES_1|REFERENCES.md]]). Ruled out: warping depth images
+  Huang 2024 (REFERENCES.md (`docs/REFERENCES.md`)). Ruled out: warping depth images
   ([[docsDECISIONS|DECISIONS.md]], X1).
 
 ###### #9. Scan read-outs by status, and coverage per face in both directions
 
 - **Goes with:** P4 and Q5.
-- **Planned / Roadmap (Modelled, not yet measured):** heat maps and headline numbers keep certified
+- **Planned / Roadmap (Modelled, not yet measured):** nothing of this step is left. Inspection
+  planning and reports are Q5.
+- **Implemented & Measured:** since 2026-12-11 heat maps and headline numbers keep certified
   deviations apart from samples where the field only gives a lower bound. A second pass runs the
   other way, from each CAD face to the scan, and reports how much of every `Face ID` the scan
-  covers. A face with 0% is flagged: a boss that is missing, or a place the scanner did not see.
-- **Implemented & Measured:** the viewer compares an STL scan with the part. Steps of +0.1 and
-  -0.1 mm put into a scan of a test box show as +0.1 and -0.1 mm, within 0.001 mm
-  ([[reportsP4|reports/P4.md]], mark 47). The map looks from the scan to the part only, so a
-  piece that is missing from the scan shows only as a gap. How the map shows points whose distance
-  is only a bound was not looked up for this page.
-- **How it would be checked (proposal):** a scan of a test part with one boss removed reports that
-  boss's faces at 0%. A scan with a known step reports it under "certified" only where the status
-  is certified.
+  covers. A face with 0% is flagged: a boss that is missing, or a place the scanner did not see
+  ([[reportsPHASE_1_5|reports/PHASE_1_5.md]], marks 103 to 106; `scan/compare.h`, the service's `/deviation`, the page's map card).
+  - The certified numbers come from certified samples only, and the three classes (certified,
+    bound only, unknown) add up to the number of samples.
+  - A scan of a test part with one boss left out: 12,624 points on 8 faces, the 2 faces of the
+    boss at 0% and flagged, every other face at 99% or more. Faces inside a region cut out of a
+    scan are at 0%.
+  - Through the service, a scan of the test box with a step of 0.1 mm: 35,866 samples, all
+    certified. Coverage: 19,241 of 24,915 points, 2 of 6 faces not seen.
+  - A point of the part counts as shown only by a triangle of the scan whose plane is within 60
+    degrees of the part's surface there ([[docsDECISIONS|DECISIONS.md]], G72).
+
+  From before, and unchanged: steps of +0.1 and -0.1 mm put into a scan of a test box show as
+  +0.1 and -0.1 mm, within 0.001 mm ([[reportsP4|reports/P4.md]], mark 47).
+- **How it was checked:** marks 103 to 106 of [[specsPHASE_1_5|specs/PHASE_1_5.md]]. A scan of a test part with one boss removed
+  reports that boss's faces at 0%. A scan with a known step reports it under "certified" only
+  where the status is certified.
 
 ###### #10. Principal curvature on the winning leaf, and crease checks by Face ID
 
 - **Goes with:** C4 and M7.
-- **Planned / Roadmap (Modelled, not yet measured):** the principal curvatures `k1` and `k2` are
-  read in closed form on the analytic leaf that wins. A local second-order jet is worked out only
-  on demand, at hit points on blends and NURBS. Where the `Face ID` changes, the dihedral angle is
-  checked, so a sharp concave pocket corner of 90 degrees, where the curvature of both faces is
-  zero, is caught together with tight smooth fillets.
-- **Implemented & Measured:** every answer has the gradient of the winning leaf and its face. No
-  curvature is computed anywhere.
-- **How it would be checked (proposal):** closed-form values against the known radii of the
-  generated test models. Every concave edge of a test pocket is reported with its angle.
+- **Planned / Roadmap (Modelled, not yet measured):** nothing of this step is left.
+- **Implemented & Measured:** since 2026-12-11 the principal curvatures `k1` and `k2` are read in
+  closed form on the analytic face that wins: plane, ball, cylinder, cone and torus. On a freeform
+  face the second derivatives of that one face are worked out, only on demand and only at the
+  point asked. Where the `Face ID` changes, the dihedral angle is checked, so a sharp concave
+  pocket corner of 90 degrees, where the curvature of both faces is zero, is caught together with
+  tight smooth fillets ([[reportsPHASE_1_5|reports/PHASE_1_5.md]], marks 107 to 111; `query/curvature.h`, `brep/curvature.h`, creases
+  in `mesh/export.h`; [[docsDECISIONS|DECISIONS.md]], G73).
+  - Closed forms against the radii the test shapes were made with: 11 answers, largest relative
+    error 1.9e-16.
+  - The local evaluation on B-spline faces that are a cylinder, a sphere and a torus exactly:
+    largest relative error 1.2e-8. Every answer names its method.
+  - Every concave edge of a sharp test pocket is concave at 90 degrees within 1e-9, and a fillet
+    that meets its wall smoothly is no crease.
+  - One curvature costs one evaluation of one face. The build's layering check refuses anything
+    of second order in the GPU's code.
+  - `fg probe --curvature`, the service and the page give the engine's own answer.
+
+  A curvature is answered on the surface, or within 0.001 mm of it, not at a point away from it.
+- **How it was checked:** marks 107 to 111 of [[specsPHASE_1_5|specs/PHASE_1_5.md]]: closed-form values against the known radii of
+  the generated test models, and every concave edge of a test pocket reported with its angle.
 - **Ruled out:** Hessians carried through the whole tree on the GPU, third derivatives, and hole
   checks by integrating curvature ([[docsDECISIONS|DECISIONS.md]], X4 to X6). On the processor,
   curvature by automatic differentiation through the tree, as in Fayolle and Maltsev 2025, stays
@@ -582,121 +695,170 @@ tested, and none starts before Gate 1 is passed and its pass marks are confirmed
 ###### #11. Relations between bodies, and DFM queries
 
 - **Goes with:** Q2 and Q5.
-- **Planned / Roadmap (Modelled, not yet measured):** certified bounds on clearance and
-  interference between a part and its fixture, local wall thickness between opposite faces, the
-  radius of internal corners against an endmill, and maps of what a setup can reach, including
-  undercuts, from rays in a cone. All are built on the queries of Phase 1.
-- **Implemented & Measured:** a simulation returns the least clearance of a tool against part and
+- **Planned / Roadmap (Modelled, not yet measured):** reach along rays in a cone around a
+  direction. The option is in the code (`dfm::ReachOptions`) and no test measures it yet. The
+  path of a tool and the cutting force are Phase 2 (C3, #17): these checks are geometry only.
+- **Implemented & Measured:** since 2026-12-11 four checks, all built on the queries of Phase 1
+  ([[reportsPHASE_1_5|reports/PHASE_1_5.md]], marks 112 to 117; `dfm/dfm.h`, `fg dfm`, the service's `/dfm`, the page's panel "Checks
+  for making it"):
+  - **Clearance and interference** between a part and its fixture, with certified bounds. Plate
+    and block with a gap of 0.75 mm: answer [0.700608, 0.75]. Two spheres with a gap of 2:
+    [1.999, 2]. A turned pair with a gap of 9: [8.98, 9]. Bodies that overlap are reported as
+    cutting each other, with a point inside both.
+  - **Local wall thickness** between opposite faces. A tray with a 2 mm wall and a 1.5 mm floor:
+    2 and 1.5 within their bounds, and both listed under a threshold of 2.5 mm.
+  - **The radius of internal corners against an endmill.** A pocket with 3 mm corner fillets: a
+    tool of radius 2.5 fits everywhere, and one of radius 4 is refused at exactly the four
+    corners, each with its radius.
+  - **What a setup can reach, undercuts included.** A part with an undercut: from above its
+    undercut faces are at 0% and its top faces at 100%, and from the side the side hole is
+    reached.
+
+  A check takes the longest side over 96 as its spacing when none is given, and every answer
+  states its spacing: what is smaller than the spacing can be missed ([[docsDECISIONS|DECISIONS.md]], G74).
+
+  From before, and unchanged: a simulation returns the least clearance of a tool against part and
   fixture, with its bound: 837 versions of a design a second with 100 motions each on a simple
   block, 209 on a milled test part ([[SIMULATE|reports/SIMULATE.md]]). The tool is a set
-  of balls ([[docsDECISIONS|DECISIONS.md]], G18, G36). Wall thickness, corner radius and reach are
-  not built.
+  of balls ([[docsDECISIONS|DECISIONS.md]], G18, G36).
+- **How it was checked:** marks 112 to 117 of [[specsPHASE_1_5|specs/PHASE_1_5.md]].
 - **Note:** where two parts touch, the engine certifies nothing and says so (bound-only). A
-  clearance of zero is therefore reported as a bound, not as a number.
+  clearance of zero is therefore reported as a bound with the word "touching", not as a number.
 
 ###### #12. Dual contouring with sharp edges from Face IDs (for utility and export meshes only)
 
 - **Goes with:** the meshing of M7.
-- **Planned / Roadmap (Modelled, not yet measured):** where a triangle mesh is asked for, a cell
-  whose corners lie on different `Face ID`s gets its vertex from the intersection of the analytic
-  tangent planes of those faces. Creases are no longer guessed from a threshold on normals. After
-  #8 a mesh is an export, not the display.
-- **Implemented & Measured:** the display mesh is dual contouring on an octree that is refined by
-  the smooth pieces of the shape and checked against the field while it is made
-  ([[docsDECISIONS|DECISIONS.md]], V2 and V3). Its triangles carry patch ids. What it costs is under
-  #8.
-- **Draws on:** Ju 2002 ([[REFERENCES_1|REFERENCES.md]]).
+- **Planned / Roadmap (Modelled, not yet measured):** nothing of this step is left. Meshes with a
+  certified tolerance, as 3MF and STL, are #22. Whether a mesh becomes an export only, and not
+  the display, is the choice of #8, and it is not made.
+- **Implemented & Measured:** since 2026-12-11 a mesh for export and for utilities
+  (`mesh/export.h`, `fg mesh`) puts a corner of its triangles on an edge of the part wherever the
+  crossings of a cell name different `Face ID`s: on the line where two faces meet, and on the
+  point where three or more meet, found on the faces' own surfaces by their tangent planes.
+  Creases are not guessed from a threshold on normals. It stands beside the display mesh and
+  replaces nothing of it ([[reportsPHASE_1_5|reports/PHASE_1_5.md]], marks 118 to 121; [[docsDECISIONS|DECISIONS.md]], G75).
+  - Box: 180 corners on its edges and 8 on its corners, all exactly there. Plate with a hole:
+    112 corners on the rims, the farthest 1.8e-15 mm off.
+  - A tight round of one record gets no edge. A crease of 5 degrees between two records stays
+    sharp.
+  - `fg mesh box.stp`: 47,900 triangles, 780 corners on an edge of the part, 8 on a corner, 0
+    open sides. Every triangle has its record.
+
+  The display mesh is as before: dual contouring on an octree that is refined by the smooth
+  pieces of the shape and checked against the field while it is made ([[docsDECISIONS|DECISIONS.md]], V2 and V3). Its
+  triangles carry patch ids. What it costs is under #8.
+- **How it was checked:** marks 118 to 121 of [[specsPHASE_1_5|specs/PHASE_1_5.md]].
+- **Draws on:** Ju 2002 (REFERENCES.md (`docs/REFERENCES.md`)).
 
 ###### #23. Round features recognised on an imported part: holes, bores and cones
 
 - **Goes with:** #11, #24, C4 and M7.
-- **Added by the owner on 2026-12-11** ([[docsDECISIONS|DECISIONS.md]], U47). The step stays planned
-  until Gate 1 is passed and its pass marks are confirmed. The marks below are a draft
-  ([[STEPS_23_24|specs/STEPS_23_24.md]]).
+- **Added by the owner on 2026-12-11** ([[docsDECISIONS|DECISIONS.md]], U47), and built that day on the owner's order (U51).
+  The marks are in [[specsPHASE_1_5|specs/PHASE_1_5.md]], numbers 122 to 125. The draft they grew from is
+  [[STEPS_23_24|specs/STEPS_23_24.md]].
 - **Planned / Roadmap (Modelled, not yet measured):**
-  - **Where it lives.** In the engine's feature layer. `fg features`, the C++ and Python API and
-    the service give the same answer. The web viewer shows what the service sends and recognises
-    nothing itself.
+  - **Precision and recall on the public files.** No true list of the features of the public STEP
+    files exists here, so neither is counted on them. What is counted on them is the second check
+    by rays (below). Where the true lists come from, and the values to reach, are open with the
+    owner.
+  - **A test part for one case of the owner's list:** an inner bore that comes close to the outer
+    rim of its face and to a ring of bolt holes beyond it.
+  - **Counterbores and drilled points as features of their own.** Today a counterbore is read as
+    a recognized narrow hole and an unsupported wide wall, and a drilled hole with a conical
+    point is unsupported.
+- **Implemented & Measured** ([[reportsPHASE_1_5|reports/PHASE_1_5.md]], marks 122 to 125; [[docsDECISIONS|DECISIONS.md]], G76):
+  - **Where it lives.** In the engine's feature layer (`feature/recognise.h`). `fg features`, the
+    C++ and Python API and the service give the same answer. The web viewer shows what the
+    service sends and recognises nothing itself.
   - **What is recognised.** Round holes, bores, and conical features such as a countersink or a
     conical seat, from the faces of the imported solid: their surfaces, edges and neighbours, and
-    the provenance record of step #1. A recognised feature is a record of the feature layer of P2:
-    its kind, its named faces, its axis, its diameters, its depth, and whether it goes through.
+    the provenance record of step #1. A recognised feature has its kind (`hole`, `countersink`,
+    `seat`, `boss`, `cone`, `round_wall`), its faces, its axis, its radius, where it starts and
+    ends, and whether it goes through.
   - **Void against material.** A cylinder or a cone is the wall of a hole when the material lies
     outside it, and the side of a boss, a pin or a spigot when the material lies inside it. The
     side is read from the orientation of the face in the file and checked against the sign of the
     field on both sides of the face. A cylinder is never taken for a hole because its rims are
     circles. A round surface that the file splits into several faces is put together by axis and
-    radius before it is judged, and each piece is judged by the same orientation and sign.
-  - **Three states, each with its reason.** `recognized`, `ambiguous` and `unsupported`. Cross-holes
-    that cut each other, a blind hole with a stepped or conical floor, a wall that does not go all
-    the way round, and a feature that reaches an outer boundary or a neighbouring feature are
-    reported as `ambiguous` or `unsupported`, and say why. An example of the last: an inner bore
-    that comes close to the outer rim of its face and to a ring of bolt holes beyond it.
+    radius before it is judged.
+  - **Three states, each with its reason.** `recognized`, `ambiguous` and `unsupported`. On the
+    test parts: a hole across a round bar and the bar it crosses, a drilled hole with its conical
+    point, a counterbore, walls that go a quarter of the way round, and a plain round bar are
+    each `ambiguous` or `unsupported` with the reason, and none is `recognized`.
   - **Nothing is repaired or guessed.** An ambiguous feature is reported as it is found. The file
     is not healed, and no topology is settled in silence.
-- **Implemented & Measured:** for every face of an imported part the engine gives the surface with
+  - **Measured.** On `plate_features.stp`, whose features the generator made: 11 round walls, 8
+    recognized of the 8 clean ones made, recall and precision 100%, 3 unsupported, with 2,926
+    questions to the field. No boss, pin or half of a split wall is a recognized hole.
+  - **Measured on public files.** 195 files of NIST, STEPcode, SolidCraft and BenchCAD, 218
+    solids: 760 round walls recognized, 39 ambiguous, 3,743 unsupported. The 648 recognized
+    holes and 3 recognized bosses were checked a second way, by counting crossings along rays:
+    0 wrong, 0 without an answer. The reasons of the unsupported walls were not counted.
+
+  From before, and unchanged: for every face of an imported part the engine gives the surface with
   its axis and radius, the edges and the neighbours, and the viewer shows them
   ([[reportsVIEWER_FIXES|reports/VIEWER_FIXES.md]], item 10). The feature layer of P2 checks the features that a design
   declares, among them holes, countersunk holes and bosses, and gives each a state
-  ([[reportsP2|reports/P2.md]], criteria 25 to 29). On an imported part nothing is recognised:
-  `fg features` lists every face as belonging to no feature (run on `tests/data/step/bracket.stp`
-  on 2026-12-11: 13 of 13 faces).
-- **How it would be checked (draft pass marks, not confirmed):**
-  - **Recognition accuracy.** Precision, recall and the rate of false positives, counted on the
-    public STEP files of NIST, STEPcode, SolidCraft and BenchCAD
-    (`tools/fetch_test_corpora.ps1`). A boss, a pin, a spigot or a piece of a split face that is
-    reported as a `recognized` hole is a false positive, and the draft mark for these is 0.
-  - **The three states.** Every case of the list above that a test part holds is reported as
-    `ambiguous` or `unsupported` with its reason, and never as `recognized`.
-  - **Open with the owner:** where the true list of features of each counted file comes from, and
-    the values that precision and recall must reach.
+  ([[reportsP2|reports/P2.md]], criteria 25 to 29).
+- **How it was checked:** marks 122 to 125 of [[specsPHASE_1_5|specs/PHASE_1_5.md]]. A boss, a pin, a spigot or a piece of a split
+  face that is reported as a `recognized` hole is a false positive, and the mark for these is 0.
+  Every case of the list above that a test part holds is `ambiguous` or `unsupported` with its
+  reason, and never `recognized`.
 - **Ruled out:** a B-rep modelling kernel, healing or silent repair of the file, and recognition
   written into the web viewer. U39 and X1 to X8 stand as they are.
 
 ###### #24. Edits of a recognised feature as field operations, with undo: resize, move, remove
 
 - **Goes with:** #23, #19, C1 and M7.
-- **Added by the owner on 2026-12-11** ([[docsDECISIONS|DECISIONS.md]], U47). The step stays planned
-  until Gate 1 is passed and its pass marks are confirmed. The marks below are a draft
-  ([[STEPS_23_24|specs/STEPS_23_24.md]]).
+- **Added by the owner on 2026-12-11** ([[docsDECISIONS|DECISIONS.md]], U47), and built that day on the owner's order (U51).
+  The marks are in [[specsPHASE_1_5|specs/PHASE_1_5.md]], numbers 126 to 130.
 - **Planned / Roadmap (Modelled, not yet measured):**
-  - **The edits.** On a feature that #23 reports as `recognized`: a new radius or diameter, a new
-    centre or axis, and removal, which plugs a clean through hole, or a recognised pocket where
-    that is unambiguous. An edit of an `ambiguous` or `unsupported` feature is refused with the
-    reason.
+  - **Saving an edited import.** An edit lives in the open model and is not saved: writing an
+    edited part as a shape file that names the imported solid, and opening it again, is not
+    built.
+  - **Removal of a pocket, and a new direction of the axis.** Removal plugs a round hole or takes
+    a boss away. A pocket is not recognised yet, so it cannot be removed. A move is square to
+    the feature's axis: the axis keeps its direction.
+  - **Exact distance near the cut.** Near an edited cut an answer is a lower bound and says so.
+    The exact distance through cuts is step #19.
+  - **The outline and the code of an edited import.** The outline edges drawn for an edited
+    import are those of the file, and the code that `fg fingerprint` gives is of the part as the
+    file gives it: the answer says that edits are left out.
+- **Implemented & Measured** ([[reportsPHASE_1_5|reports/PHASE_1_5.md]], marks 126 to 130; `feature/edit.h`, `api/document.h`; [[docsDECISIONS|DECISIONS.md]],
+  G77 to G79):
+  - **The edits.** On a feature that #23 reports as `recognized`: a new radius, a new centre, and
+    removal. An edit of an `ambiguous` or `unsupported` feature is refused with the reason.
   - **As field operations.** The imported solid stays one leaf of the field graph and is not
-    changed. A removal fills the feature. A new size or place fills it and cuts it again. No face
-    of the file is moved, trimmed or stitched, the STEP file is never written, and no B-rep
-    modelling kernel is built.
-  - **With undo.** Every edit is one command of the history of P2, with undo and redo.
-  - **States, and nothing in silence.** After every edit each feature has a state: `ok`, `changed`
-    or `broken`, and `ambiguous` with a boundary reason when the new size or place reaches an
-    outer boundary or a neighbouring feature. Every neighbour that an edit touches is named in
-    the answer. No neighbouring geometry is altered or deleted without being reported.
-  - **Bound honesty.** Near an edited cut an answer is `certified` only where the distance is
-    proven within its bound. Elsewhere it is a lower bound and is labelled as one, and the region
-    where that holds is reported with the edit. The exact distance through cuts is step #19.
-  - **Provenance.** A face that an edit makes carries a `PatchId` that names the edit and the
-    feature it came from. An untouched face keeps its record bit for bit, and an undo gives every
-    record back. The width of the record (U46) is looked at again here.
-  - **The three surface paths stay.** An edited part is drawn by the paths that exist
-    (U41). None is replaced or cut down for this step.
-- **Implemented & Measured:** for a design, sizes have names and can be changed, edits are
+    changed. A removal joins a plug on. A new size or place joins the plug on and takes a cutter
+    away. No face of the file is moved, trimmed or stitched, the STEP file is never written, and
+    no B-rep modelling kernel is built.
+  - **With undo.** Every edit is one command of the history, with undo and redo. Five edits, each
+    undone and redone: the fingerprint of the field graph, the text of the shape and the answers
+    at 600 points are those of the step before, bit for bit.
+  - **States, and nothing in silence.** After every edit each feature has a state: `ok`,
+    `changed` or `broken`, and `ambiguous` with a boundary reason when the new size or place
+    reaches an outer boundary or a neighbouring feature. Every neighbour that an edit touches is
+    named in the answer. The edit is applied and reported, not refused.
+  - **Bound honesty.** 4,000 points near the edited feature, for the part as imported, a hole
+    resized from 3 to 4.5 and to 2, moved by (3, 2), and removed: 0 outside the stated bound, and
+    0 answers certified and wrong. Near the cut 814, 1,438, 920 and 1,250 of the 4,000 points are
+    labelled bound only.
+  - **Provenance.** A face that an edit makes names its edit, and an untouched face keeps its
+    record bit for bit. With the part placed twice in an assembly: 5,729 points away from the
+    edit, 0 records differ. The record keeps its width of 64 bits (U46).
+  - **The three surface paths stay.** An edited part is drawn by all three (U41). After a resize
+    of one hole of `plate_features.stp` the kept points were made again in 1,136 of 20,988 cells.
+
+  From before, and unchanged: for a design, sizes have names and can be changed, edits are
   commands with undo and redo, and every declared feature has a state after each edit
   ([[reportsP2|reports/P2.md]], criteria 25 to 29). The field graph has a node kind for an
   imported solid, and the shape file can name one by the hash of its content
-  ([[SHAPE_FORMAT|specs/SHAPE_FORMAT.md]]). Not built: opening a shape file together with
-  the imported solid it names, any edit on an imported part, a state for an edit that reaches a
-  neighbour or an outer boundary, and all of it from Python or the viewer.
-- **How it would be checked (draft pass marks, not confirmed):**
-  - **Distance and bound honesty near edits.** 0 points outside the stated error bound near an
-    edited feature, against the same part written as a design with the new size. 0 answers
-    labelled `certified` where the distance is only a lower bound.
-  - **Provenance and states.** For resize, move and remove, each also undone: the `PatchId` of
-    every sampled face and the state of every feature (`ok`, `changed`, `broken`, `ambiguous`)
-    are the expected ones. After an undo the part has the fingerprint it had before.
-  - **Open with the owner:** whether an edit that reaches a neighbour is refused, or applied and
-    reported.
+  ([[SHAPE_FORMAT|specs/SHAPE_FORMAT.md]]).
+- **How it was checked:** marks 126 to 130 of [[specsPHASE_1_5|specs/PHASE_1_5.md]]: distances and labels near an edited feature
+  against the closed form and against the same part written as a design with the new size, the
+  record of every sampled face, the state of every feature, and the fingerprint after an undo.
+- **Open with the owner:** whether an edit that reaches a neighbour should be refused. It is
+  applied and reported today.
 - **Ruled out:** B-rep modelling operations on the file, silent repair of ambiguous topology,
   and replacing or removing any of the three surface paths of #8. U39 and X1 to X8 stand as they
   are.
@@ -704,86 +866,95 @@ tested, and none starts before Gate 1 is passed and its pass marks are confirmed
 ###### #25. Viewer and service surface for the engine controls that exist
 
 - **Goes with:** P4, #24, #26 and #27.
-- **Added by the owner on 2026-12-11** ([[docsDECISIONS|DECISIONS.md]], U49). The step stays planned
-  until Gate 1 is passed and its pass marks are confirmed. It is kept focused: it shows what the
-  engine can already do with one open model, and adds no new engine capability.
-- **Planned / Roadmap (Modelled, not yet measured):** these controls of the engine are reached
-  through `fg_service` and shown in `apps/web`:
+- **Added by the owner on 2026-12-11** ([[docsDECISIONS|DECISIONS.md]], U49), and built that day on the owner's order (U51).
+  It is kept focused: it shows what the engine can do with one open model.
+- **Planned / Roadmap (Modelled, not yet measured):** nothing of this step is left.
+- **Implemented & Measured:** since 2026-12-11 these controls of the engine are reached through
+  `fg_service` and shown in `apps/web` ([[reportsPHASE_1_5|reports/PHASE_1_5.md]], marks 131 to 134; [[docsDECISIONS|DECISIONS.md]], G80):
   - **Named design parameters and sizes.** The list of the parameters of a design with their
     values, a change of a value (what `--set` does on the command line), and the sizes of the
     shape behind a clicked face where there are any.
   - **Declared features with their state.** Every feature with `ok`, `changed` or `broken`, the
-    reason and the remedy.
-  - **Undo and redo** for edits of parameters, features and shapes.
+    reason and the remedy. For an imported part, the round features of #23 with their state and
+    the edits of #24.
+  - **Undo and redo** for edits of parameters and features. Three edits through the service,
+    undone one by one and redone: the answers at 600 points are the same bits at every step.
   - **The full 64-bit provenance record** (`PatchId`) when a face is inspected.
   - **The fingerprint check** (`--check`) beside the code and the equation.
-  - **Datums and design notes** in the inspector or the side panel.
+  - **Datums and design notes** in the side panel.
+  - **The look of the page, changed on the owner's word of 2026-12-11** (U52, U53). The page no
+    longer shows the loosest seams, the fingerprint check and the curvature under a click: they
+    are switched off in one place (`SHOWN` in `apps/web/src/doc.ts`), and the engine, the
+    service and the code that draws them stay. The left side reads from the top: what was read,
+    not read, parts and faces, checks for making it, fingerprint, and last the edits, which
+    fold. The readout of a click is three groups that fold: place and distance with the step
+    from the spot before, what is there with its record, and the face in numbers, which starts
+    folded. A link can name the way the page starts with (`#surface=triangles`, `direct`,
+    `points`). A link that names none starts with the points (U54).
+
+  For the same file the service gives what the engine and the command line give. The built page
+  was driven in a browser against the built service, and every step worked: a size typed into
+  the page, the three positions of the switch, undo, the round features of an import, an edit of
+  one, and the stale marks. Two faults of the page were found that way and fixed
+  ([[reportsPHASE_1_5|reports/PHASE_1_5.md]], mark 134).
 - **Kept out of the interactive viewer, on purpose:** heavy sweeps over many versions of a design,
   full sweeps of a tool through many motions against part and fixture, and bulk point batches
   (`--points`). They stay in the command line, in Python, or in background jobs, so that the page
-  is not crowded.
-- **Implemented & Measured:** every control of the list exists in the engine. Named parameters,
-  feature states with reason and remedy, datums, notes, and edits as commands with undo and redo:
-  [[reportsP2|reports/P2.md]], criteria 25 to 29. The provenance record:
-  [[reportsSTEPS_1_TO_7|reports/STEPS_1_TO_7.md]], step #1; the service sends it with every
-  face. The fingerprint check: [[FINGERPRINT_5|reports/FINGERPRINT.md]]. In the viewer,
-  since 2026-12-11: the sizes of the shape behind a clicked face of a design, with the parameter
-  that holds each, and the note of its feature
-  ([[reportsVIEWER_FIXES|reports/VIEWER_FIXES.md]], last section). Not in the viewer: the list
-  of parameters and any change of one, the states of the features, undo and redo, the record, the
-  check, and the datums. Undo and redo are reached from C++ only. The service has no request that
-  changes a model.
-- **How it would be checked (proposal):** for the same file, the page shows what the command line
-  gives: the parameters, every feature with its state, reason and remedy, the record of a face,
-  the result of the fingerprint check, the datums and the notes. After a row of edits, undoing
-  all of them gives the fingerprint the part had before. No control of the page starts one of the
-  workloads that are kept out.
-- **Ruled out:** new engine features under this step, and any change to how the surface is formed
-  (U41). U39 and X1 to X8 stand as they are.
+  is not crowded. A test lists the 26 requests of the service, and none is one of these.
+- **How it was checked:** marks 131 to 134 of [[specsPHASE_1_5|specs/PHASE_1_5.md]].
+- **Ruled out:** any change to how the surface is formed (U41). U39 and X1 to X8 stand as they
+  are.
 
 ###### #26. Warm re-evaluation in place when a parameter changes
 
 - **Goes with:** #25, #8, #21 and #24.
-- **Added by the owner on 2026-12-11** ([[docsDECISIONS|DECISIONS.md]], U49, the owner's addition
-  1). The step stays planned until Gate 1 is passed and its pass marks are confirmed.
-- **Planned / Roadmap (Modelled, not yet measured):** a loaded model is evaluated again in place
-  when its parameters change, by `--set` or by an edit in the page. What is loaded stays warm.
-  Nothing is read from disk again when only parameters changed, and the page keeps its tab without
-  a reload.
-- **Implemented & Measured:** the engine gives the same design with other values for some of its
+- **Added by the owner on 2026-12-11** ([[docsDECISIONS|DECISIONS.md]], U49, the owner's addition 1), and built that day on
+  the owner's order (U51).
+- **Planned / Roadmap (Modelled, not yet measured):** nothing of this step is left. The command
+  line still applies `--set` to a file it has just read, in a new run each time: it has no model
+  that stays open.
+- **Implemented & Measured:** since 2026-12-11 a loaded model is evaluated again in place when
+  its parameters change (`api::Document::set`, the service's `/set`, the size fields of the
+  page). What is loaded stays warm. Nothing is read from disk again, the model keeps its number
+  and its tab, and the page shows the change without a reload ([[reportsPHASE_1_5|reports/PHASE_1_5.md]], marks 135 to 137).
+  - **The same answers.** After a change of two sizes of `milled_part.shape.json` in place,
+    2,000 points give the bits of the same file read cold with those values, in the engine and
+    through the service. On the GTX 1080: 4,000 of 4,000 points answered by the GPU, 0 outside
+    the stated bound of the reference for the file read cold, widest bound 0.00075 mm.
+  - **The time.** Through the service the change took 0.0011 s for the request, 0.0006 s of it
+    in the engine. The same file opened cold as a new model: 0.053 s. Bringing the changed model
+    to the GPU took 0.003 s.
+
+  From before, and unchanged: the engine gives the same design with other values for some of its
   parameters, and works out again only the faces that changed (`api::changed`; from Python,
   `Scene.changed`). A simulation takes many versions of a design in one call, with the engine kept
   loaded: 837 versions a second with 100 motions each on a simple block, 209 on a milled test part
-  ([[SIMULATE|reports/SIMULATE.md]]). The command line applies `--set` to a file it has
-  just read, in a new run each time. The service cannot change a model: the viewer shows another
-  size only after the file is opened again, as a new model.
-- **How it would be checked (proposal):** after a change in place, every answer equals the answer
-  of the same file read cold with that value: bit for bit on the processor, and within the stated
-  bound on the GPU. The time of the change is measured against the cold reload and reported, with
-  where the time goes. The open page shows the change without a reload.
+  ([[SIMULATE|reports/SIMULATE.md]]).
+- **How it was checked:** marks 135 to 137 of [[specsPHASE_1_5|specs/PHASE_1_5.md]]: after a change in place, every answer equals
+  the answer of the same file read cold with that value, bit for bit on the processor and within
+  the stated bound on the GPU, and the time is measured against the cold reload.
 - **Note:** how much of the drawn surface can be kept after a change is measured in #8, which
   compares the three surface paths on parameter edits. This step does not choose among them.
 
 ###### #27. A "dirty, re-check needed" mark on earlier results after an edit
 
 - **Goes with:** #25, #26, #9, #11 and #24.
-- **Added by the owner on 2026-12-11** ([[docsDECISIONS|DECISIONS.md]], U49, the owner's addition
-  3). The step stays planned until Gate 1 is passed and its pass marks are confirmed.
-- **Planned / Roadmap (Modelled, not yet measured):** after an edit of a parameter or a feature,
-  the engine keeps track of which earlier comparisons, overlays and checks were made on the part
-  as it was before: a scan overlay, a clearance check, a feature check. Each of them is shown as
-  "dirty, re-check needed" until it is run again. A stale result is never shown as current.
-  An undo does not clear a mark: a result stays marked after an undo back to the state it was
-  made on, so that the user can move forward again with a redo and nothing is taken for current
-  by mistake (the owner's answer of 2026-12-11, [[docsDECISIONS|DECISIONS.md]], U50).
-- **Implemented & Measured:** the state of every feature is worked out anew after each edit and is
-  not stored ([[reportsP2|reports/P2.md]], criteria 25 to 29). Nothing else knows that a model
-  changed: the service has no request that changes one, so a scan overlay or a cut in the viewer
-  always belongs to the model as it was opened.
-- **How it would be checked (proposal):** on a test part with a scan overlay, a clearance check
-  and a feature check: after an edit all three are marked stale, 0 of them shown as current. After
-  each is run again its mark is gone. After an undo back to the state a result was made on, the
-  result is still marked, and only a new run clears it.
+- **Added by the owner on 2026-12-11** ([[docsDECISIONS|DECISIONS.md]], U49, the owner's addition 3), and built that day on
+  the owner's order (U51).
+- **Planned / Roadmap (Modelled, not yet measured):** nothing of this step is left.
+- **Implemented & Measured:** since 2026-12-11 an open model has one state number
+  (`api::Document`). It goes up with every edit, undo and redo included, and never comes back to
+  an earlier value. Every result of the service is stamped with the number it was made on: a scan
+  overlay, a clearance check, a wall check, a picture. A result whose number is not the model's
+  is shown as "dirty, re-check needed" until it is run again, and a stale result is never shown
+  as current ([[reportsPHASE_1_5|reports/PHASE_1_5.md]], marks 138 to 141; [[docsDECISIONS|DECISIONS.md]], G79).
+  - After an edit of `plate_features.stp`: a scan overlay, a clearance check and a wall check
+    are marked, 3 of 3, and 0 are shown as current. After each was run again: 0 of 3 marked.
+  - An undo does not clear a mark. Back on the state the first results were made on, the earlier
+    6 of 6 results are still marked, so that the user can move forward again with a redo and
+    nothing is taken for current by mistake (the owner's answer of 2026-12-11, [[docsDECISIONS|DECISIONS.md]], U50).
+  - A stale result stays listed with its mark, and the service starts no job by itself.
+- **How it was checked:** marks 138 to 141 of [[specsPHASE_1_5|specs/PHASE_1_5.md]].
 - **Ruled out:** hiding or silently re-running a stale result. It is marked, and the user decides
   when to run it again.
 
@@ -791,7 +962,89 @@ tested, and none starts before Gate 1 is passed and its pass marks are confirmed
 
 It starts only after the owner approves Phase 1. Nothing of it is built. C1 to C4 and Gate G1 are
 the brief's steps. #13 to #17 were added on 2026-12-10: calibrated tools, checking G-code before
-the machine runs it, and integrals with bounds.
+the machine runs it, and integrals with bounds. #29 and #30 were added on 2026-12-11, at the end
+of the phase by the owner's word (U55). They are not about cuts: the same bits on every operating
+system, and one panel for designs and imported parts. #31, #32 and #33 were added the same day as
+engineering and safety items (U56): how the stock is held and what its answers may claim, frames
+across several bodies, and the limits of GPU memory and time. Each stands before the step that
+needs it. The fourth item of that word, integrals with bounds and cutter engagement, is step #16.
+
+###### #31. Stock state during sweeps and cuts, with the status of every answer kept honest
+
+- **Goes with:** C1, C2, C3 and #19, and [[docsARCHITECTURE|ARCHITECTURE.md]], sections 3.2, 7.4
+  and 8.
+- **Added by the owner on 2026-12-11** ([[docsDECISIONS|DECISIONS.md]], U56), as an engineering and
+  safety item of Phase 2: "Explicit stock-state handling during sweeps/cuts: Clarify how stock state and swept cuts are represented and keep exact vs. lower-bound status honest where `max(A, -B)` or sweeps only provide bounds."
+- **Implemented & Measured (today, 2026-12-11):** no cut is made and no stock is kept. What exists
+  is the ground it stands on. Every answer says certified, bound-only or unknown, and a witness
+  check lifts bound-only to certified only where it succeeds
+  ([[docsARCHITECTURE|ARCHITECTURE.md]], sections 6.1 and 6.2). The rules for union, intersection
+  and difference are held side by side by the property tests of P2: the sides declared exact are
+  compared with brute-force distances, the sides declared lower bound are attacked by searches for
+  a counterexample. How the stock is to be held is written in the architecture and not built.
+- **Planned / Roadmap (Modelled, not yet measured):**
+  - **How the stock is held.** The stock is a node of the graph: the starting block minus the
+    union of the swept volumes of the moves made so far, `max(A, -B)` with negative inside. Each
+    move adds one sweep leaf. The spatial cache keeps a list of leaves for each cell, prunes it,
+    and records the first move that may have reached the cell. The stock after move `i` is a
+    state of the model like any other: it has a number, and a result names the state it was made
+    on (#27).
+  - **What an answer may claim.** Inside the stock, "how much material is left here" is the exact
+    distance. In the air, the distance to the material is a lower bound near cusps and wherever
+    two cuts meet, and exact only where the witness check succeeds. A sweep method that gives an
+    enclosure of its minimum, and not the minimum, gives bound-only. Pruning may not change a
+    status (C2).
+  - **Where the status goes.** The deviation map, the flags for gouges and collisions, the
+    engagement and the first-cut move of C3 each say whether they rest on an exact value or on a
+    bound. A flag is raised only by a value whose bound proves it. "Cannot say here" is an answer
+    of its own.
+  - Pass marks, to be written and confirmed before it starts: on small cases the sides declared
+    exact match a brute-force reference within the stated bound; the sides declared lower bound
+    survive a search for counterexamples; a known cusp case is not called exact; with and
+    without pruning the status is the same bit for bit; no answer is certified without a witness.
+- **Where it stands in the order:** first in Phase 2, before C1. The first cut already reads a
+  stock after two passes, so the rule for what its answer may claim comes before it.
+- **Open (our note):** the places where two cuts meet stay bound-only, and say so, until #19 in
+  Phase 3 gives exact distances there. The record of a cut face, which move made it, is designed
+  with this step, and the question of the record's width comes back with it
+  ([[docsOPEN_QUESTIONS|OPEN_QUESTIONS.md]], step #1).
+
+###### #32. Frames of several bodies: explicit transforms and precision rules from machine zero to the tool
+
+- **Goes with:** #2, #11, C3, #13 and #14, and the project model
+  ([[docsARCHITECTURE|ARCHITECTURE.md]], sections 7.5 and 12.4).
+- **Added by the owner on 2026-12-11** ([[docsDECISIONS|DECISIONS.md]], U56), as an engineering and
+  safety item of Phase 2: "Multi-body coordinate frames & precision rules: Define explicit transforms and local-frame `float32` / interval-bound rules across machine zero, fixture, stock, and tool so large coordinates or multi-part assemblies do not lose precision or mix frames."
+- **Implemented & Measured (today, 2026-12-11):** for one part, a query point is moved into the
+  frame of its brick in float64 before any float32 number is squared (#2): the same part 2,000 mm
+  away gives 0 of 46,000 points outside the bound. A brick holds its faces relative to the centre
+  of its own cell, with an error budget worked out in float64. An assembly places its parts by
+  transforms, and the record of a face names its placement (#1). A simulation moves a tool
+  against part and fixture, and its bound is allowed to grow with distance, to 0.001 mm at 100 mm
+  ([[docsDECISIONS|DECISIONS.md]], G20). Machine, fixture, setup and tool are named in the project
+  model and not built.
+- **Planned / Roadmap (Modelled, not yet measured):**
+  - **A written chain of frames:** machine zero, fixture, the work coordinate system of the
+    setup, stock and part, and the tool with its tip and its gauge length. Each transform has a
+    name, says from which frame to which, and is kept in float64.
+  - **No mixing.** A point, a direction and a field each carry the frame they are in. A call that
+    gives a point of one frame to a field of another, without the transform between them, is
+    refused, and the message names both frames.
+  - **Precision rules.** Transforms are composed in float64, or as enclosures where a pose is a
+    range (`pose_range`, section 8). A coordinate reaches float32 only in the local frame of a
+    brick or of the tool. What the rounding of a transform can add is worked out in float64 and
+    added to the error bound of the answer, also for a tilted setup (3+2).
+  - Pass marks, to be written and confirmed before it starts: the same part, stock and tool at
+    far machine coordinates and under tilted setups give answers within the stated bound of the
+    float64 reference; the stated bound grows with the distance from machine zero by no more than
+    a stated amount; a call that mixes frames is refused by name; with far points rounded to
+    float32 first the check fails, so it can fail, as in #2; several placements of one part give
+    the same answers, each in its own frame.
+- **Where it stands in the order:** second in Phase 2, before C1. The mark proposed for C1 on the
+  GPU, 50 nm, is a mark on float32 numbers in a local frame.
+- **Open (our note):** the travel the marks must cover and the rotary axes come from the owner's
+  machine. Today's allowance for tool motions, 0.001 mm at 100 mm (G20), is 20 times the 50 nm
+  proposed for C1 (arithmetic): this step settles which holds where.
 
 ###### C1. Cusp test and the tool-sweep tests
 
@@ -810,6 +1063,42 @@ the machine runs it, and integrals with bounds.
   The workload is synthetic: at least 500,000 cutter locations, a raster finishing pattern of a
   ball-end tool over a smooth analytic surface on a block of 100 mm, with time and memory reported.
   It is designed for 16 GB of memory.
+
+###### #33. GPU memory and time limits: large parts and heavy sweeps are tiled or fall back, and say so
+
+- **Goes with:** C2, C3, P3 and P6, and Gate G1.
+- **Added by the owner on 2026-12-11** ([[docsDECISIONS|DECISIONS.md]], U56), as an engineering and
+  safety item of Phase 2: "GPU memory / large-part tiling or fallback handling: Add explicit handling for large parts or heavy sweeps that exceed GPU memory or runtime limits so they never fail silently or corrupt answers."
+- **Implemented & Measured (today, 2026-12-11):** for a part, not for a sweep. The service has an
+  allowed amount of memory and says how much is used. A solid whose bricks do not fit is answered
+  partly or wholly on the processor, and the page gives the two shares and the reason: in the
+  browser test of 2026-12-11 a large public file under 11 MB allowed had 72.4% of its points
+  answered on the GPU and 27.6% on the processor, and under too little it said "Processor only:
+  not enough memory for its bricks" ([[reportsP6|reports/P6.md]], item 1). Building takes half
+  the GPU memory it took, and building a part of space at a time is open (P6, item 3). Work runs
+  as jobs that report progress and can be cancelled. No sweep is built, so nothing of this exists
+  for sweeps.
+- **Planned / Roadmap (Modelled, not yet measured):**
+  - **Asked before it starts.** A job works out the memory it needs and compares it with what is
+    free on the GPU, before anything is uploaded.
+  - **Tiling.** A part that is too large is worked a region of space at a time, a sweep that is
+    too heavy a block of moves or a region at a time. The answers of the tiles are those of the
+    whole: the same value, bound, face and status.
+  - **Fallback.** What does not fit in tiles either goes to the reference on the processor, and
+    the answer says which share came from where, as for parts today.
+  - **Time.** A job that passes its time limit stops with what it has. Places that were not done
+    are marked unknown. They are never filled in.
+  - **Faults.** Out of memory, or a GPU that is lost, is caught and reported with the job.
+    Nothing made after the fault is given as an answer unless it is checked again.
+  - Pass marks, to be written and confirmed before it starts: under forced small limits a large
+    part and a heavy sweep give, tiled, the bits of the run that was not tiled, or the answer of
+    the processor within the stated bound; no run ends without either every answer or a stated
+    reason for each one that is missing; a fault planted at chosen places is reported and no
+    wrong answer leaves the engine; time and memory are reported.
+- **Where it stands in the order:** after C2, which measures the time and the memory of 500,000
+  cutter locations, and before C3, where programs of any length arrive.
+- **Open (our note):** the limits themselves, how much memory and how long, are the owner's to
+  set for each kind of job. Work spread over several GPUs is not part of this step.
 
 ###### C3. Cut playback, 3-axis and 3+2
 
@@ -878,11 +1167,18 @@ the machine runs it, and integrals with bounds.
   rate come from 1D rays and arcs along the cutter's envelope against the stock field. The motion
   planner, not the field engine (#6), couples curvature to the S-curve of a move (`v`, `a`, `j`,
   `s`) through `a_n = k_n * v^2`.
-- **Depends on:** C2 and C3 for removed stock, and #10 for curvature.
+- **Named again by the owner on 2026-12-11** ([[docsDECISIONS|DECISIONS.md]], U56), as an
+  engineering and safety item of Phase 2: "Exact bounded integrals & 1D cutter-envelope engagement: Use interval-pruned octrees + the Divergence Theorem for volume, mass, inertia, and removed-stock intervals, 1D rays/arcs on the cutter envelope against the stock field for engagement/MRR, and clean coupling between surface curvature and motion-planner kinematics (`a_n = k_n * v^2`) without putting trajectory time derivatives inside the spatial field kernel." That is this step, so it got no second number.
+  What the words fix: each of the four quantities is given as an interval that holds the true
+  value; the stock field that the rays and arcs run against is the one of #31, with its status;
+  and the coupling stays outside the kernel, which the build holds already (#6, marks 88 to 90:
+  the layering check refuses a term of motion in the geometry modules).
+- **Depends on:** C2 and C3 for removed stock, #31 for the stock and its status, #32 for the
+  frames, and #10 for curvature.
 - **Draws on:** the divergence theorem. Sharp and Jacobson 2022 are a precedent for the scheme:
   cells proven inside are added up, and the cells left unknown give the largest and the smallest
   possible value. For their estimate they sample the unknown cells. This step reports the interval
-  ([[REFERENCES_1|REFERENCES.md]]).
+  (REFERENCES.md (`docs/REFERENCES.md`)).
 
 ###### #17. Tools that do not spin, and force waves per flute
 
@@ -901,6 +1197,63 @@ the machine runs it, and integrals with bounds.
   vibrate. Both come from measurements on a real machine, so the pass marks of this half need data
   from the owner. What the simulation of Phase 2 keeps for it is how much material the tool is in
   ([[docsARCHITECTURE|ARCHITECTURE.md]], "Engagement").
+
+###### #29. A trigonometry of the engine's own: the same bits on every operating system
+
+- **Goes with:** #3 (Linux and CI), the fingerprint of a part ([[docsDECISIONS|DECISIONS.md]], U30),
+  and G67.
+- **Added by the owner on 2026-12-11** ([[docsDECISIONS|DECISIONS.md]], U55), at the end of Phase 2.
+  The owner's words on the open question of step #3: "ideally yes the linux and windows, and any
+  operating system should get the same bits, and fingerprints etc, so that part remains true no
+  matter the os".
+- **Implemented & Measured (today, 2026-12-11):** the code that answers a point uses only add,
+  subtract, multiply, divide and square root, which give the same bits on every system (N5). The
+  C library's `sin`, `cos`, `tan`, `atan2`, `atan` and `acos` are called 77 times in 16 files, all
+  in code that builds things: reading the cones and arcs of a STEP file, placing points round a
+  circle, the checks for making. The GPU code calls none. On Linux 2 of 32 stored results have
+  bits of their own, each one bit away, because the two libraries differ there (G67; measured
+  before Phase 1.5, which has not run on Linux).
+- **Planned / Roadmap (Modelled, not yet measured):**
+  - The six functions written here, from the same five operations, so that every compiler and
+    every system gives the same bits. About 300 lines with their tests. Each states its error
+    against the true value.
+  - The 77 calls replaced, and a build check that refuses the library's versions from then on,
+    as the check of step #3 does for `hypot`.
+  - The stored results taken again once. The two results with Linux bits of their own go away.
+  - Pass marks, to be written and confirmed before it starts: the same stored bits on Windows
+    with both compilers and on Linux; every function within its stated error over seeded points;
+    no change in speed beyond a stated share, measured.
+- **What it changes for the owner.** The fingerprint of a part with cones or angled features
+  changes once, on Windows too. A code noted before this step is of the old kind for such a part.
+- **Not decided:** written here, or taken from a published library that rounds correctly. The
+  second promises more and is code of others that would have to be brought to MSVC; it is asked
+  before any of it is used. The GPU is not part of this step: it is held to the processor within
+  the bound, not bit for bit.
+- **Open (our note):** the proof needs a run on Linux, so it needs a push. That run may show
+  differences that do not come from trigonometry.
+
+###### #30. One panel for both kinds of part: sizes of recognised features on an imported part
+
+- **Goes with:** #23, #24, #25, and #28.
+- **Added by the owner on 2026-12-11** ([[docsDECISIONS|DECISIONS.md]], U55), at the end of Phase 2.
+  The owner's question after trying the edits on two test parts: "the one imported from the step,
+  once we translate into its field model, couldnt we run 'design' on it as well?"
+- **Implemented & Measured (today, 2026-12-11):** two panels. A design shows the sizes its
+  writer named, and one is set by typing a number (#25, #26). An imported part shows its round
+  features, and a recognised one can be resized, moved or removed (#23, #24). Both keep the same
+  list of steps with undo and redo.
+- **Planned / Roadmap (Modelled, not yet measured):**
+  - A recognised round feature of an imported part gives its numbers as sizes with names, in the
+    list a design uses: diameter, depth and place. Setting one is the resize or the move of #24
+    under it. Remove stays a button.
+  - One panel in the page for both kinds of part.
+  - Pass marks, to be written and confirmed before it starts: a size set this way gives the bits
+    of the same edit made through #24; undo and redo give the earlier bits back; an unsupported
+    or ambiguous feature lists no size and says why.
+- **What it does not give.** A STEP file holds finished faces, no sizes with names and no steps.
+  The length of a plate, a pocket, a slot, a flat or freeform face get a size only once such
+  features are recognised, and today only round ones are (#23). Turning a whole import into a
+  design is the idea noted under #28, with its limits.
 
 ###### Gate G1. Thesis check
 
@@ -1044,7 +1397,7 @@ inside this phase is set when it is planned. #21 and #22 were added on 2026-12-1
 - **Implemented & Measured:** parameters have names and can be changed by command. 1,000 versions
   of a design are evaluated in one call from Python ([[SIMULATE|reports/SIMULATE.md]]).
   No derivative with respect to a parameter is computed.
-- **Draws on:** Fayolle and Maltsev 2025 ([[REFERENCES_1|REFERENCES.md]]), read on 2026-12-10. It
+- **Draws on:** Fayolle and Maltsev 2025 (REFERENCES.md (`docs/REFERENCES.md`)), read on 2026-12-10. It
   confirms that derivatives in space and derivatives by parameter are separate things. Three
   points for this step: the paper uses POSITIVE inside, the opposite of ours. Its fit minimises the
   squared value of the field, which is a distance only for a true distance function, so the
@@ -1072,6 +1425,58 @@ inside this phase is set when it is planned. #21 and #22 were added on 2026-12-1
   directions. An exported STEP file, read back by our own reader, gives the same field within the
   stated bound, and an outside kernel reads it in tests.
 
+###### #28. A code for each feature, on designs and on imported parts
+
+- **Goes with:** #1, #23, #24 and M7, and the fingerprint of a part ([[docsDECISIONS|DECISIONS.md]], U30).
+- **Added by the owner on 2026-12-11** ([[docsDECISIONS|DECISIONS.md]], U53) as a step for later:
+  "keep it as a todo for later, but keep in the comments about the fields as well as the step so
+  we note the conversation". The notes of that conversation are the points below.
+- **Planned / Roadmap (Modelled, not yet measured):**
+  - **What is asked for.** The record under a click also shows a short code for the feature the
+    place belongs to, made the way the code of a whole part is made. Nothing of it is built.
+  - **What exists today.** One code for the whole part, worked out when it is asked for. No code
+    is made or kept for a feature.
+  - **On a design made here.** Every feature is a node of the graph with its own field and its
+    named sizes. That graph is the model, and an edit names a node. The function that makes the
+    code and the formula of a part can start at any node, so the code of a feature is that
+    function at its node: a small addition. It is the code of the shape alone, in its own frame.
+    Two equal holes in different places have one code. A second code that also says where the
+    feature sits on the part is a small step more.
+  - **On an imported STEP part.** The file holds faces, and nothing in it says what a feature is.
+    Each face has its own exact formula, and the field of the part is put together from the
+    faces, so no accuracy is lost by reading features from them. The code of the part is made
+    from one list of numbers per face, seen from the part's own frame, and the lists are thrown
+    away. A code per face keeps them: a medium addition. A feature is a group of faces where #23
+    recognised one, and its code is made from the codes of its faces. A face in no recognised
+    feature has its face code only. This code says the shape and where it sits on the part: each
+    of nine equal holes has its own. A code of the shape alone needs a frame per feature, which
+    is the largest piece.
+  - **What it is for.** Not for editing and not for recognition: an edit names a node or faces,
+    and #23 reads faces. It is for four other things. (1) Matching the faces of a new revision
+    of a file, whose numbers change with every export, so that identity and results carry over.
+    (2) Proving that an edit changed one feature and nothing else. (3) Finding equal features,
+    which can share a tool and an operation. (4) Keeping a check or a toolpath for a feature
+    whose code has not changed.
+  - **Loading.** A code hashes numbers of the file or of the graph and asks the field nothing.
+    It can be made at the click, for the one feature under the pointer, so that loading is not
+    touched.
+  - **A related idea, noted and not a step:** to turn every recognised feature of an import into
+    a node of the graph when the file is read. Today that happens for the one feature an edit of
+    #24 changes: a plug is joined on and a cutter taken away. It would let a program work on
+    named features of an import from the start. Two limits. What is not recognised (freeform
+    faces, blends, and today pockets, slots and bosses with flat sides) stays one block of
+    faces. And a formula built from features is exact on the surface and gives a lower bound on
+    the distance elsewhere, where the faces give the distance itself: a gain for editing and
+    identity, not by itself for accuracy.
+- **Implemented & Measured:** the code and the equation of a whole part, for an imported solid
+  and for a design (reports/FINGERPRINT.md (`docs/reports/FINGERPRINT.md`),
+  [[DESIGNS|reports/DESIGNS.md]]). The record of 64 bits under a click (#1) and the
+  recognised features of an import (#23).
+- **How it would be checked (proposal):** the code of a feature stays when the part is moved or
+  turned, and when the file is written again with other numbers. It changes when a size of the
+  feature changes by 0.001 mm. An edit of one feature leaves the codes of the others. Loading
+  with and without the codes is timed on the same part in the same run.
+
 ##### Where the added steps go beyond the brief
 
 The steps added on 2026-12-10 and on 2026-12-11 are part of the plan. This table lists the points where they say
@@ -1086,7 +1491,13 @@ more than the brief or an earlier decision did, and how each point stands.
 | The viewer after Phase 1 | Brief section 5, P4: a viewer to see, probe and check a model. Q1: the CAD application, in Phase 4 | #25 to #27: the viewer reaches the controls the engine already has for one open model, a parameter change is evaluated in place, and earlier results are marked stale after an edit | Added by the owner on 2026-12-11 (U49). No new engine capability. Heavy batch work stays out of the page |
 | Steps #1 to #7 before Gate 1 | Brief section 9: Gate 1 follows P6 | #1 to #7 run in Phase 1 | Decided by the owner on 2026-12-10 (U36) |
 | First part of #20 before Gate 1 | Brief section 9: Gate 1 follows P6 | Shapes written in Python, after #5 | Decided by the owner on 2026-12-10 (U40) |
-| Gate G1 | Brief section 5: after C4 | Listed after #13 to #17, at the end of Phase 2 | Asked in B17 |
+| Gate G1 | Brief section 5: after C4 | Listed after #13 to #17 and #29 and #30, at the end of Phase 2 | Asked in B17 |
+| The same bits on every operating system | N5: kernels use only correctly rounded operations, trigonometry is confined to building transforms. G67: two stored results keep Linux bits of their own | #29: a trigonometry of the engine's own, at the end of Phase 2 | Added by the owner on 2026-12-11 (U55). Fingerprints of parts with cones change once |
+| Stock state and the status of its answers | [[docsARCHITECTURE\|ARCHITECTURE.md]], sections 3.2, 7.4 and 8: the stock is the block minus the union of sweeps, exact inside and a lower bound outside | #31: a step of its own with pass marks, first in Phase 2 | Added by the owner on 2026-12-11 (U56). Consistent |
+| Frames across several bodies | #2: the local-frame guard for one part. Section 12.4: setups are named in the project model | #32: explicit transforms and precision rules from machine zero to the tool, before C1 | Added by the owner on 2026-12-11 (U56). Consistent |
+| Limits of GPU memory and time | P6, item 3: memory for large parts. C2: designed for 16 GB | #33: tiling or a stated fallback for large parts and heavy sweeps, between C2 and C3 | Added by the owner on 2026-12-11 (U56). New for sweeps |
+| Integrals and engagement | #16 of 2026-12-10 | The same step, named again with its method | Named again by the owner on 2026-12-11 (U56). No second step |
+| Sizes on an imported part | Brief section 6: B-rep modelling operations are not planned. #24: resize, move and remove of a recognised feature | #30: the same edits shown as sizes with names, in the panel a design uses | Added by the owner on 2026-12-11 (U55). Consistent: the faces of the file stay as they are |
 | A licence | U13: no licence yet | #7: an explicit `LICENSE` | Set aside by the owner on 2026-12-10 (U37, C9), and dropped on 2026-12-11 (U45) |
 | Linux and CI | T2: MSVC and clang-cl on Windows | #3: a headless Linux preset and CI | New |
 | Tool geometry | Brief section 3: a tool is a revolved 2D profile | #13 keeps that for spinning tools. #17 adds the raw 3D solid for tools that do not spin | Consistent |
@@ -1103,13 +1514,13 @@ smoothed step, and neural weights in the kernel.
 
 ## Connections
 - [[DESIGNS]] - `references` [EXTRACTED]
-- [[FINGERPRINT_5]] - `references` [EXTRACTED]
-- [[FORMULA_15]] - `references` [EXTRACTED]
-- [[FREEFORM_2]] - `references` [EXTRACTED]
+- [[FINGERPRINT_4]] - `references` [EXTRACTED]
+- [[FORMULA_17]] - `references` [EXTRACTED]
+- [[FREEFORM_1]] - `references` [EXTRACTED]
 - [[FREEFORM_GPU]] - `references` [EXTRACTED]
 - [[RACE]] - `references` [EXTRACTED]
 - [[README]] - `references` [EXTRACTED]
-- [[REFERENCES_1]] - `references` [EXTRACTED]
+- [[REFERENCES]] - `references` [EXTRACTED]
 - [[RUNBOOK]] - `references` [EXTRACTED]
 - [[Roadmap every phase and step of the plan]] - `contains` [EXTRACTED]
 - [[SHAPE_FORMAT]] - `references` [EXTRACTED]
@@ -1130,6 +1541,7 @@ smoothed step, and neural weights in the kernel.
 - [[reportsP2]] - `references` [EXTRACTED]
 - [[reportsP4]] - `references` [EXTRACTED]
 - [[reportsP6]] - `references` [EXTRACTED]
+- [[reportsPHASE_1_5]] - `references` [EXTRACTED]
 - [[reportsSTEP4]] - `references` [EXTRACTED]
 - [[reportsSTEPS_1_TO_7]] - `references` [EXTRACTED]
 - [[reportsVIEWER_FIXES]] - `references` [EXTRACTED]
@@ -1137,6 +1549,7 @@ smoothed step, and neural weights in the kernel.
 - [[specsP1]] - `references` [EXTRACTED]
 - [[specsP2]] - `references` [EXTRACTED]
 - [[specsP4]] - `references` [EXTRACTED]
+- [[specsPHASE_1_5]] - `references` [EXTRACTED]
 - [[specsSTEPS_1_TO_7]] - `references` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Community_84

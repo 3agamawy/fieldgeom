@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/main.cpp"
+source_file: "bench/design_speed.cpp"
 type: "code"
-community: "Community 92"
-location: "L47"
+community: "Community 69"
+location: "L571"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_69
 ---
 
 # main()
@@ -14,84 +14,45 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[servicemain.cpp]] · [apps/service/main.cpp:47](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/main.cpp:47)
+in [[design_speed.cpp]] · [bench/design_speed.cpp:571](vscode://file/C:/Users/3agamawy/fieldgeom/bench/design_speed.cpp:571)
 
 ```cpp
 int main(int argc, char** argv) {
-  fg::service::Config config;
-  // Some processors stay free for everything else.
-  const unsigned all = std::max(1U, std::thread::hardware_concurrency());
-  config.threads = std::clamp(all > 4 ? all - 4 : 1U, 1U, 8U);
-  config.gpu = true;
-  bool open = true;
+  std::size_t runs = 2000;
+  double seconds = 0.0;
+  std::vector<std::string> files;
   for (int i = 1; i < argc; ++i) {
-    const std::string arg = argv[i];
-    const bool more = i + 1 < argc;
-    if (arg == "--port" && more) {
-      config.port = std::atoi(argv[++i]);
-    } else if (arg == "--listen" && more) {
-      config.listen = argv[++i];
-    } else if (arg == "--threads" && more) {
-      config.threads = static_cast<unsigned>(std::clamp(std::atoi(argv[++i]), 1, 256));
-    } else if (arg == "--web" && more) {
-      config.web = argv[++i];
-    } else if (arg == "--gpu-memory" && more) {
-      const long long mb = std::clamp(std::atoll(argv[++i]), 1LL, 1LL << 30);
-      config.gpu_memory = static_cast<std::uint64_t>(mb) << 20;
-    } else if (arg == "--overlap-check" && more && std::string(argv[i + 1]) == "all") {
-      config.overlap_check = fg::brep::OverlapCheck::All;
-      ++i;
-    } else if (arg == "--overlap-check" && more && std::string(argv[i + 1]) == "freeform") {
-      config.overlap_check = fg::brep::OverlapCheck::Freeform;
-      ++i;
-    } else if (arg == "--no-gpu") {
-      config.gpu = false;
-    } else if (arg == "--no-open") {
-      open = false;
+    if (std::strcmp(argv[i], "--runs") == 0 && i + 1 < argc) {
+      runs = std::max<std::size_t>(1, std::strtoul(argv[++i], nullptr, 10));
+    } else if (std::strcmp(argv[i], "--gpu") == 0 && i + 1 < argc) {
+      seconds = std::strtod(argv[++i], nullptr);
     } else {
-      std::fputs(kUsage, arg == "--help" ? stdout : stderr);
-      return arg == "--help" ? 0 : 1;
+      files.emplace_back(argv[i]);
     }
   }
-  if (config.web.empty()) {
-    std::error_code none;
-    config.web = (std::filesystem::absolute(argv[0], none).parent_path() / "web").string();
+  std::string why;
+  const auto engine = fg::gpu::BrickEngine::empty(why);
+  if (engine == nullptr || files.empty()) {
+    std::printf("%s\n", engine == nullptr ? why.c_str() : "which designs?");
+    return 2;
   }
-  if (!std::filesystem::exists(std::filesystem::path(config.web) / "index.html")) {
-    std::fprintf(stderr, "fg_service: the page is not in \"%s\" (docs/RUNBOOK.md)\n",
-                 config.web.c_str());
-    return 1;
+  const unsigned threads = std::min(8U, std::max(1U, std::thread::hardware_concurrency()));
+  if (seconds > 0.0) {
+    return compare(files, runs, seconds, *engine, threads);
   }
-  if (!config.listen.empty()) {
-    const std::string problem = fg::service::listen_problem(config.listen);
-    if (!problem.empty()) {
-      std::fprintf(stderr, "fg_service: --listen %s: %s\n", config.listen.c_str(), problem.c_str());
-      return 1;
-    }
+  std::printf("%s\n", engine->device().c_str());
+  bool good = true;
+  for (const std::string& f : files) {
+    good = check(f, runs, *engine, threads) && good;
   }
-  fg::service::Service service(config);
-  if (!service.start()) {
-    if (config.listen.empty()) {
-      std::fprintf(stderr, "fg_service: port %d is taken\n", config.port);
-    } else {
-      std::fprintf(stderr,
-                   "fg_service: cannot listen at %s port %d: the port is taken, or the address is "
-                   "not one of this computer's\n",
-                   config.listen.c_str(), config.port);
-    }
-    return 1;
-  }
-  std::fputs(service.banner().c_str(), stdout);
-  std::fflush(stdout);
-  if (open) open_browser(service.url());
-  service.wait();
-  return 0;
+  return good ? 0 : 1;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[open_browser()]] - `calls` [EXTRACTED]
-- [[servicemain.cpp]] - `contains` [EXTRACTED]
+- [[check()_4]] - `calls` [EXTRACTED]
+- [[compare()_4]] - `calls` [EXTRACTED]
+- [[design_speed.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_69

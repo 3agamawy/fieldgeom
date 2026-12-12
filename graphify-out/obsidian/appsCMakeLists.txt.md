@@ -1,11 +1,11 @@
 ---
 source_file: "apps/CMakeLists.txt"
 type: "document"
-community: "Community 280"
+community: "Community 184"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_280
+  - community/Community_184
 ---
 
 # apps/CMakeLists.txt
@@ -17,6 +17,7 @@ File [apps/CMakeLists.txt](vscode://file/C:/Users/3agamawy/fieldgeom/apps/CMakeL
 
 Recent commits:
 
+- 2026-12-11 · `e7fd5d6b8` · Phase 1.5: three surface paths, scan read-outs, curvature, making checks, round features and their edits
 - 2026-12-09 · `8d708072c` · Viewer: a picked face gives the numbers of the file (item 10)
 - 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
 - 2026-12-08 · `68ff55b4a` · fg simulate: does a tool come too close to a part or its fixture?
@@ -49,7 +50,7 @@ Opening comment:
 >   COMMENT "Embedding the page of fg view"
 >   VERBATIM)
 >
-> add_library(fg_cli STATIC fg/cli.cpp fg/features.cpp fg/fingerprint.cpp fg/model.cpp fg/probe.cpp fg/simulate.cpp fg/view.cpp
+> add_library(fg_cli STATIC fg/cli.cpp fg/checks.cpp fg/features.cpp fg/fingerprint.cpp fg/model.cpp fg/probe.cpp fg/simulate.cpp fg/view.cpp
 >                           fg/view_slices.cpp ${FG_VIEW_INC})
 > target_include_directories(
 >   fg_cli
@@ -98,4 +99,4 @@ Opening comment:
 - [[The executable fg, from main.cpp, linked to the command library]] - `references` [EXTRACTED]
 - [[The page of fg view is embedded in the tool as bytes at build time]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_280
+#graphify/document #graphify/EXTRACTED #community/Community_184

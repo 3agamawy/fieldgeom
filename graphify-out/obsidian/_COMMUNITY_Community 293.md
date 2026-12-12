@@ -1,11 +1,11 @@
 ---
 type: community
-members: 14
+members: 24
 ---
 
 # Community 293
 
-**Members:** 14 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,20 +14,30 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[about()]] - code - tests/seam_free_test.cpp
-- [[about_z()]] - code - tests/seam_free_test.cpp
-- [[any()_2]] - code - tests/seam_free_test.cpp
-- [[any_place()_3]] - code - tests/seam_free_test.cpp
-- [[design()_1]] - code - tests/seam_free_test.cpp
-- [[half_turn()]] - code - tests/seam_free_test.cpp
-- [[in_box()_1]] - code - tests/seam_free_test.cpp
-- [[mt19937_64_9]] - code
-- [[onto_itself()]] - code - tests/seam_free_test.cpp
-- [[placed()_2]] - code - tests/seam_free_test.cpp
-- [[points_at()]] - code - tests/seam_free_test.cpp
-- [[seams_elsewhere()]] - code - tests/seam_free_test.cpp
-- [[size_t_39]] - code
-- [[turned_about_own_z()]] - code - tests/seam_free_test.cpp
+- [[dot-along()_2]] - code - src/compile/formula.cpp
+- [[dot-at()_4]] - code - src/compile/formula.cpp
+- [[dot-corners()_2]] - code - src/compile/formula.cpp
+- [[dot-crossed()]] - code - src/compile/formula.cpp
+- [[dot-deepen()]] - code - src/compile/formula.cpp
+- [[dot-face()_1]] - code - src/compile/formula.cpp
+- [[dot-find()_6]] - code - src/compile/formula.cpp
+- [[dot-find_one()]] - code - src/compile/formula.cpp
+- [[dot-is()_1]] - code - src/compile/formula.cpp
+- [[dot-rounded()]] - code - src/compile/formula.cpp
+- [[dot-same()]] - code - src/compile/formula.cpp
+- [[dot-same_turn()]] - code - src/compile/formula.cpp
+- [[dot-size_of()]] - code - src/compile/formula.cpp
+- [[dot-slot()]] - code - src/compile/formula.cpp
+- [[dot-turned()]] - code - src/compile/formula.cpp
+- [[dot-use()_4]] - code - src/compile/formula.cpp
+- [[Plate]] - code - src/compile/formula.cpp
+- [[Plates]] - code - src/compile/formula.cpp
+- [[Shape_18]] - code
+- [[faces_13]] - code - src/compile/formula.cpp
+- [[kSame]] - code - src/compile/formula.cpp
+- [[shape_19]] - code - src/compile/formula.cpp
+- [[size_t_47]] - code
+- [[vector_95]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -37,20 +47,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 12 edges to [[_COMMUNITY_Community 294]]
-- 8 edges to [[_COMMUNITY_Community 30]]
-- 7 edges to [[_COMMUNITY_Community 279]]
-- 4 edges to [[_COMMUNITY_Community 246]]
-- 3 edges to [[_COMMUNITY_Community 35]]
-- 3 edges to [[_COMMUNITY_Community 314]]
-- 2 edges to [[_COMMUNITY_Community 307]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 301]]
-- 1 edge to [[_COMMUNITY_Community 213]]
+- 10 edges to [[_COMMUNITY_Community 342]]
+- 4 edges to [[_COMMUNITY_Community 449]]
+- 2 edges to [[_COMMUNITY_Community 25]]
 
 ## Top bridge nodes
-- [[design()_1]] - degree 11, connects to 5 communities
-- [[points_at()]] - degree 7, connects to 5 communities
-- [[onto_itself()]] - degree 9, connects to 4 communities
-- [[any_place()_3]] - degree 8, connects to 4 communities
-- [[placed()_2]] - degree 6, connects to 4 communities
+- [[Plates]] - degree 22, connects to 2 communities
+- [[Shape_18]] - degree 16, connects to 2 communities
+- [[Plate]] - degree 12, connects to 1 community
+- [[dot-find_one()]] - degree 10, connects to 1 community
+- [[dot-rounded()]] - degree 10, connects to 1 community

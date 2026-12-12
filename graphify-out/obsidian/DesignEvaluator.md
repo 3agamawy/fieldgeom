@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 221"
-location: "L81"
+location: "L82"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:81](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:81)
+in [[engine.cpp]] · [src/api/engine.cpp:82](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:82)
 
 ```cpp
 // The processor's answers for a design whose faces are known. Where the formula is sure of its
@@ -78,11 +78,11 @@ class DesignEvaluator final : public eval::Evaluator {
 - [[boxes_]] - `defines` [EXTRACTED]
 - [[design__1]] - `defines` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[faces__2]] - `defines` [EXTRACTED]
+- [[faces__3]] - `defines` [EXTRACTED]
 - [[formula__1]] - `defines` [EXTRACTED]
-- [[mutex_5]] - `references` [EXTRACTED]
-- [[mutex__6]] - `defines` [EXTRACTED]
-- [[shared_ptr_37]] - `references` [EXTRACTED]
+- [[mutex_7]] - `references` [EXTRACTED]
+- [[mutex__7]] - `defines` [EXTRACTED]
+- [[shared_ptr_52]] - `references` [EXTRACTED]
 - [[threads__3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_221

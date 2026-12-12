@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 32"
-location: "L298"
+community: "Community 188"
+location: "L313"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_188
 ---
 
 # Engine
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[__init__.py]] · [python/fieldgeom/__init__.py:298](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:298)
+in [[__init__.py]] · [python/fieldgeom/__init__.py:313](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:313)
 
 ```python
 class Engine:
@@ -98,12 +98,12 @@ class Engine:
             motions._handle,
             "\n".join(names).encode(),
 ```
-*… 10 more lines: [python/fieldgeom/__init__.py:298-387](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:298)*
+*… 10 more lines: [python/fieldgeom/__init__.py:313-402](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:313)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-__del__()]] - `method` [EXTRACTED]
-- [[dot-__init__()_6]] - `method` [EXTRACTED]
+- [[dot-__init__()]] - `method` [EXTRACTED]
 - [[dot-distances()]] - `method` [EXTRACTED]
 - [[dot-load()_4]] - `method` [EXTRACTED]
 - [[dot-load_bytes()]] - `method` [EXTRACTED]
@@ -111,4 +111,4 @@ class Engine:
 - [[Stays loaded, with what it has prepared, for as long as it is kept.]] - `rationale_for` [EXTRACTED]
 - [[__init__.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_188

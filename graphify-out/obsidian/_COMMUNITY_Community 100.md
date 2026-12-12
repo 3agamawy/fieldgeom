@@ -1,11 +1,11 @@
 ---
 type: community
-members: 26
+members: 17
 ---
 
 # Community 100
 
-**Members:** 26 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,7 +14,6 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-from_bits()]] - code - include/fieldgeom/core/patch_id.h
 - [[Blend]] - code - include/fieldgeom/core/patch_id.h
 - [[CuttingFlute]] - code - include/fieldgeom/core/patch_id.h
 - [[FeatureFace]] - code - include/fieldgeom/core/patch_id.h
@@ -28,17 +27,9 @@ Where its members come from:
 - [[Shank]] - code - include/fieldgeom/core/patch_id.h
 - [[SurfaceRole]] - code - include/fieldgeom/core/patch_id.h
 - [[SweptCut]] - code - include/fieldgeom/core/patch_id.h
-- [[is_role()]] - code - include/fieldgeom/core/patch_id.h
 - [[name_2]] - code - tests/patch_id_test.cpp
-- [[optional]] - code
-- [[optional_1]] - code
-- [[patch_from_json()]] - code - src/api/scene.cpp
-- [[patch_from_text()]] - code - include/fieldgeom/core/patch_id.h
 - [[role_4]] - code - tests/patch_id_test.cpp
-- [[role_name()]] - code - include/fieldgeom/core/patch_id.h
-- [[string_view_1]] - code
 - [[uint8_t]] - code
-- [[uint8_t_1]] - code
 - [[value_1]] - code - tests/patch_id_test.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -49,15 +40,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 57]]
-- 5 edges to [[_COMMUNITY_Community 294]]
-- 1 edge to [[_COMMUNITY_Community 97]]
-- 1 edge to [[_COMMUNITY_Community 130]]
+- 3 edges to [[_COMMUNITY_Community 57]]
 - 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 
 ## Top bridge nodes
-- [[role_name()]] - degree 6, connects to 3 communities
-- [[patch_from_json()]] - degree 6, connects to 3 communities
 - [[SurfaceRole]] - degree 16, connects to 2 communities
-- [[patch_from_text()]] - degree 7, connects to 2 communities
 - [[Pinned]] - degree 6, connects to 1 community

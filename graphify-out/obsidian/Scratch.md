@@ -31,12 +31,12 @@ struct Scratch {
 - [[LeafSample]] - `references` [EXTRACTED]
 - [[Slot_2]] - `references` [EXTRACTED]
 - [[at_point]] - `defines` [EXTRACTED]
-- [[away]] - `defines` [EXTRACTED]
+- [[away_1]] - `defines` [EXTRACTED]
 - [[evaluate_with()]] - `references` [EXTRACTED]
 - [[over_box]] - `defines` [EXTRACTED]
 - [[reference.cpp]] - `contains` [EXTRACTED]
-- [[samples_5]] - `defines` [EXTRACTED]
-- [[vector_102]] - `references` [EXTRACTED]
+- [[samples_6]] - `defines` [EXTRACTED]
+- [[vector_131]] - `references` [EXTRACTED]
 - [[witness()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_51

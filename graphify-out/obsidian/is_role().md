@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/patch_id.h"
 type: "code"
-community: "Community 100"
+community: "Community 57"
 location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_100
+  - community/Community_57
 ---
 
 # is_role()
@@ -27,6 +27,6 @@ constexpr bool is_role(std::uint8_t value) {
 - [[patch_from_text()]] - `calls` [EXTRACTED]
 - [[patch_id.h]] - `contains` [EXTRACTED]
 - [[role_name()]] - `calls` [EXTRACTED]
-- [[uint8_t]] - `references` [EXTRACTED]
+- [[uint8_t_19]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_100
+#graphify/code #graphify/EXTRACTED #community/Community_57

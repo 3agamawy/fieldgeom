@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 190"
-location: "L471"
+community: "Community 116"
+location: "L470"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_116
 ---
 
 # from_revolution()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.cpp]] · [src/brep/patch.cpp:471](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:471)
+in [[patch.cpp]] · [src/brep/patch.cpp:470](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:470)
 
 ```cpp
 const char* from_revolution(const Model& m, const Surface& s, const Face& face, PatchSurface& out) {
@@ -99,14 +99,17 @@ const char* from_revolution(const Model& m, const Surface& s, const Face& face, 
 <!-- context:end -->
 
 ## Connections
-- [[Face_11]] - `references` [EXTRACTED]
-- [[Model_20]] - `references` [EXTRACTED]
+- [[Face_3]] - `references` [EXTRACTED]
+- [[Model_3]] - `references` [EXTRACTED]
 - [[PatchSurface]] - `references` [EXTRACTED]
-- [[Surface_11]] - `references` [EXTRACTED]
+- [[Surface_3]] - `references` [EXTRACTED]
 - [[boundary_corners()]] - `calls` [EXTRACTED]
+- [[cross()_4]] - `calls` [INFERRED]
+- [[dot()_5]] - `calls` [INFERRED]
 - [[keep_one_stretch()]] - `calls` [EXTRACTED]
+- [[norm()_2]] - `calls` [INFERRED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
 - [[patches_of()]] - `calls` [EXTRACTED]
 - [[profile_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_116

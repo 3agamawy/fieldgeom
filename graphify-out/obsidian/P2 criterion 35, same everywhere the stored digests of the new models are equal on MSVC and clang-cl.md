@@ -1,12 +1,12 @@
 ---
 source_file: "docs/specs/P2.md"
 type: "concept"
-community: "Community 356"
+community: "Community 327"
 location: "L288"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/Community_356
+  - community/Community_327
 ---
 
 # P2 criterion 35, same everywhere: the stored digests of the new models are equal on MSVC and clang-cl
@@ -26,4 +26,4 @@ Open in VS Code: [docs/specs/P2.md:288](vscode://file/C:/Users/3agamawy/fieldgeo
 - [[Criterion 35 passes the digests of five new models written by MSVC are what clang-cl computes]] - `references` [EXTRACTED]
 - [[Pass criteria 30 to 35 for part 2d, confirmed on 2026-12-06]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/Community_356
+#graphify/concept #graphify/EXTRACTED #community/Community_327

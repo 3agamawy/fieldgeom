@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/viewport.ts"
 type: "code"
-community: "Community 4"
-location: "L11"
+community: "Community 270"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_270
 ---
 
 # LAYERS
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[viewport.ts]] · [apps/web/src/viewport.ts:11](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:11)
+in [[viewport.ts]] · [apps/web/src/viewport.ts:13](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:13)
 
 ```text
 export const LAYERS: Layer[] = ['distance', 'bound', 'face', 'status'];
@@ -24,4 +24,4 @@ export const LAYERS: Layer[] = ['distance', 'bound', 'face', 'status'];
 ## Connections
 - [[viewport.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_270

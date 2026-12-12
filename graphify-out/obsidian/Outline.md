@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 328"
+community: "Community 20"
 location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_328
+  - community/Community_20
 ---
 
 # Outline
@@ -32,12 +32,12 @@ struct Outline {
 ## Connections
 - [[curves.cpp]] - `contains` [EXTRACTED]
 - [[dp]] - `defines` [EXTRACTED]
-- [[dz_1]] - `defines` [EXTRACTED]
+- [[dz]] - `defines` [EXTRACTED]
 - [[meet_flat()]] - `references` [EXTRACTED]
 - [[outline()_1]] - `references` [EXTRACTED]
-- [[p_6]] - `defines` [EXTRACTED]
-- [[r_5]] - `defines` [EXTRACTED]
-- [[round_3]] - `defines` [EXTRACTED]
-- [[z_17]] - `defines` [EXTRACTED]
+- [[p_4]] - `defines` [EXTRACTED]
+- [[r_1]] - `defines` [EXTRACTED]
+- [[round_1]] - `defines` [EXTRACTED]
+- [[z_8]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_328
+#graphify/code #graphify/EXTRACTED #community/Community_20

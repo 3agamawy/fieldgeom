@@ -56,7 +56,7 @@ FG_HOT void run(const View& v, const Point& p, const Active& active, T& now) {
 
 ## Connections
 - [[Active]] - `references` [EXTRACTED]
-- [[FG_HOT]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[Point]] - `references` [EXTRACTED]
 - [[View_1]] - `references` [EXTRACTED]
 - [[all_steps()]] - `calls` [EXTRACTED]

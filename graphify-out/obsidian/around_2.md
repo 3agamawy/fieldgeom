@@ -1,12 +1,12 @@
 ---
-source_file: "tests/patch_test.cpp"
+source_file: "include/fieldgeom/api/simulate.h"
 type: "code"
-community: "Community 354"
-location: "L671"
+community: "Community 388"
+location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_354
+  - community/Community_388
 ---
 
 # around
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_test.cpp]] · [tests/patch_test.cpp:671](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:671)
+in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:38](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/simulate.h:38)
 
 ```cpp
-  std::function<int(Vec3)> around;
+  // The fixture, and whatever else stands there. It is the same for all versions of the part. A
+  // design here is held by its faces, so it needs them (Scene::exact).
+  std::vector<PlacedScene> around;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Body]] - `defines` [EXTRACTED]
+- [[Simulation]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_354
+#graphify/code #graphify/EXTRACTED #community/Community_388

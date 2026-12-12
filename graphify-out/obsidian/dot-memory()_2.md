@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/gpu_evaluator.h"
+source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 142"
-location: "L132"
+community: "Community 183"
+location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_142
+  - community/Community_183
 ---
 
 # .memory()
@@ -14,17 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::GpuKeeper::memory` · in [[gpu_evaluator.h]] · [src/api/gpu_evaluator.h:132](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.h:132)
+`fg::api::DesignFaces::memory` · in [[scene.h]] · [include/fieldgeom/api/scene.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:76)
 
 ```cpp
-  MemoryUse memory() const { return budget_->use(); }
+  const std::shared_ptr<boundary::Memory>& memory() const { return memory_; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-use()]] - `calls` [EXTRACTED]
-- [[Enginememory()]] - `calls` [INFERRED]
-- [[GpuKeeper]] - `method` [EXTRACTED]
-- [[MemoryUse_3]] - `references` [EXTRACTED]
+- [[DesignFaces]] - `method` [EXTRACTED]
+- [[Memory_1]] - `references` [EXTRACTED]
+- [[changed()]] - `calls` [INFERRED]
+- [[shared_ptr_20]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_142
+#graphify/code #graphify/EXTRACTED #community/Community_183

@@ -1,0 +1,27 @@
+---
+source_file: "include/fieldgeom/boundary/table.h"
+type: "code"
+community: "Community 407"
+location: "L26"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_407
+---
+
+# program
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[table.h]] · [include/fieldgeom/boundary/table.h:26](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/boundary/table.h:26)
+
+```cpp
+  std::shared_ptr<const compile::Program> program;  // the design as one solid. Null: no table
+```
+<!-- context:end -->
+
+## Connections
+- [[Table]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_407

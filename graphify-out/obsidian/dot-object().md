@@ -50,7 +50,7 @@ in [[json_value.cpp]] · [src/core/json_value.cpp:116](vscode://file/C:/Users/3a
       if (!value(member, depth + 1)) {
         return false;
       }
-      out.members.emplace_back(std::move(name), std::move(member));
+      out.members.push_back(JsonMember{std::move(name), std::move(member)});
       skip_space();
       if (more() && peek() == ',') {
         ++at_;

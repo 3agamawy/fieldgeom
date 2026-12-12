@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/gpu.ts"
 type: "code"
-community: "Community 248"
+community: "Community 240"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_248
+  - community/Community_240
 ---
 
 # gpu.ts
@@ -88,4 +88,4 @@ Opening comment:
 - [[memoryLine()]] - `contains` [EXTRACTED]
 - [[workspace.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_248
+#graphify/code #graphify/EXTRACTED #community/Community_240

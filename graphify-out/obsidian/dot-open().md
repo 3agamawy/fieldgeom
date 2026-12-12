@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "include/fieldgeom/api/document.h"
 type: "code"
-community: "Community 89"
-location: "L304"
+community: "Community 190"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_190
 ---
 
 # .open()
@@ -14,33 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::gpu::OnCard::open` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:304](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:304)
+`fg::api::Document::open` · in [[document.h]] · [include/fieldgeom/api/document.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/document.h:59)
 
-```text
-  // Sets addresses aside. False: this GPU cannot do it.
-  bool open(Range& r) {
-    if (!asked_) {
-      driver_ = Driver::of_this_gpu();
-      asked_ = true;
-    }
-    if (driver_.step == 0) {
-      return false;
-    }
-    r.addresses = driver_.total / driver_.step * driver_.step;
-    if (driver_.reserve(&r.at, r.addresses, 0, 0, 0) != CUDA_SUCCESS) {
-      r.at = 0;
-      return false;
-    }
-    return true;
-  }
+```cpp
+  // Never null. A scene without a field gives a document that refuses every edit.
+  static std::shared_ptr<Document> open(std::shared_ptr<const Scene> scene);
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-grow()_5]] - `calls` [INFERRED]
-- [[dot-of_this_gpu()]] - `calls` [EXTRACTED]
-- [[Driver]] - `references` [INFERRED]
-- [[OnCard]] - `method` [EXTRACTED]
-- [[Range_1]] - `references` [EXTRACTED]
+- [[Document]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_190

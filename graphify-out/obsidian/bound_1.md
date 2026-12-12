@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_kernel.h"
+source_file: "include/fieldgeom/view/witness.h"
 type: "code"
-community: "Community 296"
-location: "L106"
+community: "Community 138"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_296
+  - community/Community_138
 ---
 
 # bound
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_kernel.h]] · [include/fieldgeom/brep/brick_kernel.h:106](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_kernel.h:106)
+in [[witness.h]] · [include/fieldgeom/view/witness.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/witness.h:63)
 
 ```cpp
-  float bound = 0.0F;  // of the arithmetic. The gaps of the file come on top
+  double bound = 0.0;  // the surface is no farther from `point` than this, mm
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Answer]] - `defines` [EXTRACTED]
+- [[Witness]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_296
+#graphify/code #graphify/EXTRACTED #community/Community_138

@@ -30,7 +30,7 @@ std::string real(double v) {
 
 ## Connections
 - [[far_from_origin_test.cpp]] - `contains` [EXTRACTED]
-- [[string_107]] - `references` [EXTRACTED]
+- [[string_128]] - `references` [EXTRACTED]
 - [[written_there()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_67

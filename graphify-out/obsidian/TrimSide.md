@@ -32,12 +32,12 @@ struct TrimSide {
 - [[Patches]] - `references` [EXTRACTED]
 - [[Pieces]] - `references` [EXTRACTED]
 - [[Tables]] - `references` [EXTRACTED]
-- [[a_10]] - `defines` [EXTRACTED]
+- [[a_16]] - `defines` [EXTRACTED]
 - [[after_2]] - `defines` [EXTRACTED]
-- [[b_9]] - `defines` [EXTRACTED]
+- [[b_15]] - `defines` [EXTRACTED]
 - [[band_5]] - `defines` [EXTRACTED]
-- [[before_3]] - `defines` [EXTRACTED]
+- [[before_4]] - `defines` [EXTRACTED]
 - [[brick_patch.h]] - `contains` [EXTRACTED]
-- [[uint32_t_77]] - `references` [EXTRACTED]
+- [[uint32_t_102]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_60

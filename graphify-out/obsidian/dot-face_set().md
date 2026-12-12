@@ -2,7 +2,7 @@
 source_file: "src/compile/compile.cpp"
 type: "code"
 community: "Community 27"
-location: "L347"
+location: "L353"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:347](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:347)
+in [[compile.cpp]] · [src/compile/compile.cpp:353](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:353)
 
 ```cpp
   // An imported solid: the node names it by its content hash, and `resources_` supplies it.
@@ -76,12 +76,12 @@ in [[compile.cpp]] · [src/compile/compile.cpp:347](vscode://file/C:/Users/3agam
 - [[dot-error()]] - `calls` [EXTRACTED]
 - [[dot-instance_of()]] - `calls` [EXTRACTED]
 - [[dot-lower()]] - `calls` [EXTRACTED]
-- [[dot-push()_1]] - `calls` [EXTRACTED]
+- [[dot-push()_2]] - `calls` [EXTRACTED]
 - [[dot-world_box()]] - `calls` [EXTRACTED]
 - [[Context_1]] - `references` [EXTRACTED]
 - [[FaceSet_1]] - `references` [INFERRED]
 - [[Lowering]] - `method` [EXTRACTED]
-- [[Node_17]] - `references` [EXTRACTED]
+- [[Node_20]] - `references` [EXTRACTED]
 - [[Slot_1]] - `references` [EXTRACTED]
 - [[describe()_1]] - `calls` [EXTRACTED]
 - [[finish_placement()]] - `calls` [EXTRACTED]

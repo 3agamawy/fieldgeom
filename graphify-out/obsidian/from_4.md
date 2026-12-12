@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/engine.h"
+source_file: "tests/shell_test.cpp"
 type: "code"
-community: "Community 241"
-location: "L61"
+community: "Community 177"
+location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_241
+  - community/Community_177
 ---
 
 # from
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:61)
+in [[shell_test.cpp]] · [tests/shell_test.cpp:40](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:40)
 
 ```cpp
-  std::uint64_t allowed = 0;  // bytes, for all scenes together
-  std::uint64_t used = 0;     // what their bricks take now
-  std::string from;           // where `allowed` came from
+  std::uint32_t from = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[MemoryUse]] - `defines` [EXTRACTED]
+- [[Side_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_241
+#graphify/code #graphify/EXTRACTED #community/Community_177

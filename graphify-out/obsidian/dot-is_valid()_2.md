@@ -23,7 +23,7 @@ tags:
 
 ## Connections
 - [[dot-div()]] - `calls` [EXTRACTED]
-- [[B_10]] - `references` [EXTRACTED]
+- [[B_16]] - `references` [EXTRACTED]
 - [[FG_IM]] - `references` [EXTRACTED]
 - [[IntervalMath]] - `method` [EXTRACTED]
 

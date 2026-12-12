@@ -31,6 +31,7 @@ export interface Progress {
 - [[JobStatus]] - `inherits` [EXTRACTED]
 - [[ModelState]] - `inherits` [EXTRACTED]
 - [[data.ts]] - `contains` [EXTRACTED]
+- [[document.tsx]] - `imports` [EXTRACTED]
 - [[workspace.tsx]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_248

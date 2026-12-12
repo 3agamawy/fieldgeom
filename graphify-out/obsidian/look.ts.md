@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/look.ts"
 type: "code"
-community: "Community 4"
+community: "Community 270"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_4
+  - community/Community_270
 ---
 
 # look.ts
@@ -284,14 +284,14 @@ Opening comment:
 - [[FaceNumbers]] - `imports` [EXTRACTED]
 - [[HUE_GLSL]] - `contains` [EXTRACTED]
 - [[Hidden]] - `contains` [EXTRACTED]
-- [[INSIDE_2]] - `contains` [EXTRACTED]
+- [[INSIDE_3]] - `contains` [EXTRACTED]
 - [[Instance_1]] - `imports` [EXTRACTED]
 - [[LESS_1]] - `contains` [EXTRACTED]
 - [[MORE_1]] - `contains` [EXTRACTED]
-- [[OUTSIDE_1]] - `contains` [EXTRACTED]
+- [[OUTSIDE_2]] - `contains` [EXTRACTED]
 - [[Off]] - `contains` [EXTRACTED]
 - [[PICKED]] - `contains` [EXTRACTED]
-- [[PLAIN_3]] - `contains` [EXTRACTED]
+- [[PLAIN_2]] - `contains` [EXTRACTED]
 - [[Patch_1]] - `imports` [EXTRACTED]
 - [[RIGHT]] - `contains` [EXTRACTED]
 - [[Rgb]] - `contains` [EXTRACTED]
@@ -301,6 +301,9 @@ Opening comment:
 - [[bound()]] - `contains` [EXTRACTED]
 - [[css()]] - `contains` [EXTRACTED]
 - [[data.ts]] - `imports_from` [EXTRACTED]
+- [[doc.test.ts]] - `imports_from` [EXTRACTED]
+- [[doc.ts]] - `imports_from` [EXTRACTED]
+- [[document.tsx]] - `imports_from` [EXTRACTED]
 - [[faceLines()]] - `contains` [EXTRACTED]
 - [[glsl()]] - `contains` [EXTRACTED]
 - [[groupsOf()]] - `contains` [EXTRACTED]
@@ -324,4 +327,4 @@ Opening comment:
 - [[viewport.ts]] - `imports_from` [EXTRACTED]
 - [[workspace.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_4
+#graphify/code #graphify/EXTRACTED #community/Community_270

@@ -28,10 +28,10 @@ Where its members come from:
 - [[dot-take()_3]] - code - src/brep/fingerprint_text.cpp
 - [[dot-vector()]] - code - src/brep/fingerprint_text.cpp
 - [[Line]] - code - src/brep/fingerprint_text.cpp
-- [[make_frame()]] - code - src/core/vec.cpp
 - [[s_]] - code - src/brep/fingerprint_text.cpp
-- [[string_view_13]] - code
-- [[uint32_t_38]] - code
+- [[size_t_31]] - code
+- [[string_view_17]] - code
+- [[uint32_t_39]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -42,16 +42,12 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 14 edges to [[_COMMUNITY_Community 243]]
-- 3 edges to [[_COMMUNITY_Community 246]]
-- 3 edges to [[_COMMUNITY_Community 225]]
-- 2 edges to [[_COMMUNITY_Community 30]]
-- 1 edge to [[_COMMUNITY_Community 7]]
-- 1 edge to [[_COMMUNITY_Community 186]]
-- 1 edge to [[_COMMUNITY_Community 293]]
+- 3 edges to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 279]]
 
 ## Top bridge nodes
-- [[make_frame()]] - degree 9, connects to 6 communities
 - [[dot-frame()_3]] - degree 7, connects to 3 communities
 - [[Line]] - degree 22, connects to 1 community
-- [[string_view_13]] - degree 9, connects to 1 community
+- [[string_view_17]] - degree 9, connects to 1 community
 - [[dot-number()_2]] - degree 8, connects to 1 community
+- [[dot-list()_2]] - degree 6, connects to 1 community

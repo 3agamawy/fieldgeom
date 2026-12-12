@@ -282,7 +282,7 @@ Shapes written in Python, saved as shape files of version 1 and read by the engi
 - [[subprocess]] - `imports` [EXTRACTED]
 - [[sys]] - `imports` [EXTRACTED]
 - [[tempfile]] - `imports` [EXTRACTED]
-- [[text_of()_3]] - `contains` [EXTRACTED]
+- [[text_of()]] - `contains` [EXTRACTED]
 - [[whole()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_32

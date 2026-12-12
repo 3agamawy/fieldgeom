@@ -90,9 +90,10 @@ bool run(const std::string& file, const Settings& settings) {
 - [[edge()]] - `calls` [EXTRACTED]
 - [[freeform_trial.cpp]] - `contains` [EXTRACTED]
 - [[freeform_trial.cpp_1]] - `contains` [EXTRACTED]
-- [[main()_16]] - `calls` [EXTRACTED]
+- [[main()_17]] - `calls` [EXTRACTED]
 - [[measure()]] - `calls` [EXTRACTED]
-- [[string_118]] - `references` [EXTRACTED]
+- [[norm()_2]] - `calls` [INFERRED]
+- [[string_136]] - `references` [EXTRACTED]
 - [[timed()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_92

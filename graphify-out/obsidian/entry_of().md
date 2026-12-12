@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 44"
-location: "L860"
+location: "L859"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:860](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:860)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:859](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:859)
 
 ```cpp
 // The entry of the octree for a part: the eight of the whole cube are the first of the nodes.
@@ -41,7 +41,7 @@ std::uint32_t entry_of(const Bricks& whole, int level, std::size_t part) {
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[part_bricks()]] - `calls` [EXTRACTED]
 - [[part_bytes()]] - `calls` [EXTRACTED]
-- [[size_t_45]] - `references` [EXTRACTED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
+- [[size_t_55]] - `references` [EXTRACTED]
+- [[uint32_t_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_44

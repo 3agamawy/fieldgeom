@@ -2,7 +2,7 @@
 source_file: "python/native.cpp"
 type: "code"
 community: "Community 85"
-location: "L112"
+location: "L113"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[native.cpp]] · [python/native.cpp:112](vscode://file/C:/Users/3agamawy/fieldgeom/python/native.cpp:112)
+in [[native.cpp]] · [python/native.cpp:113](vscode://file/C:/Users/3agamawy/fieldgeom/python/native.cpp:113)
 
 ```cpp
 FG_OUT void fg_scene_free(void* scene) { delete static_cast<Scene*>(scene); }

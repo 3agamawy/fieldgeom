@@ -1,12 +1,12 @@
 ---
-source_file: "python/fieldgeom/__init__.py"
+source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 32"
-location: "L204"
+community: "Community 307"
+location: "L1103"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_307
 ---
 
 # .__init__()
@@ -14,37 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[__init__.py]] · [python/fieldgeom/__init__.py:204](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:204)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1103](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1103)
 
 ```python
-    def __init__(self, tool: Tool, places, axes=None):
-        places = _doubles(places, None, None, 3)
-        self.runs, self.steps = places.shape[:2]
-        self.tool = tool
-        turns = None
-        if axes is not None:
-            turns = _doubles(turns_to(axes), self.runs, self.steps, 4)
-        why = c.create_string_buffer(_ROOM)
-        self._handle = _lib.fg_motions(
-            tool.balls.ctypes.data,
-            len(tool.balls),
-            places.ctypes.data,
-            None if turns is None else turns.ctypes.data,
-            self.runs,
-            self.steps,
-            why,
-            _ROOM,
-        )
-        if not self._handle:
-            raise Error(_said(why))
+    def __init__(self, length='mm', angle='rad'):
+        self.length, self.angle = length, angle
+        self.len = {'mm': 1.0, 'inch': 25.4, 'm': 1000.0}[length]
+        self.ang = {'rad': 1.0, 'deg': 0.017453292519943295}[angle]
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Motions_1]] - `method` [EXTRACTED]
-- [[Tool]] - `references` [EXTRACTED]
-- [[_doubles()]] - `calls` [EXTRACTED]
-- [[_said()]] - `calls` [EXTRACTED]
-- [[turns_to()]] - `calls` [EXTRACTED]
+- [[Units_1]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_307

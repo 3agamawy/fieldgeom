@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 32"
-location: "L322"
+community: "Community 188"
+location: "L337"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_188
 ---
 
 # .distances()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[__init__.py]] · [python/fieldgeom/__init__.py:322](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:322)
+in [[__init__.py]] · [python/fieldgeom/__init__.py:337](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:337)
 
 ```python
     def distances(self, scene: Scene, points, within: float = 0.001, faces: bool = False):
@@ -55,4 +55,4 @@ in [[__init__.py]] · [python/fieldgeom/__init__.py:322](vscode://file/C:/Users/
 - [[_doubles()]] - `calls` [EXTRACTED]
 - [[_said()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_188

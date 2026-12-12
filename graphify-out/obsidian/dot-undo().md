@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/history.h"
+source_file: "include/fieldgeom/api/document.h"
 type: "code"
-community: "Community 6"
-location: "L81"
+community: "Community 190"
+location: "L85"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_6
+  - graphify/EXTRACTED
+  - community/Community_190
 ---
 
 # .undo()
@@ -14,17 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::History::undo` · in [[history.h]] · [include/fieldgeom/graph/history.h:81](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:81)
+`fg::api::Document::undo` · in [[document.h]] · [include/fieldgeom/api/document.h:85](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/document.h:85)
 
 ```cpp
-  bool undo();  // false when there is nothing before
+  bool undo();  // false: nothing before
 ```
 <!-- context:end -->
 
 ## Connections
-- [[History]] - `method` [EXTRACTED]
-- [[add_ellipse()]] - `calls` [INFERRED]
-- [[add_spline()]] - `calls` [INFERRED]
-- [[pieces_of()]] - `calls` [INFERRED]
+- [[Document]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_190

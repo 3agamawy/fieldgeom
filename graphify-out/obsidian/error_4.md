@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch_pieces.h"
+source_file: "include/fieldgeom/brep/brick_fine.h"
 type: "code"
-community: "Community 260"
-location: "L18"
+community: "Community 182"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_260
+  - community/Community_182
 ---
 
 # error
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_pieces.h]] · [src/brep/patch_pieces.h:18](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_pieces.h:18)
+in [[brick_fine.h]] · [include/fieldgeom/brep/brick_fine.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_fine.h:27)
 
 ```cpp
-  std::uint32_t tree = 0;  // as PieceNode::child
-  double error = 0.0;      // the face is within this of its pieces, float32 included
+  P<double> mid;  // everything in `parts` is relative to this
+  double error;   // how far a piece may be off: rounding and the gaps of the file
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PartOfFace]] - `defines` [EXTRACTED]
+- [[Fine]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_260
+#graphify/code #graphify/EXTRACTED #community/Community_182

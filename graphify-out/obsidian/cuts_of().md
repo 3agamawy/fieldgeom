@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 190"
+community: "Community 116"
 location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_116
 ---
 
 # cuts_of()
@@ -33,7 +33,7 @@ std::vector<double> cuts_of(const std::vector<double>& knots, std::size_t count,
 - [[from_spline()]] - `calls` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
 - [[profile_of()]] - `calls` [EXTRACTED]
-- [[size_t_17]] - `references` [EXTRACTED]
-- [[vector_45]] - `references` [EXTRACTED]
+- [[size_t_6]] - `references` [EXTRACTED]
+- [[vector_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_116

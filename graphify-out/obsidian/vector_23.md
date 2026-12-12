@@ -18,7 +18,7 @@ tags:
 
 ## Connections
 - [[base64()]] - `references` [EXTRACTED]
-- [[put()_1]] - `references` [EXTRACTED]
+- [[put()]] - `references` [EXTRACTED]
 - [[put_f32()]] - `references` [EXTRACTED]
 - [[put_f32_up()]] - `references` [EXTRACTED]
 - [[put_f64()]] - `references` [EXTRACTED]

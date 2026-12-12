@@ -34,6 +34,7 @@ void multiply(const Interval* f, int m, const Interval* g, int n, Interval* out)
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
+- [[dot()_5]] - `calls` [INFERRED]
 - [[short_arc()]] - `calls` [EXTRACTED]
 - [[stationary()]] - `calls` [EXTRACTED]
 

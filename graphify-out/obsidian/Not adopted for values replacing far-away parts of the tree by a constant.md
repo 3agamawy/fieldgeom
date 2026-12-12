@@ -16,12 +16,12 @@ tags:
 
 **Why:** That keeps a lower bound, not the same value
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 6. Evaluation API › 6.1 Results
-> In every status the point is certainly inside when `value < -error_bound` and certainly outside
-> when `value > error_bound`. Values from nodes with a `lipschitz` above 1 are divided by it before
-> they are returned, so a bound-only value is always a bound in millimetres.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 7. Spatial cache › 7.2 Pruning rule
+> One thing in Barbier 2025 is not adopted for values: replacing far-away parts of the tree by a
+> constant. That keeps a lower bound, not the same value. It may be used to classify cells and to
+> step rays, never to answer a query that is reported as certified.
 
-Open in VS Code: [docs/ARCHITECTURE.md:806](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:806)
+Open in VS Code: [docs/ARCHITECTURE.md:941](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:941)
 <!-- context:end -->
 
 ## Connections

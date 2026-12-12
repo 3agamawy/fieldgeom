@@ -1,8 +1,8 @@
 ---
-source_file: "tests/seam_free_test.cpp"
+source_file: "tests/scene_support.h"
 type: "code"
 community: "Community 35"
-location: "L240"
+location: "L332"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[seam_free_test.cpp]] · [tests/seam_free_test.cpp:240](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:240)
+in [[scene_support.h]] · [tests/scene_support.h:332](vscode://file/C:/Users/3agamawy/fieldgeom/tests/scene_support.h:332)
 
 ```cpp
   NodeId root;
@@ -22,6 +22,6 @@ in [[seam_free_test.cpp]] · [tests/seam_free_test.cpp:240](vscode://file/C:/Use
 <!-- context:end -->
 
 ## Connections
-- [[Design_1]] - `defines` [EXTRACTED]
+- [[Scene_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_35

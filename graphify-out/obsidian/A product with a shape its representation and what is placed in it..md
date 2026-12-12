@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Community 199"
-location: "L1303"
+community: "Community 307"
+location: "L1437"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_199
+  - community/Community_307
 ---
 
 # A product with a shape: its representation and what is placed in it.
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1303](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1303)
+From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1437](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1437)
 
 ```python
     """A product with a shape: its representation and what is placed in it."""
@@ -24,4 +24,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[Shape_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_199
+#graphify/rationale #graphify/EXTRACTED #community/Community_307

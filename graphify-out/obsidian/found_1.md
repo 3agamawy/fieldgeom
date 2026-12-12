@@ -1,12 +1,12 @@
 ---
-source_file: "tests/spline_test.cpp"
+source_file: "src/view/cells.cpp"
 type: "code"
-community: "Community 193"
-location: "L484"
+community: "Community 246"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_193
+  - community/Community_246
 ---
 
 # Found
@@ -14,25 +14,23 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[spline_test.cpp]] · [tests/spline_test.cpp:484](vscode://file/C:/Users/3agamawy/fieldgeom/tests/spline_test.cpp:484)
+in [[cells.cpp]] · [src/view/cells.cpp:15](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/cells.cpp:15)
 
 ```cpp
 struct Found {
-  const fg::brep::Model* model = nullptr;
-  const fg::brep::Curve* curve = nullptr;
-  const fg::brep::Edge* edge = nullptr;
+  std::vector<Cell> cells;
+  std::vector<std::uint8_t> open;
 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Curve_7]] - `references` [EXTRACTED]
-- [[Edge_8]] - `references` [EXTRACTED]
-- [[Model_21]] - `references` [EXTRACTED]
-- [[curve_8]] - `defines` [EXTRACTED]
-- [[edge_9]] - `defines` [EXTRACTED]
-- [[find_curve()]] - `references` [EXTRACTED]
-- [[model_22]] - `defines` [EXTRACTED]
-- [[spline_test.cpp]] - `contains` [EXTRACTED]
+- [[Cell_7]] - `references` [EXTRACTED]
+- [[cells_3]] - `defines` [EXTRACTED]
+- [[cells.cpp]] - `contains` [EXTRACTED]
+- [[descend()]] - `references` [EXTRACTED]
+- [[open_8]] - `defines` [EXTRACTED]
+- [[uint8_t_8]] - `references` [EXTRACTED]
+- [[vector_73]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_193
+#graphify/code #graphify/EXTRACTED #community/Community_246

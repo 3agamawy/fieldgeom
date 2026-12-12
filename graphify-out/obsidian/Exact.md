@@ -31,12 +31,12 @@ struct Exact {
 
 ## Connections
 - [[around()_1]] - `references` [EXTRACTED]
-- [[down]] - `defines` [EXTRACTED]
+- [[down_1]] - `defines` [EXTRACTED]
 - [[exact()]] - `references` [EXTRACTED]
 - [[exact_high()]] - `references` [EXTRACTED]
 - [[exact_low()]] - `references` [EXTRACTED]
 - [[interval_math_test.cpp]] - `contains` [EXTRACTED]
-- [[known_5]] - `defines` [EXTRACTED]
-- [[up_2]] - `defines` [EXTRACTED]
+- [[known_6]] - `defines` [EXTRACTED]
+- [[up_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_95

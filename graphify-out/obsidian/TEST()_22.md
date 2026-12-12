@@ -1,12 +1,12 @@
 ---
-source_file: "tests/prim_test.cpp"
+source_file: "tests/export_test.cpp"
 type: "code"
-community: "Community 265"
-location: "L38"
+community: "Community 28"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_265
+  - community/Community_28
 ---
 
 # TEST()
@@ -14,47 +14,26 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_test.cpp]] · [tests/prim_test.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:38)
+in [[export_test.cpp]] · [tests/export_test.cpp:71](vscode://file/C:/Users/3agamawy/fieldgeom/tests/export_test.cpp:71)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Prim.HandComputedValues`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:38)
-- [`Prim.SignAgreesWithTheDefinitionOfEachShape`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:87)
-- [`Prim.ValueIsTheDistanceToTheNearestSurfacePoint`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:104)
-- [`Prim.ConeTipAgainstBruteForce`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:120)
-- [`Prim.ClosestPointIsOnTheSurfaceAtTheStatedDistance`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:148)
-- [`Prim.BoundsContainTheSurface`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:171)
-- [`Prim.GradientMatchesCentralDifferences`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:195)
-- [`Prim.GradientOnTheSurfaceIsTheFaceNormal`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:222)
-- [`Prim.FaceNumbers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:232)
-- [`Prim.RangeContainsEveryValueAndNarrowsWithTheBox`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:276)
-- [`Prim.SpecialPositionsGiveAValidAndRepeatableAnswer`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:300)
-- [`Prim.PlainDoubleKernelsAgreeWithTheIntervalOnes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:338)
-- [`Prim.SizesAreChecked`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_test.cpp:375)
+- [`ExportMesh.TheCornersOfABoxLieOnItsEdgesAndCorners`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/export_test.cpp:71): Mark 118, between planes.
+- [`ExportMesh.TheRimOfAHoleLiesOnItsCircleAndTheFileReadsBack`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/export_test.cpp:108): Mark 118, between a plane and a cylinder, and mark 120.
+- [`ExportMesh.ConcaveEdgesAreConcaveAndFiveDegreesStaySharp`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/export_test.cpp:167): Marks 109 and 119: a pocket with sharp walls has concave edges of 90 degrees, and a crease of 5 degrees between two records stays an edge.
+- [`ExportMesh.ATightRoundOfOneRecordGetsNoEdge`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/export_test.cpp:225): Mark 119: one record, no edge, however tightly the face turns. And two faces of one piece that an offset rounds into each other are smooth.
 <!-- context:end -->
 
 ## Connections
-- [[BoundsContainTheSurface]] - `references` [EXTRACTED]
-- [[ClosestPointIsOnTheSurfaceAtTheStatedDistance]] - `references` [EXTRACTED]
-- [[ConeTipAgainstBruteForce]] - `references` [EXTRACTED]
-- [[FaceNumbers_1]] - `references` [EXTRACTED]
-- [[GradientMatchesCentralDifferences]] - `references` [EXTRACTED]
-- [[GradientOnTheSurfaceIsTheFaceNormal]] - `references` [EXTRACTED]
-- [[HandComputedValues]] - `references` [EXTRACTED]
-- [[PlainDoubleKernelsAgreeWithTheIntervalOnes]] - `references` [EXTRACTED]
-- [[Prim_1]] - `references` [EXTRACTED]
-- [[RangeContainsEveryValueAndNarrowsWithTheBox]] - `references` [EXTRACTED]
-- [[SignAgreesWithTheDefinitionOfEachShape]] - `references` [EXTRACTED]
-- [[SizesAreChecked]] - `references` [EXTRACTED]
-- [[SpecialPositionsGiveAValidAndRepeatableAnswer]] - `references` [EXTRACTED]
-- [[ValueIsTheDistanceToTheNearestSurfacePoint]] - `references` [EXTRACTED]
-- [[between()]] - `calls` [INFERRED]
-- [[f]] - `calls` [INFERRED]
-- [[label()]] - `calls` [INFERRED]
-- [[prim_test.cpp]] - `contains` [EXTRACTED]
-- [[query_points()]] - `calls` [INFERRED]
-- [[random_point()]] - `calls` [INFERRED]
-- [[sample_surface()]] - `calls` [INFERRED]
-- [[width()]] - `calls` [INFERRED]
+- [[ATightRoundOfOneRecordGetsNoEdge]] - `references` [EXTRACTED]
+- [[ConcaveEdgesAreConcaveAndFiveDegreesStaySharp]] - `references` [EXTRACTED]
+- [[ExportMesh]] - `references` [EXTRACTED]
+- [[TheCornersOfABoxLieOnItsEdgesAndCorners]] - `references` [EXTRACTED]
+- [[TheRimOfAHoleLiesOnItsCircleAndTheFileReadsBack]] - `references` [EXTRACTED]
+- [[export_test.cpp]] - `contains` [EXTRACTED]
+- [[made()_2]] - `calls` [EXTRACTED]
+- [[norm()_2]] - `calls` [INFERRED]
+- [[to_box_corner()]] - `calls` [EXTRACTED]
+- [[to_box_edge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_265
+#graphify/code #graphify/EXTRACTED #community/Community_28

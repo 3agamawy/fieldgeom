@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/model.h"
+source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 94"
-location: "L58"
+community: "Community 357"
+location: "L200"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_94
+  - community/Community_357
 ---
 
 # Unsupported
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepmodel.h]] · [include/fieldgeom/brep/model.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/model.h:58)
+in [[reader_impl.h]] · [src/step/reader_impl.h:200](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:200)
 
 ```cpp
-  Ellipse = 2,      // these three have a closed form
-  BSpline = 3,      // evaluated as pieces (brep/bezier.h) when its numbers could be read
-  Unsupported = 4,  // anything else, or one of the others with invalid values
+  enum class Placement : std::uint8_t { Ok, Unsupported, Failed };  // the last two: reported
 ```
 <!-- context:end -->
 
 ## Connections
-- [[CurveKind]] - `case_of` [EXTRACTED]
+- [[Placement_1]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_94
+#graphify/code #graphify/EXTRACTED #community/Community_357

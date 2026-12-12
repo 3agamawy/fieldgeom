@@ -2,7 +2,7 @@
 source_file: "tests/service_test.cpp"
 type: "code"
 community: "Community 43"
-location: "L607"
+location: "L616"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service_test.cpp]] · [tests/service_test.cpp:607](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:607)
+in [[service_test.cpp]] · [tests/service_test.cpp:616](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp:616)
 
 ```cpp
   void configure(fg::service::Config& config) override {

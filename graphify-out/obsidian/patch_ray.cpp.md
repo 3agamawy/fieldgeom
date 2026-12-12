@@ -18,6 +18,7 @@ File [src/brep/patch_ray.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep
 
 Recent commits:
 
+- 2026-12-11 · `0749edafe` · Linux: the build runs on GitHub and passes, with the engine's own length of (x, y)
 - 2026-12-08 · `71b6088db` · A solid whose surface passes through itself is read as one body
 
 Opening comment:
@@ -248,7 +249,7 @@ Opening comment:
 >     }
 >     const patch::Jet mid = patch::evaluate(c, du, dv, 0.5, 0.5);
 >     const double det = mid.u.x * mid.v.y - mid.u.y * mid.v.x;
->     const double full = std::hypot(mid.u.x, mid.u.y) * std::hypot(mid.v.x, mid.v.y);
+>     const double full = hypot2(mid.u.x, mid.u.y) * hypot2(mid.v.x, mid.v.y);
 >     if (!(std::fabs(det) > 1e-7 * full)) {
 >       return Look::Cut;
 >     }
@@ -340,6 +341,6 @@ Opening comment:
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]
 - [[patch_math.h]] - `imports` [EXTRACTED]
-- [[vector_129]] - `imports` [EXTRACTED]
+- [[vector_155]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_185

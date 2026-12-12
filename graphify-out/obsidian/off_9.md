@@ -1,0 +1,27 @@
+---
+source_file: "bench/freeform_trial.cpp"
+type: "code"
+community: "Community 451"
+location: "L83"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_451
+---
+
+# off
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+[bench/freeform_trial.cpp:83](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:83)
+
+```cpp
+    double off = 0.0;
+```
+<!-- context:end -->
+
+## Connections
+- [[Range_3]] - `defines` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_451

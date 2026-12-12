@@ -566,7 +566,7 @@ of 366 tests.
 - [[Part 2a is done an imported file is a field; fg probe answers at a point, fg view shows slices, assemblies are placed]] - `references` [EXTRACTED]
 - [[Part 2b fields without STEP, the shape file]] - `contains` [EXTRACTED]
 - [[README]] - `references` [EXTRACTED]
-- [[REFERENCES_1]] - `references` [EXTRACTED]
+- [[REFERENCES]] - `references` [EXTRACTED]
 - [[ROADMAP]] - `references` [EXTRACTED]
 - [[What exists after part 2a the field of an imported solid and of a file, jobs, queries, fg probe, slices in fg view]] - `references` [EXTRACTED]
 - [[Where the tests of part 2a are weaker than the spec asked, and what is not built]] - `references` [EXTRACTED]

@@ -22,6 +22,6 @@ in [[shape.cpp]] · [src/graph/shape.cpp:630](vscode://file/C:/Users/3agamawy/fi
 <!-- context:end -->
 
 ## Connections
-- [[Reader_1]] - `defines` [EXTRACTED]
+- [[Reader_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_18

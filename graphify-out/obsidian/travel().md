@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/face_set_build.cpp"
 type: "code"
-community: "Community 151"
+community: "Community 28"
 location: "L422"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_151
+  - community/Community_28
 ---
 
 # travel()
@@ -28,7 +28,7 @@ Vec3 travel(const FaceSet::Data& d, const PEdge& e, bool at_end, bool along) {
     t = st.frame.x;
     if (st.kind != CurveKind::Line) {
       const Dir2 at = at_end ? st.d1 : st.d0;
-      const double len = std::hypot(at.c, at.s);
+      const double len = hypot2(at.c, at.s);
       t = (-st.a * at.s / len) * st.frame.x + (st.b * at.c / len) * st.frame.y;
       t = t / norm(t);
     }
@@ -44,6 +44,8 @@ Vec3 travel(const FaceSet::Data& d, const PEdge& e, bool at_end, bool along) {
 - [[PEdge]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[face_set_build.cpp]] - `contains` [EXTRACTED]
+- [[hypot2()]] - `calls` [INFERRED]
+- [[norm()_2]] - `calls` [INFERRED]
 - [[travel_at()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_151
+#graphify/code #graphify/EXTRACTED #community/Community_28

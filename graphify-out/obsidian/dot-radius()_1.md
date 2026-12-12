@@ -1,12 +1,12 @@
 ---
-source_file: "apps/web/src/viewport.ts"
+source_file: "src/feature/recognise.cpp"
 type: "code"
-community: "Community 98"
-location: "L398"
+community: "Community 306"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_98
+  - community/Community_306
 ---
 
 # .radius()
@@ -14,21 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[viewport.ts]] · [apps/web/src/viewport.ts:398](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:398)
+in [[recognise.cpp]] · [src/feature/recognise.cpp:29](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/recognise.cpp:29)
 
-```text
-  // ------------------------------------------------------------------------- looking
-  private radius() {
-    const [lo, hi] = this.box;
-    return 0.5 * Math.hypot(hi[0] - lo[0], hi[1] - lo[1], hi[2] - lo[2]) || 1;
-  }
+```cpp
+  double radius(double w) const { return r0 + k * w; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-look()_3]] - `calls` [EXTRACTED]
-- [[dot-resize()_2]] - `calls` [EXTRACTED]
-- [[dot-setCut()]] - `calls` [EXTRACTED]
-- [[Viewport]] - `method` [EXTRACTED]
+- [[Round]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_98
+#graphify/code #graphify/EXTRACTED #community/Community_306

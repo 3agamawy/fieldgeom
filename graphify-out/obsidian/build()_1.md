@@ -1,12 +1,12 @@
 ---
-source_file: "tests/eval_test.cpp"
+source_file: "python/examples/block_with_hole.py"
 type: "code"
-community: "Community 35"
-location: "L41"
+community: "Community 47"
+location: "L13"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_35
+  - graphify/INFERRED
+  - community/Community_47
 ---
 
 # build()
@@ -14,27 +14,24 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[eval_test.cpp]] · [tests/eval_test.cpp:41](vscode://file/C:/Users/3agamawy/fieldgeom/tests/eval_test.cpp:41)
+in [[block_with_hole.py]] · [python/examples/block_with_hole.py:13](vscode://file/C:/Users/3agamawy/fieldgeom/python/examples/block_with_hole.py:13)
 
-```cpp
-std::shared_ptr<const Program> build(const Graph& g, NodeId root) {
-  const Compiled c = compile(g, root);
-  EXPECT_NE(c.program, nullptr);
-  for (const fg::Diagnostic& d : c.diagnostics) {
-    ADD_FAILURE() << d.code << ": " << d.message;
-  }
-  return c.program;
-}
+```python
+def build():
+    d = shapes.Design()
+    hole = d.param("hole_diameter", 10)
+    block = d.box(40, 30, 12, name="block")
+    drill = d.cylinder(hole, 20, name="drill")
+    return d, d.difference(block, drill, name="block with hole")
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Graph]] - `references` [EXTRACTED]
-- [[NodeId]] - `references` [EXTRACTED]
-- [[Program]] - `references` [EXTRACTED]
-- [[TEST()_13]] - `calls` [EXTRACTED]
-- [[compile()]] - `calls` [INFERRED]
-- [[eval_test.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_27]] - `references` [EXTRACTED]
+- [[dot-box()_6]] - `calls` [INFERRED]
+- [[dot-cylinder()]] - `calls` [INFERRED]
+- [[dot-difference()]] - `calls` [INFERRED]
+- [[dot-param()_1]] - `calls` [INFERRED]
+- [[Design_2]] - `calls` [EXTRACTED]
+- [[block_with_hole.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/INFERRED #community/Community_47

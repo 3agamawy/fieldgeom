@@ -102,8 +102,8 @@ class Design:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_11]] - `method` [EXTRACTED]
-- [[dot-box()_5]] - `method` [EXTRACTED]
+- [[dot-__init__()_12]] - `method` [EXTRACTED]
+- [[dot-box()_6]] - `method` [EXTRACTED]
 - [[dot-capsule()]] - `method` [EXTRACTED]
 - [[dot-complement()]] - `method` [EXTRACTED]
 - [[dot-cone()]] - `method` [EXTRACTED]
@@ -124,8 +124,8 @@ class Design:
 - [[dot-turn()]] - `method` [EXTRACTED]
 - [[dot-union()]] - `method` [EXTRACTED]
 - [[The nodes and parameters of one shape file. Ids are given out in the order of…]] - `rationale_for` [EXTRACTED]
+- [[build()_1]] - `calls` [EXTRACTED]
 - [[build()_2]] - `calls` [EXTRACTED]
-- [[build()_3]] - `calls` [EXTRACTED]
 - [[rebuilt()]] - `calls` [EXTRACTED]
 - [[shapes.py]] - `contains` [EXTRACTED]
 

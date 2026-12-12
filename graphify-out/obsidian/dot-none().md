@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/patch_id.h"
 type: "code"
-community: "Community 130"
+community: "Community 56"
 location: "L123"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_130
+  - graphify/INFERRED
+  - community/Community_56
 ---
 
 # .none()
@@ -23,6 +23,13 @@ tags:
 
 ## Connections
 - [[PatchId]] - `method` [EXTRACTED]
+- [[add()_2]] - `calls` [INFERRED]
+- [[beyond()]] - `calls` [INFERRED]
+- [[curvature()_2]] - `calls` [INFERRED]
+- [[direct_view()]] - `calls` [INFERRED]
+- [[face_geometry()]] - `calls` [INFERRED]
+- [[status()]] - `calls` [INFERRED]
+- [[touch()_1]] - `calls` [INFERRED]
 - [[write_text()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_130
+#graphify/code #graphify/INFERRED #community/Community_56

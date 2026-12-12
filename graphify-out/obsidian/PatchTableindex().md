@@ -34,7 +34,7 @@ std::uint32_t PatchTable::index(const eval::PatchId& p) {
 - [[dot-node()_1]] - `calls` [INFERRED]
 - [[PatchId]] - `references` [EXTRACTED]
 - [[PatchTable]] - `method` [EXTRACTED]
-- [[uint32_t_73]] - `references` [EXTRACTED]
+- [[uint32_t_98]] - `references` [EXTRACTED]
 - [[view_slices.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_57

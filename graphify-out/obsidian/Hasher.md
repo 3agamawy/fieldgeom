@@ -2,7 +2,7 @@
 source_file: "tests/surface_golden_test.cpp"
 type: "code"
 community: "Community 196"
-location: "L20"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface_golden_test.cpp]] · [tests/surface_golden_test.cpp:20](vscode://file/C:/Users/3agamawy/fieldgeom/tests/surface_golden_test.cpp:20)
+in [[surface_golden_test.cpp]] · [tests/surface_golden_test.cpp:22](vscode://file/C:/Users/3agamawy/fieldgeom/tests/surface_golden_test.cpp:22)
 
 ```cpp
 class Hasher {

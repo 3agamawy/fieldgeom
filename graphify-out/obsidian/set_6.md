@@ -1,12 +1,12 @@
 ---
 source_file: "tests/seam_free_test.cpp"
 type: "code"
-community: "Community 307"
+community: "Community 301"
 location: "L359"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_307
+  - community/Community_301
 ---
 
 # set
@@ -24,4 +24,4 @@ in [[seam_free_test.cpp]] · [tests/seam_free_test.cpp:359](vscode://file/C:/Use
 ## Connections
 - [[Built]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_307
+#graphify/code #graphify/EXTRACTED #community/Community_301

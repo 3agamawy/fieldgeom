@@ -22,9 +22,9 @@ Where its members come from:
 - [[group_3]] - code - .github/workflows/linux.yml
 - [[jobs]] - code - .github/workflows/linux.yml
 - [[linux.yml]] - code - .github/workflows/linux.yml
-- [[name_16]] - code - .github/workflows/linux.yml
 - [[name_17]] - code - .github/workflows/linux.yml
-- [[on]] - code - .github/workflows/linux.yml
+- [[name_18]] - code - .github/workflows/linux.yml
+- [[on_1]] - code - .github/workflows/linux.yml
 - [[permissions]] - code - .github/workflows/linux.yml
 - [[pull_request]] - code - .github/workflows/linux.yml
 - [[push]] - code - .github/workflows/linux.yml

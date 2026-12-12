@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
 community: "Community 199"
-location: "L1067"
+location: "L1201"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1067-1077](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1067)
+From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1201-1211](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1201)
 
 ```python
         """PRODUCT ... PRODUCT_DEFINITION_SHAPE. Returns (product definition, its shape)."""

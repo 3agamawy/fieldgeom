@@ -2,7 +2,7 @@
 source_file: "src/compile/compile.cpp"
 type: "code"
 community: "Community 27"
-location: "L45"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:45](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:45)
+in [[compile.cpp]] · [src/compile/compile.cpp:46](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:46)
 
 ```cpp
 // The names of a primitive's numbers as the graph gives them, and whether 0 is allowed.
@@ -27,9 +27,9 @@ struct Size {
 
 ## Connections
 - [[compile.cpp]] - `contains` [EXTRACTED]
-- [[name_26]] - `defines` [EXTRACTED]
+- [[name_27]] - `defines` [EXTRACTED]
 - [[sizes_of()]] - `references` [EXTRACTED]
-- [[string_view_16]] - `references` [EXTRACTED]
+- [[string_view_21]] - `references` [EXTRACTED]
 - [[zero_ok]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

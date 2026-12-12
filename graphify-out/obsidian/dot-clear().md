@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 32"
-location: "L281"
+community: "Community 188"
+location: "L296"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_188
 ---
 
 # .clear()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[__init__.py]] · [python/fieldgeom/__init__.py:281](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:281)
+in [[__init__.py]] · [python/fieldgeom/__init__.py:296](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:296)
 
 ```python
     def clear(self, margin: float = 0.0) -> np.ndarray:
@@ -28,4 +28,4 @@ in [[__init__.py]] · [python/fieldgeom/__init__.py:281](vscode://file/C:/Users/
 - [[True where the tool is certainly more than `margin` away at every step.]] - `rationale_for` [EXTRACTED]
 - [[ndarray]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_188

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "rationale"
-community: "Community 33"
+community: "Community 380"
 location: "L1256"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_33
+  - community/Community_380
 ---
 
 # The browser draws and does not compute geometry: picking and probing are ray casts in the engine
@@ -16,17 +16,11 @@ tags:
 
 **Why:** What the user reads off is the engine's certified answer, at any zoom
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.2 Jobs
-> As built in step 2 (interface 0.2.0, `include/fieldgeom/api/engine.h`; step 3 made it 0.3.0 with
-> `Engine::surface` and its `SurfaceJob`, the drawn surface): there is no `Project` yet.
-> `Engine::load` and `load_file` start a `LoadJob` (read the file, then build the scene),
-> `Engine::evaluate` starts an `EvalJob` over a batch of points, and `ImportJob` reads without
-> building a field. Each job class gives its own typed result (`result()`, `scene()`, `samples()`)
-> only after it succeeded; `wait()` returns the final state and `failure()` the reason in words. A
-> batch is evaluated in pieces by `EngineConfig::threads` workers, cancelled between pieces, and the
-> samples are the same bits for any number of threads (tested with 1, 2, 4 and 5).
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 13. The web application › 13.2 Rendering, picking and what the browser computes
+>
+> The browser draws. It does not compute geometry.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1256](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1256)
+Open in VS Code: [docs/ARCHITECTURE.md:1472](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1472)
 <!-- context:end -->
 
 ## Connections
@@ -35,4 +29,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:1256](vscode://file/C:/Users/3agamawy/fie
 - [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - `references` [EXTRACTED]
 - [[The web application (section 13)]] - `references` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_33
+#graphify/rationale #graphify/EXTRACTED #community/Community_380

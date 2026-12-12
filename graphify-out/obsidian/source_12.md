@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/compile/program.h"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 99"
-location: "L57"
+community: "Community 403"
+location: "L269"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_99
+  - community/Community_403
 ---
 
 # source
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:57](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:57)
+in [[engine.cpp]] · [src/api/engine.cpp:269](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:269)
 
 ```cpp
-  graph::NodeId source;
+  std::unique_ptr<io::ByteSource> source;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceFrom]] - `defines` [EXTRACTED]
+- [[ImportJobImpl]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_99
+#graphify/code #graphify/EXTRACTED #community/Community_403

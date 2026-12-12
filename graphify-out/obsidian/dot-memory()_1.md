@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/scene.h"
+source_file: "bench/surface_paths.cpp"
 type: "code"
-community: "Community 183"
-location: "L76"
+community: "Community 313"
+location: "L437"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_183
+  - community/Community_313
 ---
 
 # .memory()
@@ -14,17 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::DesignFaces::memory` · in [[scene.h]] · [include/fieldgeom/api/scene.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/scene.h:76)
+in [[surface_paths.cpp]] · [bench/surface_paths.cpp:437](vscode://file/C:/Users/3agamawy/fieldgeom/bench/surface_paths.cpp:437)
 
 ```cpp
-  const std::shared_ptr<boundary::Memory>& memory() const { return memory_; }
+  void memory(const char* when) const {
+    const api::MemoryUse m = engine->memory();
+    std::printf("  GPU memory %s: %.1f MB of %.1f MB allowed (%s)\n", when, megabytes(m.used),
+                megabytes(m.allowed), m.from.c_str());
+  }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[DesignFaces]] - `method` [EXTRACTED]
-- [[Memory_1]] - `references` [EXTRACTED]
-- [[changed()]] - `calls` [INFERRED]
-- [[shared_ptr_13]] - `references` [EXTRACTED]
+- [[Bench]] - `method` [EXTRACTED]
+- [[megabytes()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_183
+#graphify/code #graphify/EXTRACTED #community/Community_313

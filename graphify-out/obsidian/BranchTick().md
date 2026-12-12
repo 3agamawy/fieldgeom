@@ -2,7 +2,7 @@
 source_file: "apps/web/src/panels.tsx"
 type: "code"
 community: "Community 107"
-location: "L102"
+location: "L118"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[panels.tsx]] · [apps/web/src/panels.tsx:102](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/panels.tsx:102)
+in [[panels.tsx]] · [apps/web/src/panels.tsx:118](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/panels.tsx:118)
 
 ```text
 function BranchTick({ branch, off, setOff }: { branch: Branch } & Switches) {

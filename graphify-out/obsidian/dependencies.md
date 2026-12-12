@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/package.json"
 type: "code"
-community: "Community 93"
+community: "Community 438"
 location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_438
 ---
 
 # dependencies
@@ -31,4 +31,4 @@ in [[package.json]] · [apps/web/package.json:10](vscode://file/C:/Users/3agamaw
 - [[react@19.3.1]] - `contains` [EXTRACTED]
 - [[three@0.187.0]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Community_438

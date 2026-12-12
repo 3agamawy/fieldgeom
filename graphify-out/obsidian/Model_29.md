@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "Community 344"
+community: "Community 407"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_344
+  - community/Community_407
 ---
 
 # Model
@@ -17,11 +17,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[DesignFaces]] - `references` [EXTRACTED]
-- [[face.cpp]] - `imports` [EXTRACTED]
-- [[face_set.h]] - `imports` [EXTRACTED]
-- [[probe.cpp]] - `imports` [EXTRACTED]
+- [[Table]] - `references` [EXTRACTED]
 - [[table.h]] - `imports` [EXTRACTED]
-- [[view_slices.cpp]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_344
+#graphify/code #graphify/EXTRACTED #community/Community_407

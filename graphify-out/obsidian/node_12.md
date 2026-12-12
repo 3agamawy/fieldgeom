@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/history.h"
+source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Community 255"
-location: "L30"
+community: "Community 206"
+location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_255
+  - community/Community_206
 ---
 
 # node
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[history.h]] · [include/fieldgeom/graph/history.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:30)
+in [[probe.cpp]] · [apps/fg/probe.cpp:111](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:111)
 
 ```cpp
-struct AddNode {  // "graph.add_node": node.id is not used, the node gets the graph's next id
-  Node node;
+  const graph::Node* node = nullptr;  // the primitive, where the surface is not an imported one
 ```
 <!-- context:end -->
 
 ## Connections
-- [[AddNode]] - `defines` [EXTRACTED]
+- [[Named]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_255
+#graphify/code #graphify/EXTRACTED #community/Community_206

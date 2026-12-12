@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/probe.cpp"
 type: "code"
-community: "Community 294"
+community: "Community 344"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_294
+  - community/Community_344
 ---
 
 # probe.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/fg/probe.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp) · 354 lines
+File [apps/fg/probe.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp) · 391 lines
 
 Recent commits:
 
+- 2026-12-11 · `e7fd5d6b8` · Phase 1.5: three surface paths, scan read-outs, curvature, making checks, round features and their edits
 - 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-08 · `c645b8dea` · service: the engine behind a local web interface, with jobs, probes and comparisons
@@ -27,20 +28,22 @@ Recent commits:
 - 2026-12-07 · `a17c305d6` · fg view and fg probe use the GPU
 - 2026-12-05 · `6e7df464a` · fg: the features command, --set, and the feature in probe's answer
 - 2026-12-05 · `bfdd35604` · api, fg: a shape file loads, is probed and is cut like a STEP file
-- 2026-12-05 · `bd4f6bebe` · fg probe: the signed distance to a model at a point, or at a file of points
+- and 1 earlier
 
-> [!abstract]- Full source (354 lines)
+> [!abstract]- Full source (391 lines)
 > ```cpp
 > #include "probe.h"
 >
 > #include <algorithm>
 > #include <charconv>
 > #include <cmath>
+> #include <cstdio>
 > #include <fstream>
 > #include <optional>
 > #include <string_view>
 > #include <thread>
 >
+> #include "fieldgeom/api/checks.h"
 > #include "fieldgeom/api/engine.h"
 > #include "fieldgeom/api/scene.h"
 > #include "fieldgeom/brep/model.h"
@@ -58,6 +61,8 @@ Recent commits:
 >     "                  [--overlap-check all|freeform]\n"
 >     "  fg probe <file> --points <file> [--set <name>=<value>]... [--gpu] [--json]\n"
 >     "                  [--overlap-check all|freeform]\n"
+>     "  fg probe <file> <x> <y> <z> --curvature   also the two curvatures of the surface nearest\n"
+>     "                  to the point, from the one face that wins there\n"
 >     "coordinates are in millimetres; a points file holds three numbers per line\n"
 >     "--gpu: answers from the GPU where it is within 0.001 mm, on top of the gaps of the file\n";
 >
@@ -263,6 +268,30 @@ Recent commits:
 >   w.end_object();
 > }
 >
+> namespace {
+>
+> // The two curvatures in words: a radius where the surface bends, "straight" where it does not.
+> void write_curvature(const query::Curvature& c, std::string& out) {
+>   if (!c.found) {
+>     out += "curvature  none: " + c.why + "\n";
+>     return;
+>   }
+>   const auto bend_text = [](double k) {
+>     if (k == 0.0) return std::string("straight");
+>     char buffer[64];
+>     std::snprintf(buffer, sizeof buffer, "%.17g 1/mm, radius %.17g mm", k,
+>                   query::Curvature::radius(k));
+>     return std::string(buffer);
+>   };
+>   out += "curvature  k1 " + bend_text(c.k1) + "\n";
+>   out += "           k2 " + bend_text(c.k2) + "\n";
+>   out += std::string("           by ") + query::to_string(c.by) + ", " +
+>          std::to_string(c.evaluations) + " evaluation(s) of one face, record " + to_text(c.patch) +
+>          "\n";
+> }
+>
+> }  // namespace
+>
 > int probe(const std::vector<std::string>& args, std::string& out, std::string& err) {
 >   const auto usage = [&](const std::string& why) {
 >     err += "fg probe: " + why + "\n" + kProbeUsage + kSetUsage + kOverlapUsage;
@@ -273,6 +302,7 @@ Recent commits:
 >   bool from_file = false;
 >   bool json = false;
 >   bool gpu = false;
+>   bool bend = false;
 >   brep::OverlapCheck overlap = brep::OverlapCheck::All;
 >   std::vector<std::string> numbers;
 >   std::vector<std::string> sets;
@@ -281,6 +311,8 @@ Recent commits:
 >       json = true;
 >     } else if (args[i] == "--gpu") {
 >       gpu = true;
+>     } else if (args[i] == "--curvature") {
+>       bend = true;
 >     } else if (args[i] == "--overlap-check") {
 >       if (i + 1 == args.size() || !overlap_check(args[i + 1], overlap)) {
 >         return usage("--overlap-check takes all or freeform");
@@ -300,6 +332,7 @@ Recent commits:
 >     }
 >   }
 >   if (file.empty()) return usage("no file given");
+>   if (bend && from_file) return usage("--curvature is for one point, not a points file");
 >   std::vector<Vec3> points;
 >   if (from_file) {
 >     if (!numbers.empty()) return usage("give a point or a points file, not both");
@@ -374,12 +407,17 @@ Recent commits:
 >       sample_json(*scene, points[i], samples[i], closest, w);
 >     }
 >     w.end_array();
+>     if (bend) {
+>       w.key("curvature");
+>       api::write_json(api::curvature(*scene, points[0]), w);
+>     }
 >     w.end_object();
 >     out += w.take();
 >   } else {
 >     for (std::size_t i = 0; i < points.size(); ++i) {
 >       write_text(*scene, points[i], samples[i], closest, out);
 >     }
+>     if (bend) write_curvature(api::curvature(*scene, points[0]), out);
 >   }
 >   return errors ? 2 : 0;
 > }
@@ -389,19 +427,21 @@ Recent commits:
 <!-- context:end -->
 
 ## Connections
-- [[Model_29]] - `imports` [EXTRACTED]
 - [[Named]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[charconv]] - `imports` [EXTRACTED]
+- [[checks.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
+- [[cstdio]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[feature.h]] - `imports` [EXTRACTED]
 - [[fgmodel.h]] - `imports` [EXTRACTED]
 - [[fstream]] - `imports` [EXTRACTED]
 - [[json.h]] - `imports` [EXTRACTED]
+- [[model_37]] - `imports` [EXTRACTED]
 - [[name()]] - `contains` [EXTRACTED]
 - [[number()_3]] - `contains` [EXTRACTED]
-- [[optional_4]] - `imports` [EXTRACTED]
+- [[optional_5]] - `imports` [EXTRACTED]
 - [[probe()_1]] - `contains` [EXTRACTED]
 - [[probe.h]] - `imports` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
@@ -409,10 +449,11 @@ Recent commits:
 - [[sample_json()]] - `contains` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[side_of()]] - `contains` [EXTRACTED]
-- [[string_view_40]] - `imports` [EXTRACTED]
-- [[text_of()_1]] - `contains` [EXTRACTED]
-- [[thread_4]] - `imports` [EXTRACTED]
+- [[string_view_44]] - `imports` [EXTRACTED]
+- [[text_of()_2]] - `contains` [EXTRACTED]
+- [[thread_5]] - `imports` [EXTRACTED]
 - [[vector()]] - `contains` [EXTRACTED]
+- [[write_curvature()]] - `contains` [EXTRACTED]
 - [[write_text()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_294
+#graphify/code #graphify/EXTRACTED #community/Community_344

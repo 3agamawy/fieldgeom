@@ -22,6 +22,6 @@ in [[diagnostic.h]] · [include/fieldgeom/core/diagnostic.h:72](vscode://file/C:
 <!-- context:end -->
 
 ## Connections
-- [[Counts]] - `defines` [EXTRACTED]
+- [[Counts_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_129

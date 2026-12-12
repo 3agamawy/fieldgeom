@@ -98,12 +98,12 @@ class Filler {
     k.lo = flat(b.lo - mid_);
     k.hi = flat(b.hi - mid_);
 ```
-*… 308 more lines: [src/brep/bricks_build.cpp:246-633](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:246)*
+*… 307 more lines: [src/brep/bricks_build.cpp:246-632](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:246)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-Filler()]] - `method` [EXTRACTED]
-- [[dot-add()_8]] - `method` [EXTRACTED]
+- [[dot-add()_9]] - `method` [EXTRACTED]
 - [[dot-all()_1]] - `method` [EXTRACTED]
 - [[dot-box()]] - `method` [EXTRACTED]
 - [[dot-edge()_3]] - `method` [EXTRACTED]
@@ -121,7 +121,7 @@ class Filler {
 - [[dot-use()_5]] - `method` [EXTRACTED]
 - [[Data_1]] - `references` [EXTRACTED]
 - [[Link]] - `references` [EXTRACTED]
-- [[Pieces]] - `references` [EXTRACTED]
+- [[Pieces_5]] - `references` [EXTRACTED]
 - [[Point_1]] - `method` [EXTRACTED]
 - [[Points]] - `contains` [EXTRACTED]
 - [[Tables_6]] - `references` [EXTRACTED]
@@ -131,7 +131,7 @@ class Filler {
 - [[first_]] - `defines` [EXTRACTED]
 - [[mid_]] - `defines` [EXTRACTED]
 - [[pieces__2]] - `defines` [EXTRACTED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
-- [[vector_60]] - `references` [EXTRACTED]
+- [[uint32_t_25]] - `references` [EXTRACTED]
+- [[vector_69]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

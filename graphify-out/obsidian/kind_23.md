@@ -1,12 +1,12 @@
 ---
-source_file: "tests/seam_free_test.cpp"
+source_file: "src/boundary/curves.h"
 type: "code"
-community: "Community 314"
-location: "L110"
+community: "Community 261"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_314
+  - community/Community_261
 ---
 
 # kind
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[seam_free_test.cpp]] · [tests/seam_free_test.cpp:110](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:110)
+in [[curves.h]] · [src/boundary/curves.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.h:48)
 
 ```cpp
-  Kind kind;
+  brep::CurveKind kind = brep::CurveKind::Line;  // line, circle, ellipse, or B-spline when fitted
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Primitive]] - `defines` [EXTRACTED]
+- [[Curve]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_314
+#graphify/code #graphify/EXTRACTED #community/Community_261

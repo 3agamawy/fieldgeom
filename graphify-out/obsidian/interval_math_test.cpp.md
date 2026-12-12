@@ -438,9 +438,9 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[B_10]] - `contains` [EXTRACTED]
+- [[B_16]] - `contains` [EXTRACTED]
 - [[Exact]] - `contains` [EXTRACTED]
-- [[TEST()_42]] - `contains` [EXTRACTED]
+- [[TEST()_49]] - `contains` [EXTRACTED]
 - [[above()_1]] - `contains` [EXTRACTED]
 - [[around()_1]] - `contains` [EXTRACTED]
 - [[below()_1]] - `contains` [EXTRACTED]
@@ -462,9 +462,9 @@ Opening comment:
 - [[operands()]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[special_values()]] - `contains` [EXTRACTED]
-- [[string_122]] - `imports` [EXTRACTED]
-- [[usable()_1]] - `contains` [EXTRACTED]
-- [[vector_129]] - `imports` [EXTRACTED]
+- [[string_141]] - `imports` [EXTRACTED]
+- [[usable()_2]] - `contains` [EXTRACTED]
+- [[vector_155]] - `imports` [EXTRACTED]
 - [[zero_in()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_95

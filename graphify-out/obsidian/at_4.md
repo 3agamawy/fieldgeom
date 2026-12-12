@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/simulator.h"
+source_file: "include/fieldgeom/view/witness.h"
 type: "code"
-community: "Community 137"
-location: "L43"
+community: "Community 14"
+location: "L51"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_137
+  - community/Community_14
 ---
 
 # at
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[simulator.h]] · [src/api/simulator.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.h:43)
+in [[witness.h]] · [include/fieldgeom/view/witness.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/witness.h:51)
 
 ```cpp
-    Frame3 at;
+  Vec3 along;       // of unit length, at a right angle to the normal, from the point to the line
+  double at = 0.0;  // the line is dot(x - point, along) = at, mm. Above 0, under the footprint
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Stands]] - `defines` [EXTRACTED]
+- [[End]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_137
+#graphify/code #graphify/EXTRACTED #community/Community_14

@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/fingerprint.cpp"
+source_file: "src/query/curvature.cpp"
 type: "code"
-community: "Community 41"
-location: "L83"
+community: "Community 56"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_41
+  - community/Community_56
 ---
 
 # .point()
@@ -14,20 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:83](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:83)
+in [[querycurvature.cpp]] · [src/query/curvature.cpp:57](vscode://file/C:/Users/3agamawy/fieldgeom/src/query/curvature.cpp:57)
 
 ```cpp
-  void point(Vec3 p) { vector(to_local(*frame_, p)); }
+  Vec3 point(const Vec3& world) const { return linear(world) + c; }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-curve()_2]] - `calls` [EXTRACTED]
-- [[dot-edge()_2]] - `calls` [EXTRACTED]
-- [[dot-surface()_4]] - `calls` [EXTRACTED]
-- [[dot-swept()_1]] - `calls` [EXTRACTED]
-- [[dot-vector()_1]] - `calls` [EXTRACTED]
-- [[Counter]] - `method` [EXTRACTED]
+- [[dot-linear()_1]] - `calls` [EXTRACTED]
+- [[Own]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_41
+#graphify/code #graphify/EXTRACTED #community/Community_56

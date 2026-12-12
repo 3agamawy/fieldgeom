@@ -27,13 +27,13 @@ struct Pose {
 <!-- context:end -->
 
 ## Connections
-- [[dot-keep()_2]] - `references` [EXTRACTED]
+- [[dot-keep()_3]] - `references` [EXTRACTED]
 - [[Case_2]] - `references` [EXTRACTED]
 - [[Engine]] - `references` [EXTRACTED]
 - [[Motion]] - `references` [EXTRACTED]
 - [[Motions]] - `references` [EXTRACTED]
 - [[Runs]] - `references` [EXTRACTED]
-- [[ask()_3]] - `references` [EXTRACTED]
+- [[ask()_5]] - `references` [EXTRACTED]
 - [[brick_score.h]] - `contains` [EXTRACTED]
 - [[design_3]] - `defines` [EXTRACTED]
 - [[full_score()]] - `references` [EXTRACTED]

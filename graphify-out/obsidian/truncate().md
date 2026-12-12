@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 23"
-location: "L1562"
+community: "Community 307"
+location: "L1696"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_23
+  - community/Community_307
 ---
 
 # truncate()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1562](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1562)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1696](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1696)
 
 ```python
     def truncate(w, text):
@@ -29,4 +29,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1562](vscode://file/C
 ## Connections
 - [[write_parts()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_23
+#graphify/code #graphify/INFERRED #community/Community_307

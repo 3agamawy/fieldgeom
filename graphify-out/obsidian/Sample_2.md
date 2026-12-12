@@ -27,7 +27,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_15]] - `references` [EXTRACTED]
+- [[dot-add()_16]] - `references` [EXTRACTED]
 - [[dot-settle()_2]] - `references` [EXTRACTED]
 - [[dot-simplify()]] - `references` [EXTRACTED]
 - [[dot-stray()]] - `references` [EXTRACTED]
@@ -37,7 +37,7 @@ tags:
 - [[at_10]] - `defines` [EXTRACTED]
 - [[e_1]] - `defines` [EXTRACTED]
 - [[f_1]] - `defines` [EXTRACTED]
-- [[g_2]] - `defines` [EXTRACTED]
+- [[g_3]] - `defines` [EXTRACTED]
 - [[off_1]] - `defines` [EXTRACTED]
 - [[t]] - `defines` [EXTRACTED]
 

@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 122"
-location: "L718"
+location: "L1268"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::routes` · in [[service.cpp]] · [apps/service/service.cpp:718](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:718)
+`fg::service::Service::Impl::routes` · in [[service.cpp]] · [apps/service/service.cpp:1268](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:1268)
 
 ```cpp
   // ------------------------------------------------------------------ the table of requests
@@ -54,61 +54,79 @@ tags:
     const std::string v1 = "/api/v1/";
     const std::string model = v1 + "models/(\\d+)";
     const std::string job = v1 + "jobs/(\\d+)";
-    server.Get(v1 + "info", json([this](const Request&) {
-                 const api::ApiVersion v = engine->version();
-                 return "{\"protocol\":1,\"engine\":\"" + std::to_string(v.major) + "." +
-                        std::to_string(v.minor) + "." + std::to_string(v.patch) + "\"}";
-               }));
-    server.Get(v1 + "state", json([this](const Request&) { return state(); }));
-    server.Post(v1 + "models", json([this](const Request& q) { return open(q); }));
-    server.Delete(model, json([this](const Request& q) {
-                    close(find(models, q));
-                    return std::string("{}");
-                  }));
-    server.Get(model + "/view", json([this](const Request& q) { return view(*find(models, q)); }));
-    server.Get(model + "/patches",
-               json([this](const Request& q) { return patches(*find(models, q), q); }));
-    server.Get(model + "/face",
-               json([this](const Request& q) { return face(*find(models, q), q); }));
-    server.Post(model + "/probe",
-                json([this](const Request& q) { return probe(*find(models, q), q); }));
-    server.Post(model + "/pick",
-                json([this](const Request& q) { return pick(*find(models, q), q); }));
-    server.Post(model + "/surface",
-                json([this](const Request& q) { return surface(find(models, q), q); }));
-    server.Post(model + "/slice",
-                json([this](const Request& q) { return slice(find(models, q), q); }));
-    server.Post(model + "/deviation",
-                json([this](const Request& q) { return deviation(find(models, q), q); }));
-    server.Get(job + "/result", [this](const Request& q, Response& r) {
-      r.set_content(result(*find(works, q)), "application/octet-stream");
-    });
-    server.Get(job + "/picture", [this](const Request& q, Response& r) {
-      r.set_content(picture(*find(works, q)), "application/octet-stream");
-    });
-    server.Delete(job, json([this](const Request& q) { return drop(find(works, q)); }));
-    if (!config.web.empty()) server.set_mount_point("/", config.web);
-  }
+    // Every request is written down as it is registered: Service::requests().
+    const auto note = [this](const char* method, std::string path) {
+      for (std::size_t at = path.find("(\\d+)"); at != std::string::npos;
+           at = path.find("(\\d+)")) {
+        path.replace(at, 5, "ID");
+      }
+      listed.push_back(std::string(method) + " " + path);
+    };
+    const auto get = [&](const std::string& path, httplib::Server::Handler handler) {
+      note("GET", path);
+      server.Get(path, std::move(handler));
+    };
+    const auto post = [&](const std::string& path, httplib::Server::Handler handler) {
+      note("POST", path);
+      server.Post(path, std::move(handler));
+    };
+    const auto remove = [&](const std::string& path, httplib::Server::Handler handler) {
+      note("DELETE", path);
+      server.Delete(path, std::move(handler));
+    };
+    get(v1 + "info", json([this](const Request&) {
+          const api::ApiVersion v = engine->version();
+          return "{\"protocol\":1,\"engine\":\"" + std::to_string(v.major) + "." +
+                 std::to_string(v.minor) + "." + std::to_string(v.patch) +
+                 "\",\"surface_paths\":[\"mesh\",\"direct\",\"witnesses\"]}";
+        }));
+    get(v1 + "state", json([this](const Request&) { return state(); }));
+    post(v1 + "models", json([this](const Request& q) { return open(q); }));
+    remove(model, json([this](const Request& q) {
+             close(find(models, q));
+             return std::string("{}");
+           }));
+    get(model + "/view", json([this](const Request& q) { return view(*find(models, q)); }));
+    get(model + "/patches",
+        json([this](const Request& q) { return patches(*find(models, q), q); }));
+    get(model + "/face", json([this](const Request& q) { return face(*find(models, q), q); }));
+    get(model + "/record", json([this](const Request& q) { return record(*find(models, q), q); }));
+    get(model + "/document", json([this](const Request& q) { return document(*find(models, q)); }));
+    post(model + "/set", json([this](const Request& q) { return set(*find(models, q), q); }));
+    post(model + "/edit", json([this](const Request& q) { return edit(*find(models, q), q); }));
+    post(model + "/undo", json([this](const Request& q) { return undo(*find(models, q), true); }));
+    post(model + "/redo", json([this](const Request& q) { return undo(*find(models, q), false); }));
+    post(model + "/fingerprint",
 ```
+*… 23 more lines: [apps/service/service.cpp:1267-1369](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:1267)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-Impl()_1]] - `calls` [EXTRACTED]
 - [[dot-close()_2]] - `calls` [EXTRACTED]
+- [[dot-curvature()]] - `calls` [EXTRACTED]
 - [[dot-deviation()]] - `calls` [EXTRACTED]
+- [[dot-dfm()_1]] - `calls` [EXTRACTED]
+- [[dot-direct()]] - `calls` [EXTRACTED]
+- [[dot-document()_1]] - `calls` [EXTRACTED]
 - [[dot-drop()_2]] - `calls` [EXTRACTED]
+- [[dot-edit()_2]] - `calls` [EXTRACTED]
 - [[dot-face()_6]] - `calls` [EXTRACTED]
 - [[dot-find()_8]] - `calls` [EXTRACTED]
+- [[dot-fingerprint()]] - `calls` [EXTRACTED]
 - [[dot-guard()]] - `calls` [EXTRACTED]
 - [[dot-patches()_2]] - `calls` [EXTRACTED]
 - [[dot-pick()]] - `calls` [EXTRACTED]
-- [[dot-picture()_2]] - `calls` [EXTRACTED]
-- [[dot-probe()_3]] - `calls` [EXTRACTED]
+- [[dot-picture()_3]] - `calls` [EXTRACTED]
+- [[dot-probe()_4]] - `calls` [EXTRACTED]
+- [[dot-record()]] - `calls` [EXTRACTED]
 - [[dot-result()_3]] - `calls` [EXTRACTED]
 - [[dot-slice()]] - `calls` [EXTRACTED]
-- [[dot-state()]] - `calls` [EXTRACTED]
+- [[dot-state()_2]] - `calls` [EXTRACTED]
 - [[dot-surface()_6]] - `calls` [EXTRACTED]
-- [[dot-view()_2]] - `calls` [EXTRACTED]
+- [[dot-undo()_3]] - `calls` [EXTRACTED]
+- [[dot-view()_3]] - `calls` [EXTRACTED]
+- [[dot-witnesses()_1]] - `calls` [EXTRACTED]
 - [[impl_]] - `method` [EXTRACTED]
 - [[json_string()]] - `calls` [INFERRED]
 

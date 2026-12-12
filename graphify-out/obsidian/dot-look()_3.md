@@ -2,7 +2,7 @@
 source_file: "apps/web/src/viewport.ts"
 type: "code"
 community: "Community 98"
-location: "L403"
+location: "L588"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[viewport.ts]] · [apps/web/src/viewport.ts:403](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:403)
+in [[viewport.ts]] · [apps/web/src/viewport.ts:588](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:588)
 
 ```text
   look(from: Vec | null) {  // null: the same way, everything in the picture
@@ -32,7 +32,7 @@ in [[viewport.ts]] · [apps/web/src/viewport.ts:403](vscode://file/C:/Users/3aga
 <!-- context:end -->
 
 ## Connections
-- [[dot-radius()_1]] - `calls` [EXTRACTED]
+- [[dot-radius()_3]] - `calls` [EXTRACTED]
 - [[dot-resize()_2]] - `calls` [EXTRACTED]
 - [[dot-setBox()]] - `calls` [EXTRACTED]
 - [[Vec]] - `references` [EXTRACTED]

@@ -14,10 +14,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/reports/STEPS_1_TO_7.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/STEPS_1_TO_7.md) · 270 lines
+File [docs/reports/STEPS_1_TO_7.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/STEPS_1_TO_7.md) · 288 lines
 
 Recent commits:
 
+- 2026-12-11 · `7df99710b` · Documents: the report of Phase 1.5, and the steps added to the plan on 2026-12-11
+- 2026-12-11 · `0749edafe` · Linux: the build runs on GitHub and passes, with the engine's own length of (x, y)
 - 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 
 ### Full text
@@ -107,7 +109,21 @@ the reference rests, calls it and gives the same bits as before.
 | 71 | The fallback is right | **pass.** 1,000,000 seeded ranges per operation and type: 0 that do not hold the exact result, 0 with an end more than one float from the correctly rounded one. For division about 188,000 of them have a divisor across zero and give the whole line; for the root about 51,000 lie below zero and give nothing. The other 4.76 million in each type are checked against the exact result |
 | 72 | The GPU is right | **pass,** after one fault was found and fixed. The same ranges on the GTX 1080: 0 that do not hold the exact result, 0 ends that are not the correctly rounded one, 0 ranges that reach outside the processor's |
 | 73 | Nothing else moved | **pass.** The engine's interval gives the bits it gave before, and every earlier test passes on both compilers (below) |
-| 74 | Linux | **written, not run.** The preset `linux-clang` and `.github/workflows/linux.yml` build with Clang on Ubuntu without a GPU and run the tests. There is no Linux on this computer, so the first run is on GitHub after a push. Expect that run to find things: the code has `_WIN32` branches with a second path, and that path was never compiled |
+| 74 | Linux | **pass, since 2026-12-11.** The preset `linux-clang` and `.github/workflows/linux.yml` build with Clang on Ubuntu without a GPU and run the tests on GitHub: 551 of 551. There is no Linux on this computer, so every run is there. What the first runs found is below |
+
+**The first Linux runs of mark 74, 2026-12-11.** The build failed three times on things the
+Windows compilers accept: a missing `<iterator>`, a JSON member without a name, a span of a STEP
+value without a named type, and a header of `fg` called `features.h`, which hid the C library's
+own. Then the tests ran, and the surfaces had other bits than on Windows. The cause was the C
+library's function for the length of (x, y), which is not rounded alike everywhere. The engine now
+takes `hypot2` of `core/vec.h`, a square root of a sum of squares, which IEEE 754 fixes: on
+Windows the bits are those from before, measured on 1,800,000 pairs, and the stored digests pass
+unchanged. The build check refuses the library's function from now on, and a planted fault shows
+that it does (`DECISIONS.md`, G66). Two stored results still differ on Linux, for one cone each:
+the Windows library's `tan` is one bit off the correctly rounded value for one, and its
+`sin(atan(-1))` for the other. On Linux 24 of 25 models and 6 of 7 surfaces are held to the
+Windows bits, and one model and one surface to Linux bits of their own (G67). A test of the
+memory for bricks asked for GPU memory on a build without a GPU, and no longer does.
 
 **The fault of mark 72.** The first run on the GPU gave a wrong range for every division whose
 divisor holds zero: 187,142 of 1,000,000 in float64, 188,193 in float32. The GPU compiler had
@@ -270,9 +286,13 @@ answers changed by other node ids (#6).
 
 ##### What waits for the owner at GATE 1
 
-- **The review of Phase 1 itself.** Nothing of Phase 1.5 starts before it.
+- **The review of Phase 1 itself.** Nothing of Phase 1.5 starts before it. Later the same day, on
+  2026-12-11, the owner ordered Phase 1.5 built. That order is read as this gate passed
+  (`DECISIONS.md`, U51; `reports/PHASE_1_5.md`). The review itself is still the owner's to give.
 - **Two items of P6 and the drawing of flat faces** (`OPEN_QUESTIONS.md`, A11).
-- **The Linux build of step #3** has never run. Its first run is on GitHub, after a push.
+- **The Linux build of step #3** ran on GitHub on 2026-12-11 and passes, 551 of 551 tests. Open
+  with it: whether the engine gets a trigonometry of its own, so that the two results with Linux
+  bits of their own have the same bits everywhere (`OPEN_QUESTIONS.md`, section B).
 - **Nothing of these steps is committed or pushed.** That waits for the owner's word.
 - **Answered on 2026-12-11:** the record of step #1 stays 64 bits for now (U46), and the licence
   is dropped (U45). The promise of the shape format (U44) was explained, and no change was asked.

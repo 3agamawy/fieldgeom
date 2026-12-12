@@ -62,7 +62,7 @@ struct Basis {
 
 ## Connections
 - [[dot-Basis()]] - `method` [EXTRACTED]
-- [[b_1]] - `defines` [EXTRACTED]
+- [[b_2]] - `defines` [EXTRACTED]
 - [[patch_math.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_185

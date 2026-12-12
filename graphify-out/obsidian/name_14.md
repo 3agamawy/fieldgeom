@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shell_test.cpp"
+source_file: "apps/service/service.cpp"
 type: "code"
-community: "Community 177"
-location: "L212"
+community: "Community 171"
+location: "L162"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_177
+  - community/Community_171
 ---
 
 # name
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shell_test.cpp]] · [tests/shell_test.cpp:212](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shell_test.cpp:212)
+in [[service.cpp]] · [apps/service/service.cpp:162](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:162)
 
 ```cpp
-  const char* name;
+  std::unique_ptr<api::DfmJob> dfm;          // a question about making the part
+  std::string name;                          // of the file of a map
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Touching]] - `defines` [EXTRACTED]
+- [[Work]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_177
+#graphify/code #graphify/EXTRACTED #community/Community_171

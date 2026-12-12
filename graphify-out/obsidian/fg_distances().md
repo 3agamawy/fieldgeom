@@ -2,7 +2,7 @@
 source_file: "python/native.cpp"
 type: "code"
 community: "Community 85"
-location: "L155"
+location: "L166"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[native.cpp]] · [python/native.cpp:155](vscode://file/C:/Users/3agamawy/fieldgeom/python/native.cpp:155)
+in [[native.cpp]] · [python/native.cpp:166](vscode://file/C:/Users/3agamawy/fieldgeom/python/native.cpp:166)
 
 ```cpp
 // Distances, with a stated error for each. `within`: how far off they may be, so that the GPU can
@@ -52,7 +52,7 @@ FG_OUT int fg_distances(void* engine, void* scene, const double* points, std::ui
 - [[ended_well()]] - `calls` [EXTRACTED]
 - [[guarded()]] - `calls` [EXTRACTED]
 - [[native.cpp]] - `contains` [EXTRACTED]
-- [[uint64_t_51]] - `references` [EXTRACTED]
-- [[uint8_t_13]] - `references` [EXTRACTED]
+- [[uint64_t_70]] - `references` [EXTRACTED]
+- [[uint8_t_20]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_85

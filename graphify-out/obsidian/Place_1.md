@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 66"
+community: "Community 349"
 location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_66
+  - community/Community_349
 ---
 
 # Place
@@ -31,8 +31,8 @@ struct Place {
 - [[centre_of()]] - `references` [EXTRACTED]
 - [[level_4]] - `defines` [EXTRACTED]
 - [[u32]] - `references` [EXTRACTED]
-- [[x_22]] - `defines` [EXTRACTED]
+- [[x_21]] - `defines` [EXTRACTED]
 - [[y_18]] - `defines` [EXTRACTED]
 - [[z_20]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_66
+#graphify/code #graphify/EXTRACTED #community/Community_349

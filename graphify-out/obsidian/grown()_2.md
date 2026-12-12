@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 253"
+community: "Community 163"
 location: "L456"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_253
+  - community/Community_163
 ---
 
 # grown()
@@ -34,7 +34,7 @@ FG_HOT Slot grown(Slot a, float r, float off) {
 <!-- context:end -->
 
 ## Connections
-- [[FG_HOT]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[Hint]] - `references` [EXTRACTED]
 - [[Plain]] - `references` [EXTRACTED]
 - [[Slot]] - `references` [EXTRACTED]
@@ -42,4 +42,4 @@ FG_HOT Slot grown(Slot a, float r, float off) {
 - [[primformula.h]] - `contains` [EXTRACTED]
 - [[run()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_253
+#graphify/code #graphify/EXTRACTED #community/Community_163

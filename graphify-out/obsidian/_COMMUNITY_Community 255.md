@@ -19,7 +19,7 @@ Where its members come from:
 - [[AddDatum]] - code - include/fieldgeom/graph/history.h
 - [[AddNode]] - code - include/fieldgeom/graph/history.h
 - [[DeclareFeature]] - code - include/fieldgeom/graph/history.h
-- [[Node_13]] - code
+- [[Node_16]] - code
 - [[RemoveDatum]] - code - include/fieldgeom/graph/history.h
 - [[RemoveFeature]] - code - include/fieldgeom/graph/history.h
 - [[RemoveNode]] - code - include/fieldgeom/graph/history.h
@@ -29,18 +29,18 @@ Where its members come from:
 - [[SetRoot]] - code - include/fieldgeom/graph/history.h
 - [[SetSuppressed]] - code - include/fieldgeom/graph/history.h
 - [[TypeOf]] - code - src/graph/history.cpp
-- [[datum_1]] - code - include/fieldgeom/graph/history.h
-- [[feature_3]] - code - include/fieldgeom/graph/history.h
+- [[datum_2]] - code - include/fieldgeom/graph/history.h
 - [[feature_4]] - code - include/fieldgeom/graph/history.h
+- [[feature_5]] - code - include/fieldgeom/graph/history.h
 - [[id_6]] - code - include/fieldgeom/graph/history.h
 - [[id_7]] - code - include/fieldgeom/graph/history.h
 - [[id_8]] - code - include/fieldgeom/graph/history.h
-- [[node_12]] - code - include/fieldgeom/graph/history.h
-- [[node_14]] - code - include/fieldgeom/graph/history.h
 - [[node_15]] - code - include/fieldgeom/graph/history.h
-- [[node_16]] - code - include/fieldgeom/graph/history.h
-- [[root_6]] - code - include/fieldgeom/graph/history.h
-- [[string_67]] - code
+- [[node_17]] - code - include/fieldgeom/graph/history.h
+- [[node_18]] - code - include/fieldgeom/graph/history.h
+- [[node_19]] - code - include/fieldgeom/graph/history.h
+- [[root_7]] - code - include/fieldgeom/graph/history.h
+- [[string_70]] - code
 - [[suppressed]] - code - include/fieldgeom/graph/history.h
 - [[value_4]] - code - include/fieldgeom/graph/history.h
 
@@ -53,10 +53,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 11 edges to [[_COMMUNITY_Community 344]]
-- 4 edges to [[_COMMUNITY_Community 35]]
 - 3 edges to [[_COMMUNITY_Community 45]]
+- 3 edges to [[_COMMUNITY_Community 35]]
 - 3 edges to [[_COMMUNITY_Community 102]]
 - 2 edges to [[_COMMUNITY_Community 40]]
+- 1 edge to [[_COMMUNITY_Community 149]]
 
 ## Top bridge nodes
 - [[SetParam]] - degree 6, connects to 2 communities

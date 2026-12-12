@@ -2,7 +2,7 @@
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
 community: "Community 157"
-location: "L485"
+location: "L484"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:485](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:485)
+in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:484](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:484)
 
 ```cpp
   void face(const PFace& f) {
@@ -98,7 +98,7 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:485](vscode://file/C:/User
     if (g.kind == SurfaceKind::Cone) {
       tip(f, o.sense);
 ```
-*… 2 more lines: [src/brep/bricks_build.cpp:485-566](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:485)*
+*… 2 more lines: [src/brep/bricks_build.cpp:484-565](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/bricks_build.cpp:484)*
 <!-- context:end -->
 
 ## Connections
@@ -111,10 +111,11 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:485](vscode://file/C:/User
 - [[Filler]] - `method` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[corners_of()]] - `calls` [EXTRACTED]
+- [[dot()_5]] - `calls` [INFERRED]
 - [[flat()]] - `calls` [EXTRACTED]
 - [[grows_at()]] - `calls` [EXTRACTED]
 - [[left_of()]] - `calls` [EXTRACTED]
 - [[plain()]] - `calls` [EXTRACTED]
-- [[unit()]] - `calls` [EXTRACTED]
+- [[unit()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

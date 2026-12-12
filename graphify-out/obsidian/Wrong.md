@@ -25,7 +25,7 @@ struct Wrong {
 
 ## Connections
 - [[simulate.cpp]] - `contains` [EXTRACTED]
-- [[string_119]] - `references` [EXTRACTED]
-- [[why_8]] - `defines` [EXTRACTED]
+- [[string_137]] - `references` [EXTRACTED]
+- [[why_14]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_97

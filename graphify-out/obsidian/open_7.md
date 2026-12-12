@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "include/fieldgeom/view/cells.h"
 type: "code"
-community: "Community 56"
-location: "L52"
+community: "Community 246"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_246
 ---
 
 # open
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:52](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:52)
+in [[cells.h]] · [include/fieldgeom/view/cells.h:57](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/cells.h:57)
 
 ```cpp
-  // Ends that are only there because a surface without an end was cut off: at the first and last u
-  // and v, as bits 0 to 3. A face that reaches one of them is not bounded.
-  std::uint8_t open = 0;
+  std::uint32_t levels = 0;        // the search started from cells 2^levels cells wide
+  std::vector<Cell> cells;         // sorted. The surface passes through no cell that is not here
+  std::vector<std::uint8_t> open;  // one per cell. 1: the field has no bound there
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchSurface]] - `defines` [EXTRACTED]
+- [[SurfaceCells]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_246

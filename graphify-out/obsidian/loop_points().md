@@ -1,12 +1,12 @@
 ---
 source_file: "tests/brep_support.h"
 type: "code"
-community: "Community 175"
+community: "Community 237"
 location: "L193"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_175
+  - community/Community_237
 ---
 
 # loop_points()
@@ -38,13 +38,13 @@ inline std::vector<Vec3> loop_points(const brep::Model& m, const brep::Loop& loo
 <!-- context:end -->
 
 ## Connections
-- [[Loop_3]] - `references` [EXTRACTED]
-- [[Model_14]] - `references` [EXTRACTED]
+- [[Loop_4]] - `references` [EXTRACTED]
+- [[Model_20]] - `references` [EXTRACTED]
 - [[TEST()_11]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brep_support.h]] - `contains` [EXTRACTED]
 - [[face_cloud()]] - `calls` [EXTRACTED]
 - [[face_loops()]] - `calls` [EXTRACTED]
-- [[vector_37]] - `references` [EXTRACTED]
+- [[vector_67]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_175
+#graphify/code #graphify/EXTRACTED #community/Community_237

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 153"
-location: "L776"
+community: "Community 28"
+location: "L775"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_28
 ---
 
 # .settle()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchSolver::settle` · in [[patch.cpp]] · [src/brep/patch.cpp:776](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:776)
+`fg::brep::PatchSolver::settle` · in [[patch.cpp]] · [src/brep/patch.cpp:775](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:775)
 
 ```cpp
   // Settles a part and returns -1, or says how to cut it: 0 in u, 1 in v.
@@ -98,8 +98,8 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_14]] - `calls` [EXTRACTED]
-- [[dot-along()_3]] - `calls` [EXTRACTED]
+- [[dot-add()_15]] - `calls` [EXTRACTED]
+- [[dot-along()_4]] - `calls` [EXTRACTED]
 - [[dot-away()]] - `calls` [EXTRACTED]
 - [[dot-gap()]] - `calls` [EXTRACTED]
 - [[dot-leaf()_4]] - `calls` [EXTRACTED]
@@ -107,5 +107,8 @@ tags:
 - [[Part_2]] - `references` [EXTRACTED]
 - [[PatchFace]] - `references` [INFERRED]
 - [[PatchSolver]] - `method` [EXTRACTED]
+- [[cross()_4]] - `calls` [INFERRED]
+- [[dot()_5]] - `calls` [INFERRED]
+- [[norm()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_28

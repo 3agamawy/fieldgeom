@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 88"
-location: "L291"
+community: "Community 99"
+location: "L292"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_99
 ---
 
 # EvalJob::Impl
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::EvalJob::Impl` · in [[engine.cpp]] · [src/api/engine.cpp:291](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:291)
+`fg::api::EvalJob::Impl` · in [[engine.cpp]] · [src/api/engine.cpp:292](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:292)
 
 ```cpp
 // ----------------------------------------------------------------------------- evaluate
@@ -62,23 +62,23 @@ struct EvalJob::Impl final : Job::Core {
 <!-- context:end -->
 
 ## Connections
-- [[dot-run()_9]] - `method` [EXTRACTED]
-- [[Core_2]] - `inherits` [EXTRACTED]
+- [[dot-run()_11]] - `method` [EXTRACTED]
+- [[Core_1]] - `inherits` [EXTRACTED]
 - [[EvalOptions]] - `references` [EXTRACTED]
 - [[GpuKeeper_2]] - `references` [EXTRACTED]
-- [[GpuUse_6]] - `references` [EXTRACTED]
-- [[Sample_19]] - `references` [EXTRACTED]
-- [[Scene_28]] - `references` [EXTRACTED]
+- [[GpuUse_7]] - `references` [EXTRACTED]
+- [[Sample_22]] - `references` [EXTRACTED]
+- [[Scene_40]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[keeper_1]] - `defines` [EXTRACTED]
-- [[options_3]] - `defines` [EXTRACTED]
-- [[points_22]] - `defines` [EXTRACTED]
-- [[samples_6]] - `defines` [EXTRACTED]
-- [[scene_29]] - `defines` [EXTRACTED]
-- [[shared_ptr_37]] - `references` [EXTRACTED]
-- [[threads_6]] - `defines` [EXTRACTED]
-- [[use_5]] - `defines` [EXTRACTED]
-- [[vector_123]] - `references` [EXTRACTED]
+- [[keeper_3]] - `defines` [EXTRACTED]
+- [[options_6]] - `defines` [EXTRACTED]
+- [[points_37]] - `defines` [EXTRACTED]
+- [[samples_7]] - `defines` [EXTRACTED]
+- [[scene_44]] - `defines` [EXTRACTED]
+- [[shared_ptr_52]] - `references` [EXTRACTED]
+- [[threads_11]] - `defines` [EXTRACTED]
+- [[use_8]] - `defines` [EXTRACTED]
+- [[vector_154]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_99

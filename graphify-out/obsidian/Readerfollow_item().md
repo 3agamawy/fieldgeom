@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Community 64"
+community: "Community 10"
 location: "L340"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_10
 ---
 
 # Reader::follow_item()
@@ -39,7 +39,7 @@ Inst Reader::follow_item(Inst from, Attr a, const Value& v, std::string_view eff
 ## Connections
 - [[dot-attr_name()]] - `calls` [INFERRED]
 - [[dot-diag()]] - `calls` [EXTRACTED]
-- [[dot-label()]] - `calls` [EXTRACTED]
+- [[dot-label()_1]] - `calls` [EXTRACTED]
 - [[dot-reported()]] - `calls` [EXTRACTED]
 - [[dot-target()]] - `calls` [EXTRACTED]
 - [[Attr]] - `references` [EXTRACTED]
@@ -47,6 +47,6 @@ Inst Reader::follow_item(Inst from, Attr a, const Value& v, std::string_view eff
 - [[Reader]] - `method` [EXTRACTED]
 - [[Value]] - `references` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[string_view_34]] - `references` [EXTRACTED]
+- [[string_view_39]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_10

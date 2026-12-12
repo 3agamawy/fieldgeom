@@ -2,7 +2,7 @@
 source_file: "apps/service/service.h"
 type: "code"
 community: "Community 38"
-location: "L46"
+location: "L77"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.h]] · [apps/service/service.h:46](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:46)
+in [[service.h]] · [apps/service/service.h:77](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:77)
 
 ```cpp
   // The bytes the bricks of all open files may take together. 0: learnt at the start

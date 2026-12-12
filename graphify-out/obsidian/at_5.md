@@ -1,8 +1,8 @@
 ---
-source_file: "tests/prim_support.h"
+source_file: "src/view/witness.cpp"
 type: "code"
 community: "Community 14"
-location: "L108"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[prim_support.h]] · [tests/prim_support.h:108](vscode://file/C:/Users/3agamawy/fieldgeom/tests/prim_support.h:108)
+in [[witness.cpp]] · [src/view/witness.cpp:25](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/witness.cpp:25)
 
 ```cpp
-  std::function<Vec3(double, double)> at;
+  Vec3 at;           // where the field is asked next
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Patch]] - `defines` [EXTRACTED]
-- [[query_points()]] - `calls` [EXTRACTED]
-- [[sample_surface()]] - `calls` [EXTRACTED]
+- [[Seeker]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_14

@@ -94,16 +94,16 @@ in [[table.cpp]] · [src/boundary/table.cpp:399](vscode://file/C:/Users/3agamawy
 <!-- context:end -->
 
 ## Connections
-- [[dot-at()]] - `calls` [INFERRED]
+- [[dot-at()_1]] - `calls` [INFERRED]
 - [[dot-corner()]] - `calls` [EXTRACTED]
 - [[dot-run()_3]] - `calls` [EXTRACTED]
 - [[dot-speed()]] - `calls` [INFERRED]
 - [[dot-stretch()]] - `calls` [EXTRACTED]
 - [[Builder_1]] - `method` [EXTRACTED]
-- [[add()_2]] - `calls` [EXTRACTED]
+- [[add()_1]] - `calls` [EXTRACTED]
 - [[common_point()]] - `calls` [INFERRED]
-- [[crossings()_2]] - `calls` [INFERRED]
-- [[grown()_1]] - `calls` [EXTRACTED]
+- [[crossings()]] - `calls` [INFERRED]
+- [[grown()_4]] - `calls` [EXTRACTED]
 - [[key_of()]] - `calls` [EXTRACTED]
 - [[overlap()]] - `calls` [EXTRACTED]
 

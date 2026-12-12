@@ -1,12 +1,12 @@
 ---
-source_file: "tests/patch_test.cpp"
+source_file: "src/brep/curvature.cpp"
 type: "code"
-community: "Community 354"
-location: "L53"
+community: "Community 28"
+location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_354
+  - community/Community_28
 ---
 
 # basis()
@@ -14,32 +14,27 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch_test.cpp]] · [tests/patch_test.cpp:53](vscode://file/C:/Users/3agamawy/fieldgeom/tests/patch_test.cpp:53)
+in [[brepcurvature.cpp]] · [src/brep/curvature.cpp:19](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/curvature.cpp:19)
 
 ```cpp
-// The basis function number i of degree p, by its definition.
-double basis(const std::vector<double>& k, std::size_t i, std::uint32_t p, double t, double last) {
-  if (p == 0) {
-    return (k[i] <= t && t < k[i + 1]) || (t == last && k[i] < t && t == k[i + 1]) ? 1.0 : 0.0;
-  }
-  double out = 0.0;
-  if (k[i + p] > k[i]) {
-    out += (t - k[i]) / (k[i + p] - k[i]) * basis(k, i, p - 1, t, last);
-  }
-  if (k[i + p + 1] > k[i + 1]) {
-    out += (k[i + p + 1] - t) / (k[i + p + 1] - k[i + 1]) * basis(k, i + 1, p - 1, t, last);
-  }
-  return out;
+// Two directions of length 1, square to n and to each other.
+void basis(const Vec3& n, Vec3& a, Vec3& b) {
+  const Vec3 other =
+      std::abs(n.x) <= std::abs(n.y) && std::abs(n.x) <= std::abs(n.z)
+          ? Vec3{1.0, 0.0, 0.0}
+          : (std::abs(n.y) <= std::abs(n.z) ? Vec3{0.0, 1.0, 0.0} : Vec3{0.0, 0.0, 1.0});
+  a = cross(n, other);
+  a = a / norm(a);
+  b = cross(n, a);
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[basis()_1]] - `calls` [EXTRACTED]
-- [[by_definition()]] - `calls` [EXTRACTED]
-- [[patch_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_42]] - `references` [EXTRACTED]
-- [[uint32_t_66]] - `references` [EXTRACTED]
-- [[vector_92]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[brepcurvature.cpp]] - `contains` [EXTRACTED]
+- [[cross()_4]] - `calls` [INFERRED]
+- [[curvature()_1]] - `calls` [EXTRACTED]
+- [[norm()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_354
+#graphify/code #graphify/EXTRACTED #community/Community_28

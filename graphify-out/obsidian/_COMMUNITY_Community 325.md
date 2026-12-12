@@ -1,11 +1,11 @@
 ---
 type: community
-members: 22
+members: 20
 ---
 
 # Community 325
 
-**Members:** 22 nodes
+**Members:** 20 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,27 +14,25 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceSet_17]] - code
-- [[GpuEvaluatoruse()]] - code - src/api/gpu_evaluator.cpp
-- [[GpuUse_5]] - code
+- [[FaceSet_15]] - code
 - [[alone]] - code - src/api/gpu_evaluator.cpp
 - [[alone_at]] - code - src/api/gpu_evaluator.cpp
-- [[card_1]] - code - src/api/gpu_evaluator.cpp
+- [[card_2]] - code - src/api/gpu_evaluator.cpp
 - [[impl__1]] - code - src/api/gpu_evaluator.h
-- [[leaf_16]] - code - src/api/gpu_evaluator.cpp
+- [[leaf_13]] - code - src/api/gpu_evaluator.cpp
 - [[level_3]] - code - src/api/gpu_evaluator.cpp
 - [[limit_1]] - code - src/api/gpu_evaluator.cpp
-- [[mutex_8]] - code
-- [[mutex_14]] - code - src/api/gpu_evaluator.cpp
-- [[parts_5]] - code - src/api/gpu_evaluator.cpp
-- [[program_7]] - code - src/api/gpu_evaluator.cpp
+- [[mutex_9]] - code
+- [[mutex_15]] - code - src/api/gpu_evaluator.cpp
+- [[parts_4]] - code - src/api/gpu_evaluator.cpp
+- [[program_6]] - code - src/api/gpu_evaluator.cpp
 - [[reference_2]] - code - src/api/gpu_evaluator.cpp
 - [[shown_3]] - code - src/api/gpu_evaluator.cpp
 - [[slack_3]] - code - src/api/gpu_evaluator.cpp
-- [[threads_3]] - code - src/api/gpu_evaluator.cpp
-- [[uint32_t_63]] - code
+- [[threads_5]] - code - src/api/gpu_evaluator.cpp
+- [[uint32_t_69]] - code
 - [[unique_ptr_10]] - code
-- [[vector_85]] - code
+- [[vector_101]] - code
 - [[whole]] - code - src/api/gpu_evaluator.cpp
 
 ## Live Query (requires Dataview plugin)
@@ -45,16 +43,15 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 207]]
-- 2 edges to [[_COMMUNITY_Community 184]]
-- 1 edge to [[_COMMUNITY_Community 90]]
+- 3 edges to [[_COMMUNITY_Community 207]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 - 1 edge to [[_COMMUNITY_Community 44]]
-- 1 edge to [[_COMMUNITY_Community 30]]
+- 1 edge to [[_COMMUNITY_Community 352]]
+- 1 edge to [[_COMMUNITY_Community 279]]
 - 1 edge to [[_COMMUNITY_Community 211]]
 - 1 edge to [[_COMMUNITY_Community 69]]
-- 1 edge to [[_COMMUNITY_Community 149]]
+- 1 edge to [[_COMMUNITY_Community 294]]
+- 1 edge to [[_COMMUNITY_Community 200]]
 
 ## Top bridge nodes
-- [[impl__1]] - degree 30, connects to 7 communities
-- [[GpuEvaluatoruse()]] - degree 3, connects to 2 communities
-- [[GpuUse_5]] - degree 3, connects to 1 community
+- [[impl__1]] - degree 30, connects to 9 communities

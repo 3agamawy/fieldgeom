@@ -58,7 +58,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-open()]] - `calls` [EXTRACTED]
+- [[dot-open()_1]] - `calls` [EXTRACTED]
 - [[Driver]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

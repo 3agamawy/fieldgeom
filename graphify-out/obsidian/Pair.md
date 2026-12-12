@@ -30,9 +30,9 @@ struct Pair {
 - [[Program]] - `references` [EXTRACTED]
 - [[both()_1]] - `references` [EXTRACTED]
 - [[compare()_2]] - `references` [EXTRACTED]
-- [[leaf_18]] - `defines` [EXTRACTED]
-- [[shared_ptr_30]] - `references` [EXTRACTED]
-- [[solid_10]] - `defines` [EXTRACTED]
+- [[leaf_17]] - `defines` [EXTRACTED]
+- [[shared_ptr_40]] - `references` [EXTRACTED]
+- [[solid_13]] - `defines` [EXTRACTED]
 - [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
 - [[twin_3]] - `defines` [EXTRACTED]
 

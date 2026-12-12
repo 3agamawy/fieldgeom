@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/step/part21.h"
 type: "code"
 community: "Community 239"
-location: "L57"
+location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Value::Value` · in [[part21.h]] · [include/fieldgeom/step/part21.h:57](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:57)
+`fg::step::Value::Value` · in [[part21.h]] · [include/fieldgeom/step/part21.h:59](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:59)
 
 ```cpp
   Value() : ref(0) {}

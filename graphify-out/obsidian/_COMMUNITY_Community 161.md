@@ -1,11 +1,11 @@
 ---
 type: community
-members: 21
+members: 24
 ---
 
 # Community 161
 
-**Members:** 21 nodes
+**Members:** 24 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -24,17 +24,20 @@ Where its members come from:
 - [[EveryControlPointOfAFreeformFaceCounts]] - code
 - [[EveryNumberOfThePartCounts]] - code
 - [[ItHoldsForMostPartsWhoseNumbersWereRounded]] - code
-- [[Model_11]] - code
-- [[TEST()_9]] - code - tests/fingerprint_test.cpp
+- [[Model_8]] - code
+- [[TEST()_8]] - code - tests/fingerprint_test.cpp
 - [[TheEquationGivesTheDistancesOfTheEngine]] - code
 - [[TheEquationOfAFreeformPartGivesTheDistancesOfTheEngine]] - code
 - [[TheWayOfWritingDoesNotMatter]] - code
 - [[WhereASweptCurveIsWrittenDoesNotMatter]] - code
-- [[code_of()_1]] - code - tests/fingerprint_test.cpp
+- [[any()]] - code - tests/fingerprint_test.cpp
+- [[any_place()]] - code - tests/fingerprint_test.cpp
+- [[code_of()]] - code - tests/fingerprint_test.cpp
 - [[mirrored()]] - code - tests/fingerprint_test.cpp
 - [[model_of()]] - code - tests/fingerprint_test.cpp
+- [[mt19937_64]] - code
 - [[stretched()]] - code - tests/fingerprint_test.cpp
-- [[string_30]] - code
+- [[string_31]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -44,19 +47,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 225]]
+- 8 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 28]]
 - 2 edges to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 246]]
-- 1 edge to [[_COMMUNITY_Community 154]]
+- 1 edge to [[_COMMUNITY_Community 279]]
 - 1 edge to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 243]]
 - 1 edge to [[_COMMUNITY_Community 35]]
 - 1 edge to [[_COMMUNITY_Community 354]]
+- 1 edge to [[_COMMUNITY_Community 41]]
 
 ## Top bridge nodes
-- [[TEST()_9]] - degree 26, connects to 7 communities
+- [[TEST()_8]] - degree 26, connects to 6 communities
+- [[any_place()]] - degree 5, connects to 3 communities
 - [[model_of()]] - degree 6, connects to 2 communities
-- [[code_of()_1]] - degree 5, connects to 2 communities
+- [[code_of()]] - degree 5, connects to 2 communities
 - [[stretched()]] - degree 4, connects to 2 communities
-- [[mirrored()]] - degree 3, connects to 1 community

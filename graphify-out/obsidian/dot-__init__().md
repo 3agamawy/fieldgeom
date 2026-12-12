@@ -1,12 +1,12 @@
 ---
-source_file: "tools/express_attrs.py"
+source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 109"
-location: "L56"
+community: "Community 188"
+location: "L316"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_109
+  - community/Community_188
 ---
 
 # .__init__()
@@ -14,18 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[express_attrs.py]] · [tools/express_attrs.py:56](vscode://file/C:/Users/3agamawy/fieldgeom/tools/express_attrs.py:56)
+in [[__init__.py]] · [python/fieldgeom/__init__.py:316](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:316)
 
 ```python
-    def __init__(self, name):
-        self.name = name
-        self.supertypes = []
-        self.own = []        # (attribute name, optional flag, type text)
-        self.derived = []    # (supertype, attribute) redeclared as derived: written as "*"
+    def __init__(self, threads: int | None = None, gpu: bool = True):
+        why = c.create_string_buffer(_ROOM)
+        self._handle = _lib.fg_engine(threads or min(8, os.cpu_count() or 1), gpu, why, _ROOM)
+        if not self._handle:
+            raise Error(_said(why))
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Entity]] - `method` [EXTRACTED]
+- [[Engine_2]] - `method` [EXTRACTED]
+- [[_said()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_109
+#graphify/code #graphify/EXTRACTED #community/Community_188

@@ -1,12 +1,12 @@
 ---
-source_file: "python/fieldgeom/shapes.py"
+source_file: "include/fieldgeom/view/cells.h"
 type: "code"
-community: "Community 47"
-location: "L147"
+community: "Community 246"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_246
 ---
 
 # .box()
@@ -14,21 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shapes.py]] · [python/fieldgeom/shapes.py:147](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/shapes.py:147)
+`fg::view::SurfaceCells::box` · in [[cells.h]] · [include/fieldgeom/view/cells.h:65](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/cells.h:65)
 
-```python
-    def box(self, x, y, z, name="") -> Shape:
-        """Full sizes along x, y and z."""
-        return self.node("box", (), (x, y, z), name)
+```cpp
+  Box3 box(const Cell& c) const {
+    return {{c.i * size, c.j * size, c.k * size},
+            {(c.i + 1) * size, (c.j + 1) * size, (c.k + 1) * size}};
+  }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-node()_2]] - `calls` [EXTRACTED]
-- [[Design_2]] - `method` [EXTRACTED]
-- [[Full sizes along x, y and z.]] - `rationale_for` [EXTRACTED]
-- [[Shape_4]] - `references` [EXTRACTED]
-- [[build()_2]] - `calls` [INFERRED]
-- [[build()_3]] - `calls` [INFERRED]
+- [[Box3]] - `references` [EXTRACTED]
+- [[Cell_1]] - `references` [EXTRACTED]
+- [[SurfaceCells]] - `method` [EXTRACTED]
+- [[refill()_1]] - `calls` [INFERRED]
+- [[refill()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_246

@@ -17,10 +17,12 @@ tags:
 > [!quote] [[STEPS_23_24|docs/specs/STEPS_23_24.md]]
 > **Steps #23 and #24: draft pass marks**
 >
-> **Status: a draft, not confirmed.** The owner added both steps to Phase 1.5 on 2026-12-11
-> ([[ROADMAP|ROADMAP.md]]; `DECISIONS.md`, U47). Both are **Planned / Roadmap (Modelled, not yet
-> measured)**. Neither starts before Gate 1 is passed and the marks below are confirmed. The marks
-> get their numbers when they are confirmed.
+> **Status: taken over by [[specsPHASE_1_5|PHASE_1_5.md]].** The owner added both steps to Phase 1.5
+> on 2026-12-11 ([[ROADMAP|ROADMAP.md]]; `DECISIONS.md`, U47) and ordered them built the same
+> day (U51). The marks of this draft became marks 122 to 130 there, with the writer's choices for
+> the five open questions, and the results are in
+> [[reportsPHASE_1_5|reports/PHASE_1_5.md]]. This page is kept as the draft it was: what it
+> calls planned below was written before the steps were built.
 >
 > **Sign convention: NEGATIVE inside (union = min). Units: millimetres.**
 >
@@ -73,17 +75,15 @@ tags:
 > **#24. Edits of a recognised feature as field operations, with undo**
 >
 > **What it does.** On a `recognized` feature: a new radius or diameter, a new centre or axis, and
-> removal (a clean through hole is plugged, and a recognised pocket where that is unambiguous). The
-> imported solid stays one unchanged leaf of the field graph. A removal fills the feature, a new
 >
-> *… 49 more lines in the source.*
+> *… 51 more lines in the source.*
 
 Open in VS Code: [docs/specs/STEPS_23_24.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/STEPS_23_24.md:1)
 <!-- context:end -->
 
 ## Connections
-- [[23. Round features recognised on an imported part]] - `contains` [EXTRACTED]
-- [[24. Edits of a recognised feature as field operations, with undo]] - `contains` [EXTRACTED]
+- [[23. Round features recognised on an imported part_2]] - `contains` [EXTRACTED]
+- [[24. Edits of a recognised feature as field operations, with undo_2]] - `contains` [EXTRACTED]
 - [[Open with the owner, before either step starts]] - `contains` [EXTRACTED]
 - [[STEPS_23_24]] - `contains` [EXTRACTED]
 - [[What exists today]] - `contains` [EXTRACTED]

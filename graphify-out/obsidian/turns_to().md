@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 32"
-location: "L188"
+community: "Community 188"
+location: "L203"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_188
 ---
 
 # turns_to()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[__init__.py]] · [python/fieldgeom/__init__.py:188](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:188)
+in [[__init__.py]] · [python/fieldgeom/__init__.py:203](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:203)
 
 ```python
 def turns_to(axes) -> np.ndarray:
@@ -28,10 +28,10 @@ def turns_to(axes) -> np.ndarray:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_7]] - `calls` [EXTRACTED]
+- [[dot-__init__()_1]] - `calls` [EXTRACTED]
 - [[The quaternions that turn the tool's axis from +z to these directions.]] - `rationale_for` [EXTRACTED]
 - [[__init__.py]] - `contains` [EXTRACTED]
 - [[ndarray]] - `references` [EXTRACTED]
 - [[numpy]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_188

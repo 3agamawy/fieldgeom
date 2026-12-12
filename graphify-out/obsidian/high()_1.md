@@ -23,7 +23,7 @@ double high(const BSplineCurve& c) { return c.knots[c.points.size()]; }
 
 ## Connections
 - [[BSplineCurve]] - `references` [EXTRACTED]
-- [[TEST()_39]] - `calls` [EXTRACTED]
+- [[TEST()_46]] - `calls` [EXTRACTED]
 - [[by_definition()_1]] - `calls` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 

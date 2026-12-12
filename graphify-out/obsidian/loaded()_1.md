@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/data.ts"
 type: "code"
-community: "Community 248"
-location: "L182"
+community: "Community 240"
+location: "L283"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_248
+  - community/Community_240
 ---
 
 # loaded()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[data.ts]] · [apps/web/src/data.ts:182](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:182)
+in [[data.ts]] · [apps/web/src/data.ts:283](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:283)
 
 ```text
 // Follows a model while it loads. False: it was closed.
@@ -35,6 +35,6 @@ export async function loaded(model: number, report: (p: Progress) => void): Prom
 - [[App()]] - `calls` [EXTRACTED]
 - [[app.tsx]] - `imports` [EXTRACTED]
 - [[data.ts]] - `contains` [EXTRACTED]
-- [[pause()_1]] - `calls` [EXTRACTED]
+- [[pause()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_248
+#graphify/code #graphify/EXTRACTED #community/Community_240

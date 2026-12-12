@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/shapes.py"
 type: "code"
-community: "Community 47"
+community: "Community 377"
 location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_377
 ---
 
 # ._no_formula()
@@ -29,4 +29,4 @@ in [[shapes.py]] · [python/fieldgeom/shapes.py:70](vscode://file/C:/Users/3agam
 - [[Param_1]] - `method` [EXTRACTED]
 - [[ShapeError]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_377

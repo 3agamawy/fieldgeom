@@ -84,6 +84,7 @@ class FaceSet {
 
 ## Connections
 - [[dot-FaceSet()]] - `method` [EXTRACTED]
+- [[dot-Reader()_1]] - `references` [INFERRED]
 - [[dot-build()]] - `method` [EXTRACTED]
 - [[dot-build_with()]] - `method` [EXTRACTED]
 - [[dot-data()_1]] - `method` [EXTRACTED]
@@ -101,6 +102,7 @@ class FaceSet {
 - [[dot-solids()]] - `references` [INFERRED]
 - [[dot-unevaluated()]] - `method` [EXTRACTED]
 - [[Data_1]] - `references` [EXTRACTED]
+- [[Documentedit()]] - `references` [INFERRED]
 - [[FaceSetbuild_with()]] - `references` [INFERRED]
 - [[FaceSeteval()]] - `method` [EXTRACTED]
 - [[FaceSetface_gaps()]] - `method` [EXTRACTED]
@@ -118,6 +120,6 @@ class FaceSet {
 - [[passes()]] - `references` [INFERRED]
 - [[points_around()]] - `references` [INFERRED]
 - [[run()_8]] - `references` [INFERRED]
-- [[unique_ptr_4]] - `references` [EXTRACTED]
+- [[unique_ptr_3]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

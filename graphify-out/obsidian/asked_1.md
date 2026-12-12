@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/gpu/brick_engine.h"
+source_file: "include/fieldgeom/view/witness.h"
 type: "code"
-community: "Community 29"
-location: "L97"
+community: "Community 138"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_29
+  - community/Community_138
 ---
 
 # asked
@@ -14,15 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.h]] · [include/fieldgeom/gpu/brick_engine.h:97](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/gpu/brick_engine.h:97)
+in [[witness.h]] · [include/fieldgeom/view/witness.h:101](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/witness.h:101)
 
 ```cpp
-  std::size_t open = 0;   // poses with a ball that only the reference can answer
-  std::size_t asked = 0;  // those it was asked about, because they can change a score
+  std::vector<Cell> open;       // cells without a witness, sorted
+  double tolerance = 0.0;       // the one that was used
+  std::uint64_t asked = 0;      // points the field was asked about, the cells' included
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ScoreReport]] - `defines` [EXTRACTED]
+- [[WitnessCache]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_29
+#graphify/code #graphify/EXTRACTED #community/Community_138

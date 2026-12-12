@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/job.cpp"
 type: "code"
-community: "Community 309"
+community: "Community 211"
 location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_309
+  - community/Community_211
 ---
 
 # NullJobContext
@@ -27,8 +27,8 @@ class NullJobContext final : public JobContext {
 
 ## Connections
 - [[dot-cancelled()_4]] - `method` [EXTRACTED]
-- [[dot-report()_5]] - `method` [EXTRACTED]
+- [[dot-report()_7]] - `method` [EXTRACTED]
 - [[JobContext]] - `inherits` [EXTRACTED]
 - [[job.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_309
+#graphify/code #graphify/EXTRACTED #community/Community_211

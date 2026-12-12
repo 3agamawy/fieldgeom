@@ -70,7 +70,7 @@ bool Reader::frame(Inst placement, const Context& c, Frame3& out) {
 - [[dot-follow()]] - `calls` [EXTRACTED]
 - [[dot-follow_optional()]] - `calls` [EXTRACTED]
 - [[dot-is()]] - `calls` [EXTRACTED]
-- [[dot-label()]] - `calls` [EXTRACTED]
+- [[dot-label()_1]] - `calls` [EXTRACTED]
 - [[dot-point3()]] - `calls` [EXTRACTED]
 - [[dot-reported()]] - `calls` [EXTRACTED]
 - [[dot-unusable()]] - `calls` [EXTRACTED]

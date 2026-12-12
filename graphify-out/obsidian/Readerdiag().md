@@ -39,7 +39,7 @@ void Reader::diag(Severity s, std::string_view code, Inst i, std::string message
 - [[Reader]] - `method` [EXTRACTED]
 - [[Severity]] - `references` [EXTRACTED]
 - [[reader.cpp]] - `contains` [EXTRACTED]
-- [[string_105]] - `references` [EXTRACTED]
-- [[string_view_34]] - `references` [EXTRACTED]
+- [[string_127]] - `references` [EXTRACTED]
+- [[string_view_39]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_64

@@ -25,8 +25,10 @@ IVec3 start_of(const PieceCurve& c) {
 <!-- context:end -->
 
 ## Connections
+- [[dot-end_point()]] - `calls` [INFERRED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
+- [[apex_side()]] - `calls` [INFERRED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
 - [[divide()]] - `calls` [EXTRACTED]
 - [[nearest_on()_2]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/history.h"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 102"
-location: "L85"
+community: "Community 116"
+location: "L56"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_102
+  - graphify/INFERRED
+  - community/Community_116
 ---
 
 # .size()
@@ -14,17 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::History::size` · in [[history.h]] · [include/fieldgeom/graph/history.h:85](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:85)
+`fg::brep::PatchSurface::size` · in [[patch.h]] · [include/fieldgeom/brep/patch.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:56)
 
 ```cpp
-  std::size_t at() const { return at_; }                  // 0: the first shape
-  std::size_t size() const { return revisions_.size(); }  // revisions, the first included
+  int size() const { return (du + 1) * (dv + 1); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-size()_2]] - `calls` [EXTRACTED]
-- [[History]] - `method` [EXTRACTED]
-- [[size_t_1]] - `references` [EXTRACTED]
+- [[dot-leaves()]] - `calls` [EXTRACTED]
+- [[dot-patches()]] - `calls` [EXTRACTED]
+- [[PatchFacecut_into_leaves()]] - `calls` [INFERRED]
+- [[PatchFacefinish()]] - `calls` [INFERRED]
+- [[PatchFacegrow()]] - `calls` [INFERRED]
+- [[PatchSurface]] - `method` [EXTRACTED]
+- [[point_at()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/INFERRED #community/Community_116

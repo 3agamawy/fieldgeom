@@ -36,9 +36,9 @@ in [[shape.cpp]] · [src/graph/shape.cpp:260](vscode://file/C:/Users/3agamawy/fi
 - [[dot-read()_2]] - `calls` [EXTRACTED]
 - [[dot-scalars()]] - `calls` [EXTRACTED]
 - [[dot-small()]] - `calls` [EXTRACTED]
-- [[Reader_1]] - `method` [EXTRACTED]
-- [[string_37]] - `references` [EXTRACTED]
-- [[string_view_9]] - `references` [EXTRACTED]
-- [[uint32_t_27]] - `references` [EXTRACTED]
+- [[Reader_2]] - `method` [EXTRACTED]
+- [[string_40]] - `references` [EXTRACTED]
+- [[string_view_11]] - `references` [EXTRACTED]
+- [[uint32_t_30]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_18

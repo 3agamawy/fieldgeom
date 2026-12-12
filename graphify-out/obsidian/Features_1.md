@@ -1,11 +1,12 @@
 ---
-source_file: ""
+source_file: "apps/web/src/data.ts"
 type: "code"
-community: "Community 13"
+community: "Community 248"
+location: "L137"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_13
+  - community/Community_248
 ---
 
 # Features
@@ -13,10 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-A name the code uses that no scanned file defines (from outside the repository, or not resolved by graphify). The connections below show where it is used.
+in [[data.ts]] · [apps/web/src/data.ts:137](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:137)
+
+```text
+export interface Features {
+  file: string; parameters: Parameter[]; features: DeclaredFeature[]; datums: Datum[]; round?: RoundList;
+}
+```
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_4]] - `references` [EXTRACTED]
+- [[data.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_13
+#graphify/code #graphify/EXTRACTED #community/Community_248

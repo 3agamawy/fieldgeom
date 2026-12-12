@@ -2,10 +2,10 @@
 source_file: "apps/fg/probe.cpp"
 type: "code"
 community: "Community 130"
-location: "L233"
+location: "L261"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/Community_130
 ---
 
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:233](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:233)
+in [[probe.cpp]] · [apps/fg/probe.cpp:261](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:261)
 
 ```cpp
 int probe(const std::vector<std::string>& args, std::string& out, std::string& err) {
@@ -27,6 +27,7 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
   bool from_file = false;
   bool json = false;
   bool gpu = false;
+  bool bend = false;
   brep::OverlapCheck overlap = brep::OverlapCheck::All;
   std::vector<std::string> numbers;
   std::vector<std::string> sets;
@@ -35,6 +36,8 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
       json = true;
     } else if (args[i] == "--gpu") {
       gpu = true;
+    } else if (args[i] == "--curvature") {
+      bend = true;
     } else if (args[i] == "--overlap-check") {
       if (i + 1 == args.size() || !overlap_check(args[i + 1], overlap)) {
         return usage("--overlap-check takes all or freeform");
@@ -54,6 +57,7 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
     }
   }
   if (file.empty()) return usage("no file given");
+  if (bend && from_file) return usage("--curvature is for one point, not a points file");
   std::vector<Vec3> points;
   if (from_file) {
     if (!numbers.empty()) return usage("give a point or a points file, not both");
@@ -93,12 +97,8 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
     return 2;
   }
 
-  eval::EvalOptions options;
-  options.within_mm = gpu ? kGpuWithin : 0.0;
-  const auto job = engine->evaluate(scene, points, options);
-  const api::JobState evaluated = job->wait();
 ```
-*… 40 more lines: [apps/fg/probe.cpp:233-352](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:233)*
+*… 49 more lines: [apps/fg/probe.cpp:261-389](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:261)*
 <!-- context:end -->
 
 ## Connections
@@ -109,14 +109,14 @@ int probe(const std::vector<std::string>& args, std::string& out, std::string& e
 - [[Scene]] - `references` [INFERRED]
 - [[load_model()]] - `calls` [INFERRED]
 - [[number()_3]] - `calls` [EXTRACTED]
-- [[overlap_check_1]] - `calls` [INFERRED]
+- [[overlap_check]] - `calls` [INFERRED]
 - [[probe.cpp]] - `contains` [EXTRACTED]
 - [[read_points()]] - `calls` [EXTRACTED]
 - [[run()_4]] - `calls` [INFERRED]
 - [[sample_json()]] - `calls` [EXTRACTED]
-- [[string_16]] - `references` [EXTRACTED]
-- [[to_string()]] - `calls` [INFERRED]
-- [[vector_16]] - `references` [EXTRACTED]
+- [[string_15]] - `references` [EXTRACTED]
+- [[vector_14]] - `references` [EXTRACTED]
+- [[write_curvature()]] - `calls` [EXTRACTED]
 - [[write_text()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_130
+#graphify/code #graphify/EXTRACTED #community/Community_130

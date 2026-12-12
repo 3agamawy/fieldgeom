@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/__init__.py"
 type: "rationale"
-community: "Community 32"
-location: "L282"
+community: "Community 188"
+location: "L297"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_188
 ---
 
 # True where the tool is certainly more than `margin` away at every step.
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[__init__.py|python/fieldgeom/__init__.py]] · [python/fieldgeom/__init__.py:282-283](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:282)
+From [[__init__.py|python/fieldgeom/__init__.py]] · [python/fieldgeom/__init__.py:297-298](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:297)
 
 ```python
         """True where the tool is certainly more than `margin` away at every step."""
@@ -25,4 +25,4 @@ From [[__init__.py|python/fieldgeom/__init__.py]] · [python/fieldgeom/__init__.
 ## Connections
 - [[dot-clear()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_32
+#graphify/rationale #graphify/EXTRACTED #community/Community_188

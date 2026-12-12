@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 246"
+community: "Community 352"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_246
+  - community/Community_352
 ---
 
 # count_left()
@@ -63,8 +63,8 @@ void count_left(GpuUse::LeftBy& by, const brep::brick::Answer& a) {
 
 ## Connections
 - [[dot-eval()_1]] - `calls` [EXTRACTED]
-- [[Answer_6]] - `references` [EXTRACTED]
+- [[Answer_10]] - `references` [EXTRACTED]
 - [[LeftBy]] - `references` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_246
+#graphify/code #graphify/EXTRACTED #community/Community_352

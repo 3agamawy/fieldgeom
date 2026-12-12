@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/formula_edges.cpp"
+source_file: "src/compile/formula.cpp"
 type: "code"
-community: "Community 28"
-location: "L75"
+community: "Community 342"
+location: "L359"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_28
+  - community/Community_342
 ---
 
 # .add()
@@ -14,78 +14,56 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:75](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula_edges.cpp:75)
+in [[formula.cpp]] · [src/compile/formula.cpp:359](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:359)
 
 ```cpp
-  // ------------------------------------------------------------------------------- the faces
-  void add(std::uint32_t i) {
-    const f::Step& step = formula_.steps[i];
-    const Formula::Shape& s = formula_.shapes[i];
-    const Vec3 at{s.at[0], s.at[1], s.at[2]};
-    const Vec3 axis[3] = {{s.turn[0][0], s.turn[0][1], s.turn[0][2]},
-                          {s.turn[1][0], s.turn[1][1], s.turn[1][2]},
-                          {s.turn[2][0], s.turn[2][1], s.turn[2][2]}};
-    const auto put = [&](Surface::Kind kind, Vec3 c, Vec3 n, double r, double tube,
-                         std::uint32_t face) {
-      if (((step.open >> face) & 1U) == 0U || face >= 18U) {
-        surfaces_.push_back({kind, c, n, r, tube, i, face});
+  // Puts the steps of instruction `i` on the list, its negative with `flip`. `waiting`: how many
+  // values wait below it.
+  bool add(std::uint32_t i, bool flip, int waiting, int level) {
+    if (waiting >= f::kDepth || level > kMostLevels || out_.steps.size() > kMostSteps) {
+      why_ = out_.steps.size() > kMostSteps ? "it has too many shapes" : "it is nested too deeply";
+      return false;
+    }
+    while (program_.tape[i].op == Op::Neg) {
+      i = program_.tape[i].a;
+      flip = !flip;
+    }
+    const Instr& in = program_.tape[i];
+    switch (in.op) {
+      case Op::Leaf: {
+        leaf(shape_of(program_.leaves[in.a]), in.a, flip, f::kLoad);
+        return true;
       }
-    };
-    const double* k = s.k;
-    switch (s.kind) {
-      case 0: {
-        const Vec3 n = k[0] * axis[0] + k[1] * axis[1] + k[2] * axis[2];
-        put(Surface::kPlane, at + k[3] * n, n, 0.0, 0.0, 0);
-        break;
+      case Op::Offset: {
+        if (!add(in.a, flip, waiting, level + 1)) return false;
+        f::Step s{};
+        s.op = f::kOffset;
+        s.upright = 1;
+        s.k[0] = static_cast<float>(flip ? -in.c.mid() : in.c.mid());
+        s.k[1] = static_cast<float>(in.c.rad() + 2.0 * kU * std::fabs(in.c.mid()));
+        put(s);
+        return true;
       }
-      case 1:
-        put(Surface::kBall, at, axis[2], k[0], 0.0, 0);
-        break;
-      case 2:
-        for (std::uint32_t face = 0; face < 6; ++face) {
-          const Vec3 n = ((face & 1U) != 0U ? 1.0 : -1.0) * axis[face / 2U];
-          put(Surface::kPlane, at + k[face / 2U] * n, n, 0.0, 0.0, face);
-        }
-        break;
-      case 3:
-        put(Surface::kCylinder, at, axis[2], k[0], 0.0, 0);
-        put(Surface::kPlane, at - k[1] * axis[2], -1.0 * axis[2], 0.0, 0.0, 1);
-        put(Surface::kPlane, at + k[1] * axis[2], axis[2], 0.0, 0.0, 2);
-        break;
-      case 4:
-        put(Surface::kCylinder, at, axis[2], k[0], 0.0, 0);
-        put(Surface::kBall, at - k[1] * axis[2], axis[2], k[0], 0.0, 1);
-        put(Surface::kBall, at + k[1] * axis[2], axis[2], k[0], 0.0, 2);
-        break;
-      case 5: {
-        const double slope = (k[1] - k[0]) / (2.0 * k[2]);
-        if (std::fabs(slope) < kParallel) {
-          put(Surface::kCylinder, at, axis[2], k[0], 0.0, 0);
-        } else {
-          const Vec3 tip = at + (-k[2] - k[0] / slope) * axis[2];
-          put(Surface::kCone, tip, (slope > 0.0 ? 1.0 : -1.0) * axis[2], std::fabs(slope), 0.0, 0);
-          if (k[0] <= 0.0 || k[1] <= 0.0) point(tip, (slope > 0.0 ? 1.0 : -1.0) * axis[2], i);
-        }
-        if (k[0] > 0.0) put(Surface::kPlane, at - k[2] * axis[2], -1.0 * axis[2], 0.0, 0.0, 1);
-        if (k[1] > 0.0) put(Surface::kPlane, at + k[2] * axis[2], axis[2], 0.0, 0.0, 2);
-        break;
-      }
-      case 6:
-        put(Surface::kRing, at, axis[2], k[0], k[1], 0);
-        break;
+      case Op::Min:
+      case Op::Max:
+        return join(i, flip, waiting, level);
       default:
-        plate(i, step, s, at, axis);
-        break;
+        why_ = "it has a step that is not known here";
+        return false;
     }
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-plate()]] - `calls` [EXTRACTED]
-- [[dot-point()]] - `calls` [EXTRACTED]
-- [[dot-run()_7]] - `calls` [EXTRACTED]
-- [[Finder]] - `method` [EXTRACTED]
-- [[uint32_t_56]] - `references` [EXTRACTED]
+- [[dot-add()_10]] - `calls` [EXTRACTED]
+- [[dot-join()_1]] - `calls` [EXTRACTED]
+- [[dot-leaf()_2]] - `calls` [EXTRACTED]
+- [[dot-mid()_1]] - `calls` [INFERRED]
+- [[dot-put()_1]] - `calls` [EXTRACTED]
+- [[dot-rad()]] - `calls` [INFERRED]
+- [[Maker]] - `method` [EXTRACTED]
+- [[shape_of()_2]] - `calls` [EXTRACTED]
+- [[uint32_t_74]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_28
+#graphify/code #graphify/EXTRACTED #community/Community_342

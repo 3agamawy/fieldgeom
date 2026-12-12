@@ -30,7 +30,7 @@ tags:
 
 ## Connections
 - [[Anchors]] - `references` [EXTRACTED]
-- [[Corners]] - `method` [EXTRACTED]
+- [[Corners_1]] - `method` [EXTRACTED]
 - [[FG_HD]] - `references` [EXTRACTED]
 - [[norm()]] - `calls` [EXTRACTED]
 

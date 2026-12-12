@@ -24,13 +24,13 @@ struct Spot {
 <!-- context:end -->
 
 ## Connections
-- [[at_25]] - `defines` [EXTRACTED]
+- [[at_23]] - `defines` [EXTRACTED]
 - [[float3]] - `references` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
 - [[u_5]] - `defines` [EXTRACTED]
 - [[uu_2]] - `defines` [EXTRACTED]
 - [[uv_3]] - `defines` [EXTRACTED]
-- [[v_8]] - `defines` [EXTRACTED]
+- [[v_9]] - `defines` [EXTRACTED]
 - [[vv_2]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_329

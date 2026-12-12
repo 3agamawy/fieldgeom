@@ -1,12 +1,12 @@
 ---
 source_file: "docs/archive/PROJECT_BRIEF_v1.md"
 type: "concept"
-community: "Community 36"
+community: "Community 73"
 location: "L46"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_36
+  - community/Community_73
 ---
 
 # Milestones M0 to M7
@@ -34,4 +34,4 @@ Open in VS Code: [docs/archive/PROJECT_BRIEF_v1.md:46](vscode://file/C:/Users/3a
 - [[Phase 3 deeper engine_1]] - `conceptually_related_to` [INFERRED]
 - [[archivePROJECT_BRIEF_v1]] - `references` [EXTRACTED]
 
-#graphify/concept #graphify/INFERRED #community/Community_36
+#graphify/concept #graphify/INFERRED #community/Community_73

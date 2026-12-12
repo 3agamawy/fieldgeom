@@ -2,7 +2,7 @@
 source_file: "apps/fg/probe.cpp"
 type: "code"
 community: "Community 206"
-location: "L102"
+location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[probe.cpp]] · [apps/fg/probe.cpp:102](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:102)
+in [[probe.cpp]] · [apps/fg/probe.cpp:106](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/probe.cpp:106)
 
 ```cpp
   api::PatchInfo info;

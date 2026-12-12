@@ -14,14 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.4 Sign
-> **Checks at import.** A shell is accepted as closed and oriented when every edge is used exactly
-> twice, once in each direction. The Euler characteristic is computed and reported. Whether the
-> normals point outward is checked by evaluating the sign at a point outside the bounding box. An
-> outer shell that turns out to be inside out is reported and read as the bounded solid. Void shells
-> of a solid with cavities are expected to face the other way.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.3 Is a surface point inside the face?
+> - **Sphere and torus: the known places** come from the boundary point nearest to a probe. The
+>   probe is on the left or the right of the edge there, and that says inside or outside. On a torus
+>   this is used only closer to the boundary than 0.9 of the smaller of the tube's radius and the
+>   hole's, where a ball touches the torus in one place only. (My own argument.) The probes on a
+>   torus are twelve fixed places and a short step to either side of the middle of every edge, so
+>   that a small patch is found wherever it lies.
+> - **Torus: any boundary.** When the face is no rectangle in the two angles, three rings are used:
+>   circles round the axis at three fixed tube angles. A point is carried along its tube circle to a
+>   ring and along the ring to a known place, and its side changes with every crossing on the way.
 
-Open in VS Code: [docs/ARCHITECTURE.md:474](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:474)
+Open in VS Code: [docs/ARCHITECTURE.md:424](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:424)
 <!-- context:end -->
 
 ## Connections

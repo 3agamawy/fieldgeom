@@ -2,7 +2,7 @@
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
 community: "Community 252"
-location: "L175"
+location: "L241"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,11 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:175](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:175)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:241](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:241)
 
 ```text
-  const draw = async () => {
-    const d = drawingOf(model);
+  const draw = async (on: number) => {
+    const d = drawingOf(model, on);
     d.watch = setDrawing;
     // The triangles so far, while the drawing goes on.
     d.show = (r) => {
@@ -31,7 +31,7 @@ in [[workspace.tsx]] · [apps/web/src/workspace.tsx:175](vscode://file/C:/Users/
     if (!d.done) setDrawing(d.progress);
     try {
       const r = await d.solid;
-      if (r && port.current) {
+      if (r && port.current && drawings.get(model) === d) {
         port.current.setSolid(r);
         setSolid(r);
         setTimes(timings.mark(model, 'solid', d.done!));
@@ -40,7 +40,7 @@ in [[workspace.tsx]] · [apps/web/src/workspace.tsx:175](vscode://file/C:/Users/
     } catch (e) {
       if (port.current && !d.stop.signal.aborted) wrong(e);
     } finally {
-      if (port.current) setDrawing(null);
+      if (port.current && (drawings.get(model) ?? d) === d) setDrawing(null);
     }
   };
 ```

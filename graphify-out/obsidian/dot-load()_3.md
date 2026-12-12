@@ -38,7 +38,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-keep()_2]] - `calls` [EXTRACTED]
+- [[dot-keep()_3]] - `calls` [EXTRACTED]
 - [[dot-patches()_1]] - `calls` [EXTRACTED]
 - [[dot-put()_5]] - `calls` [INFERRED]
 - [[dot-ready()]] - `calls` [EXTRACTED]

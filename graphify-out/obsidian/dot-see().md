@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/elements.h"
 type: "code"
-community: "Community 246"
+community: "Community 28"
 location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_246
+  - community/Community_28
 ---
 
 # .see()
@@ -75,7 +75,7 @@ Seen Elements::see(std::uint32_t index, const Vec3& from) const {
     }
     if (axes > 1) radius = grow;
   } else {
-    const double rho = std::hypot(p.x, p.y);
+    const double rho = hypot2(p.x, p.y);
     const double cx = rho > 0.0 ? p.x / rho : 1.0;
     const double cy = rho > 0.0 ? p.y / rho : 0.0;
     double r = 0.0;
@@ -98,7 +98,7 @@ Seen Elements::see(std::uint32_t index, const Vec3& from) const {
       double dz = p.z - e.v[1];
       if (e.side[0] * dr < 0.0) dr = 0.0;
       if (e.side[1] * dz < 0.0) dz = 0.0;
-      const double l = std::hypot(dr, dz);
+      const double l = hypot2(dr, dz);
       nr = l > 0.0 ? dr / l : e.side[1] != 0 ? 0.0 : 1.0;
       nz = l > 0.0 ? dz / l : e.side[1];
       r = e.v[0] + e.v[2] * nr;
@@ -110,11 +110,14 @@ Seen Elements::see(std::uint32_t index, const Vec3& from) const {
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
 - [[Elements]] - `method` [EXTRACTED]
-- [[Seen_3]] - `references` [EXTRACTED]
+- [[Seen_4]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[at()_2]] - `calls` [EXTRACTED]
+- [[dot()_5]] - `calls` [INFERRED]
 - [[elements.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_39]] - `references` [EXTRACTED]
-- [[unit()_4]] - `calls` [EXTRACTED]
+- [[hypot2()]] - `calls` [INFERRED]
+- [[norm()_2]] - `calls` [INFERRED]
+- [[uint32_t_40]] - `references` [EXTRACTED]
+- [[unit()_7]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_246
+#graphify/code #graphify/EXTRACTED #community/Community_28

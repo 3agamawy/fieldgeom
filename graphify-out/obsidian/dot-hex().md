@@ -2,7 +2,7 @@
 source_file: "tests/surface_golden_test.cpp"
 type: "code"
 community: "Community 196"
-location: "L33"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface_golden_test.cpp]] · [tests/surface_golden_test.cpp:33](vscode://file/C:/Users/3agamawy/fieldgeom/tests/surface_golden_test.cpp:33)
+in [[surface_golden_test.cpp]] · [tests/surface_golden_test.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/tests/surface_golden_test.cpp:35)
 
 ```cpp
   std::string hex() { return fg::to_hex(sha_.finish()); }
@@ -24,6 +24,6 @@ in [[surface_golden_test.cpp]] · [tests/surface_golden_test.cpp:33](vscode://fi
 ## Connections
 - [[Hasher]] - `method` [EXTRACTED]
 - [[Sha256]] - `references` [INFERRED]
-- [[string_46]] - `references` [EXTRACTED]
+- [[string_123]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_196

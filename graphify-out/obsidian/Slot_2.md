@@ -31,7 +31,7 @@ struct Slot {
 ## Connections
 - [[Interval]] - `references` [EXTRACTED]
 - [[Scratch]] - `references` [EXTRACTED]
-- [[f_3]] - `defines` [EXTRACTED]
+- [[f_4]] - `defines` [EXTRACTED]
 - [[farther()]] - `references` [EXTRACTED]
 - [[flipped_1]] - `defines` [EXTRACTED]
 - [[lower_ok_3]] - `defines` [EXTRACTED]
@@ -42,7 +42,7 @@ struct Slot {
 - [[reference.cpp]] - `contains` [EXTRACTED]
 - [[run()_6]] - `references` [EXTRACTED]
 - [[took_b]] - `defines` [EXTRACTED]
-- [[uint32_t_70]] - `references` [EXTRACTED]
+- [[uint32_t_93]] - `references` [EXTRACTED]
 - [[upper_ok_3]] - `defines` [EXTRACTED]
 - [[winner]] - `defines` [EXTRACTED]
 

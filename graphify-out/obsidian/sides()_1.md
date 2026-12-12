@@ -103,7 +103,7 @@ void sides(Exec& run, const Plan& plan, const View& view, Tree<Exec>& tree) {
 ## Connections
 - [[Plan]] - `references` [EXTRACTED]
 - [[Tree]] - `references` [EXTRACTED]
-- [[View_16]] - `references` [EXTRACTED]
+- [[View_17]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[build_all()]] - `calls` [EXTRACTED]
 - [[evaluate()_5]] - `calls` [INFERRED]

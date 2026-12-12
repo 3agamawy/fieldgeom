@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine.cu"
+source_file: "include/fieldgeom/prim/formula.h"
 type: "code"
-community: "Community 89"
-location: "L71"
+community: "Community 163"
+location: "L437"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_89
+  - community/Community_163
 ---
 
 # step
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:71](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:71)
+in [[primformula.h]] · [include/fieldgeom/prim/formula.h:437](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:437)
 
-```text
-  std::size_t step = 0;
+```cpp
+  std::uint32_t step;  // the one that decides
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Driver]] - `defines` [EXTRACTED]
+- [[Slot]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_89
+#graphify/code #graphify/EXTRACTED #community/Community_163

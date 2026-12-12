@@ -26,6 +26,7 @@ struct FeatureId {
 <!-- context:end -->
 
 ## Connections
+- [[EditedRound]] - `references` [EXTRACTED]
 - [[FaceRef]] - `references` [EXTRACTED]
 - [[Feature]] - `references` [EXTRACTED]
 - [[Featuresfind()]] - `references` [EXTRACTED]
@@ -35,7 +36,7 @@ struct FeatureId {
 - [[Status]] - `references` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
 - [[feature_text()]] - `references` [EXTRACTED]
-- [[uint64_t_37]] - `references` [EXTRACTED]
+- [[uint64_t_50]] - `references` [EXTRACTED]
 - [[v_13]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_45

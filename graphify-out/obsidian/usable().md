@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/tessellate.cpp"
+source_file: "src/view/witness.cpp"
 type: "code"
-community: "Community 55"
-location: "L15"
+community: "Community 14"
+location: "L326"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_55
+  - community/Community_14
 ---
 
 # usable()
@@ -14,25 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[tessellate.cpp]] · [src/brep/tessellate.cpp:15](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp:15)
+in [[witness.cpp]] · [src/view/witness.cpp:326](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/witness.cpp:326)
 
 ```cpp
-bool usable(const BSplineCurve& c) {
-  return c.degree >= 1 && c.degree <= kMaxDegree && c.points.size() > c.degree &&
-         c.knots.size() == c.points.size() + c.degree + 1 &&
-         (c.weights.empty() || c.weights.size() == c.points.size());
+bool usable(const eval::Sample& s) {
+  return s.status != eval::Status::Unknown && std::isfinite(s.value) && norm(s.gradient) > 0.5;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[BSplineCurve]] - `references` [EXTRACTED]
-- [[edge_polyline()]] - `calls` [EXTRACTED]
-- [[is_closed()]] - `calls` [EXTRACTED]
-- [[parameter_of()_1]] - `calls` [EXTRACTED]
-- [[point_at()_3]] - `calls` [EXTRACTED]
-- [[point_on()]] - `calls` [EXTRACTED]
-- [[steps_along()]] - `calls` [EXTRACTED]
-- [[tessellate.cpp]] - `contains` [EXTRACTED]
+- [[Sample_8]] - `references` [EXTRACTED]
+- [[find_ends()]] - `calls` [EXTRACTED]
+- [[norm()_2]] - `calls` [INFERRED]
+- [[witness.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_55
+#graphify/code #graphify/EXTRACTED #community/Community_14

@@ -75,7 +75,7 @@ FG_HD NearT<R> near_to(const CurveT<R>& k, const P<R>& n, const P<R>& p) {
 
 ## Connections
 - [[dot-is_open()]] - `calls` [INFERRED]
-- [[dot-operator()()_6]] - `calls` [INFERRED]
+- [[dot-operator()()_7]] - `calls` [INFERRED]
 - [[dot-use_stays()]] - `calls` [INFERRED]
 - [[dot-vote_stays()]] - `calls` [INFERRED]
 - [[CurveT]] - `references` [EXTRACTED]

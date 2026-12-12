@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/elements.cpp"
 type: "code"
-community: "Community 185"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_185
+  - community/Community_225
 ---
 
 # elements.cpp
@@ -18,6 +18,7 @@ File [src/mesh/elements.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/
 
 Recent commits:
 
+- 2026-12-11 · `0749edafe` · Linux: the build runs on GitHub and passes, with the engine's own length of (x, y)
 - 2026-12-06 · `fb17f2e1c` · mesh: the surface of a field as triangles, checked against the field
 
 > [!abstract]- Full source (247 lines)
@@ -138,7 +139,7 @@ Recent commits:
 >       const double r1 = k[0];
 >       const double r2 = cone ? k[1] : k[0];
 >       const double h = cone ? k[2] : k[1];
->       const double l = std::hypot(2.0 * h, r2 - r1);
+>       const double l = hypot2(2.0 * h, r2 - r1);
 >       segment(r1, -h, r2, h, 2.0 * h / l, (r1 - r2) / l);
 >       if (r1 > 0.0) segment(0.0, -h, r1, -h, 0.0, -1.0);
 >       if (r2 > 0.0) segment(0.0, h, r2, h, 0.0, 1.0);
@@ -218,7 +219,7 @@ Recent commits:
 >     }
 >     if (axes > 1) radius = grow;
 >   } else {
->     const double rho = std::hypot(p.x, p.y);
+>     const double rho = hypot2(p.x, p.y);
 >     const double cx = rho > 0.0 ? p.x / rho : 1.0;
 >     const double cy = rho > 0.0 ? p.y / rho : 0.0;
 >     double r = 0.0;
@@ -241,7 +242,7 @@ Recent commits:
 >       double dz = p.z - e.v[1];
 >       if (e.side[0] * dr < 0.0) dr = 0.0;
 >       if (e.side[1] * dz < 0.0) dz = 0.0;
->       const double l = std::hypot(dr, dz);
+>       const double l = hypot2(dr, dz);
 >       nr = l > 0.0 ? dr / l : e.side[1] != 0 ? 0.0 : 1.0;
 >       nz = l > 0.0 ? dz / l : e.side[1];
 >       r = e.v[0] + e.v[2] * nr;
@@ -281,7 +282,7 @@ Recent commits:
 - [[cmath]] - `imports` [EXTRACTED]
 - [[elements.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[unit()_4]] - `contains` [EXTRACTED]
+- [[unit()_7]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_185
+#graphify/code #graphify/EXTRACTED #community/Community_225

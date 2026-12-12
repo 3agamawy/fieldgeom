@@ -2,7 +2,7 @@
 source_file: "python/native.cpp"
 type: "code"
 community: "Community 85"
-location: "L48"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[native.cpp]] · [python/native.cpp:48](vscode://file/C:/Users/3agamawy/fieldgeom/python/native.cpp:48)
+in [[native.cpp]] · [python/native.cpp:49](vscode://file/C:/Users/3agamawy/fieldgeom/python/native.cpp:49)
 
 ```cpp
 // No exception may leave a C function.
@@ -39,6 +39,7 @@ Out guarded(const Text& why, Out failed, const Work& work) {
 - [[fg_engine()]] - `calls` [EXTRACTED]
 - [[fg_load()]] - `calls` [EXTRACTED]
 - [[fg_motions()]] - `calls` [EXTRACTED]
+- [[fg_round_features()]] - `calls` [EXTRACTED]
 - [[fg_scene_about()]] - `calls` [EXTRACTED]
 - [[fg_simulate()]] - `calls` [EXTRACTED]
 - [[fg_tool()]] - `calls` [EXTRACTED]

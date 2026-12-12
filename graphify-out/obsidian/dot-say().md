@@ -2,7 +2,7 @@
 source_file: "python/native.cpp"
 type: "code"
 community: "Community 85"
-location: "L38"
+location: "L39"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[native.cpp]] · [python/native.cpp:38](vscode://file/C:/Users/3agamawy/fieldgeom/python/native.cpp:38)
+in [[native.cpp]] · [python/native.cpp:39](vscode://file/C:/Users/3agamawy/fieldgeom/python/native.cpp:39)
 
 ```cpp
   void say(std::string_view what) const {
@@ -28,6 +28,6 @@ in [[native.cpp]] · [python/native.cpp:38](vscode://file/C:/Users/3agamawy/fiel
 
 ## Connections
 - [[Text]] - `method` [EXTRACTED]
-- [[string_view_39]] - `references` [EXTRACTED]
+- [[string_view_43]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_85

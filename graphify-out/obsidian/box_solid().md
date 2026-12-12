@@ -70,6 +70,7 @@ def box_solid(name, lo, hi):
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[open_shell()]] - `calls` [EXTRACTED]
 - [[overlapping_boxes_solid()]] - `calls` [EXTRACTED]
+- [[plate_features_solid()]] - `calls` [EXTRACTED]
 - [[write_assembly()]] - `calls` [EXTRACTED]
 - [[write_parts()]] - `calls` [EXTRACTED]
 

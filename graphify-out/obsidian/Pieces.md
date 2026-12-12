@@ -30,23 +30,19 @@ struct Pieces {
 <!-- context:end -->
 
 ## Connections
-- [[dot-PatchExport()]] - `references` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
-- [[Filler]] - `references` [EXTRACTED]
 - [[PartOfFace]] - `references` [EXTRACTED]
-- [[PatchExport]] - `references` [EXTRACTED]
-- [[Piece_7]] - `references` [EXTRACTED]
+- [[Piece_10]] - `references` [EXTRACTED]
 - [[PieceNode]] - `references` [EXTRACTED]
 - [[TrimNode]] - `references` [EXTRACTED]
 - [[TrimSide]] - `references` [EXTRACTED]
-- [[all_2]] - `defines` [EXTRACTED]
-- [[cut_into_pieces()]] - `references` [EXTRACTED]
-- [[nodes_2]] - `defines` [EXTRACTED]
+- [[all_1]] - `defines` [EXTRACTED]
+- [[nodes_3]] - `defines` [EXTRACTED]
 - [[parts_3]] - `defines` [EXTRACTED]
 - [[patch_pieces.h]] - `contains` [EXTRACTED]
 - [[rest_3]] - `defines` [EXTRACTED]
-- [[sides_1]] - `defines` [EXTRACTED]
+- [[sides_2]] - `defines` [EXTRACTED]
 - [[tree_2]] - `defines` [EXTRACTED]
-- [[vector_68]] - `references` [EXTRACTED]
+- [[vector_81]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_260

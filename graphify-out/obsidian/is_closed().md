@@ -34,6 +34,6 @@ bool is_closed(const BSplineCurve& c) noexcept {
 - [[low()_1]] - `calls` [EXTRACTED]
 - [[point_at()_3]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
-- [[usable()]] - `calls` [EXTRACTED]
+- [[usable()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_55

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/mesh/surface.h"
+source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 121"
-location: "L75"
+community: "Community 116"
+location: "L52"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_121
+  - community/Community_116
 ---
 
 # open
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.h]] · [include/fieldgeom/mesh/surface.h:75](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h:75)
+in [[patch.h]] · [include/fieldgeom/brep/patch.h:52](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:52)
 
 ```cpp
-  std::uint64_t open = 0;  // places left out because the side of a point is not known
+  // Ends that are only there because a surface without an end was cut off: at the first and last u
+  // and v, as bits 0 to 3. A face that reaches one of them is not bounded.
+  std::uint8_t open = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Surface_2]] - `defines` [EXTRACTED]
+- [[PatchSurface]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_121
+#graphify/code #graphify/EXTRACTED #community/Community_116

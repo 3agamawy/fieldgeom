@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bricks.h"
+source_file: "include/fieldgeom/view/cells.h"
 type: "code"
-community: "Community 44"
-location: "L52"
+community: "Community 246"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_44
+  - community/Community_246
 ---
 
 # cells
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks.h]] · [include/fieldgeom/brep/bricks.h:52](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bricks.h:52)
+in [[cells.h]] · [include/fieldgeom/view/cells.h:56](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/cells.h:56)
 
 ```cpp
-  std::vector<brick::Cell> cells;
+  double size = 0.0;               // the side of a cell, mm
+  std::uint32_t levels = 0;        // the search started from cells 2^levels cells wide
+  std::vector<Cell> cells;         // sorted. The surface passes through no cell that is not here
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Bricks]] - `defines` [EXTRACTED]
+- [[SurfaceCells]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_44
+#graphify/code #graphify/EXTRACTED #community/Community_246

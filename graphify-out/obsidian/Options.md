@@ -33,11 +33,11 @@ struct Options {
 - [[filter]] - `defines` [EXTRACTED]
 - [[harness.h]] - `contains` [EXTRACTED]
 - [[is_selected()]] - `references` [EXTRACTED]
-- [[list_2]] - `defines` [EXTRACTED]
+- [[list_3]] - `defines` [EXTRACTED]
 - [[out_path]] - `defines` [EXTRACTED]
 - [[repetitions]] - `defines` [EXTRACTED]
 - [[run_benchmarks()]] - `references` [EXTRACTED]
-- [[string_82]] - `references` [EXTRACTED]
+- [[string_88]] - `references` [EXTRACTED]
 - [[to_json()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_266

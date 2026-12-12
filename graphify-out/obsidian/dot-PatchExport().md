@@ -27,7 +27,7 @@ tags:
 - [[dot-values()]] - `calls` [EXTRACTED]
 - [[PatchExport]] - `method` [EXTRACTED]
 - [[PatchFace]] - `references` [EXTRACTED]
-- [[Pieces]] - `references` [EXTRACTED]
+- [[Pieces_10]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[cut_into_pieces()]] - `calls` [EXTRACTED]
 

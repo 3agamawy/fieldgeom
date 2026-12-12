@@ -29,6 +29,6 @@ struct Root {
 - [[kernel.h]] - `contains` [EXTRACTED]
 - [[roots()]] - `references` [EXTRACTED]
 - [[simple]] - `defines` [EXTRACTED]
-- [[x_18]] - `defines` [EXTRACTED]
+- [[x_20]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_322

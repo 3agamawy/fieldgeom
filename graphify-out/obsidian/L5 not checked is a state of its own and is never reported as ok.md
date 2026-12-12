@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | L4 | **A face is looked at by sampling the field** (`feature/check.h`): 20,000 seeded points per primitive (4,000 per imported solid) are put on the surface of its leaf, and the whole shape is evaluated there. A point shows when the field is zero within 1e-9 mm and the answer names that face. A round face is cut into 72 sectors of 5 degrees | There is no B-rep to look a face up in, and this uses …
 
-Open in VS Code: [docs/DECISIONS.md:212](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:212)
+Open in VS Code: [docs/DECISIONS.md:219](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:219)
 <!-- context:end -->
 
 ## Connections

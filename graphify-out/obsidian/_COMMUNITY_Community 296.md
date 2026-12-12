@@ -15,14 +15,14 @@ Where its members come from:
 
 ## Members
 - [[Answer]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[bound_1]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[bound_3]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[face_23]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[gx]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[gy]] - code - include/fieldgeom/brep/brick_kernel.h
 - [[gz]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[solid_8]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[state_7]] - code - include/fieldgeom/brep/brick_kernel.h
-- [[value_6]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[solid_9]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[state_11]] - code - include/fieldgeom/brep/brick_kernel.h
+- [[value_8]] - code - include/fieldgeom/brep/brick_kernel.h
 
 ## Live Query (requires Dataview plugin)
 

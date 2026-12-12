@@ -51,7 +51,7 @@ std::unique_ptr<Case> make_case(const std::string& file, bool rewrite) {
 - [[curve_edges_test.cpp]] - `contains` [EXTRACTED]
 - [[face_cloud()]] - `calls` [INFERRED]
 - [[import_step()]] - `calls` [INFERRED]
-- [[string_86]] - `references` [EXTRACTED]
+- [[string_96]] - `references` [EXTRACTED]
 - [[twin_of()]] - `calls` [INFERRED]
 - [[unique_ptr_12]] - `references` [EXTRACTED]
 

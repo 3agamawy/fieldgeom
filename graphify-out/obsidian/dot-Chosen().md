@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 88"
-location: "L142"
+community: "Community 99"
+location: "L143"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_88
+  - community/Community_99
 ---
 
 # .Chosen()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:142](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:142)
+in [[engine.cpp]] · [src/api/engine.cpp:143](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:143)
 
 ```cpp
   Chosen(GpuKeeper* keeper, const char* without, const std::shared_ptr<const Scene>& scene, Way way,
@@ -40,10 +40,10 @@ in [[engine.cpp]] · [src/api/engine.cpp:142](vscode://file/C:/Users/3agamawy/fi
 - [[dot-get()_3]] - `calls` [INFERRED]
 - [[Chosen]] - `method` [EXTRACTED]
 - [[GpuKeeper_2]] - `references` [EXTRACTED]
-- [[GpuUse_6]] - `references` [EXTRACTED]
-- [[Scene_28]] - `references` [EXTRACTED]
+- [[GpuUse_7]] - `references` [EXTRACTED]
+- [[Scene_40]] - `references` [EXTRACTED]
 - [[Way]] - `references` [EXTRACTED]
-- [[shared_ptr_37]] - `references` [EXTRACTED]
-- [[use_6]] - `calls` [EXTRACTED]
+- [[shared_ptr_52]] - `references` [EXTRACTED]
+- [[use_9]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_88
+#graphify/code #graphify/EXTRACTED #community/Community_99

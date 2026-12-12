@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/formula.cpp"
+source_file: "tests/shape_fingerprint_test.cpp"
 type: "code"
-community: "Community 25"
-location: "L153"
+community: "Community 254"
+location: "L115"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_25
+  - community/Community_254
 ---
 
 # .at()
@@ -14,25 +14,21 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula.cpp]] · [src/compile/formula.cpp:153](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula.cpp:153)
+in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:115](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:115)
 
 ```cpp
-  // Where the origin of s is in the frame of `in`, against (x, y, z).
-  static bool at(const Shape& in, const Shape& s, double x, double y, double z, double size) {
-    for (int j = 0; j < 3; ++j) {
-      const double want = in.at[j] + x * in.turn[0][j] + y * in.turn[1][j] + z * in.turn[2][j];
-      if (std::fabs(s.at[j] - want) > kSame * size) return false;
-    }
-    return true;
+  double at(Vec3 p) {
+    p_ = p;
+    i_ = 0;
+    const double v = sum();
+    EXPECT_EQ(i_, text_.size()) << text_.substr(i_, 40);
+    return v;
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-crossed()]] - `calls` [EXTRACTED]
-- [[dot-find_one()]] - `calls` [EXTRACTED]
-- [[dot-rounded()]] - `calls` [EXTRACTED]
-- [[Plates]] - `method` [EXTRACTED]
-- [[Shape_16]] - `references` [EXTRACTED]
+- [[Formula_1]] - `method` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_25
+#graphify/code #graphify/EXTRACTED #community/Community_254

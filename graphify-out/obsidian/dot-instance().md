@@ -24,16 +24,17 @@ tags:
 ## Connections
 - [[dot-key()_2]] - `calls` [INFERRED]
 - [[dot-parent_b()]] - `calls` [EXTRACTED]
+- [[dot-record()]] - `calls` [INFERRED]
 - [[dot-write()_2]] - `calls` [INFERRED]
 - [[PatchId]] - `method` [EXTRACTED]
 - [[PatchTableindex()]] - `calls` [INFERRED]
 - [[compare()_3]] - `calls` [INFERRED]
 - [[describe()_3]] - `calls` [INFERRED]
 - [[design_face_json()]] - `calls` [INFERRED]
-- [[key()]] - `calls` [INFERRED]
+- [[key()_1]] - `calls` [INFERRED]
 - [[patch_json()]] - `calls` [INFERRED]
 - [[put_face()]] - `calls` [INFERRED]
 - [[to_model()]] - `calls` [INFERRED]
-- [[uint32_t_74]] - `references` [EXTRACTED]
+- [[uint32_t_100]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/Community_57

@@ -1,12 +1,12 @@
 ---
-source_file: "tests/far_from_origin_test.cpp"
+source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 67"
-location: "L127"
+community: "Community 295"
+location: "L263"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_67
+  - community/Community_295
 ---
 
 # points
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[far_from_origin_test.cpp]] · [tests/far_from_origin_test.cpp:127](vscode://file/C:/Users/3agamawy/fieldgeom/tests/far_from_origin_test.cpp:127)
+in [[engine.h]] · [include/fieldgeom/api/engine.h:263](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:263)
 
 ```cpp
-  std::size_t points = 0;
+  // Points of this scene's surface, when the caller has them (WitnessJob::cache). Null: made.
+  std::shared_ptr<const view::WitnessCache> points;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Found_2]] - `defines` [EXTRACTED]
+- [[ScanRequest]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_67
+#graphify/code #graphify/EXTRACTED #community/Community_295

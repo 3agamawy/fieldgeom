@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/step/part21.h"
 type: "code"
 community: "Community 239"
-location: "L120"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::ExchangeFile::enum_name` · in [[part21.h]] · [include/fieldgeom/step/part21.h:120](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:120)
+`fg::step::ExchangeFile::enum_name` · in [[part21.h]] · [include/fieldgeom/step/part21.h:122](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:122)
 
 ```cpp
   // For an Enum value: its name without the full stops.
@@ -27,6 +27,6 @@ tags:
 - [[Readerenum_text()]] - `calls` [INFERRED]
 - [[Value]] - `references` [EXTRACTED]
 - [[append_value()]] - `calls` [INFERRED]
-- [[string_view_15]] - `references` [EXTRACTED]
+- [[string_view_19]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_239

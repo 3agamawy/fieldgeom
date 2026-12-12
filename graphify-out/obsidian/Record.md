@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/step/part21.h"
 type: "code"
 community: "Community 239"
-location: "L61"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::Record` · in [[part21.h]] · [include/fieldgeom/step/part21.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:61)
+`fg::step::Record` · in [[part21.h]] · [include/fieldgeom/step/part21.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:63)
 
 ```cpp
 // "KEYWORD( parameters )".
@@ -35,9 +35,9 @@ struct Record {
 - [[dot-type_name()]] - `references` [EXTRACTED]
 - [[ExchangeFile]] - `references` [EXTRACTED]
 - [[count_7]] - `defines` [EXTRACTED]
-- [[first_6]] - `defines` [EXTRACTED]
+- [[first_8]] - `defines` [EXTRACTED]
 - [[part21.h]] - `contains` [EXTRACTED]
 - [[type_1]] - `defines` [EXTRACTED]
-- [[uint32_t_44]] - `references` [EXTRACTED]
+- [[uint32_t_46]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_239

@@ -73,7 +73,7 @@ class PatchTracer {
     return k == 0 ? point_at(s_, side, other).at : point_at(s_, other, side).at;
   }
   double scaled(const double* a, const double* b) const {
-    return std::hypot(f_.scale_[0] * (a[0] - b[0]), f_.scale_[1] * (a[1] - b[1]));
+    return hypot2(f_.scale_[0] * (a[0] - b[0]), f_.scale_[1] * (a[1] - b[1]));
   }
 
   // Moves a sample to the place of the surface near it that is nearest to x, and returns how far
@@ -103,11 +103,11 @@ class PatchTracer {
 
 ## Connections
 - [[dot-PatchTracer()]] - `method` [EXTRACTED]
-- [[dot-add()_15]] - `method` [EXTRACTED]
+- [[dot-add()_16]] - `method` [EXTRACTED]
 - [[dot-at_side()]] - `method` [EXTRACTED]
 - [[dot-follow()_1]] - `method` [EXTRACTED]
 - [[dot-join()_3]] - `method` [EXTRACTED]
-- [[dot-run()_15]] - `method` [EXTRACTED]
+- [[dot-run()_19]] - `method` [EXTRACTED]
 - [[dot-scaled()]] - `method` [EXTRACTED]
 - [[dot-settle()_2]] - `method` [EXTRACTED]
 - [[dot-simplify()]] - `method` [EXTRACTED]
@@ -127,7 +127,7 @@ class PatchTracer {
 - [[point_]] - `defines` [EXTRACTED]
 - [[samples_]] - `defines` [EXTRACTED]
 - [[sense_]] - `defines` [EXTRACTED]
-- [[size_t_50]] - `references` [EXTRACTED]
-- [[vector_30]] - `references` [EXTRACTED]
+- [[size_t_15]] - `references` [EXTRACTED]
+- [[vector_32]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_155

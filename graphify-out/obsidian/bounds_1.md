@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/face_set.h"
+source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 264"
-location: "L40"
+community: "Community 143"
+location: "L70"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_264
+  - community/Community_143
 ---
 
 # bounds
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.h]] · [include/fieldgeom/brep/face_set.h:40](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/face_set.h:40)
+in [[program.h]] · [include/fieldgeom/compile/program.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:70)
 
 ```cpp
-  bool inside_out = false;  // the faces point into the material: read the other way round
-  double tolerance = 0.0;   // the largest gap measured in the solid, in mm
-  Box3 bounds;              // contains the whole surface. Infinite when a face has no box
+  graph::NodeId source;        // the node this leaf came from, for identity
+  std::uint32_t instance = 0;  // index into Program::instances
+  Box3 bounds;                 // a world box that contains the leaf's surface
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSetInfo]] - `defines` [EXTRACTED]
+- [[Leaf]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_264
+#graphify/code #graphify/EXTRACTED #community/Community_143

@@ -22,6 +22,6 @@ in [[patch_test.cpp]] · [tests/patch_test.cpp:672](vscode://file/C:/Users/3agam
 <!-- context:end -->
 
 ## Connections
-- [[Body]] - `defines` [EXTRACTED]
+- [[Body_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_354

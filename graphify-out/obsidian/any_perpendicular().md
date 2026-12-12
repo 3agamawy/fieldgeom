@@ -2,7 +2,7 @@
 source_file: "src/core/vec.cpp"
 type: "code"
 community: "Community 243"
-location: "L8"
+location: "L9"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[vec.cpp]] · [src/core/vec.cpp:8](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/vec.cpp:8)
+in [[vec.cpp]] · [src/core/vec.cpp:9](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/vec.cpp:9)
 
 ```cpp
 Vec3 any_perpendicular(Vec3 d) {
@@ -42,10 +42,12 @@ Vec3 any_perpendicular(Vec3 d) {
 - [[Readercurve_at()]] - `calls` [INFERRED]
 - [[Readerswept()]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[cross()_4]] - `calls` [INFERRED]
 - [[cylinder_at()]] - `calls` [INFERRED]
 - [[from_axis()]] - `calls` [INFERRED]
+- [[norm()_2]] - `calls` [INFERRED]
 - [[own_frame()]] - `calls` [INFERRED]
-- [[random_frame()_2]] - `calls` [INFERRED]
+- [[random_frame()_1]] - `calls` [INFERRED]
 - [[read_edge()]] - `calls` [INFERRED]
 - [[read_swept()]] - `calls` [INFERRED]
 - [[surface_cloud()]] - `calls` [INFERRED]

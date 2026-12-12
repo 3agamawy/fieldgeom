@@ -245,14 +245,14 @@ Opening comment:
 
 ## Connections
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[ask()_3]] - `contains` [EXTRACTED]
+- [[ask()_5]] - `contains` [EXTRACTED]
 - [[atomic_2]] - `imports` [EXTRACTED]
 - [[brick_score.h]] - `imports` [EXTRACTED]
 - [[check_poses()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
 - [[on_threads()]] - `contains` [EXTRACTED]
 - [[score()]] - `contains` [EXTRACTED]
-- [[settle()_1]] - `contains` [EXTRACTED]
-- [[thread_4]] - `imports` [EXTRACTED]
+- [[settle()_2]] - `contains` [EXTRACTED]
+- [[thread_5]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_29

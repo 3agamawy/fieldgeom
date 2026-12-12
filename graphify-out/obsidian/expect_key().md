@@ -1,12 +1,12 @@
 ---
 source_file: "apps/fg/features.cpp"
 type: "code"
-community: "Community 53"
-location: "L86"
+community: "Fixture Part Writers"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Fixture_Part_Writers
 ---
 
 # expect_key()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[features.cpp]] · [apps/fg/features.cpp:86](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/features.cpp:86)
+in [[features.cpp]] · [apps/fg/features.cpp:90](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/features.cpp:90)
 
 ```cpp
 const char* expect_key(graph::Expect e) {
@@ -34,6 +34,6 @@ const char* expect_key(graph::Expect e) {
 ## Connections
 - [[Expect]] - `references` [EXTRACTED]
 - [[features.cpp]] - `contains` [EXTRACTED]
-- [[write_json()]] - `calls` [EXTRACTED]
+- [[write_json()_3]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

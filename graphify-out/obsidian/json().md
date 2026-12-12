@@ -2,7 +2,7 @@
 source_file: "apps/web/src/data.ts"
 type: "code"
 community: "Community 248"
-location: "L149"
+location: "L229"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[data.ts]] · [apps/web/src/data.ts:149](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:149)
+in [[data.ts]] · [apps/web/src/data.ts:229](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:229)
 
 ```text
 const json = async <T>(path: string, init?: RequestInit) => (await (await ask(path, init)).json()) as T;
@@ -22,7 +22,7 @@ const json = async <T>(path: string, init?: RequestInit) => (await (await ask(pa
 <!-- context:end -->
 
 ## Connections
-- [[ask()_1]] - `calls` [EXTRACTED]
+- [[ask()_3]] - `calls` [EXTRACTED]
 - [[data.ts]] - `contains` [EXTRACTED]
 - [[post()]] - `calls` [EXTRACTED]
 

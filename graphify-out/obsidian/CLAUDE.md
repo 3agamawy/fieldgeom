@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [CLAUDE.md](vscode://file/C:/Users/3agamawy/fieldgeom/CLAUDE.md) · 132 lines
+File [CLAUDE.md](vscode://file/C:/Users/3agamawy/fieldgeom/CLAUDE.md) · 141 lines
 
 Recent commits:
 
+- 2026-12-11 · `7df99710b` · Documents: the report of Phase 1.5, and the steps added to the plan on 2026-12-11
 - 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-10 · `98917dd85` · docs: STEP export and cutting force planned, first part of the Python layer moved to Phase 1
 - 2026-12-10 · `f8f420666` · docs: one roadmap of phases and steps, new sources in the one list
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-07 · `297306b25` · docs: step 4, the GPU speed check, measured
 - 2026-12-04 · `a3f262147` · docs: the user's first two STEP files read at GATE S1; they are private
 - 2026-12-03 · `1d5665071` · Update tasks, decisions and open questions for GATE 0
-- 2026-12-03 · `ce9bb12c7` · Adopt project brief v2 (STEP first) and archive the earlier versions
-- and 2 earlier
+- and 3 earlier
 
 ### Full text
 
@@ -58,11 +58,17 @@ are in `docs/TASKS.md`.
   the second half of step #17 (Phase 2).
 - The plan in full, every phase and step in one sequence, is in `docs/ROADMAP.md`: the brief's
   steps (P, C, M, Q and the gates) and the 22 steps the user added on 2026-12-10, #1 to #22
-  (`docs/DECISIONS.md`, U34), with #23 to #27 added to Phase 1.5 on 2026-12-11 (U47, U49). The added
+  (`docs/DECISIONS.md`, U34), with #23 to #27 added to Phase 1.5 on 2026-12-11 (U47, U49), and #28
+  (a code for each feature) added to Phase 3 the same day as a step for later (U53), and #29 (a
+  trigonometry of the engine's own) and #30 (one panel for designs and imported parts) added to
+  the end of Phase 2 (U55), and #31 (stock state), #32 (frames) and #33 (GPU limits) added to
+  Phase 2 as engineering and safety steps (U56). The added
   steps are part of the one plan, never a track beside it:
-  an addition goes into the list, table or section that already exists, at its place (U38). They
-  are planned only: no step starts without its pass criteria confirmed. The approaches ruled out
-  with them are in `docs/DECISIONS.md`, X1 to X8.
+  an addition goes into the list, table or section that already exists, at its place (U38). Built
+  of them: #1 to #7, the first part of #20, and all of Phase 1.5, #8 to #12 and #23 to #27, on the
+  user's order of 2026-12-11 (U51, `docs/reports/PHASE_1_5.md`). The others are planned only: no
+  step starts without its pass criteria confirmed. The approaches ruled out with them are in
+  `docs/DECISIONS.md`, X1 to X8.
 
 ##### Decisions already made (brief section 2)
 
@@ -123,7 +129,9 @@ are in `docs/TASKS.md`.
   criterion fails, when a decision is expensive to undo, and at GATE 1 (after P6). By the user's
   word of 2026-12-10, steps #1 to #7 of the plan (`docs/ROADMAP.md`) also run before GATE 1
   (`docs/DECISIONS.md`, U36), each with its pass criteria confirmed first. So does the first part
-  of #20, shapes written in Python, right after #5 (U40).
+  of #20, shapes written in Python, right after #5 (U40). On 2026-12-11 the user ordered all of
+  Phase 1.5 built, which was read as GATE 1 passed (U51). Phase 2 does not start before the user
+  says so.
 - Each stop ends with a summary of at most 15 lines: what exists, what the reading changed, and the
   questions.
 
@@ -153,6 +161,7 @@ are in `docs/TASKS.md`.
 ./tools/build.ps1                    # configure + build + run tests (loads the MSVC environment itself)
 ./tools/build.ps1 -Preset clang-cl   # second compiler; run both before committing
 ./tools/build.ps1 -Bench -Format     # also run the benchmark harness and the format check
+./tools/build.ps1 -Quick             # while working: every test but the 70 slow ones (tests/slow_tests.txt)
 ```
 
 The development computer cannot take a full load: heavy runs have made it restart. Run every build,

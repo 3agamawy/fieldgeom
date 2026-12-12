@@ -76,7 +76,7 @@ tags:
 >   (`src/brep/face_set_build.cpp`, `face_set.cpp`), and
 >   `10 * far * (orthonormality_error + 4e-16)` for a placed solid on the GPU
 >
-> *… 210 more lines in the source.*
+> *… 228 more lines in the source.*
 
 Open in VS Code: [docs/reports/STEPS_1_TO_7.md:1](vscode://file/C:/Users/3agamawy/fieldgeom/docs/reports/STEPS_1_TO_7.md:1)
 <!-- context:end -->

@@ -1,11 +1,11 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "document"
-community: "Community 168"
+community: "Community 73"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_168
+  - community/Community_73
 ---
 
 # docs/ARCHITECTURE.md
@@ -13,10 +13,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md) · 1,731 lines
+File [docs/ARCHITECTURE.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md) · 1,745 lines
 
 Recent commits:
 
+- 2026-12-11 · `7df99710b` · Documents: the report of Phase 1.5, and the steps added to the plan on 2026-12-11
 - 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-10 · `98917dd85` · docs: STEP export and cutting force planned, first part of the Python layer moved to Phase 1
 - 2026-12-10 · `f8f420666` · docs: one roadmap of phases and steps, new sources in the one list
@@ -26,8 +27,7 @@ Recent commits:
 - 2026-12-09 · `234ede7d3` · Box faces by their trimmed edges, decide the cone apex once
 - 2026-12-08 · `38314dd79` · docs: P4 as built, decisions and environment
 - 2026-12-08 · `be38a35c5` · Notes and report: 61 refused files are read, overlapping coils are one body
-- 2026-12-08 · `4fe5492f3` · Report on freeform faces, and what is left without a side
-- and 15 earlier
+- and 16 earlier
 
 ### Full text
 
@@ -130,16 +130,19 @@ New in this version:
 | kernel | boundary (new, 2026-12-07) | `fg::boundary` | the faces, edges and corners of a part designed here, worked out from its program as a read-only `brep` solid with exact distances (`DECISIONS.md`, U33 and G32) | compile |
 | kernel | eval | `fg::eval` | evaluator interface, CPU reference backend, certificates | compile |
 | kernel | cache | `fg::cache` | spatial index interface and implementations | eval |
-| kernel | query | `fg::query` | probe, closest point, casts, slices, clearance, deviation, mass properties | cache |
-| kernel | feature (new, step 2c) | `fg::feature` | the state of every feature and the coverage of the surfaces, worked out from the field. The feature records themselves are in graph | eval |
-| kernel | mesh (first version in step 3, for display) | `fg::mesh` | feature-preserving extraction | query |
+| kernel | query | `fg::query` | probe, closest point, casts, slices, clearance, deviation, mass properties; since Phase 1.5 the curvature of the one face that wins at a point (`curvature.h`, step #10) | cache |
+| kernel | feature (new, step 2c) | `fg::feature` | the state of every feature and the coverage of the surfaces, worked out from the field. The feature records themselves are in graph. Since Phase 1.5 also the round features of an imported part, read by the side the material is on (`recognise.h`, step #23), and their edits as field operations: a plug joined on and a cutter taken away (`edit.h`, step #24) | eval |
+| kernel | view (new, Phase 1.5) | `fg::view` | the two new ways to form the surface (step #8): the cells of one fixed grid that may hold surface (`cells.h`), the direct view with a ray a pixel, which takes a cut plane with the camera (`direct.h`), and the kept surface points with their refill after an edit (`witness.h`). A point stands for a flat piece of the surface: the disc of its footprint, cut at up to two lines where its face ends. The triangles of `mesh` are untouched by it | query |
+| kernel | mesh (first version in step 3, for display) | `fg::mesh` | feature-preserving extraction; since Phase 1.5 also a mesh for export with its sharp edges where two records meet, and the creases of a shape (`export.h`, steps #12 and #10), beside the display mesh | query, view |
+| kernel | scan (new, Phase 1.5) | `fg::scan` | a scan against a part: deviations by status, and how much of every face the scan covers (step #9) | eval, io |
+| kernel | dfm (new, Phase 1.5) | `fg::dfm` | the questions a milled part is judged by, as geometry only: clearance and interference of two bodies, wall thickness, corner radius against a tool, reach from a direction (step #11) | query, view, mesh |
 | kernel | gpu (P3) | `fg::gpu` | CUDA backend | compile, eval, cache interfaces |
 | import | io (new, P1) | `fg::io` | importer and exporter interfaces, byte sources and sinks, import results, entity census | core, brep |
 | import | step (new, P1) | `fg::step` | ISO 10303-21 parser, mapping of AP203, AP214 and AP242 entities to B-rep data, units, assembly tree | core, brep, io |
 | product | project (new) | `fg::project` | project model, commands, revisions, stored resources | graph, brep, io |
 | product | process (planned, Phase 2; the name is held since step #6) | `fg::process` | what a machine is told about a cut: feeds, spindle speeds, materials, cutting force (step #17) | the kernel modules |
 | product | motion (planned, Phase 2; the name is held since step #6) | `fg::motion` | a toolpath in time: velocity, acceleration, jerk and the distance along the path | process, the kernel modules |
-| product | api (new) | `fg::api` | engine facade, job system, importer and exporter registry | all of the above |
+| product | api (new) | `fg::api` | engine facade, job system, importer and exporter registry; since Phase 1.5 `api::Document`, the open model with its history and one state number that goes up with every edit (`document.h`, steps #24 to #27), and the checks of steps #9 to #11 as requests (`checks.h`) | all of the above |
 | client | service (new, P4) | `fg_service` executable | HTTP and event stream over the facade | api |
 | client | bindings (P2) | Python `fieldgeom` | ctypes and NumPy over a small C interface to the facade (`DECISIONS.md`, G34). Since step #20, first part, also `fieldgeom.shapes`: plain Python that writes a design as a shape file, with no call into the engine (G64) | api |
 | client | cli (P1) | `fg` executable | inspect a STEP file, run test cases and benchmarks | api |
@@ -161,6 +164,10 @@ Rules:
   An answer holds a distance, its bound, a direction, a status and a provenance record, and the
   record is never read back by an evaluator: two designs that differ only in their ids give the
   same numbers bit for bit (`tests/field_apart_test.cpp`).
+- Nothing of second order runs through the tree on the GPU (step #10). A curvature is asked of
+  the one face that wins at a point, on the processor. The build check refuses a Hessian, a
+  second derivative or a curvature in the GPU's code, and a curvature header outside `query`,
+  `mesh`, `dfm` and `api` (`tools/check_layering.cmake`).
 
 ##### 3. Field graph
 
@@ -987,6 +994,10 @@ early moves that a later, deeper move has overtaken. Its meaning is conservative
 index whose swept volume may reach material in the cell. The exact first-cut index at a point is a
 query over the unpruned leaves near that point.
 
+In the plan (`ROADMAP.md`, added on 2026-12-11, `DECISIONS.md`, U56): step #31 gives the stock and
+the status of its answers their pass marks, before the first cut, and step #33 says what happens
+when a part or a sweep does not fit the GPU's memory or its time. Neither is built.
+
 ###### 7.5 GPU bricks and local frames (P3)
 
 Each leaf cell (brick) has an origin kept in float64 on the CPU. Before upload, everything the
@@ -1002,6 +1013,9 @@ result for the same point. What bound FP32 can hold on real parts is a P3 measur
 
 Built in step 4 for one solid (`brep/bricks.h`, `gpu/brick_engine.h`): measured on five public
 parts, every stated bound is below 0.001 mm (`reports/STEP4.md`; `DECISIONS.md`, G1 to G9).
+
+Across several bodies, from machine zero over fixture and stock to the tool, the transforms and
+the precision rules are step #32 of the plan (`ROADMAP.md`; `DECISIONS.md`, U56). Not built.
 
 ##### 8. Sweeps (Phase 2)
 
@@ -1711,7 +1725,7 @@ What each source is used for:
 
 Sources for work that is planned and not built (Duff 1992, Knoll 2009, Roth 1982, Sharp and
 Jacobson 2022, Müller 2022, Huang 2024, Fayolle and Maltsev 2025, Courter and Gradient Control
-Laboratories) are in [[REFERENCES_1|REFERENCES.md]], with what is adopted from each and where
+Laboratories) are in REFERENCES.md (`docs/REFERENCES.md`), with what is adopted from each and where
 fieldgeom differs. Most of them have not been read by us yet, and that page says which.
 
 ##### 16. Deliberately left open
@@ -1777,7 +1791,7 @@ and says which.
 - [[Product readiness (section 14) how each part of the Phase 4 product fits the core without redesign]] - `references` [EXTRACTED]
 - [[Queries (section 10) closest point, ray and sphere cast, slice, deviation, clearance, engagement, mass properties]] - `references` [EXTRACTED]
 - [[README]] - `references` [EXTRACTED]
-- [[REFERENCES_1]] - `references` [EXTRACTED]
+- [[REFERENCES]] - `references` [EXTRACTED]
 - [[ROADMAP]] - `references` [EXTRACTED]
 - [[Repository layout]] - `references` [EXTRACTED]
 - [[Sign convention negative inside (union = min)]] - `references` [EXTRACTED]
@@ -1789,4 +1803,4 @@ and says which.
 - [[U15 GATE 0 passed on 2026-12-03; approved covers ARCHITECTURE and the P1 and P2 pass criteria]] - `references` [EXTRACTED]
 - [[What the reading changed, and what each source contributed (section 15)]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_168
+#graphify/document #graphify/EXTRACTED #community/Community_73

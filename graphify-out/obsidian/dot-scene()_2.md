@@ -1,0 +1,31 @@
+---
+source_file: "apps/service/service.cpp"
+type: "code"
+community: "Community 122"
+location: "L138"
+tags:
+  - graphify/code
+  - graphify/EXTRACTED
+  - community/Community_122
+---
+
+# .scene()
+
+<!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
+## Context
+
+in [[service.cpp]] · [apps/service/service.cpp:138](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:138)
+
+```cpp
+  std::shared_ptr<const api::Scene> scene() { return doc()->scene(); }
+```
+<!-- context:end -->
+
+## Connections
+- [[dot-doc()]] - `calls` [EXTRACTED]
+- [[dot-solid()_2]] - `calls` [EXTRACTED]
+- [[Model_2]] - `method` [EXTRACTED]
+- [[Scene_3]] - `references` [EXTRACTED]
+- [[shared_ptr_2]] - `references` [EXTRACTED]
+
+#graphify/code #graphify/EXTRACTED #community/Community_122

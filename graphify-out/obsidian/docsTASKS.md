@@ -1,11 +1,11 @@
 ---
 source_file: "docs/TASKS.md"
 type: "document"
-community: "Community 84"
+community: "Community 73"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_73
 ---
 
 # docs/TASKS.md
@@ -13,10 +13,12 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 382 lines
+File [docs/TASKS.md](vscode://file/C:/Users/3agamawy/fieldgeom/docs/TASKS.md) · 423 lines
 
 Recent commits:
 
+- 2026-12-11 · `7df99710b` · Documents: the report of Phase 1.5, and the steps added to the plan on 2026-12-11
+- 2026-12-11 · `0749edafe` · Linux: the build runs on GitHub and passes, with the engine's own length of (x, y)
 - 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-10 · `98917dd85` · docs: STEP export and cutting force planned, first part of the Python layer moved to Phase 1
 - 2026-12-10 · `f8f420666` · docs: one roadmap of phases and steps, new sources in the one list
@@ -25,9 +27,7 @@ Recent commits:
 - 2026-12-10 · `49b538ba9` · docs: decisions G52 to G55, and the options of P6 items 1 and 4
 - 2026-12-09 · `d2d05e375` · gentle: allow up to 10 GB, still never more than free memory less 3 GB
 - 2026-12-09 · `f8ccd8241` · Docs: the viewer fixes' report, task list, runbook and P4 spec
-- 2026-12-08 · `bfaa854ab` · docs: P4 web viewer, what it must do and its pass marks
-- 2026-12-08 · `063fe9524` · README: touching and overlapping solids, simulations, Python. A7 kept as a question for P6
-- and 40 earlier
+- and 42 earlier
 
 ### Full text
 
@@ -172,21 +172,32 @@ Set aside on 2026-12-07, for later (details: `OPEN_QUESTIONS.md`, B13):
 where you check the views and `samples/step/` before anything of step 2 starts. Where it differs
 from the Phase 1 list below, `COST_PLAN.md` wins.
 
-**Current state (2026-12-11): steps #1 to #7 and the first part of #20 are built. Stopped at GATE
-1.** Marks 60 to 93 pass, except mark 74, the Linux build, which is written and has never run
-(`reports/STEPS_1_TO_7.md`). All 549 tests pass with both compilers. The three ways to form the
-surface are kept as they are for step #8 (U41): the surface code changed in two lines, for the
-record of step #1. Your answers of 2026-12-11: the record stays 64 bits for now (U46), and the
-licence is dropped (U45). Nothing of these steps is committed or pushed. Nothing of Phase 1.5 is
-started, and nothing will be until you approve Phase 1. **On 2026-12-11 you added two steps to
-Phase 1.5** (U47): #23, round features recognised on an imported part, and #24, edits of a
-recognised feature as field operations with undo. Both are planned. Their draft pass marks and
-five questions for you are in `specs/STEPS_23_24.md`. **The same day, at your word (U48), the viewer's panel
-got the sizes of a design under a click** (`reports/VIEWER_FIXES.md`, last section): service tests 16 of 16
-with both compilers. Changing a size from the page is not built: **you put it into the plan the same
-day, as steps #25 to #27 of Phase 1.5** (U49), with the viewer's other missing controls, a
-parameter change evaluated in place, and a mark on results that an edit made stale. All three are
-planned.
+**Current state (2026-12-11): Phase 1.5 is built, all ten steps, #8 to #12 and #23 to #27, on
+your order of that day (U51). It is not committed and not pushed. Phase 2 is not started.** Marks
+94 to 141 are in `specs/PHASE_1_5.md`, the results in `reports/PHASE_1_5.md`. I wrote the marks
+before each step, as your order asks, and they wait for your review. I read your order as GATE 1
+passed, and said so. All 604 tests pass with MSVC and with clang-cl, the format check passes, and
+the page's unit tests and its test in a browser pass. Nothing of Phase 1.5 has run on Linux,
+because it is not pushed. **Later the same day, after you looked at the three ways on a part of
+your own (U52, U53):** the points are drawn by their pieces (marks 142 and 143), the direct
+picture takes the cut (marks 144 and 145), and the page's left side and its readout of a click
+are arranged as you said. Mark 143 passes on the plate and not on the thin wire of the spring.
+A code for each feature is step #28, planned for later. The page starts with the points, by your
+word (U54). Two steps are added at the end of Phase 2, planned only: a trigonometry of the
+engine's own (#29) and one panel for designs and imported parts (#30) (U55). Three engineering
+and safety steps are added to Phase 2, planned only: stock state (#31), frames (#32) and GPU
+limits (#33) (U56). The three ways to form the surface are all there, selectable in the engine, the service
+and the page (U41): nothing of today's triangle path changed.
+
+**Before that, the same day:** steps #1 to #7 and the first part of #20 are built and pushed
+(`reports/STEPS_1_TO_7.md`). Marks 60 to 93 pass. Mark 74, the Linux build, ran on GitHub on
+2026-12-11 and passes after its fixes: 551 of 551 tests. Your answers of 2026-12-11: the record
+stays 64 bits for now (U46), and the licence is dropped (U45). **You added two steps to Phase 1.5**
+(U47): #23, round features recognised on an imported part, and #24, edits of a recognised feature
+as field operations with undo. **At your word (U48), the viewer's panel got the sizes of a design
+under a click** (`reports/VIEWER_FIXES.md`, last section). **You put steps #25 to #27 into Phase
+1.5** (U49): the viewer's other missing controls, a parameter change evaluated in place, and a
+mark on results that an edit made stale.
 
 ##### Waiting on you
 
@@ -205,16 +216,25 @@ planned.
 - [x] CUDA (B1): approved and unpacked on 2026-12-06
 - [x] Node.js (B2): approved and unpacked to `D:\node-v26.14.0` on 2026-12-08
 - [!] GATE 1: your review of Phase 1, reached on 2026-12-11 (`reports/STEPS_1_TO_7.md`, "What
-  waits for the owner at GATE 1")
+  waits for the owner at GATE 1"). The same day you ordered Phase 1.5 built, which I read as the
+  gate passed (U51). The review itself is still yours to give
+- [!] Phase 1.5: your review of marks 94 to 141 (`specs/PHASE_1_5.md`, `reports/PHASE_1_5.md`),
+  and your word to commit and push it. Phase 2 waits for that
+- [!] Step #8, the targets (B17): how fast an edit must reach the picture, how much memory is too
+  much, and which of the three paths the page starts with. All three stay either way (U41)
+- [!] Whether the engine gets a trigonometry of its own, so that every part has the same bits on
+  Linux and Windows (`OPEN_QUESTIONS.md`, B17, step #3)
 - [!] Two items of P6 and the drawing of flat faces (A11)
-- [!] Your word to commit and push steps #1 to #7 and the first part of #20. The Linux build of
-  step #3 runs for the first time on GitHub after that push
+- [x] Your word to commit and push steps #1 to #7 and the first part of #20: given on 2026-12-11
+  ("push everything"). The Linux build of step #3 ran on GitHub after that push and passes after
+  its fixes, 551 of 551 tests
 - [x] The width of the provenance record (U43): answered on 2026-12-11, 64 bits stay for now (U46)
 - [x] The licence (C9): dropped by you on 2026-12-11 (U45)
-- [!] Steps #23 and #24 (U47): the draft pass marks, and five questions: where the true list of
-  features comes from, the values for precision and recall, what happens to an edit that reaches
-  a neighbour, how an edited part is saved, and the width of the record (`specs/STEPS_23_24.md`).
-  Not needed before GATE 1
+- [!] Steps #23 and #24 (U47), built on 2026-12-11. Of the five questions of
+  `specs/STEPS_23_24.md`, four are open: where the true list of features of the public files
+  comes from, the values for precision and recall, whether an edit that reaches a neighbour is
+  refused (today it is applied and reported), and how an edited part is saved (not built). The
+  width of the record is answered: 64 bits (U46)
 
 None of these blocks P1 or P2.
 
@@ -308,8 +328,8 @@ None of these blocks P1 or P2.
     one header rounds outward for float32 and float64, by one float on the processor and by
     directed rounding on the GPU, and the build check refuses rounding anywhere else. Marks 70 to
     73 pass: 0 wrong ranges in 9.5 million on the processor and as many on the GPU, after a fault
-    of the GPU compiler was found and fixed (G61). Mark 74, the Linux build and its workflow, is
-    written and not run: there is no Linux here, so its first run is on GitHub after a push
+    of the GPU compiler was found and fixed (G61). Mark 74, the Linux build and its workflow, ran
+    on GitHub on 2026-12-11: 551 of 551 tests after its fixes (G66, G67)
   - [x] #4. Seam-free canonical primitives. Checked on 2026-12-10: marks 75 to 77 pass. The
     answers had no seam: 0 of 56,000 reference answers and 0 of 14,000 GPU answers differ when a
     primitive is moved or turned onto itself. The equation text of a design had one, and it is
@@ -335,54 +355,72 @@ None of these blocks P1 or P2.
     91 to 93 pass. The README's example is run by a test as it stands, and the fetch script got
     1,596 of 1,596 public files with the right SHA-256. No `LICENSE` file was added
 - [!] GATE 1. Stop for your review of Phase 1. It comes after P6, after #1 to #7 and after the first part of #20.
-  **Reached on 2026-12-11: stopped here.** What waits for you is at the end of
-  `reports/STEPS_1_TO_7.md`
+  **Reached on 2026-12-11.** What waits for you is at the end of `reports/STEPS_1_TO_7.md`. The
+  same day you ordered Phase 1.5 built, which I read as the gate passed (U51)
 
 ##### Phase 1.5: live surface, inspection, DFM (after GATE 1, before Phase 2)
 
-Added by you on 2026-12-10, and #23 to #27 on 2026-12-11. None is started. Each stays planned
-until GATE 1 is passed and its pass marks are confirmed.
+Added by you on 2026-12-10, and #23 to #27 on 2026-12-11. **Built on 2026-12-11 on your order**
+(U51): `reports/PHASE_1_5.md`. The marks, 94 to 141 (`specs/PHASE_1_5.md`), wait for your review.
+Not committed, not pushed, and not run on Linux yet.
 
-- [ ] #8. Three surface paths side by side: today's checked triangles (kept as they are, U41),
-  Plan A and Plan B. Open with you: on which GPU, and the
-  pass mark (B17)
-- [ ] #9. Scan read-outs by status, and scan coverage per face
-- [ ] #10. Curvature on the winning leaf, and crease checks by Face ID
-- [ ] #11. Relations between bodies, and DFM queries
-- [ ] #12. Sharp edges in export meshes from Face IDs
-- [ ] #23. Round features recognised on an imported part: holes, bores and cones, told from
+- [x] #8. Three surface paths side by side: today's checked triangles (kept as they are, U41),
+  Plan A (`Engine::view_direct`) and Plan B (`Engine::witnesses`), each a request of the service
+  and a position of the page's switch. Marks 94 to 100 pass, marks 101 and 102 are measured with
+  `fg_surface_paths`. Open with you: the targets (B17)
+- [x] #9. Scan read-outs by status, and scan coverage per face: marks 103 to 106 pass
+- [x] #10. Curvature on the winning leaf, and crease checks by Face ID: marks 107 to 111 pass
+- [x] #11. Relations between bodies, and DFM queries (`fg dfm`): marks 112 to 117 pass. Reach
+  along rays in a cone is in the code and has no test yet
+- [x] #12. Sharp edges in export meshes from Face IDs (`fg mesh`): marks 118 to 121 pass
+- [x] #23. Round features recognised on an imported part: holes, bores and cones, told from
   bosses by the side the material lies on, each `recognized`, `ambiguous` or `unsupported`. Added
-  by you on 2026-12-11 (U47). Draft pass marks: `specs/STEPS_23_24.md`, not confirmed
-- [ ] #24. Edits of a recognised feature as field operations, with undo: resize, move, remove,
+  by you on 2026-12-11 (U47). Marks 122 to 125. No test part yet for a bore next to a rim and a
+  ring of holes, and no true feature lists for the public files
+- [x] #24. Edits of a recognised feature as field operations, with undo: resize, move, remove,
   with states, bound honesty near the cut, and `PatchId` records that tell edited faces from
-  untouched ones. Added by you on 2026-12-11 (U47). Draft pass marks: `specs/STEPS_23_24.md`, not
-  confirmed
-- [ ] #25. Viewer and service surface for the engine controls that exist: named parameters and a
+  untouched ones. Added by you on 2026-12-11 (U47). Marks 126 to 130 pass. An edited import is
+  not saved yet
+- [x] #25. Viewer and service surface for the engine controls that exist: named parameters and a
   change of one, the sizes behind a clicked face, declared features with state, reason and remedy,
   undo and redo, the full 64-bit `PatchId`, the fingerprint check, datums and notes. Heavy sweeps
-  and bulk point batches stay out of the page. Added by you on 2026-12-11 (U49). Built of it: the
-  sizes behind a clicked face of a design (U48)
-- [ ] #26. Warm re-evaluation in place when a parameter changes, without a cold reload from disk.
-  Added by you on 2026-12-11 (U49)
-- [ ] #27. A "dirty, re-check needed" mark on earlier comparisons, overlays and checks after an
-  edit, until they are run again. Added by you on 2026-12-11 (U49)
+  and bulk point batches stay out of the page. Added by you on 2026-12-11 (U49). Marks 131 to 134
+- [x] #26. Warm re-evaluation in place when a parameter changes, without a cold reload from disk.
+  Added by you on 2026-12-11 (U49). Marks 135 to 137: 0.0011 s through the service against
+  0.053 s for the file opened cold
+- [x] #27. A "dirty, re-check needed" mark on earlier comparisons, overlays and checks after an
+  edit, until they are run again. Added by you on 2026-12-11 (U49). Marks 138 to 141 pass
 
 ##### Phase 2: cuts, and CAM for the shop floor (only after you approve Phase 1)
 
 C1 to C4 and Gate G1 are the brief's steps. #13 to #17 were added by you on 2026-12-10 and stand
-where they are needed. The order is confirmed with you when the phase starts.
+where they are needed. #29 and #30 were added by you on 2026-12-11, at the end of the phase (U55).
+#31, #32 and #33 were added by you the same day as engineering and safety items (U56). Each
+stands before the step that needs it. The fourth item of that word is #16. The order is confirmed with you when the phase starts.
 
+- [ ] #31. Stock state during sweeps and cuts: how the stock is held, and exact against
+  lower-bound status kept honest in every answer. Added by you on 2026-12-11 (U56)
+- [ ] #32. Frames of several bodies: explicit transforms and precision rules from machine zero
+  over fixture and stock to the tool. Added by you on 2026-12-11 (U56)
 - [ ] C1. Cusp test and sweep tests (`specs/C1.md`). Criteria confirmed with you first
 - [ ] C2. Guaranteed culling for sweeps, 500,000-move workload
+- [ ] #33. GPU memory and time limits: large parts and heavy sweeps are tiled or fall back to the
+  processor, and say so. Added by you on 2026-12-11 (U56)
 - [ ] C3. Cut playback, 3-axis and 3+2. **Reminder for you before it starts:** what the toolpath
   format keeps (`OPEN_QUESTIONS.md`, B10)
 - [ ] #13. Calibrated tool twin with two envelopes. Needs two files of yours (B17)
 - [ ] #14. G-code certifier before cycle start
 - [ ] C4. Simple toolpath generators
 - [ ] #15. Cutter offsets by support functions
-- [ ] #16. Integrals with bounds
+- [ ] #16. Integrals with bounds, and cutter engagement from 1D rays and arcs. Named again by you
+  on 2026-12-11 (U56)
 - [ ] #17. Tools that do not spin, and force per flute. The force half is confirmed by you (U39).
   Its pass marks will need measurements from a real machine
+- [ ] #29. A trigonometry of the engine's own, so that every operating system gives the same bits
+  and the same fingerprint. Added by you on 2026-12-11 (U55). Fingerprints of parts with cones
+  change once. The proof needs a run on Linux
+- [ ] #30. One panel for both kinds of part: an imported part lists the sizes of its recognised
+  round features as a design does. Added by you on 2026-12-11 (U55)
 - [ ] Gate G1. Thesis check. The brief places it after C4. Whether it runs there or at the end of
   the phase is open with you (B17)
 
@@ -397,6 +435,9 @@ M4 to M7 are the brief's steps, in the brief's order. #18 to #20 were added by y
 - [ ] M6. Accessibility and sequencing
 - [ ] M7. CAD modeling layer
 - [ ] #20, the rest. Python authoring layer: sub-assemblies, constraints, bindings to processes.
+- [ ] #28. A code for each feature, shown with the record under a click: on a design from the
+  node of the feature, on an import from its faces. Added by you on 2026-12-11 as a step for
+  later (U53). The notes of the conversation are in `ROADMAP.md`, #28.
   Its first part is in Phase 1
 
 ##### Phase 4: the product
@@ -428,4 +469,4 @@ when Q3 is planned:** driving our own controllers and 3D printers without G-code
 - [[docsCOST_PLAN]] - `references` [EXTRACTED]
 - [[docsPROJECT_BRIEF]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_84
+#graphify/document #graphify/EXTRACTED #community/Community_73

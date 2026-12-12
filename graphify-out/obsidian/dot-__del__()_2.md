@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 32"
-location: "L140"
+community: "Community 188"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_188
 ---
 
 # .__del__()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[__init__.py]] · [python/fieldgeom/__init__.py:140](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:140)
+in [[__init__.py]] · [python/fieldgeom/__init__.py:141](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:141)
 
 ```python
     def __del__(self):
@@ -26,4 +26,4 @@ in [[__init__.py]] · [python/fieldgeom/__init__.py:140](vscode://file/C:/Users/
 ## Connections
 - [[Scene_2]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_188

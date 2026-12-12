@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/feature.cpp"
 type: "code"
-community: "Fixture Part Writers"
-location: "L411"
+community: "Community 35"
+location: "L412"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_35
 ---
 
 # count_references()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.cpp]] · [src/graph/feature.cpp:411](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/feature.cpp:411)
+in [[feature.cpp]] · [src/graph/feature.cpp:412](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/feature.cpp:412)
 
 ```cpp
 ReferenceCount count_references(const Features& features, const Graph& graph) {
@@ -43,10 +43,10 @@ ReferenceCount count_references(const Features& features, const Graph& graph) {
 <!-- context:end -->
 
 ## Connections
-- [[Features_7]] - `references` [EXTRACTED]
+- [[Features_8]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[ReferenceCount]] - `references` [EXTRACTED]
 - [[feature.cpp]] - `contains` [EXTRACTED]
 - [[resolve()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_35

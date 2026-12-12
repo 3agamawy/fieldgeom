@@ -46,12 +46,13 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:47](vscode://file/C:/
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_10]] - `calls` [EXTRACTED]
+- [[dot-add()_11]] - `calls` [EXTRACTED]
 - [[dot-clear_of()]] - `calls` [EXTRACTED]
 - [[dot-corner()_1]] - `calls` [EXTRACTED]
 - [[dot-find_pairs()]] - `calls` [EXTRACTED]
 - [[dot-meet()]] - `calls` [EXTRACTED]
 - [[dot-meet_somehow()]] - `calls` [EXTRACTED]
 - [[Finder]] - `method` [EXTRACTED]
+- [[norm()_2]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

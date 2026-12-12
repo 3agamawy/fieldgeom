@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "src/scan/compare.cpp"
 type: "code"
-community: "Community 56"
-location: "L188"
+community: "Community 396"
+location: "L164"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_396
 ---
 
 # reach_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:188](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:188)
+in [[compare.cpp]] · [src/scan/compare.cpp:164](vscode://file/C:/Users/3agamawy/fieldgeom/src/scan/compare.cpp:164)
 
 ```cpp
-  double reach_ = 0.0;
+  double reach_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchFace]] - `defines` [EXTRACTED]
+- [[Grid]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_396

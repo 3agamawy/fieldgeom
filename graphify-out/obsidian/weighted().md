@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 190"
+community: "Community 116"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_116
 ---
 
 # weighted()
@@ -29,4 +29,4 @@ Control weighted(const Vec3& p, double w) { return {w * p.x, w * p.y, w * p.z, w
 - [[patch.cpp]] - `contains` [EXTRACTED]
 - [[profile_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_116

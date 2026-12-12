@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/service.cpp"
+source_file: "include/fieldgeom/compile/formula.h"
 type: "code"
-community: "Community 122"
-location: "L498"
+community: "Community 195"
+location: "L42"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_122
+  - graphify/INFERRED
+  - community/Community_195
 ---
 
 # .view()
@@ -14,24 +14,30 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::view` · in [[service.cpp]] · [apps/service/service.cpp:498](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:498)
+`fg::compile::Formula::view` · in [[compileformula.h]] · [include/fieldgeom/compile/formula.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/formula.h:42)
 
 ```cpp
-  // ------------------------------------------------------------------ questions
-  static std::string view(Model& m) {
-    const std::shared_ptr<const api::Scene> scene = m.scene();
-    const std::lock_guard<std::mutex> lock(m.mutex);
-    if (m.view.empty()) m.view = view_json(*scene);
-    return m.view;
+  prim::formula::View view() const {
+    static constexpr prim::formula::Edge kNone{};
+    return {steps.data(),
+            static_cast<std::uint32_t>(steps.size()),
+            with_edges ? static_cast<std::uint32_t>(edges.size()) : 0U,
+            !with_edges ? nullptr : (edges.empty() ? &kNone : edges.data()),
+            {centre[0], centre[1], centre[2]},
+            spaces ? 1U : 0U,
+            grown ? 1U : 0U,
+            {cell[0], cell[1], cell[2]},
+            nullptr};
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-routes()]] - `calls` [EXTRACTED]
-- [[Model_2]] - `references` [EXTRACTED]
-- [[impl_]] - `method` [EXTRACTED]
-- [[string_10]] - `references` [EXTRACTED]
-- [[view_json()]] - `calls` [EXTRACTED]
+- [[dot-Quick()]] - `calls` [INFERRED]
+- [[dot-ask()_1]] - `calls` [INFERRED]
+- [[Formula]] - `method` [EXTRACTED]
+- [[View_9]] - `references` [EXTRACTED]
+- [[check()_4]] - `calls` [INFERRED]
+- [[look()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/INFERRED #community/Community_195

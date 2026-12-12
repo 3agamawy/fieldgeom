@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch_trim.cpp"
 type: "code"
-community: "Community 185"
+community: "Community 28"
 location: "L763"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_185
+  - community/Community_28
 ---
 
 # PatchFace::inside()
@@ -55,7 +55,7 @@ Tri PatchFace::inside(double u, double v) const {
       const double len2 = d[0] * d[0] + d[1] * d[1];
       const double along = (p[0] - a[0]) * d[0] + (p[1] - a[1]) * d[1];
       const double at = len2 > 0.0 ? std::clamp(along / len2, 0.0, 1.0) : 0.0;
-      const double off = std::hypot(p[0] - a[0] - at * d[0], p[1] - a[1] - at * d[1]);
+      const double off = hypot2(p[0] - a[0] - at * d[0], p[1] - a[1] - at * d[1]);
       if (off <= e.band) {
         return Tri::Maybe;
       }
@@ -92,7 +92,8 @@ Tri PatchFace::inside(double u, double v) const {
 ## Connections
 - [[PatchFace]] - `method` [EXTRACTED]
 - [[Tri]] - `references` [EXTRACTED]
-- [[cross2()]] - `calls` [EXTRACTED]
+- [[cross2()_1]] - `calls` [EXTRACTED]
+- [[hypot2()]] - `calls` [INFERRED]
 - [[patch_trim.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_185
+#graphify/code #graphify/EXTRACTED #community/Community_28

@@ -21,7 +21,7 @@ tags:
 >   rejects a node with `complete` = false as the input of any operation that needs a true shape,
 >   and names the faces responsible.
 
-Open in VS Code: [docs/ARCHITECTURE.md:236](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:236)
+Open in VS Code: [docs/ARCHITECTURE.md:243](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:243)
 <!-- context:end -->
 
 ## Connections

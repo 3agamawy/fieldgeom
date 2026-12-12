@@ -22,6 +22,7 @@ using Command = std::variant<SetParam, AddNode, SetNode, SetSuppressed, RemoveNo
 <!-- context:end -->
 
 ## Connections
+- [[EditPlan]] - `references` [EXTRACTED]
 - [[Historyapply()]] - `references` [EXTRACTED]
 - [[apply()]] - `references` [EXTRACTED]
 - [[history.h]] - `contains` [EXTRACTED]

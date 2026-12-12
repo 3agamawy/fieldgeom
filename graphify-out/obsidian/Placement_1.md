@@ -22,9 +22,9 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Failed_1]] - `case_of` [EXTRACTED]
-- [[Ok_3]] - `case_of` [EXTRACTED]
+- [[Failed_2]] - `case_of` [EXTRACTED]
+- [[Ok_4]] - `case_of` [EXTRACTED]
 - [[Reader]] - `contains` [EXTRACTED]
-- [[Unsupported_1]] - `case_of` [EXTRACTED]
+- [[Unsupported_3]] - `case_of` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_357

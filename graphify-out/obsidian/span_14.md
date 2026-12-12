@@ -17,7 +17,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-eval()_6]] - `references` [EXTRACTED]
-- [[dot-range()_5]] - `references` [EXTRACTED]
+- [[dot-eval()_7]] - `references` [EXTRACTED]
+- [[dot-range()_6]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_211

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/check.h"
+source_file: "include/fieldgeom/scan/compare.h"
 type: "code"
-community: "Community 61"
-location: "L58"
+community: "Community 359"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_61
+  - community/Community_359
 ---
 
 # faces
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brepcheck.h]] · [include/fieldgeom/brep/check.h:58](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/check.h:58)
+in [[compare.h]] · [include/fieldgeom/scan/compare.h:64](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/scan/compare.h:64)
 
 ```cpp
-  // The faces that use it, as indices into Model::faces. The second is kNoIndex when one does.
-  std::uint32_t faces[2] = {kNoIndex, kNoIndex};
+  double reach = 0.0;            // mm: a point is covered when a triangle is no farther than this
+  std::vector<FaceCover> faces;  // sorted by the record's bits
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Seam]] - `defines` [EXTRACTED]
+- [[Coverage]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_61
+#graphify/code #graphify/EXTRACTED #community/Community_359

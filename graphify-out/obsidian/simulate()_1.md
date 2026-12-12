@@ -106,14 +106,14 @@ int simulate(const std::vector<std::string>& args, std::string& out, std::string
 - [[JsonWriter]] - `references` [INFERRED]
 - [[add_motion()]] - `calls` [EXTRACTED]
 - [[load_model()]] - `calls` [INFERRED]
-- [[number()_9]] - `calls` [EXTRACTED]
+- [[number()_10]] - `calls` [EXTRACTED]
 - [[number_or()]] - `calls` [EXTRACTED]
 - [[numbers()]] - `calls` [EXTRACTED]
 - [[parse_json()]] - `calls` [INFERRED]
 - [[simulate()_1]] - `calls` [EXTRACTED]
 - [[simulate.cpp]] - `contains` [EXTRACTED]
-- [[string_119]] - `references` [EXTRACTED]
-- [[text_of()_5]] - `calls` [EXTRACTED]
-- [[vector_127]] - `references` [EXTRACTED]
+- [[string_137]] - `references` [EXTRACTED]
+- [[text_of()_6]] - `calls` [EXTRACTED]
+- [[vector_152]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_97

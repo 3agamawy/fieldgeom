@@ -1,12 +1,12 @@
 ---
-source_file: "tests/curve_edges_test.cpp"
+source_file: "tests/edit_test.cpp"
 type: "code"
-community: "Community 34"
-location: "L403"
+community: "Community 173"
+location: "L119"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_34
+  - community/Community_173
 ---
 
 # certified
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[curve_edges_test.cpp]] · [tests/curve_edges_test.cpp:403](vscode://file/C:/Users/3agamawy/fieldgeom/tests/curve_edges_test.cpp:403)
+in [[edit_test.cpp]] · [tests/edit_test.cpp:119](vscode://file/C:/Users/3agamawy/fieldgeom/tests/edit_test.cpp:119)
 
 ```cpp
-  int certified = 0;
+  std::uint64_t outside_bound = 0;   // the true distance is not in the stated interval
+  std::uint64_t against_design = 0;  // the interval and that of the design have no value in common
+  std::uint64_t certified = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Refused_1]] - `defines` [EXTRACTED]
+- [[Held]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_34
+#graphify/code #graphify/EXTRACTED #community/Community_173

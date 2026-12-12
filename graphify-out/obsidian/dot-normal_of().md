@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/bricks_build.cpp"
 type: "code"
-community: "Community 157"
+community: "Community 28"
 location: "L431"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_157
+  - community/Community_28
 ---
 
 # .normal_of()
@@ -32,8 +32,7 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:431](vscode://file/C:/User
     };
     const Vec3 one = turned(st.d0);
     const Vec3 two = turned({-st.d0.s, st.d0.c});
-    const bool steady =
-        norm(one - two) < 1e-5 && std::fabs(std::hypot(one.x, one.y) - one.z) < 1e-5;
+    const bool steady = norm(one - two) < 1e-5 && std::fabs(hypot2(one.x, one.y) - one.z) < 1e-5;
     return steady ? Vec3{one.x, one.y, 0.0} : Vec3{};
   }
 ```
@@ -45,6 +44,9 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:431](vscode://file/C:/User
 - [[Filler]] - `method` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[unit()]] - `calls` [EXTRACTED]
+- [[dot()_5]] - `calls` [INFERRED]
+- [[hypot2()]] - `calls` [INFERRED]
+- [[norm()_2]] - `calls` [INFERRED]
+- [[unit()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_157
+#graphify/code #graphify/EXTRACTED #community/Community_28

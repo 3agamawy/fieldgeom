@@ -33,7 +33,7 @@ in this folder and in `docs/refs/`, and git ignores them. Each title below links
 document can be read.
 
 - What each source gave the design, where fieldgeom differs from it, and whether it is in use or
-  only planned: [[REFERENCES_1|docs/REFERENCES.md]]
+  only planned: `docs/REFERENCES.md`
 - Notes on every document, written in the project's own words (what it shows, how far it was read,
   where it matters for the project): [[refsREADING_LIST|docs/refs/READING_LIST.md]]
 - Why six documents are not here yet: [[refsMISSING|docs/refs/MISSING.md]]
@@ -125,7 +125,7 @@ it.
 ## Connections
 - [[Not obtained yet four documents]] - `references` [EXTRACTED]
 - [[Obtained 53 documents, sorted by first author, each title linked to where it can be read]] - `references` [EXTRACTED]
-- [[REFERENCES_1]] - `references` [EXTRACTED]
+- [[REFERENCES]] - `references` [EXTRACTED]
 - [[Repository layout]] - `references` [EXTRACTED]
 - [[The PDF files stay on the project's computer and git ignores them]] - `references` [EXTRACTED]
 - [[fetch_refs.py]] - `references` [EXTRACTED]

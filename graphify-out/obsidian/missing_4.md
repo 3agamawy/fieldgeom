@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "tests/view_test.cpp"
 type: "code"
-community: "Community 40"
-location: "L176"
+community: "Community 413"
+location: "L386"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_40
+  - community/Community_413
 ---
 
 # missing
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:176](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:176)
+in [[view_test.cpp]] · [tests/view_test.cpp:386](vscode://file/C:/Users/3agamawy/fieldgeom/tests/view_test.cpp:386)
 
 ```cpp
-  std::uint64_t missing = 0;
+  std::uint64_t outside = 0;    // a line that is neither an edge of the face nor touches the hole
+  std::uint64_t on_far = 0;     // a line on a witness farther than its footprint from every edge
+  std::uint64_t missing = 0;    // no line on a witness with an edge within 0.9 footprints
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ReferenceCount]] - `defines` [EXTRACTED]
+- [[EndCounts]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_40
+#graphify/code #graphify/EXTRACTED #community/Community_413

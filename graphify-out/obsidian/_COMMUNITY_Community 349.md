@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 17
 ---
 
 # Community 349
 
-**Members:** 7 nodes
+**Members:** 17 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,13 +14,23 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Parser()_1]] - code - src/step/part21.cpp
-- [[dot-operator()()_4]] - code - src/step/part21.cpp
-- [[NameEq]] - code - src/step/part21.cpp
-- [[ParseLimits]] - code - include/fieldgeom/step/part21.h
-- [[max_nesting]] - code - include/fieldgeom/step/part21.h
-- [[parse_exchange_file()]] - code - src/step/part21.cpp
-- [[string_view_26]] - code
+- [[dot-Level()]] - code - include/fieldgeom/brep/brick_tree.h
+- [[Level]] - code - include/fieldgeom/brep/brick_tree.h
+- [[Place_1]] - code - include/fieldgeom/brep/brick_tree.h
+- [[block_2]] - code - include/fieldgeom/brep/brick_tree.h
+- [[cells_5]] - code - include/fieldgeom/brep/brick_tree.h
+- [[face_26]] - code - include/fieldgeom/brep/brick_tree.h
+- [[face0]] - code - include/fieldgeom/brep/brick_tree.h
+- [[level_4]] - code - include/fieldgeom/brep/brick_tree.h
+- [[place_9]] - code - include/fieldgeom/brep/brick_tree.h
+- [[upper_3]] - code - include/fieldgeom/brep/brick_tree.h
+- [[use_5]] - code - include/fieldgeom/brep/brick_tree.h
+- [[use0]] - code - include/fieldgeom/brep/brick_tree.h
+- [[vote_1]] - code - include/fieldgeom/brep/brick_tree.h
+- [[vote0]] - code - include/fieldgeom/brep/brick_tree.h
+- [[x_21]] - code - include/fieldgeom/brep/brick_tree.h
+- [[y_18]] - code - include/fieldgeom/brep/brick_tree.h
+- [[z_20]] - code - include/fieldgeom/brep/brick_tree.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,18 +40,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_Community 0]]
-- 4 edges to [[_COMMUNITY_Community 152]]
-- 4 edges to [[_COMMUNITY_Community 187]]
-- 3 edges to [[_COMMUNITY_Community 239]]
-- 2 edges to [[_COMMUNITY_Community 309]]
-- 2 edges to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 344]]
-- 1 edge to [[_COMMUNITY_Community 64]]
+- 5 edges to [[_COMMUNITY_Community 66]]
+- 4 edges to [[_COMMUNITY_Community 39]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 
 ## Top bridge nodes
-- [[parse_exchange_file()]] - degree 8, connects to 6 communities
-- [[dot-Parser()_1]] - degree 6, connects to 4 communities
-- [[string_view_26]] - degree 10, connects to 3 communities
-- [[ParseLimits]] - degree 6, connects to 3 communities
-- [[NameEq]] - degree 3, connects to 2 communities
+- [[Level]] - degree 17, connects to 3 communities
+- [[Place_1]] - degree 10, connects to 2 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 190"
+community: "Community 116"
 location: "L293"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_116
 ---
 
 # from_extrusion()
@@ -62,14 +62,15 @@ const char* from_extrusion(const Model& m, const Surface& s, const Face& face, P
 <!-- context:end -->
 
 ## Connections
-- [[Face_11]] - `references` [EXTRACTED]
-- [[Model_20]] - `references` [EXTRACTED]
+- [[Face_3]] - `references` [EXTRACTED]
+- [[Model_3]] - `references` [EXTRACTED]
 - [[PatchSurface]] - `references` [EXTRACTED]
-- [[Surface_11]] - `references` [EXTRACTED]
+- [[Surface_3]] - `references` [EXTRACTED]
 - [[boundary_corners()]] - `calls` [EXTRACTED]
-- [[moved()_1]] - `calls` [EXTRACTED]
+- [[dot()_5]] - `calls` [INFERRED]
+- [[moved()]] - `calls` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
 - [[patches_of()]] - `calls` [EXTRACTED]
 - [[profile_of()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_116

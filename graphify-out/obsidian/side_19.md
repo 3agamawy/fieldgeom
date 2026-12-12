@@ -1,12 +1,12 @@
 ---
-source_file: "bench/freeform_trial.cpp"
+source_file: "include/fieldgeom/view/direct.h"
 type: "code"
-community: "Community 92"
-location: "L411"
+community: "Community 386"
+location: "L48"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_386
 ---
 
 # side
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-[bench/freeform_trial.cpp:411](vscode://file/C:/Users/3agamawy/fieldgeom/bench/freeform_trial.cpp:411)
+in [[direct.h]] · [include/fieldgeom/view/direct.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/direct.h:48)
 
 ```cpp
-  int side = 0;
+  double side = 0.0;  // of a coarse cell, mm
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Foot_3]] - `defines` [EXTRACTED]
+- [[Occupancy]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_386

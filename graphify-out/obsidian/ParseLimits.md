@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "Community 349"
-location: "L137"
+community: "Community 0"
+location: "L139"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_349
+  - community/Community_0
 ---
 
 # ParseLimits
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::ParseLimits` · in [[part21.h]] · [include/fieldgeom/step/part21.h:137](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:137)
+`fg::step::ParseLimits` · in [[part21.h]] · [include/fieldgeom/step/part21.h:139](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:139)
 
 ```cpp
 struct ParseLimits {
@@ -29,6 +29,6 @@ struct ParseLimits {
 - [[max_nesting]] - `defines` [EXTRACTED]
 - [[parse_exchange_file()]] - `references` [EXTRACTED]
 - [[part21.h]] - `contains` [EXTRACTED]
-- [[uint32_t_44]] - `references` [EXTRACTED]
+- [[uint32_t_46]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_349
+#graphify/code #graphify/EXTRACTED #community/Community_0

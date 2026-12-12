@@ -2,7 +2,7 @@
 source_file: "apps/web/src/panels.tsx"
 type: "code"
 community: "Community 107"
-location: "L16"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[panels.tsx]] · [apps/web/src/panels.tsx:16](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/panels.tsx:16)
+in [[panels.tsx]] · [apps/web/src/panels.tsx:17](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/panels.tsx:17)
 
 ```text
 function Issues({ list }: { list: Issue[] }) {

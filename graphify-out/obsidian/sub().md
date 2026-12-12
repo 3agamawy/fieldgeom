@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "apps/web/src/doc.ts"
 type: "code"
-community: "Community 23"
-location: "L30"
+community: "Community 74"
+location: "L209"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_74
 ---
 
 # sub()
@@ -14,30 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:30](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:30)
+in [[doc.ts]] · [apps/web/src/doc.ts:209](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/doc.ts:209)
 
-```python
-def sub(a, b):
-    return (a[0] - b[0], a[1] - b[1], a[2] - b[2])
+```text
+const sub = (a: Vec, b: Vec): Vec => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-seg()]] - `calls` [EXTRACTED]
-- [[box_void_solid()]] - `calls` [EXTRACTED]
-- [[bracket_solid()]] - `calls` [EXTRACTED]
-- [[check_solid()]] - `calls` [EXTRACTED]
-- [[curve_param()]] - `calls` [EXTRACTED]
-- [[curve_tangent()]] - `calls` [EXTRACTED]
-- [[cut_cone_solid()]] - `calls` [EXTRACTED]
-- [[fitted_closed_spline()]] - `calls` [EXTRACTED]
-- [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[make_frame()_1]] - `calls` [EXTRACTED]
-- [[point_line_distance()]] - `calls` [EXTRACTED]
-- [[sphere_solid()]] - `calls` [EXTRACTED]
-- [[surf_project()]] - `calls` [EXTRACTED]
-- [[torus_piece_solid()]] - `calls` [EXTRACTED]
-- [[tw()]] - `calls` [EXTRACTED]
-- [[write_parts()]] - `calls` [EXTRACTED]
+- [[doc.ts]] - `contains` [EXTRACTED]
+- [[frame()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_74

@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/P6.md"
 type: "document"
-community: "Community 275"
+community: "Community 84"
 location: "L28"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_275
+  - community/Community_84
 ---
 
 # Item 2. Freeform points left to the processor
@@ -30,4 +30,4 @@ Open in VS Code: [docs/reports/P6.md:28](vscode://file/C:/Users/3agamawy/fieldge
 ## Connections
 - [[P6 report hardening on real files]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_275
+#graphify/document #graphify/EXTRACTED #community/Community_84

@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/elements.h"
+source_file: "include/fieldgeom/query/curvature.h"
 type: "code"
-community: "Community 373"
-location: "L41"
+community: "Community 299"
+location: "L55"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_373
+  - community/Community_299
 ---
 
 # normal
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[elements.h]] · [src/mesh/elements.h:41](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:41)
+in [[querycurvature.h]] · [include/fieldgeom/query/curvature.h:55](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/curvature.h:55)
 
 ```cpp
-  Vec3 point;             // the nearest point of the element
-  Vec3 toward;            // unit vector from the seeing point to it
-  Vec3 normal;            // unit vector out of the material there
+  Vec3 d1;      // of length 1, along the surface: the direction of k1
+  Vec3 d2;      // and of k2
+  Vec3 normal;  // of length 1, out of the material
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Seen]] - `defines` [EXTRACTED]
+- [[Curvature]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_373
+#graphify/code #graphify/EXTRACTED #community/Community_299

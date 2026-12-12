@@ -23,6 +23,6 @@ From [[shapes.py|python/fieldgeom/shapes.py]] · [python/fieldgeom/shapes.py:148
 <!-- context:end -->
 
 ## Connections
-- [[dot-box()_5]] - `rationale_for` [EXTRACTED]
+- [[dot-box()_6]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/Community_47

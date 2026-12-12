@@ -1,11 +1,11 @@
 ---
 type: community
-members: 20
+members: 37
 ---
 
 # Community 172
 
-**Members:** 20 nodes
+**Members:** 37 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,26 +14,43 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Box_7]] - code - include/fieldgeom/compile/program.h
-- [[Capsule_2]] - code - include/fieldgeom/compile/program.h
-- [[Cone_2]] - code - include/fieldgeom/compile/program.h
-- [[Cylinder_2]] - code - include/fieldgeom/compile/program.h
-- [[FaceSet_7]] - code - include/fieldgeom/compile/program.h
-- [[Leaf_6]] - code
-- [[LeafKind]] - code - include/fieldgeom/compile/program.h
-- [[Plane_3]] - code - include/fieldgeom/compile/program.h
-- [[Revolve_1]] - code - include/fieldgeom/compile/program.h
-- [[Sphere_2]] - code - include/fieldgeom/compile/program.h
-- [[Sweep_2]] - code - include/fieldgeom/compile/program.h
-- [[Torus_2]] - code - include/fieldgeom/compile/program.h
-- [[coverage()]] - code - src/feature/check.cpp
-- [[face_count()]] - code - src/feature/check.cpp
-- [[face_exists()]] - code - src/feature/check.cpp
-- [[finite()_1]] - code - src/feature/check.cpp
-- [[has_axis()]] - code - src/feature/check.cpp
-- [[is_primitive()]] - code - src/feature/check.cpp
-- [[sample_leaf()]] - code - src/feature/check.cpp
-- [[uint32_t_23]] - code
+- [[Local]] - code - src/feature/edit.cpp
+- [[Node_7]] - code
+- [[Piece_5]] - code - src/feature/edit.cpp
+- [[Pieces_1]] - code - src/feature/edit.cpp
+- [[Resources]] - code - include/fieldgeom/compile/program.h
+- [[RoundEdit_2]] - code
+- [[Shape_7]] - code
+- [[edit.cpp]] - code - src/feature/edit.cpp
+- [[edit_op_name()]] - code - src/feature/edit.cpp
+- [[edit_state_name()]] - code - src/feature/edit.cpp
+- [[find_edit()]] - code - src/feature/edit.cpp
+- [[frame_along()]] - code - src/feature/edit.cpp
+- [[from_3]] - code - src/feature/edit.cpp
+- [[local()]] - code - src/feature/edit.cpp
+- [[makers_1]] - code - src/feature/edit.cpp
+- [[on]] - code - src/feature/edit.cpp
+- [[pieces()]] - code - src/feature/edit.cpp
+- [[placed()]] - code - src/feature/edit.cpp
+- [[plan_edit()]] - code - src/feature/edit.cpp
+- [[plugs_1]] - code - src/feature/edit.cpp
+- [[primitive()]] - code - src/feature/edit.cpp
+- [[program_2]] - code - src/feature/edit.cpp
+- [[r_from]] - code - src/feature/edit.cpp
+- [[r_to]] - code - src/feature/edit.cpp
+- [[refuse()]] - code - src/feature/edit.cpp
+- [[ring_places()]] - code - src/feature/edit.cpp
+- [[shared_ptr_13]] - code
+- [[size_t_18]] - code
+- [[status()]] - code - src/feature/edit.cpp
+- [[string_36]] - code
+- [[string_view_10]] - code
+- [[to_1]] - code - src/feature/edit.cpp
+- [[uint32_t_28]] - code
+- [[unit()_2]] - code - src/feature/edit.cpp
+- [[vector_38]] - code
+- [[what_of()]] - code - src/feature/edit.cpp
+- [[write_json()]] - code - src/feature/edit.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -43,19 +60,31 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_Community 334]]
-- 7 edges to [[_COMMUNITY_Community 225]]
-- 4 edges to [[_COMMUNITY_Community 22]]
-- 3 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 99]]
-- 1 edge to [[_COMMUNITY_Community 246]]
-- 1 edge to [[_COMMUNITY_Community 258]]
-- 1 edge to [[_COMMUNITY_Community 294]]
+- 13 edges to [[_COMMUNITY_Community 28]]
+- 8 edges to [[_COMMUNITY_Community 141]]
+- 5 edges to [[_COMMUNITY_Community 35]]
+- 4 edges to [[_COMMUNITY_Community 225]]
+- 3 edges to [[_COMMUNITY_Community 258]]
+- 3 edges to [[_COMMUNITY_Community 246]]
+- 2 edges to [[_COMMUNITY_Community 51]]
+- 2 edges to [[_COMMUNITY_Community 27]]
+- 2 edges to [[_COMMUNITY_Community 278]]
+- 2 edges to [[_COMMUNITY_Community 306]]
+- 2 edges to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 19]]
+- 1 edge to [[_COMMUNITY_Community 279]]
+- 1 edge to [[_COMMUNITY_Community 427]]
+- 1 edge to [[_COMMUNITY_Community 447]]
+- 1 edge to [[_COMMUNITY_Community 130]]
+- 1 edge to [[_COMMUNITY_Community 57]]
+- 1 edge to [[_COMMUNITY_Community 56]]
+- 1 edge to [[_COMMUNITY_Community 116]]
+- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
-- [[sample_leaf()]] - degree 14, connects to 5 communities
-- [[LeafKind]] - degree 17, connects to 4 communities
-- [[face_count()]] - degree 11, connects to 3 communities
-- [[coverage()]] - degree 6, connects to 3 communities
-- [[face_exists()]] - degree 5, connects to 2 communities
+- [[plan_edit()]] - degree 24, connects to 7 communities
+- [[status()]] - degree 14, connects to 6 communities
+- [[edit.cpp]] - degree 25, connects to 4 communities
+- [[Resources]] - degree 7, connects to 4 communities
+- [[find_edit()]] - degree 6, connects to 3 communities

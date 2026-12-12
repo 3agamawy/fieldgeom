@@ -17,8 +17,8 @@ Where its members come from:
 - [[Foot]] - code - include/fieldgeom/brep/kernel.h
 - [[apex_2]] - code - include/fieldgeom/brep/kernel.h
 - [[distance_5]] - code - include/fieldgeom/brep/kernel.h
-- [[normal_5]] - code - include/fieldgeom/brep/kernel.h
-- [[point_10]] - code - include/fieldgeom/brep/kernel.h
+- [[normal_9]] - code - include/fieldgeom/brep/kernel.h
+- [[point_13]] - code - include/fieldgeom/brep/kernel.h
 - [[side_18]] - code - include/fieldgeom/brep/kernel.h
 
 ## Live Query (requires Dataview plugin)

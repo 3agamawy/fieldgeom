@@ -19,10 +19,10 @@ Where its members come from:
 - [[gx_1]] - code - include/fieldgeom/prim/formula.h
 - [[gy_1]] - code - include/fieldgeom/prim/formula.h
 - [[gz_1]] - code - include/fieldgeom/prim/formula.h
-- [[hi_19]] - code - include/fieldgeom/prim/formula.h
-- [[lo_20]] - code - include/fieldgeom/prim/formula.h
-- [[state_8]] - code - include/fieldgeom/prim/formula.h
-- [[step_5]] - code - include/fieldgeom/prim/formula.h
+- [[hi_20]] - code - include/fieldgeom/prim/formula.h
+- [[lo_21]] - code - include/fieldgeom/prim/formula.h
+- [[state_12]] - code - include/fieldgeom/prim/formula.h
+- [[step_9]] - code - include/fieldgeom/prim/formula.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -33,7 +33,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_Community 163]]
-- 1 edge to [[_COMMUNITY_Community 288]]
+- 1 edge to [[_COMMUNITY_Community 147]]
 
 ## Top bridge nodes
 - [[Answer_1]] - degree 12, connects to 2 communities

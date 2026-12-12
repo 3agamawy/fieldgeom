@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/bezier.h"
+source_file: "src/view/witness.cpp"
 type: "code"
-community: "Community 347"
-location: "L70"
+community: "Community 14"
+location: "L231"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_347
+  - community/Community_14
 ---
 
 # way
@@ -14,14 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bezier.h]] · [include/fieldgeom/brep/bezier.h:70](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/bezier.h:70)
+in [[witness.cpp]] · [src/view/witness.cpp:231](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/witness.cpp:231)
 
 ```cpp
-  IVec3 way;  // the way the curve runs at the nearest point. Not a unit vector
+  std::size_t which = 0;  // of the witnesses that are looked at
+  Vec3 way;               // from the point, in the plane of its disc, of unit length
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PieceTangent]] - `defines` [EXTRACTED]
+- [[Finder_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_347
+#graphify/code #graphify/EXTRACTED #community/Community_14

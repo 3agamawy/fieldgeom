@@ -745,7 +745,7 @@ Opening comment:
 - [[cstring]] - `imports` [EXTRACTED]
 - [[dump()]] - `contains` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
-- [[main()_2]] - `contains` [EXTRACTED]
+- [[main()_1]] - `contains` [EXTRACTED]
 - [[make_points()]] - `contains` [EXTRACTED]
 - [[make_runs()]] - `contains` [EXTRACTED]
 - [[near_points()]] - `contains` [EXTRACTED]
@@ -754,10 +754,10 @@ Opening comment:
 - [[scene.h]] - `imports` [EXTRACTED]
 - [[simulate()]] - `contains` [EXTRACTED]
 - [[since()]] - `contains` [EXTRACTED]
-- [[string_122]] - `imports` [EXTRACTED]
-- [[thread_4]] - `imports` [EXTRACTED]
+- [[string_141]] - `imports` [EXTRACTED]
+- [[thread_5]] - `imports` [EXTRACTED]
 - [[timed()]] - `contains` [EXTRACTED]
-- [[vector_129]] - `imports` [EXTRACTED]
+- [[vector_155]] - `imports` [EXTRACTED]
 - [[why_unsure()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_92

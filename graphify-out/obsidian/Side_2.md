@@ -31,12 +31,12 @@ struct Side {
 ## Connections
 - [[dot-on_face()]] - `references` [EXTRACTED]
 - [[dot-side()]] - `references` [EXTRACTED]
-- [[Piece_3]] - `references` [EXTRACTED]
+- [[Piece_4]] - `references` [EXTRACTED]
 - [[carrier_2]] - `defines` [EXTRACTED]
-- [[face_12]] - `defines` [EXTRACTED]
+- [[face_10]] - `defines` [EXTRACTED]
 - [[shows]] - `defines` [EXTRACTED]
 - [[sign]] - `defines` [EXTRACTED]
 - [[table.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_34]] - `references` [EXTRACTED]
+- [[uint32_t_36]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_20

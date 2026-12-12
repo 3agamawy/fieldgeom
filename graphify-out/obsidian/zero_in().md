@@ -25,7 +25,7 @@ bool zero_in(const B<R>& b) {
 <!-- context:end -->
 
 ## Connections
-- [[B_10]] - `references` [EXTRACTED]
+- [[B_16]] - `references` [EXTRACTED]
 - [[fallback_is_right()]] - `calls` [EXTRACTED]
 - [[gpu_is_right()]] - `calls` [EXTRACTED]
 - [[interval_math_test.cpp]] - `contains` [EXTRACTED]

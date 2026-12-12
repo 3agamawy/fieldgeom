@@ -29,12 +29,12 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:459](vscode://file/C:
       case Surface::kCylinder:
         return std::fabs(far - s.r);
       case Surface::kCone: {
-        const double len = std::hypot(s.r, 1.0);
+        const double len = hypot2(s.r, 1.0);
         const double along = (far * s.r + h) / len;
         return along > 0.0 ? std::fabs(far - h * s.r) / len : norm(p - s.c);
       }
       case Surface::kRing:
-        return std::fabs(std::hypot(far - s.r, h) - s.tube);
+        return std::fabs(hypot2(far - s.r, h) - s.tube);
     }
     return 0.0;
   }
@@ -47,5 +47,8 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:459](vscode://file/C:
 - [[Finder]] - `method` [EXTRACTED]
 - [[Surface_1]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[dot()_5]] - `calls` [INFERRED]
+- [[hypot2()]] - `calls` [INFERRED]
+- [[norm()_2]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

@@ -1,12 +1,12 @@
 ---
-source_file: "src/gpu/brick_engine_none.cpp"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 202"
-location: "L26"
+community: "Community 136"
+location: "L1091"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_202
+  - community/Community_136
 ---
 
 # devices()
@@ -14,14 +14,18 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_engine_none.cpp]] · [src/gpu/brick_engine_none.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine_none.cpp:26)
+in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:1091](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:1091)
 
-```cpp
-int devices() { return 0; }
+```text
+int devices() {
+  int count = 0;
+  return cudaGetDeviceCount(&count) == cudaSuccess ? count : 0;
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[brick_engine_none.cpp]] - `contains` [EXTRACTED]
+- [[brick_engine.cu]] - `contains` [EXTRACTED]
+- [[card_there()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_202
+#graphify/code #graphify/EXTRACTED #community/Community_136

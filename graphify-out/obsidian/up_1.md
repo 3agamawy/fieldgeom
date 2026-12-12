@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "src/view/camera.cpp"
 type: "code"
-community: "Community 339"
-location: "L173"
+community: "Community 410"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_339
+  - community/Community_410
 ---
 
 # up
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:173](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:173)
+in [[camera.cpp]] · [src/view/camera.cpp:13](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/camera.cpp:13)
 
 ```cpp
-  R rho, up;
+  Vec3 up;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Axial]] - `defines` [EXTRACTED]
+- [[Axes]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_339
+#graphify/code #graphify/EXTRACTED #community/Community_410

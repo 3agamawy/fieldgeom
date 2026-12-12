@@ -21,7 +21,7 @@ tags:
 > |---|---|
 > | Snyder 1992, second pass | The plan for certified closest points on B-spline faces (section 4.10) |
 
-Open in VS Code: [docs/ARCHITECTURE.md:1657](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1657)
+Open in VS Code: [docs/ARCHITECTURE.md:1671](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1671)
 <!-- context:end -->
 
 ## Connections

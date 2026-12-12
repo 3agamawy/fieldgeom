@@ -15,10 +15,11 @@ tags:
 ## Context
 
 > [!quote] [[docsDECISIONS|docs/DECISIONS.md]] › Decisions › Tooling
-> Checked and excluded: Mongoose (an embedded web server), licensed under GPL version 2 or a
-> commercial licence.
+> | # | Decision | Why | Cost to undo |
+> |---|---|---|---|
+> | T1 | **CMake 3.24 or later, Ninja, CMake presets** | Already installed with the compiler. Presets make the MSVC and clang-cl builds one command each. 3.24 is the first version that lets a dependency be taken from the system or downloaded with one declaration | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:103](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:103)
+Open in VS Code: [docs/DECISIONS.md:73](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:73)
 <!-- context:end -->
 
 ## Connections

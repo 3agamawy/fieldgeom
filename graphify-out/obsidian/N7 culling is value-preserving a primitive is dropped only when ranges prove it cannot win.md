@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | N6 | **No fast-math, no fused multiply-add contraction, checked by a test** | Both silently break N3 to N5 | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:129](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:129)
+Open in VS Code: [docs/DECISIONS.md:136](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:136)
 <!-- context:end -->
 
 ## Connections

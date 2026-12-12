@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "include/fieldgeom/mesh/export.h"
 type: "code"
-community: "Community 54"
-location: "L20"
+community: "Community 394"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_394
 ---
 
 # to_string()
@@ -14,30 +14,27 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:20](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:20)
+in [[export.h]] · [include/fieldgeom/mesh/export.h:94](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/export.h:94)
 
 ```cpp
-const char* to_string(JobState s) noexcept {
-  switch (s) {
-    case JobState::Queued:
-      return "queued";
-    case JobState::Running:
-      return "running";
-    case JobState::Succeeded:
-      return "succeeded";
-    case JobState::Failed:
-      return "failed";
-    case JobState::Cancelled:
-      return "cancelled";
+constexpr const char* to_string(CreaseKind k) {
+  switch (k) {
+    case CreaseKind::Smooth:
+      return "smooth";
+    case CreaseKind::Convex:
+      return "convex";
+    case CreaseKind::Concave:
+      return "concave";
+    case CreaseKind::Mixed:
+      return "mixed";
   }
-  return "unknown";
+  return "?";
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-finish()_4]] - `calls` [EXTRACTED]
-- [[JobState]] - `references` [EXTRACTED]
-- [[engine.cpp]] - `contains` [EXTRACTED]
+- [[CreaseKind]] - `references` [EXTRACTED]
+- [[export.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_394

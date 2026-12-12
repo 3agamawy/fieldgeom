@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/FREEFORM.md"
 type: "document"
-community: "Community 84"
+community: "Community 280"
 location: "L114"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_280
 ---
 
 # What is refused, with a reason
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[FREEFORM_2|docs/reports/FREEFORM.md]] › Freeform faces (item 3, P5)
+> [!quote] `docs/reports/FREEFORM.md` › Freeform faces (item 3, P5)
 > **What is refused, with a reason**
 >
 > Degrees above 16, weights that are not positive, hyperbolas and parabolas as the profile of a swept
@@ -26,4 +26,4 @@ Open in VS Code: [docs/reports/FREEFORM.md:114](vscode://file/C:/Users/3agamawy/
 ## Connections
 - [[Freeform faces (item 3, P5)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_84
+#graphify/document #graphify/EXTRACTED #community/Community_280

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/fingerprint.h"
+source_file: "tests/boundary_test.cpp"
 type: "code"
-community: "Community 233"
-location: "L27"
+community: "Community 195"
+location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_233
+  - community/Community_195
 ---
 
 # formula
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[graphfingerprint.h]] · [include/fieldgeom/graph/fingerprint.h:27](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/fingerprint.h:27)
+in [[boundary_test.cpp]] · [tests/boundary_test.cpp:50](vscode://file/C:/Users/3agamawy/fieldgeom/tests/boundary_test.cpp:50)
 
 ```cpp
-  // "f(x, y, z) = ..." over several lines, with the names of the pieces after '#'. It has only
-  // + - * / ^ min max abs sqrt and numbers. Empty when there is none.
-  std::string formula;
+  fg::compile::Formula formula;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Fingerprint_1]] - `defines` [EXTRACTED]
+- [[Quick]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_233
+#graphify/code #graphify/EXTRACTED #community/Community_195

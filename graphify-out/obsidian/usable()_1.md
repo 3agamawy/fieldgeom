@@ -1,12 +1,12 @@
 ---
-source_file: "tests/interval_math_test.cpp"
+source_file: "src/brep/tessellate.cpp"
 type: "code"
-community: "Community 95"
-location: "L51"
+community: "Community 55"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_55
 ---
 
 # usable()
@@ -14,19 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[interval_math_test.cpp]] · [tests/interval_math_test.cpp:51](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_math_test.cpp:51)
+in [[tessellate.cpp]] · [src/brep/tessellate.cpp:15](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/tessellate.cpp:15)
 
 ```cpp
-template <class R>
-bool usable(R x) {
-  return std::isfinite(x) && (x == R(0) || std::fabs(x) >= std::numeric_limits<R>::min());
+bool usable(const BSplineCurve& c) {
+  return c.degree >= 1 && c.degree <= kMaxDegree && c.points.size() > c.degree &&
+         c.knots.size() == c.points.size() + c.degree + 1 &&
+         (c.weights.empty() || c.weights.size() == c.points.size());
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[around()_1]] - `calls` [EXTRACTED]
-- [[exact()]] - `calls` [EXTRACTED]
-- [[interval_math_test.cpp]] - `contains` [EXTRACTED]
+- [[BSplineCurve]] - `references` [EXTRACTED]
+- [[edge_polyline()]] - `calls` [EXTRACTED]
+- [[is_closed()]] - `calls` [EXTRACTED]
+- [[parameter_of()_1]] - `calls` [EXTRACTED]
+- [[point_at()_3]] - `calls` [EXTRACTED]
+- [[point_on()]] - `calls` [EXTRACTED]
+- [[steps_along()]] - `calls` [EXTRACTED]
+- [[tessellate.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_55

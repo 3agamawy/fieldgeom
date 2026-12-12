@@ -44,11 +44,12 @@ Vec3 travel_at(const PieceCurve& c, bool at_end) {
 
 ## Connections
 - [[PieceCurve]] - `references` [EXTRACTED]
-- [[TEST()_16]] - `calls` [INFERRED]
+- [[TEST()_15]] - `calls` [INFERRED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
 - [[corners_of()]] - `calls` [INFERRED]
 - [[divide()]] - `calls` [EXTRACTED]
+- [[norm()_2]] - `calls` [INFERRED]
 - [[travel()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

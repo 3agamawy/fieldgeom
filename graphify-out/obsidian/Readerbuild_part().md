@@ -67,7 +67,7 @@ void Reader::build_part(std::uint32_t g) {
 ## Connections
 - [[dot-context_of()]] - `calls` [EXTRACTED]
 - [[dot-diag()]] - `calls` [EXTRACTED]
-- [[dot-label()]] - `calls` [EXTRACTED]
+- [[dot-label()_1]] - `calls` [EXTRACTED]
 - [[dot-reported()]] - `calls` [EXTRACTED]
 - [[dot-solid()]] - `calls` [EXTRACTED]
 - [[dot-src()]] - `calls` [EXTRACTED]

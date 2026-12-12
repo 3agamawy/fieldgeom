@@ -1,12 +1,12 @@
 ---
-source_file: "tests/solid_leaf_test.cpp"
+source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Diagnostics Counts"
-location: "L147"
+community: "Community 20"
+location: "L478"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Diagnostics_Counts
+  - community/Community_20
 ---
 
 # place()
@@ -14,23 +14,29 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:147](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:147)
+in [[curves.cpp]] · [src/boundary/curves.cpp:478](vscode://file/C:/Users/3agamawy/fieldgeom/src/boundary/curves.cpp:478)
 
 ```cpp
-NodeId place(Graph& g, NodeId n, const Frame3& f, double scale) {
-  const NodeId moved = g.add(Kind::Transform, {n},
-                             {f.origin.x, f.origin.y, f.origin.z, f.x.x, f.x.y, f.x.z, f.y.x, f.y.y,
-                              f.y.z, f.z.x, f.z.y, f.z.z});
-  return scale == 1.0 ? moved : g.add(Kind::Scale, {moved}, {scale});
+// ----------------------------------------------------------------------------- the basics
+std::string place(const Vec3& p) {
+  char text[96];
+  std::snprintf(text, sizeof text, "(%.4f, %.4f, %.4f)", p.x, p.y, p.z);
+  return text;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Frame3]] - `references` [EXTRACTED]
-- [[Graph]] - `references` [EXTRACTED]
-- [[NodeId]] - `references` [EXTRACTED]
-- [[TEST()_32]] - `calls` [EXTRACTED]
-- [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
+- [[dot-hold_against_the_formula()]] - `calls` [INFERRED]
+- [[dot-join()_2]] - `calls` [INFERRED]
+- [[dot-stretch()]] - `calls` [INFERRED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[curves.cpp]] - `contains` [EXTRACTED]
+- [[follow()]] - `calls` [EXTRACTED]
+- [[followed()]] - `calls` [EXTRACTED]
+- [[meet()]] - `calls` [EXTRACTED]
+- [[pipe_and_bend()]] - `calls` [EXTRACTED]
+- [[plane_cylinder()]] - `calls` [EXTRACTED]
+- [[string_49]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts
+#graphify/code #graphify/EXTRACTED #community/Community_20

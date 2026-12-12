@@ -32,7 +32,7 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:243](vscode://file/C:
     const auto up_to = [&](double x, double end, std::uint32_t bit) {
       if (((open >> bit) & 1U) == 0U) off = std::max(off, x - end);
     };
-    const double rho = std::hypot(q[0], q[1]);
+    const double rho = hypot2(q[0], q[1]);
     switch (s.kind) {
       case 2:
         for (std::uint32_t i = 0; i < 3; ++i) {
@@ -59,7 +59,7 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:243](vscode://file/C:
     const double a = std::fabs(q[0]) - k[0];
     const double b = std::fabs(q[1]) - k[1];
     if (f.face < 2U) {
-      const double outline = (a > 0.0 && b > 0.0 ? std::hypot(a, b) : std::max(a, b)) - k[3];
+      const double outline = (a > 0.0 && b > 0.0 ? hypot2(a, b) : std::max(a, b)) - k[3];
       return std::max(0.0, outline + (f.face == 0U ? s.round : 0.0));
     }
     const bool round = f.face >= 10U;
@@ -86,5 +86,6 @@ in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:243](vscode://file/C:
 - [[Finder]] - `method` [EXTRACTED]
 - [[Surface_1]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
+- [[hypot2()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_28

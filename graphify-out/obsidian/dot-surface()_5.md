@@ -24,6 +24,7 @@ tags:
 ## Connections
 - [[PatchFace]] - `method` [EXTRACTED]
 - [[PatchSurface]] - `references` [EXTRACTED]
+- [[curvature()_1]] - `calls` [INFERRED]
 - [[hit_face()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_56

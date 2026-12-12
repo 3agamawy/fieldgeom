@@ -14,17 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 12. Engine API, jobs, commands and the project model › 12.2 Jobs
-> - **The engine never blocks its caller.** `start` returns at once. Progress is polled or pushed.
-> - **Cancellation is cooperative and clean.** Workers check between chunks. A cancelled job
->   publishes nothing: outputs appear only when a job succeeds, all at once.
-> - **Results do not depend on scheduling.** The output of a job is a function of its inputs, its
->   parameters, the engine version and the backend's precision class. It does not depend on the
->   number of threads or on what else is running.
-> - **Outputs are stored by content hash** (meshes, slices, reports). A repeated request is answered
->   from the store, and a large output can be fetched in pieces.
+> [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 9. Identity and provenance
+> *As built in step 2c* (`DECISIONS.md`, L1 to L15). The records are in `fg::graph`
+> (`graph/feature.h`): `Feature`, `FaceName` (role, number, and the node and face it comes from now),
+> `FaceRef`, `Datum`, and a catalogue of 27 kinds with a rule per role. They are stored in the shape
+> file. `owner_of` turns a `PatchId` into the feature and face name, and `resolve` turns a reference
+> into faces, by name only. What state a feature is in is worked out in a module of its own,
+> `fg::feature` (`feature/check.h`), which needs the compiled field: it samples the field on each
+> named face. Not built: recognising features in an import, datums taken from faces, names for the
+> pieces of a face that is cut in two, and the tree of features in the view page.
 
-Open in VS Code: [docs/ARCHITECTURE.md:1248](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1248)
+Open in VS Code: [docs/ARCHITECTURE.md:1080](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:1080)
 <!-- context:end -->
 
 ## Connections

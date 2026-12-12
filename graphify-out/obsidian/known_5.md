@@ -1,12 +1,12 @@
 ---
-source_file: "tests/interval_math_test.cpp"
+source_file: "src/view/witness.cpp"
 type: "code"
-community: "Community 95"
-location: "L47"
+community: "Community 333"
+location: "L544"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_95
+  - community/Community_333
 ---
 
 # known
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[interval_math_test.cpp]] · [tests/interval_math_test.cpp:47](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_math_test.cpp:47)
+in [[witness.cpp]] · [src/view/witness.cpp:544](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/witness.cpp:544)
 
 ```cpp
-  bool known = false;
+  std::map<Key, std::uint32_t> known;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Exact]] - `defines` [EXTRACTED]
+- [[Shapes]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_95
+#graphify/code #graphify/EXTRACTED #community/Community_333

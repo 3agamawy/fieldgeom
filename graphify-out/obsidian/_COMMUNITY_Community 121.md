@@ -16,8 +16,8 @@ Where its members come from:
 ## Members
 - [[Surface_2]] - code - include/fieldgeom/mesh/surface.h
 - [[SurfaceTimes]] - code - include/fieldgeom/mesh/surface.h
-- [[check]] - code - include/fieldgeom/mesh/surface.h
-- [[corners_2]] - code - include/fieldgeom/mesh/surface.h
+- [[check_1]] - code - include/fieldgeom/mesh/surface.h
+- [[corners_3]] - code - include/fieldgeom/mesh/surface.h
 - [[crossings]] - code - include/fieldgeom/mesh/surface.h
 - [[farthest]] - code - include/fieldgeom/mesh/surface.h
 - [[field_2]] - code - include/fieldgeom/mesh/surface.h
@@ -26,21 +26,21 @@ Where its members come from:
 - [[no_bound]] - code - include/fieldgeom/mesh/surface.h
 - [[normals]] - code - include/fieldgeom/mesh/surface.h
 - [[note]] - code - include/fieldgeom/mesh/surface.h
-- [[open_2]] - code - include/fieldgeom/mesh/surface.h
+- [[open_3]] - code - include/fieldgeom/mesh/surface.h
 - [[patch_3]] - code - include/fieldgeom/mesh/surface.h
 - [[patches_1]] - code - include/fieldgeom/mesh/surface.h
-- [[points_2]] - code - include/fieldgeom/mesh/surface.h
+- [[points_5]] - code - include/fieldgeom/mesh/surface.h
 - [[probed]] - code - include/fieldgeom/mesh/surface.h
 - [[rounds]] - code - include/fieldgeom/mesh/surface.h
 - [[smallest_cell]] - code - include/fieldgeom/mesh/surface.h
-- [[string_9]] - code
+- [[string_7]] - code
 - [[suspect]] - code - include/fieldgeom/mesh/surface.h
 - [[times_1]] - code - include/fieldgeom/mesh/surface.h
 - [[tolerance]] - code - include/fieldgeom/mesh/surface.h
 - [[triangles_1]] - code - include/fieldgeom/mesh/surface.h
 - [[triangles_2]] - code - include/fieldgeom/mesh/surface.h
 - [[uint64_t_5]] - code
-- [[vector_11]] - code
+- [[vector_9]] - code
 - [[write]] - code - include/fieldgeom/mesh/surface.h
 
 ## Live Query (requires Dataview plugin)
@@ -51,8 +51,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 294]]
-- 1 edge to [[_COMMUNITY_Community 246]]
+- 2 edges to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 250]]
 
 ## Top bridge nodes

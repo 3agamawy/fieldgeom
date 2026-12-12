@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/simulator.cpp"
+source_file: "include/fieldgeom/query/curvature.h"
 type: "code"
-community: "Community 309"
-location: "L35"
+community: "Community 299"
+location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_309
+  - community/Community_299
 ---
 
 # why
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[simulator.cpp]] · [src/api/simulator.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/simulator.cpp:35)
+in [[querycurvature.h]] · [include/fieldgeom/query/curvature.h:63](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/query/curvature.h:63)
 
 ```cpp
-  std::string why;
+  std::string why;  // not found: why
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Version_1]] - `defines` [EXTRACTED]
+- [[Curvature]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_309
+#graphify/code #graphify/EXTRACTED #community/Community_299

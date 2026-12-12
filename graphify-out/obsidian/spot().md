@@ -2,7 +2,7 @@
 source_file: "apps/web/test/browser.mjs"
 type: "code"
 community: "Community 112"
-location: "L98"
+location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[browser.mjs]] · [apps/web/test/browser.mjs:98](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs:98)
+in [[browser.mjs]] · [apps/web/test/browser.mjs:101](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs:101)
 
 ```text
 // A spot of the picture, from 0 to 1 both ways.

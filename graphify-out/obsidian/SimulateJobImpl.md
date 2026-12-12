@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 194"
-location: "L412"
+community: "Community 403"
+location: "L678"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_194
+  - community/Community_403
 ---
 
 # SimulateJob::Impl
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::SimulateJob::Impl` · in [[engine.cpp]] · [src/api/engine.cpp:412](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:412)
+`fg::api::SimulateJob::Impl` · in [[engine.cpp]] · [src/api/engine.cpp:678](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:678)
 
 ```cpp
 // ----------------------------------------------------------------------------- simulate
@@ -37,16 +37,16 @@ struct SimulateJob::Impl final : Job::Core {
 <!-- context:end -->
 
 ## Connections
-- [[dot-run()_10]] - `method` [EXTRACTED]
-- [[Core_2]] - `inherits` [EXTRACTED]
+- [[dot-run()_13]] - `method` [EXTRACTED]
+- [[Core_1]] - `inherits` [EXTRACTED]
 - [[Simulation]] - `references` [EXTRACTED]
 - [[SimulationResult]] - `references` [EXTRACTED]
 - [[Simulator_2]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[result_3]] - `defines` [EXTRACTED]
-- [[shared_ptr_37]] - `references` [EXTRACTED]
+- [[result_5]] - `defines` [EXTRACTED]
+- [[shared_ptr_52]] - `references` [EXTRACTED]
 - [[simulation_1]] - `defines` [EXTRACTED]
 - [[simulator_3]] - `defines` [EXTRACTED]
-- [[threads_2]] - `defines` [EXTRACTED]
+- [[threads_7]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_194
+#graphify/code #graphify/EXTRACTED #community/Community_403

@@ -1,11 +1,11 @@
 ---
 type: community
-members: 53
+members: 55
 ---
 
 # Community 88
 
-**Members:** 53 nodes
+**Members:** 55 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,59 +14,61 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Chosen()]] - code - src/api/engine.cpp
-- [[dot-gpu()_1]] - code - include/fieldgeom/api/engine.h
+- [[dot-gpu()]] - code - include/fieldgeom/api/engine.h
+- [[dot-gpu()_3]] - code - include/fieldgeom/api/engine.h
+- [[dot-occupancy()]] - code - include/fieldgeom/api/engine.h
 - [[dot-picture()]] - code - include/fieldgeom/api/engine.h
-- [[dot-report()_1]] - code - src/api/engine.cpp
+- [[dot-seconds_cells()]] - code - include/fieldgeom/api/engine.h
+- [[dot-seconds_rays()]] - code - include/fieldgeom/api/engine.h
 - [[dot-surface()_1]] - code - include/fieldgeom/api/engine.h
-- [[Chosen]] - code - src/api/engine.cpp
-- [[Core_2]] - code
-- [[Engine_16]] - code
+- [[dot-view()]] - code - include/fieldgeom/api/engine.h
+- [[DfmJobDfmJob()]] - code - src/api/engine.cpp
+- [[DfmJobImpl]] - code - src/api/engine.cpp
+- [[DfmRequest_3]] - code
+- [[DirectJob]] - code - include/fieldgeom/api/engine.h
+- [[DirectJobDirectJob()]] - code - src/api/engine.cpp
+- [[DirectJoboccupancy()]] - code - src/api/engine.cpp
+- [[DirectJobseconds_cells()]] - code - src/api/engine.cpp
+- [[DirectJobseconds_rays()]] - code - src/api/engine.cpp
+- [[DirectJobview()]] - code - src/api/engine.cpp
+- [[Engine_18]] - code
 - [[Enginecreate()]] - code - src/api/engine.cpp
+- [[Enginedfm()]] - code - src/api/engine.cpp
 - [[Engineevaluate()]] - code - src/api/engine.cpp
 - [[Engineforget()]] - code - src/api/engine.cpp
+- [[Enginescan()]] - code - src/api/engine.cpp
 - [[Enginesimulate()]] - code - src/api/engine.cpp
 - [[Enginesurface()]] - code - src/api/engine.cpp
+- [[Engineview_direct()]] - code - src/api/engine.cpp
+- [[Enginewitnesses()]] - code - src/api/engine.cpp
 - [[EvalJobEvalJob()]] - code - src/api/engine.cpp
-- [[EvalJobImpl]] - code - src/api/engine.cpp
-- [[Formula_16]] - code
-- [[GpuKeeper_2]] - code
-- [[GpuUse_6]] - code
-- [[ImportJobImpl]] - code - src/api/engine.cpp
 - [[ImportJobImportJob()]] - code - src/api/engine.cpp
 - [[ImporterRegistryadd()]] - code - src/api/engine.cpp
-- [[ImporterRegistrylist()]] - code - src/api/engine.cpp
 - [[JobJob()]] - code - src/api/engine.cpp
 - [[LoadJobImpl]] - code - src/api/engine.cpp
 - [[LoadJobLoadJob()]] - code - src/api/engine.cpp
 - [[LoadJobscene()]] - code - src/api/engine.cpp
-- [[Scene_28]] - code
+- [[ScanJobScanJob()]] - code - src/api/engine.cpp
+- [[ScanJobpoints()]] - code - src/api/engine.cpp
+- [[Scene_40]] - code
 - [[SimulateJobSimulateJob()]] - code - src/api/engine.cpp
-- [[Surface_27]] - code
+- [[Surface_30]] - code
 - [[SurfaceJob]] - code - include/fieldgeom/api/engine.h
 - [[SurfaceJobSurfaceJob()]] - code - src/api/engine.cpp
 - [[SurfaceJobgpu()]] - code - src/api/engine.cpp
 - [[SurfaceJobpicture()]] - code - src/api/engine.cpp
 - [[SurfaceJobsurface()]] - code - src/api/engine.cpp
-- [[before_4]] - code - src/api/engine.cpp
-- [[card_4]] - code - src/api/engine.cpp
+- [[WitnessJobWitnessJob()]] - code - src/api/engine.cpp
+- [[WitnessJobcache()]] - code - src/api/engine.cpp
 - [[engine.cpp]] - code - src/api/engine.cpp
-- [[evaluator_2]] - code - src/api/engine.cpp
-- [[keeper_1]] - code - src/api/engine.cpp
-- [[options_3]] - code - src/api/engine.cpp
-- [[points_22]] - code - src/api/engine.cpp
-- [[result_7]] - code - src/api/engine.cpp
-- [[samples_6]] - code - src/api/engine.cpp
-- [[scene_29]] - code - src/api/engine.cpp
-- [[scene_30]] - code - src/api/engine.cpp
-- [[shared_ptr_37]] - code
-- [[source_10]] - code - src/api/engine.cpp
-- [[source_11]] - code - src/api/engine.cpp
-- [[threads_6]] - code - src/api/engine.cpp
-- [[unique_ptr_19]] - code
-- [[use_5]] - code - src/api/engine.cpp
-- [[use_6]] - code - src/api/engine.cpp
-- [[vector_123]] - code
+- [[request_3]] - code - src/api/engine.cpp
+- [[result_8]] - code - src/api/engine.cpp
+- [[scene_41]] - code - src/api/engine.cpp
+- [[scene_42]] - code - src/api/engine.cpp
+- [[shared_ptr_52]] - code
+- [[source_13]] - code - src/api/engine.cpp
+- [[threads_8]] - code - src/api/engine.cpp
+- [[unique_ptr_24]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -76,36 +78,40 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 17 edges to [[_COMMUNITY_Community 54]]
-- 14 edges to [[_COMMUNITY_Community 212]]
-- 8 edges to [[_COMMUNITY_Community 167]]
-- 8 edges to [[_COMMUNITY_Community 138]]
-- 7 edges to [[_COMMUNITY_Community 221]]
-- 5 edges to [[_COMMUNITY_Community 294]]
-- 4 edges to [[_COMMUNITY_Community 194]]
-- 3 edges to [[_COMMUNITY_Community 149]]
-- 3 edges to [[_COMMUNITY_Community 344]]
-- 2 edges to [[_COMMUNITY_Community 150]]
-- 2 edges to [[_COMMUNITY_Community 246]]
-- 2 edges to [[_COMMUNITY_Community 241]]
-- 2 edges to [[_COMMUNITY_Community 92]]
-- 1 edge to [[_COMMUNITY_Community 50]]
-- 1 edge to [[_COMMUNITY_Community 135]]
-- 1 edge to [[_COMMUNITY_Community 250]]
-- 1 edge to [[_COMMUNITY_Community 211]]
-- 1 edge to [[_COMMUNITY_Community 122]]
+- 24 edges to [[_COMMUNITY_Community 212]]
+- 20 edges to [[_COMMUNITY_Community 99]]
+- 12 edges to [[_COMMUNITY_Community 54]]
+- 10 edges to [[_COMMUNITY_Community 167]]
+- 9 edges to [[_COMMUNITY_Community 221]]
+- 8 edges to [[_COMMUNITY_Community 250]]
+- 6 edges to [[_COMMUNITY_Community 138]]
+- 6 edges to [[_COMMUNITY_Community 403]]
+- 4 edges to [[_COMMUNITY_Community 241]]
+- 4 edges to [[_COMMUNITY_Community 384]]
+- 4 edges to [[_COMMUNITY_Community 344]]
+- 3 edges to [[_COMMUNITY_Community 295]]
+- 3 edges to [[_COMMUNITY_Community 294]]
+- 3 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 171]]
+- 2 edges to [[_COMMUNITY_Community 313]]
+- 2 edges to [[_COMMUNITY_Community 225]]
+- 2 edges to [[_COMMUNITY_Community 80]]
+- 1 edge to [[_COMMUNITY_Community 386]]
+- 1 edge to [[_COMMUNITY_Community 388]]
+- 1 edge to [[_COMMUNITY_Community 324]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 392]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 280]]
 - 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 225]]
-- 1 edge to [[_COMMUNITY_Community 80]]
 - 1 edge to [[_COMMUNITY_Community 85]]
-- 1 edge to [[_COMMUNITY_Community 284]]
-- 1 edge to [[_COMMUNITY_Community 185]]
 - 1 edge to [[_COMMUNITY_Community 111]]
+- 1 edge to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 184]]
 
 ## Top bridge nodes
-- [[engine.cpp]] - degree 58, connects to 15 communities
-- [[SurfaceJob]] - degree 11, connects to 4 communities
-- [[Engineevaluate()]] - degree 9, connects to 4 communities
-- [[EvalJobImpl]] - degree 18, connects to 3 communities
-- [[shared_ptr_37]] - degree 12, connects to 3 communities
+- [[engine.cpp]] - degree 92, connects to 20 communities
+- [[shared_ptr_52]] - degree 24, connects to 5 communities
+- [[Scene_40]] - degree 18, connects to 5 communities
+- [[DirectJob]] - degree 15, connects to 5 communities
+- [[SurfaceJob]] - degree 12, connects to 5 communities

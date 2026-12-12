@@ -24,7 +24,7 @@ A name the code uses that no scanned file defines (from outside the repository, 
 - [[dot-offer()_1]] - `references` [EXTRACTED]
 - [[dot-put()_4]] - `references` [EXTRACTED]
 - [[dot-put_word()]] - `references` [EXTRACTED]
-- [[dot-set()_1]] - `references` [EXTRACTED]
+- [[dot-set()_2]] - `references` [EXTRACTED]
 - [[dot-start()_2]] - `references` [EXTRACTED]
 - [[across()]] - `references` [EXTRACTED]
 - [[away()]] - `references` [EXTRACTED]

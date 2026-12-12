@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/brick_tree.h"
 type: "code"
-community: "Community 235"
+community: "Community 66"
 location: "L1077"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_235
+  - community/Community_66
 ---
 
 # fine_of()
@@ -26,12 +26,12 @@ inline Fine fine_of(const Tables& t, const PartsT<double>& parts, const u32* fac
 <!-- context:end -->
 
 ## Connections
-- [[dot-keep()_2]] - `calls` [INFERRED]
-- [[Fine_5]] - `references` [EXTRACTED]
+- [[dot-keep()_3]] - `calls` [INFERRED]
+- [[Fine_7]] - `references` [EXTRACTED]
 - [[PartsT]] - `references` [EXTRACTED]
 - [[Tables]] - `references` [EXTRACTED]
 - [[brick_tree.h]] - `contains` [EXTRACTED]
 - [[build_bricks()]] - `calls` [INFERRED]
 - [[u32]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_235
+#graphify/code #graphify/EXTRACTED #community/Community_66

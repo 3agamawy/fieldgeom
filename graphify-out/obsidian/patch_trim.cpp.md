@@ -18,6 +18,7 @@ File [src/brep/patch_trim.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/bre
 
 Recent commits:
 
+- 2026-12-11 · `0749edafe` · Linux: the build runs on GitHub and passes, with the engine's own length of (x, y)
 - 2026-12-08 · `74dccfc78` · brep, gpu: freeform faces in the bricks, answered whole on the GPU (in progress)
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 
@@ -170,7 +171,7 @@ Opening comment:
 >     return k == 0 ? point_at(s_, side, other).at : point_at(s_, other, side).at;
 >   }
 >   double scaled(const double* a, const double* b) const {
->     return std::hypot(f_.scale_[0] * (a[0] - b[0]), f_.scale_[1] * (a[1] - b[1]));
+>     return hypot2(f_.scale_[0] * (a[0] - b[0]), f_.scale_[1] * (a[1] - b[1]));
 >   }
 >
 >   // Moves a sample to the place of the surface near it that is nearest to x, and returns how far
@@ -483,7 +484,7 @@ Opening comment:
 >       }
 >     }
 >     const double wide[2] = {f_.scale_[0] * (hi_[0] - lo_[0]), f_.scale_[1] * (hi_[1] - lo_[1])};
->     const double most = 0.05 * std::hypot(wide[0], wide[1]);
+>     const double most = 0.05 * hypot2(wide[0], wide[1]);
 >     const auto at_end = [&](const double* a) {
 >       for (const int k : {0, 1}) {
 >         const double off = std::min(a[k] - lo_[k], hi_[k] - a[k]);
@@ -842,7 +843,7 @@ Opening comment:
 >       const double len2 = d[0] * d[0] + d[1] * d[1];
 >       const double along = (p[0] - a[0]) * d[0] + (p[1] - a[1]) * d[1];
 >       const double at = len2 > 0.0 ? std::clamp(along / len2, 0.0, 1.0) : 0.0;
->       const double off = std::hypot(p[0] - a[0] - at * d[0], p[1] - a[1] - at * d[1]);
+>       const double off = hypot2(p[0] - a[0] - at * d[0], p[1] - a[1] - at * d[1]);
 >       if (off <= e.band) {
 >         return Tri::Maybe;
 >       }
@@ -968,9 +969,9 @@ Opening comment:
 - [[PatchFacemeets()]] - `contains` [EXTRACTED]
 - [[PatchTracer]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
-- [[box_of()_1]] - `contains` [EXTRACTED]
+- [[box_of()]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[cross2()]] - `contains` [EXTRACTED]
+- [[cross2()_1]] - `contains` [EXTRACTED]
 - [[numeric]] - `imports` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]
 - [[patch_math.h]] - `imports` [EXTRACTED]

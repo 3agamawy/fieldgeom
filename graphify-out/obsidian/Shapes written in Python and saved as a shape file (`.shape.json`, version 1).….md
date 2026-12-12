@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/shapes.py"
 type: "rationale"
-community: "Community 47"
+community: "Community 377"
 location: "L1"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_377
 ---
 
 # Shapes written in Python and saved as a shape file (`.shape.json`, version 1).…
@@ -24,4 +24,4 @@ From [[shapes.py|python/fieldgeom/shapes.py]] · [python/fieldgeom/shapes.py:1](
 ## Connections
 - [[shapes.py]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_47
+#graphify/rationale #graphify/EXTRACTED #community/Community_377

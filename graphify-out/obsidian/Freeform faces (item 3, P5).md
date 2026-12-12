@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/FREEFORM.md"
 type: "document"
-community: "Community 84"
+community: "Community 280"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_84
+  - community/Community_280
 ---
 
 # Freeform faces (item 3, P5)
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[FREEFORM_2|docs/reports/FREEFORM.md]]
+> [!quote] `docs/reports/FREEFORM.md`
 > **Freeform faces (item 3, P5)**
 >
 > Built on 2026-12-08, on the processor. Faces on B-spline surfaces, surfaces of revolution and
@@ -82,7 +82,7 @@ Open in VS Code: [docs/reports/FREEFORM.md:1](vscode://file/C:/Users/3agamawy/fi
 <!-- context:end -->
 
 ## Connections
-- [[FREEFORM_2]] - `contains` [EXTRACTED]
+- [[FREEFORM_1]] - `contains` [EXTRACTED]
 - [[Later the same day]] - `contains` [EXTRACTED]
 - [[Speed]] - `contains` [EXTRACTED]
 - [[Springs that run through themselves]] - `contains` [EXTRACTED]
@@ -91,4 +91,4 @@ Open in VS Code: [docs/reports/FREEFORM.md:1](vscode://file/C:/Users/3agamawy/fi
 - [[The top of a dome]] - `contains` [EXTRACTED]
 - [[What is refused, with a reason]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_84
+#graphify/document #graphify/EXTRACTED #community/Community_280

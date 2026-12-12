@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/feature.h"
+source_file: "include/fieldgeom/feature/edit.h"
 type: "code"
-community: "Community 45"
-location: "L75"
+community: "Community 141"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_45
+  - community/Community_141
 ---
 
 # makers
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[feature.h]] · [include/fieldgeom/graph/feature.h:75](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/feature.h:75)
+in [[edit.h]] · [include/fieldgeom/feature/edit.h:66](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/edit.h:66)
 
 ```cpp
-  std::string name;             // for people: "H1"
-  std::string kind;             // a kind of the catalogue below: "hole"
-  std::vector<NodeId> makers;   // the nodes it owns: what makes its geometry
+  double over = 0.0;                        // how far a plug reaches into the material, mm
+  std::vector<graph::NodeId> plugs;         // placed nodes that take the imported feature away
+  std::vector<graph::NodeId> makers;        // placed nodes that make it again
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Feature]] - `defines` [EXTRACTED]
+- [[EditedRound]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_45
+#graphify/code #graphify/EXTRACTED #community/Community_141

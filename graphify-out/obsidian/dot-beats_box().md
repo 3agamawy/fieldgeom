@@ -26,7 +26,7 @@ tags:
 
 ## Connections
 - [[dot-beats()]] - `calls` [EXTRACTED]
-- [[Corners]] - `method` [EXTRACTED]
+- [[Corners_1]] - `method` [EXTRACTED]
 - [[FG_HD]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
 - [[held()]] - `calls` [EXTRACTED]

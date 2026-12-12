@@ -22,7 +22,7 @@ tags:
 >   sphere. This is the brief's requirement that a face set "support the same leaf interface as
 >   primitives".
 
-Open in VS Code: [docs/ARCHITECTURE.md:739](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:739)
+Open in VS Code: [docs/ARCHITECTURE.md:746](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:746)
 <!-- context:end -->
 
 ## Connections

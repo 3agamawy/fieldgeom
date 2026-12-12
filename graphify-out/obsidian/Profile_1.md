@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 190"
+community: "Community 116"
 location: "L171"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_116
 ---
 
 # Profile
@@ -29,12 +29,12 @@ struct Profile {
 ## Connections
 - [[Control]] - `references` [EXTRACTED]
 - [[cuts]] - `defines` [EXTRACTED]
-- [[degree_1]] - `defines` [EXTRACTED]
+- [[degree]] - `defines` [EXTRACTED]
 - [[ellipse()]] - `references` [EXTRACTED]
 - [[keep_one_stretch()]] - `references` [EXTRACTED]
 - [[patch.cpp]] - `contains` [EXTRACTED]
-- [[points_9]] - `defines` [EXTRACTED]
+- [[points_4]] - `defines` [EXTRACTED]
 - [[profile_of()]] - `references` [EXTRACTED]
-- [[vector_45]] - `references` [EXTRACTED]
+- [[vector_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_116

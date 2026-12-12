@@ -102,15 +102,15 @@ __device__ void look(const View& v, const Piece& piece, const double3& at, State
 <!-- context:end -->
 
 ## Connections
-- [[Piece_8]] - `references` [EXTRACTED]
+- [[Piece_11]] - `references` [EXTRACTED]
 - [[State]] - `references` [EXTRACTED]
 - [[View_2]] - `references` [EXTRACTED]
 - [[answer()]] - `calls` [EXTRACTED]
-- [[cross()_5]] - `calls` [EXTRACTED]
-- [[dot()_3]] - `calls` [EXTRACTED]
+- [[cross()_3]] - `calls` [EXTRACTED]
+- [[dot()_4]] - `calls` [EXTRACTED]
 - [[double3]] - `references` [EXTRACTED]
 - [[evaluate()_2]] - `calls` [EXTRACTED]
 - [[freeform_trial.cu]] - `contains` [EXTRACTED]
-- [[inside()_2]] - `calls` [EXTRACTED]
+- [[inside()_4]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_277

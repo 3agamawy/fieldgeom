@@ -45,12 +45,12 @@ struct Patches {
 - [[nodes_6]] - `defines` [EXTRACTED]
 - [[patch_foot()]] - `references` [EXTRACTED]
 - [[patches_of()_1]] - `references` [EXTRACTED]
-- [[pieces_9]] - `defines` [EXTRACTED]
+- [[pieces_14]] - `defines` [EXTRACTED]
 - [[rough]] - `defines` [EXTRACTED]
 - [[sides_4]] - `defines` [EXTRACTED]
 - [[tree_3]] - `defines` [EXTRACTED]
-- [[x_20]] - `defines` [EXTRACTED]
-- [[y_16]] - `defines` [EXTRACTED]
-- [[z_18]] - `defines` [EXTRACTED]
+- [[x_23]] - `defines` [EXTRACTED]
+- [[y_19]] - `defines` [EXTRACTED]
+- [[z_21]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_60

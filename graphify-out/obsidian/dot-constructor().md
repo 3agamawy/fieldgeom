@@ -2,7 +2,7 @@
 source_file: "apps/web/src/viewport.ts"
 type: "code"
 community: "Community 98"
-location: "L70"
+location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[viewport.ts]] · [apps/web/src/viewport.ts:70](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:70)
+in [[viewport.ts]] · [apps/web/src/viewport.ts:81](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:81)
 
 ```text
   constructor(private canvas: HTMLCanvasElement, private cross: HTMLElement) {
@@ -24,7 +24,7 @@ in [[viewport.ts]] · [apps/web/src/viewport.ts:70](vscode://file/C:/Users/3agam
     this.camera.up.set(0, 0, 1);
     this.controls = new OrbitControls(this.camera, canvas);
     this.controls.zoomToCursor = true;
-    this.controls.addEventListener('change', () => this.draw());
+    this.controls.addEventListener('change', () => { this.moved(); this.draw(); });
     this.watcher = new ResizeObserver(() => this.resize());
     this.watcher.observe(canvas.parentElement!);
     let down: [number, number] | null = null;
@@ -41,6 +41,7 @@ in [[viewport.ts]] · [apps/web/src/viewport.ts:70](vscode://file/C:/Users/3agam
 ## Connections
 - [[dot-click()]] - `calls` [EXTRACTED]
 - [[dot-draw()_1]] - `calls` [EXTRACTED]
+- [[dot-moved()]] - `calls` [EXTRACTED]
 - [[dot-resize()_2]] - `calls` [EXTRACTED]
 - [[Viewport]] - `method` [EXTRACTED]
 

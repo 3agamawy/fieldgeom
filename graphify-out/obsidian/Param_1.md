@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/shapes.py"
 type: "code"
-community: "Community 47"
+community: "Community 377"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_377
 ---
 
 # Param
@@ -40,11 +40,11 @@ class Param:
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_12]] - `method` [EXTRACTED]
+- [[dot-__init__()_10]] - `method` [EXTRACTED]
 - [[dot-__repr__()]] - `method` [EXTRACTED]
 - [[dot-_no_formula()]] - `method` [EXTRACTED]
 - [[dot-param()_1]] - `calls` [EXTRACTED]
 - [[A named number of a design. Pass it wherever a size is wanted.]] - `rationale_for` [EXTRACTED]
 - [[shapes.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_377

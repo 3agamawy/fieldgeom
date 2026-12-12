@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 190"
+community: "Community 116"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_190
+  - community/Community_116
 ---
 
 # patch.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/brep/patch.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp) · 927 lines
+File [src/brep/patch.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp) · 926 lines
 
 Recent commits:
 
+- 2026-12-11 · `0749edafe` · Linux: the build runs on GitHub and passes, with the engine's own length of (x, y)
 - 2026-12-08 · `f60007bb9` · Freeform faces: no side from a normal that is only rounding
 - 2026-12-08 · `596a825f1` · Freeform faces: B-spline surfaces and surfaces of revolution and extrusion get exact-bound distances
 
@@ -55,7 +56,7 @@ Opening comment:
 // about ten times what counting the operations gives.
 ```
 
-> [!abstract]- Full source (927 lines)
+> [!abstract]- Full source (926 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -507,8 +508,7 @@ Opening comment:
 >             len > 0.0 ? std::clamp(((r - line[i].first) * dr + (high - line[i].second) * dz) / len,
 >                                    0.0, 1.0)
 >                       : 0.0;
->         least =
->             std::min(least, std::hypot(line[i].first + t * dr - r, line[i].second + t * dz - high));
+>         least = std::min(least, hypot2(line[i].first + t * dr - r, line[i].second + t * dz - high));
 >       }
 >       worst = std::max(worst, least);
 >     }
@@ -1006,7 +1006,7 @@ Opening comment:
 - [[from_spline()]] - `contains` [EXTRACTED]
 - [[keep_one_stretch()]] - `contains` [EXTRACTED]
 - [[mix()]] - `contains` [EXTRACTED]
-- [[moved()_1]] - `contains` [EXTRACTED]
+- [[moved()]] - `contains` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]
 - [[patch_math.h]] - `imports` [EXTRACTED]
 - [[patches_of()]] - `contains` [EXTRACTED]
@@ -1018,4 +1018,4 @@ Opening comment:
 - [[utility]] - `imports` [EXTRACTED]
 - [[weighted()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_190
+#graphify/code #graphify/EXTRACTED #community/Community_116

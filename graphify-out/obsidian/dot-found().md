@@ -61,10 +61,10 @@ in [[face_set_build.cpp]] · [src/brep/face_set_build.cpp:1373](vscode://file/C:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_14]] - `calls` [INFERRED]
+- [[dot-add()_15]] - `calls` [INFERRED]
 - [[dot-answer()]] - `calls` [INFERRED]
 - [[dot-look()]] - `calls` [EXTRACTED]
-- [[dot-run()_14]] - `calls` [INFERRED]
+- [[dot-run()_18]] - `calls` [INFERRED]
 - [[CrossingSearch]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[corner_middle()]] - `calls` [EXTRACTED]

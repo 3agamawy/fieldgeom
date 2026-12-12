@@ -28,7 +28,7 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:297](vscode://file/C:/User
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_8]] - `calls` [EXTRACTED]
+- [[dot-add()_9]] - `calls` [EXTRACTED]
 - [[dot-use()_5]] - `calls` [EXTRACTED]
 - [[Filler]] - `method` [EXTRACTED]
 - [[Points]] - `references` [EXTRACTED]
@@ -36,9 +36,9 @@ in [[bricks_build.cpp]] · [src/brep/bricks_build.cpp:297](vscode://file/C:/User
 - [[by_1]] - `defines` [EXTRACTED]
 - [[flat()]] - `calls` [EXTRACTED]
 - [[name_12]] - `defines` [EXTRACTED]
-- [[normal_2]] - `defines` [EXTRACTED]
-- [[uint32_t_20]] - `references` [EXTRACTED]
-- [[vector_60]] - `references` [EXTRACTED]
+- [[normal_3]] - `defines` [EXTRACTED]
+- [[uint32_t_25]] - `references` [EXTRACTED]
+- [[vector_69]] - `references` [EXTRACTED]
 - [[x_8]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

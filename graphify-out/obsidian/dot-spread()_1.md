@@ -34,5 +34,6 @@ tags:
 - [[dot-cut()]] - `calls` [EXTRACTED]
 - [[Cubic]] - `references` [EXTRACTED]
 - [[PatchExport_1]] - `method` [EXTRACTED]
+- [[norm()_2]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_210

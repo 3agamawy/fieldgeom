@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 171"
-location: "L252"
+location: "L289"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,13 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:252](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:252)
+in [[service.cpp]] · [apps/service/service.cpp:289](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:289)
 
 ```cpp
 std::string map_pack(const Work& work, std::span<const eval::Sample> samples) {
+  const io::TriangleMesh& mesh = work.scan->mesh();
   Pack pack;
-  pack.add<float>("points", "f32", singles(work.mesh.points));
-  pack.add<std::uint32_t>("triangles", "u32", work.mesh.triangles);
+  pack.add<float>("points", "f32", singles(mesh.points));
+  pack.add<std::uint32_t>("triangles", "u32", mesh.triangles);
   add_samples(pack, samples, *work.model);
   // The worst place among those with a bound that says something.
   std::size_t worst = samples.size();
@@ -41,9 +42,23 @@ std::string map_pack(const Work& work, std::span<const eval::Sample> samples) {
     w.key("worst").number(samples[worst].value);
     w.key("worst_bound").number(samples[worst].error_bound);
     w.key("worst_at");
-    put(w, work.mesh.points[worst]);
+    put(w, mesh.points[worst]);
   }
-  gpu_json(w, work.eval->gpu());
+  gpu_json(w, work.scan->gpu());
+  // The read-out by status, and how much of each face of the part the scan shows
+  // (docs/specs/PHASE_1_5.md, #9): the engine's own answer, as `fg` and Python give it.
+  w.key("scan");
+  api::write_json(work.scan->report(), w);
+  // The faces of that list as the page numbers them, in the same order.
+  w.key("scan_faces").begin_array(true);
+  {
+    const std::lock_guard<std::mutex> lock(work.model->mutex);
+    for (const scan::FaceCover& f : work.scan->report().coverage.faces) {
+      w.count(work.model->table.index(f.face));
+    }
+  }
+  w.end_array();
+  w.key("made_on").count(work.made_on);
   w.end_object();
   return pack.take(w.take());
 }
@@ -51,18 +66,18 @@ std::string map_pack(const Work& work, std::span<const eval::Sample> samples) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_18]] - `calls` [INFERRED]
+- [[dot-add()_19]] - `calls` [INFERRED]
 - [[dot-result()_3]] - `calls` [EXTRACTED]
-- [[dot-take()_6]] - `calls` [INFERRED]
+- [[dot-take()_7]] - `calls` [INFERRED]
 - [[JsonWriter]] - `references` [INFERRED]
 - [[Sample_11]] - `references` [EXTRACTED]
 - [[Work]] - `references` [EXTRACTED]
 - [[add_samples()]] - `calls` [EXTRACTED]
 - [[gpu_json()]] - `calls` [EXTRACTED]
-- [[put()]] - `calls` [EXTRACTED]
+- [[put()_1]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[singles()]] - `calls` [EXTRACTED]
-- [[span_6]] - `references` [EXTRACTED]
-- [[string_10]] - `references` [EXTRACTED]
+- [[span_8]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_171

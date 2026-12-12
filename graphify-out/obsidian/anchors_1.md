@@ -22,6 +22,6 @@ in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:397](vscode://file
 <!-- context:end -->
 
 ## Connections
-- [[Corners]] - `defines` [EXTRACTED]
+- [[Corners_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_11

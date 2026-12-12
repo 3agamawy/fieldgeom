@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Community 23"
+community: "Community 90"
 location: "L214"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_90
 ---
 
 # The surface point nearest to p and the surface normal there (away from the…
@@ -28,7 +28,7 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
         return add(o, mul(u, s.params[0])), u
     radial = sub(d, mul(z, h))
     rho = norm(radial)
-    u = div(radial, rho)
+    u = div(radial, rho) if rho > 0.0 else x  # on the axis: the apex of a cone, from any side
     if s.kind == 'cylinder':
         return add(o, add(mul(z, h), mul(u, s.params[0]))), u
     if s.kind == 'cone':
@@ -47,4 +47,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[surf_project()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_23
+#graphify/rationale #graphify/EXTRACTED #community/Community_90

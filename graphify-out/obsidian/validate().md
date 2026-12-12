@@ -89,21 +89,21 @@ std::vector<Diagnostic> validate(const Features& features, const Graph& graph) {
       continue;
     }
     // A direction must have a length: an axis, a normal, the three axes of a frame.
-    const auto length = [&](std::size_t at) {
-      return std::hypot(graph.value(d.args[at]), graph.value(d.args[at + 1]),
-                        graph.value(d.args[at + 2]));
+    // The numbers are finite here, so it has one when a number of the three is not zero.
+    const auto has_length = [&](std::size_t at) {
+      return graph.value(d.args[at]) != 0.0 || graph.value(d.args[at + 1]) != 0.0 ||
+             graph.value(d.args[at + 2]) != 0.0;
     };
     bool directed = true;
     for (std::size_t at = 3; at + 2 < d.args.size(); at += 3) {
-      directed = directed && length(at) > 0.0;
-    }
+      directed = directed && has_length(at);
 ```
-*… 7 more lines: [src/graph/feature.cpp:253-339](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/feature.cpp:253)*
+*… 8 more lines: [src/graph/feature.cpp:253-340](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/feature.cpp:253)*
 <!-- context:end -->
 
 ## Connections
 - [[Diagnostic]] - `references` [EXTRACTED]
-- [[Features_7]] - `references` [EXTRACTED]
+- [[Features_8]] - `references` [EXTRACTED]
 - [[Features]] - `references` [INFERRED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[apply()]] - `calls` [INFERRED]
@@ -113,6 +113,6 @@ std::vector<Diagnostic> validate(const Features& features, const Graph& graph) {
 - [[feature.cpp]] - `contains` [EXTRACTED]
 - [[kind_rule()]] - `calls` [EXTRACTED]
 - [[relation_name()]] - `calls` [EXTRACTED]
-- [[vector_100]] - `references` [EXTRACTED]
+- [[vector_128]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers

@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [python/test_fieldgeom.py](vscode://file/C:/Users/3agamawy/fieldgeom/python/test_fieldgeom.py) · 96 lines
+File [python/test_fieldgeom.py](vscode://file/C:/Users/3agamawy/fieldgeom/python/test_fieldgeom.py) · 115 lines
 
 Recent commits:
 
+- 2026-12-11 · `e7fd5d6b8` · Phase 1.5: three surface paths, scan read-outs, curvature, making checks, round features and their edits
 - 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-08 · `0b23567a3` · Simulations as a job of the engine and from Python, and a quicker table
 
@@ -27,7 +28,7 @@ Opening comment:
 """Run by ctest: python test_fieldgeom.py <tests/data>. The same module an AI would call."""
 ```
 
-> [!abstract]- Full source (96 lines)
+> [!abstract]- Full source (115 lines)
 > ```python
 > """Run by ctest: python test_fieldgeom.py <tests/data>. The same module an AI would call."""
 >
@@ -109,6 +110,25 @@ Opening comment:
 > alone = engine.simulate(part, motions, around)
 > assert (alone.at_least[0] <= least + 2e-3).all()
 > assert (least <= alone.clearance[0] + alone.bound[0] + 2e-3).all()
+>
+> # The round features of an imported part (step #23): the engine's own list, the one the command
+> # line and the service give.
+> plate = engine.load(data / "step" / "plate_features.stp")
+> found = plate.round_features()
+> kinds = [f["kind"] for f in found["features"]]
+> assert found["recognized"] + found["ambiguous"] + found["unsupported"] == len(kinds)
+> assert found["recognized"] >= 6 and {"hole", "boss", "countersink"} <= set(kinds)
+> assert all(f["state"] in ("recognized", "ambiguous", "unsupported") for f in found["features"])
+> assert all(f["reason"] for f in found["features"] if f["state"] != "recognized")
+> hole = next(
+>     f
+>     for f in found["features"]
+>     if f["kind"] == "hole" and abs(f["from"][0] - 12) < 1e-9 and abs(f["from"][1] - 12) < 1e-9
+> )
+> assert hole["radius"] == 3.0 and hole["through"] and not hole["material"]
+> assert hole["now"]["state"] == "ok" and not hole["now"]["edited"]
+> assert part.round_features()["features"] == [], "a design has no imported solid"
+> print(f"[ measured ] Python: {len(kinds)} round features of the plate, {found['recognized']} recognized")
 >
 > for bad in (
 >     lambda: engine.load_bytes(b"nothing", "nothing.step"),

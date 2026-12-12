@@ -18,8 +18,8 @@ Where its members come from:
 - [[dot-refuse()]] - code - apps/service/service.cpp
 - [[Response]] - code
 - [[cookie()]] - code - apps/service/service.cpp
-- [[same()_2]] - code - apps/service/service.cpp
-- [[string_view_21]] - code
+- [[same()_3]] - code - apps/service/service.cpp
+- [[string_view_26]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,10 +30,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_Community 122]]
-- 2 edges to [[_COMMUNITY_Community 294]]
+- 2 edges to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
 - [[dot-guard()]] - degree 7, connects to 1 community
 - [[dot-refuse()]] - degree 3, connects to 1 community
 - [[cookie()]] - degree 3, connects to 1 community
-- [[same()_2]] - degree 3, connects to 1 community
+- [[same()_3]] - degree 3, connects to 1 community

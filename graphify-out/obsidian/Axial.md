@@ -30,7 +30,7 @@ struct Axial {
 - [[P]] - `references` [EXTRACTED]
 - [[brick_parts.h]] - `contains` [EXTRACTED]
 - [[flat_1]] - `defines` [EXTRACTED]
-- [[rho_2]] - `defines` [EXTRACTED]
-- [[up_1]] - `defines` [EXTRACTED]
+- [[rho_1]] - `defines` [EXTRACTED]
+- [[up]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_339

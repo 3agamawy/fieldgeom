@@ -28,7 +28,7 @@ bool same_numbers(const Sample& a, const Sample& b) {
 
 ## Connections
 - [[Sample_4]] - `references` [EXTRACTED]
-- [[TEST()_1]] - `calls` [EXTRACTED]
+- [[TEST()]] - `calls` [EXTRACTED]
 - [[field_apart_test.cpp]] - `contains` [EXTRACTED]
 - [[same_bits()]] - `calls` [EXTRACTED]
 

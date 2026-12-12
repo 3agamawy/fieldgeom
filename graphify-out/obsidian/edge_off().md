@@ -26,7 +26,7 @@ FG_HOT float edge_off(const Edge& e, V d) {
 
 ## Connections
 - [[Edge]] - `references` [EXTRACTED]
-- [[FG_HOT_1]] - `references` [EXTRACTED]
+- [[FG_HOT]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[abs_of()]] - `calls` [INFERRED]
 - [[close_look()]] - `calls` [INFERRED]

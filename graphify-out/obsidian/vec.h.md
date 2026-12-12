@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [include/fieldgeom/core/vec.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h) · 79 lines
+File [include/fieldgeom/core/vec.h](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h) · 87 lines
 
 Recent commits:
 
+- 2026-12-11 · `0749edafe` · Linux: the build runs on GitHub and passes, with the engine's own length of (x, y)
 - 2026-12-03 · `d081c52d2` · P1.1: core types, B-rep data model, byte sources
 
 Opening comment:
@@ -28,7 +29,7 @@ Opening comment:
 // Vectors, frames and rigid transforms in float64.
 ```
 
-> [!abstract]- Full source (79 lines)
+> [!abstract]- Full source (87 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > //
@@ -57,6 +58,14 @@ Opening comment:
 >   return {a.y * b.z - a.z * b.y, a.z * b.x - a.x * b.z, a.x * b.y - a.y * b.x};
 > }
 > inline double norm(Vec3 a) { return std::sqrt(dot(a, a)); }
+> // The length of (x, y). The engine calls this and never the standard library's function for it:
+> // that one is not rounded the same way by every C library, and the engine's answers are to be the
+> // same bits on every computer. A square root, a sum and a product are fixed by IEEE 754. Measured
+> // on 2026-12-11: the function of the Windows library gave these very bits in 1,800,000 of
+> // 1,800,000 pairs, and was not the correctly rounded value in 34,345 of 200,000, where a library
+> // that rounds correctly gives another last bit. The squares must not overflow: no length in the
+> // engine is near 1e154.
+> inline double hypot2(double x, double y) { return std::sqrt(x * x + y * y); }
 > inline bool is_finite(Vec3 a) {
 >   return std::isfinite(a.x) && std::isfinite(a.y) && std::isfinite(a.z);
 > }
@@ -121,37 +130,50 @@ Opening comment:
 - [[apisimulate.h]] - `imports` [EXTRACTED]
 - [[bezier.h]] - `imports` [EXTRACTED]
 - [[brepcheck.h]] - `imports` [EXTRACTED]
+- [[brepcurvature.h]] - `imports` [EXTRACTED]
 - [[brepmodel.h]] - `imports` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
 - [[brick_scene.h]] - `imports` [EXTRACTED]
 - [[bricks.h]] - `imports` [EXTRACTED]
+- [[camera.h]] - `imports` [EXTRACTED]
+- [[cells.h]] - `imports` [EXTRACTED]
+- [[checks.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
+- [[compare.h]] - `imports` [EXTRACTED]
 - [[compose()]] - `contains` [EXTRACTED]
 - [[core_test.cpp]] - `imports` [EXTRACTED]
 - [[cross()_4]] - `contains` [EXTRACTED]
 - [[curves.h]] - `imports` [EXTRACTED]
+- [[dfm.h]] - `imports` [EXTRACTED]
+- [[direct.h]] - `imports` [EXTRACTED]
 - [[dot()_5]] - `contains` [EXTRACTED]
+- [[edit.h]] - `imports` [EXTRACTED]
+- [[edit_test.cpp]] - `imports` [EXTRACTED]
 - [[elements.h]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
+- [[export.h]] - `imports` [EXTRACTED]
 - [[face_set.h]] - `imports` [EXTRACTED]
 - [[face_set_data.h]] - `imports` [EXTRACTED]
 - [[formula_edges.cpp]] - `imports` [EXTRACTED]
 - [[freeform_trial.h]] - `imports` [EXTRACTED]
+- [[hypot2()]] - `contains` [EXTRACTED]
 - [[importer.h]] - `imports` [EXTRACTED]
 - [[inverse()]] - `contains` [EXTRACTED]
 - [[is_finite()]] - `contains` [EXTRACTED]
 - [[ivec.h]] - `imports` [EXTRACTED]
 - [[kernel.h]] - `imports` [EXTRACTED]
-- [[norm()_4]] - `contains` [EXTRACTED]
-- [[operator+()_2]] - `contains` [EXTRACTED]
+- [[norm()_2]] - `contains` [EXTRACTED]
+- [[operator+()_3]] - `contains` [EXTRACTED]
 - [[own_frame.h]] - `imports` [EXTRACTED]
 - [[patch.h]] - `imports` [EXTRACTED]
 - [[primitive.h]] - `imports` [EXTRACTED]
 - [[program.h]] - `imports` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
+- [[querycurvature.h]] - `imports` [EXTRACTED]
 - [[reader_fuzz_test.cpp]] - `imports` [EXTRACTED]
 - [[reader_impl.h]] - `imports` [EXTRACTED]
+- [[recognise.h]] - `imports` [EXTRACTED]
 - [[rotate()]] - `contains` [EXTRACTED]
 - [[scene_support.h]] - `imports` [EXTRACTED]
 - [[stl.h]] - `imports` [EXTRACTED]
@@ -161,5 +183,6 @@ Opening comment:
 - [[to_world()_1]] - `contains` [EXTRACTED]
 - [[vec.cpp]] - `imports` [EXTRACTED]
 - [[view.cpp]] - `imports` [EXTRACTED]
+- [[witness.h]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_185

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/simulate.h"
+source_file: "include/fieldgeom/view/witness.h"
 type: "code"
-community: "Community 194"
-location: "L45"
+community: "Community 14"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_194
+  - community/Community_14
 ---
 
 # tolerance
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:45](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/simulate.h:45)
+in [[witness.h]] · [include/fieldgeom/view/witness.h:85](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/witness.h:85)
 
 ```cpp
-  // A clearance below -tolerance counts as cutting in.
-  float tolerance = 0.01F;
+  double spacing = 0.0;            // the side of a cell, mm. 0: as CellOptions::size
+  double tolerance = 0.0;          // how far a witness may be from the surface, mm. 0: spacing / 64
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Simulation]] - `defines` [EXTRACTED]
+- [[WitnessOptions]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_194
+#graphify/code #graphify/EXTRACTED #community/Community_14

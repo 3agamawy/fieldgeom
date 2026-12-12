@@ -37,7 +37,7 @@ struct CurveT {
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_8]] - `references` [EXTRACTED]
+- [[dot-add()_9]] - `references` [EXTRACTED]
 - [[dot-beats()]] - `references` [EXTRACTED]
 - [[Engine]] - `references` [EXTRACTED]
 - [[P]] - `references` [EXTRACTED]
@@ -47,20 +47,20 @@ struct CurveT {
 - [[err_2]] - `defines` [EXTRACTED]
 - [[fat]] - `defines` [EXTRACTED]
 - [[flags]] - `defines` [EXTRACTED]
-- [[hi_12]] - `defines` [EXTRACTED]
-- [[kind_16]] - `defines` [EXTRACTED]
+- [[hi_15]] - `defines` [EXTRACTED]
+- [[kind_22]] - `defines` [EXTRACTED]
 - [[len]] - `defines` [EXTRACTED]
-- [[lo_13]] - `defines` [EXTRACTED]
+- [[lo_16]] - `defines` [EXTRACTED]
 - [[n0]] - `defines` [EXTRACTED]
 - [[n1]] - `defines` [EXTRACTED]
 - [[near_to()]] - `references` [EXTRACTED]
-- [[o_2]] - `defines` [EXTRACTED]
-- [[off_5]] - `defines` [EXTRACTED]
-- [[radius_3]] - `defines` [EXTRACTED]
+- [[o_1]] - `defines` [EXTRACTED]
+- [[off_3]] - `defines` [EXTRACTED]
+- [[radius_4]] - `defines` [EXTRACTED]
 - [[span()]] - `references` [EXTRACTED]
-- [[uint32_t_3]] - `references` [EXTRACTED]
+- [[uint32_t_2]] - `references` [EXTRACTED]
 - [[v0_4]] - `defines` [EXTRACTED]
 - [[v1_4]] - `defines` [EXTRACTED]
-- [[z_9]] - `defines` [EXTRACTED]
+- [[z_10]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_259

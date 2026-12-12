@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 23"
-location: "L1682"
+community: "Community 307"
+location: "L1816"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_23
+  - community/Community_307
 ---
 
 # unknown()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1682](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1682)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1816](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1816)
 
 ```python
     def unknown(w, shape):
@@ -28,4 +28,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1682](vscode://file/C
 ## Connections
 - [[write_parts()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_23
+#graphify/code #graphify/INFERRED #community/Community_307

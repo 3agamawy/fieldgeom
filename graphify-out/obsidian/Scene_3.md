@@ -17,8 +17,11 @@ A name the code uses that no scanned file defines (from outside the repository, 
 <!-- context:end -->
 
 ## Connections
-- [[dot-scene()_1]] - `references` [EXTRACTED]
+- [[dot-scene()_2]] - `references` [EXTRACTED]
 - [[dot-solid()_2]] - `references` [EXTRACTED]
+- [[dot-stepped()]] - `references` [EXTRACTED]
+- [[Model_2]] - `references` [EXTRACTED]
+- [[Work]] - `references` [EXTRACTED]
 - [[view_json()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

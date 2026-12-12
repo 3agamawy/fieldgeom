@@ -1,12 +1,12 @@
 ---
-source_file: "apps/web/src/data.ts"
+source_file: "src/dfm/dfm.cpp"
 type: "code"
-community: "Community 248"
-location: "L134"
+community: "Community 211"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_248
+  - community/Community_211
 ---
 
 # ask()
@@ -14,31 +14,37 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[data.ts]] · [apps/web/src/data.ts:134](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:134)
+in [[dfm.cpp]] · [src/dfm/dfm.cpp:18](vscode://file/C:/Users/3agamawy/fieldgeom/src/dfm/dfm.cpp:18)
 
-```text
-// ---------------------------------------------------------------------------- requests
-async function ask(path: string, init?: RequestInit): Promise<Response> {
-  let answer: Response;
-  try {
-    answer = await fetch('/api/v1/' + path, init);
-  } catch (e) {
-    if (init?.signal?.aborted) throw e;
-    throw new Error('The viewer’s program does not answer. Start it again.');
+```cpp
+void ask(const eval::Evaluator& evaluator, std::span<const Vec3> points, bool gradient,
+         std::vector<eval::Sample>& out, std::uint64_t& asked) {
+  out.resize(points.size());
+  eval::EvalOptions how;
+  how.gradient = gradient;
+  const std::size_t batch = std::max<std::size_t>(1, evaluator.batch());
+  for (std::size_t at = 0; at < points.size(); at += batch) {
+    const std::size_t count = std::min(batch, points.size() - at);
+    evaluator.eval(points.subspan(at, count), how, std::span<eval::Sample>(out).subspan(at, count));
   }
-  if (answer.ok) return answer;
-  let why = answer.status === 413 ? 'the file is too large' : 'status ' + answer.status;
-  try {
-    why = ((await answer.json()) as { error: string }).error;
-  } catch { /* the status has to do */ }
-  throw new Error(why);
+  asked += points.size();
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[data.ts]] - `contains` [EXTRACTED]
-- [[finished()]] - `calls` [EXTRACTED]
-- [[json()]] - `calls` [EXTRACTED]
+- [[dot-batch()_4]] - `calls` [INFERRED]
+- [[dot-eval()_3]] - `calls` [INFERRED]
+- [[Evaluator]] - `references` [EXTRACTED]
+- [[Sample_16]] - `references` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
+- [[clearance()]] - `calls` [EXTRACTED]
+- [[dfm.cpp]] - `contains` [EXTRACTED]
+- [[follow()_1]] - `calls` [EXTRACTED]
+- [[reach()]] - `calls` [EXTRACTED]
+- [[span_16]] - `references` [EXTRACTED]
+- [[thin_walls()]] - `calls` [EXTRACTED]
+- [[uint64_t_26]] - `references` [EXTRACTED]
+- [[vector_56]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_248
+#graphify/code #graphify/EXTRACTED #community/Community_211

@@ -1671,7 +1671,7 @@ Claims as worded in brief version 2.
 - [[Papers the brief expected to be local already]] - `references` [EXTRACTED]
 - [[Priority A papers]] - `references` [EXTRACTED]
 - [[Priority B papers]] - `references` [EXTRACTED]
-- [[REFERENCES_1]] - `references` [EXTRACTED]
+- [[REFERENCES]] - `references` [EXTRACTED]
 - [[ROADMAP]] - `references` [EXTRACTED]
 - [[Reading list in priority A (read fully) and B (skim)]] - `references` [INFERRED]
 - [[Reading split by phase Phase 1 papers read now, the rest when their phase begins]] - `references` [INFERRED]

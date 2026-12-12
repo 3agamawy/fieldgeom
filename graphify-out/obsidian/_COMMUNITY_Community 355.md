@@ -28,13 +28,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 36]]
-- 3 edges to [[_COMMUNITY_Community 184]]
 - 2 edges to [[_COMMUNITY_Community 256]]
+- 2 edges to [[_COMMUNITY_Community 344]]
+- 2 edges to [[_COMMUNITY_Community 184]]
 - 1 edge to [[_COMMUNITY_Community 310]]
+- 1 edge to [[_COMMUNITY_Community 327]]
+- 1 edge to [[_COMMUNITY_Community 36]]
+- 1 edge to [[_COMMUNITY_Community 73]]
 
 ## Top bridge nodes
+- [[The benchmark harness is a library so that it can be unit tested]] - degree 6, connects to 3 communities
 - [[Benchmark harness contract every result records time and accuracy fields, in one JSON document]] - degree 6, connects to 3 communities
-- [[The benchmark harness is a library so that it can be unit tested]] - degree 6, connects to 2 communities
 - [[benchCMakeLists.txt]] - degree 4, connects to 2 communities
 - [[T5 benchmarks use an in-house harness with JSON output]] - degree 4, connects to 2 communities

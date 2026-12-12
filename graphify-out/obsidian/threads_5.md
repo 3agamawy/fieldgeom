@@ -1,12 +1,12 @@
 ---
-source_file: "src/api/engine.cpp"
+source_file: "src/api/gpu_evaluator.cpp"
 type: "code"
-community: "Community 54"
-location: "L343"
+community: "Community 325"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_54
+  - community/Community_325
 ---
 
 # threads
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.cpp]] · [src/api/engine.cpp:343](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:343)
+in [[gpu_evaluator.cpp]] · [src/api/gpu_evaluator.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/gpu_evaluator.cpp:65)
 
 ```cpp
   unsigned threads = 1;
@@ -22,6 +22,6 @@ in [[engine.cpp]] · [src/api/engine.cpp:343](vscode://file/C:/Users/3agamawy/fi
 <!-- context:end -->
 
 ## Connections
-- [[SurfaceJobImpl]] - `defines` [EXTRACTED]
+- [[impl__1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_54
+#graphify/code #graphify/EXTRACTED #community/Community_325

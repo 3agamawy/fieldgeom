@@ -15,10 +15,10 @@ Where its members come from:
 
 ## Members
 - [[Instr]] - code - include/fieldgeom/compile/program.h
-- [[Leaf_10]] - code - include/fieldgeom/compile/program.h
-- [[Max_1]] - code - include/fieldgeom/compile/program.h
+- [[Leaf_9]] - code - include/fieldgeom/compile/program.h
+- [[Max_2]] - code - include/fieldgeom/compile/program.h
 - [[MaxRange]] - code - include/fieldgeom/compile/program.h
-- [[Min_1]] - code - include/fieldgeom/compile/program.h
+- [[Min_2]] - code - include/fieldgeom/compile/program.h
 - [[MinRange]] - code - include/fieldgeom/compile/program.h
 - [[Neg]] - code - include/fieldgeom/compile/program.h
 - [[Offset_1]] - code - include/fieldgeom/compile/program.h
@@ -26,7 +26,7 @@ Where its members come from:
 - [[a_4]] - code - include/fieldgeom/compile/program.h
 - [[b_4]] - code - include/fieldgeom/compile/program.h
 - [[c_3]] - code - include/fieldgeom/compile/program.h
-- [[op_5]] - code - include/fieldgeom/compile/program.h
+- [[op_6]] - code - include/fieldgeom/compile/program.h
 
 ## Live Query (requires Dataview plugin)
 
@@ -36,11 +36,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 294]]
-- 1 edge to [[_COMMUNITY_Community 99]]
+- 2 edges to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 143]]
 - 1 edge to [[_COMMUNITY_Community 322]]
-- 1 edge to [[_COMMUNITY_Community 90]]
+- 1 edge to [[_COMMUNITY_Community 51]]
+- 1 edge to [[_COMMUNITY_Community 249]]
 
 ## Top bridge nodes
-- [[Instr]] - degree 9, connects to 4 communities
+- [[Instr]] - degree 10, connects to 5 communities
 - [[Op_1]] - degree 9, connects to 1 community

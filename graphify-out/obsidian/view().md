@@ -2,7 +2,7 @@
 source_file: "apps/fg/cli.cpp"
 type: "code"
 community: "Community 280"
-location: "L145"
+location: "L154"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli.cpp]] · [apps/fg/cli.cpp:145](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:145)
+in [[cli.cpp]] · [apps/fg/cli.cpp:154](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:154)
 
 ```cpp
 int view(const std::vector<std::string>& args, std::string& out, std::string& err) {
@@ -98,7 +98,7 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
       }
       if (v.note.empty()) v.note = "the shape has no field";
 ```
-*… 125 more lines: [apps/fg/cli.cpp:145-349](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:145)*
+*… 125 more lines: [apps/fg/cli.cpp:154-358](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:154)*
 <!-- context:end -->
 
 ## Connections
@@ -113,11 +113,11 @@ int view(const std::vector<std::string>& args, std::string& out, std::string& er
 - [[cli.cpp]] - `contains` [EXTRACTED]
 - [[evaluate_slices()]] - `calls` [INFERRED]
 - [[index_page()]] - `calls` [EXTRACTED]
-- [[overlap_check()]] - `calls` [INFERRED]
+- [[overlap_check]] - `calls` [INFERRED]
 - [[plan_slices()]] - `calls` [INFERRED]
 - [[run()_4]] - `calls` [EXTRACTED]
-- [[string_73]] - `references` [EXTRACTED]
-- [[vector_74]] - `references` [EXTRACTED]
+- [[string_79]] - `references` [EXTRACTED]
+- [[vector_90]] - `references` [EXTRACTED]
 - [[view_page()]] - `calls` [INFERRED]
 - [[view_slices_json()]] - `calls` [INFERRED]
 

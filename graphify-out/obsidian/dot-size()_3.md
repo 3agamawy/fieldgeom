@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/io/source.h"
+source_file: "include/fieldgeom/graph/history.h"
 type: "code"
-community: "Community 320"
-location: "L51"
+community: "Community 267"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_320
+  - community/Community_267
 ---
 
 # .size()
@@ -14,16 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::io::FileSource::size` · in [[source.h]] · [include/fieldgeom/io/source.h:51](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/source.h:51)
+`fg::graph::History::size` · in [[history.h]] · [include/fieldgeom/graph/history.h:85](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:85)
 
 ```cpp
-  std::uint64_t size() const override { return size_; }
+  std::size_t at() const { return at_; }                  // 0: the first shape
+  std::size_t size() const { return revisions_.size(); }  // revisions, the first included
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-size()_4]] - `calls` [EXTRACTED]
-- [[FileSource]] - `method` [EXTRACTED]
-- [[uint64_t_31]] - `references` [EXTRACTED]
+- [[dot-size()_3]] - `calls` [EXTRACTED]
+- [[Documentlabel()]] - `calls` [INFERRED]
+- [[Documentsize()]] - `calls` [INFERRED]
+- [[History]] - `method` [EXTRACTED]
+- [[size_t_39]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_320
+#graphify/code #graphify/EXTRACTED #community/Community_267

@@ -1,12 +1,12 @@
 ---
-source_file: "bench/face_work.cpp"
+source_file: "src/mesh/export.cpp"
 type: "code"
-community: "Community 57"
-location: "L33"
+community: "Community 404"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_57
+  - community/Community_404
 ---
 
 # key()
@@ -14,20 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_work.cpp]] · [bench/face_work.cpp:33](vscode://file/C:/Users/3agamawy/fieldgeom/bench/face_work.cpp:33)
+in [[export.cpp]] · [src/mesh/export.cpp:23](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/export.cpp:23)
 
 ```cpp
-Key key(const fg::eval::PatchId& p) { return {p.node(), p.face(), p.instance()}; }
+std::uint64_t key(std::int32_t i, std::int32_t j, std::int32_t k) {
+  const auto part = [](std::int32_t v) {
+    return static_cast<std::uint64_t>(static_cast<std::int64_t>(v) + kShift) & 0x1fffffULL;
+  };
+  return (part(i) << 42) | (part(j) << 21) | part(k);
+}
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-face()_5]] - `calls` [INFERRED]
-- [[dot-instance()]] - `calls` [INFERRED]
-- [[dot-node()_1]] - `calls` [INFERRED]
-- [[Key_3]] - `references` [EXTRACTED]
-- [[PatchId]] - `references` [EXTRACTED]
-- [[face_work.cpp]] - `contains` [EXTRACTED]
-- [[main()_3]] - `calls` [EXTRACTED]
+- [[export.cpp]] - `contains` [EXTRACTED]
+- [[export_mesh()]] - `calls` [EXTRACTED]
+- [[int32_t_4]] - `references` [EXTRACTED]
+- [[uint64_t_53]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_57
+#graphify/code #graphify/EXTRACTED #community/Community_404

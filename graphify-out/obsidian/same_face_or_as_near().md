@@ -35,7 +35,7 @@ void same_face_or_as_near(bool same, const Vec3& nearest, IsNamed&& is_named, Ta
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_23]] - `calls` [EXTRACTED]
+- [[TEST()_21]] - `calls` [EXTRACTED]
 - [[Tally]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[compare()_1]] - `calls` [EXTRACTED]

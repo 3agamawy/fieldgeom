@@ -32,7 +32,7 @@ bool like(const Sample& origin, const Sample& far, double rounding) {
 <!-- context:end -->
 
 ## Connections
-- [[Sample_25]] - `references` [EXTRACTED]
+- [[Sample_33]] - `references` [EXTRACTED]
 - [[compare()_3]] - `calls` [EXTRACTED]
 - [[far_from_origin_test.cpp]] - `contains` [EXTRACTED]
 

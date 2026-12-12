@@ -1,12 +1,12 @@
 ---
-source_file: "src/core/job.cpp"
+source_file: "src/api/engine.cpp"
 type: "code"
-community: "Community 309"
-location: "L8"
+community: "Community 54"
+location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_309
+  - community/Community_54
 ---
 
 # .report()
@@ -14,15 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[job.cpp]] · [src/core/job.cpp:8](vscode://file/C:/Users/3agamawy/fieldgeom/src/core/job.cpp:8)
+in [[engine.cpp]] · [src/api/engine.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:65)
 
 ```cpp
-  void report(std::string_view, double) override {}
+  void report(std::string_view stage, double fraction) override {
+    whole_.report(stage, from_ + (to_ - from_) * std::clamp(fraction, 0.0, 1.0));
+  }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[NullJobContext]] - `method` [EXTRACTED]
-- [[string_view_23]] - `references` [EXTRACTED]
+- [[Share]] - `method` [EXTRACTED]
+- [[string_view_35]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_309
+#graphify/code #graphify/EXTRACTED #community/Community_54

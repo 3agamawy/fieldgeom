@@ -87,7 +87,7 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Formula_2]] - `imports` [EXTRACTED]
+- [[Formula_4]] - `imports` [EXTRACTED]
 - [[FormulaEvaluator]] - `contains` [EXTRACTED]
 - [[Memory_5]] - `imports` [EXTRACTED]
 - [[brick_engine.h]] - `imports` [EXTRACTED]
@@ -95,8 +95,8 @@ Opening comment:
 - [[formula_evaluator.cpp]] - `imports` [EXTRACTED]
 - [[gpu_evaluator.cpp]] - `imports` [EXTRACTED]
 - [[gpu_evaluator.h]] - `imports` [EXTRACTED]
-- [[mutex_16]] - `imports` [EXTRACTED]
+- [[mutex_17]] - `imports` [EXTRACTED]
 - [[scene.h]] - `imports` [EXTRACTED]
-- [[string_122]] - `imports` [EXTRACTED]
+- [[string_141]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_294

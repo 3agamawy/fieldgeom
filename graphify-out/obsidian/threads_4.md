@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/service.h"
+source_file: "bench/surface_paths.cpp"
 type: "code"
-community: "Community 38"
-location: "L42"
+community: "Community 313"
+location: "L342"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_38
+  - community/Community_313
 ---
 
 # threads
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.h]] · [apps/service/service.h:42](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:42)
+in [[surface_paths.cpp]] · [bench/surface_paths.cpp:342](vscode://file/C:/Users/3agamawy/fieldgeom/bench/surface_paths.cpp:342)
 
 ```cpp
-  std::string listen;    // the address others reach this computer at. Empty: this computer only
-  int port = 0;          // 0: any free one
-  unsigned threads = 1;  // for the engine's jobs
+  unsigned threads = 1;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Config]] - `defines` [EXTRACTED]
+- [[Bench]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_38
+#graphify/code #graphify/EXTRACTED #community/Community_313

@@ -30,6 +30,5 @@ tags:
 - [[dot-walk()_2]] - `calls` [EXTRACTED]
 - [[PatchTracer]] - `method` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[point_at()_2]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_155

@@ -99,14 +99,13 @@ bool Simulator::prepare(const std::vector<Stands>& all, unsigned threads, JobCon
 - [[dot-cancelled()]] - `calls` [INFERRED]
 - [[dot-lose()]] - `calls` [INFERRED]
 - [[dot-report()]] - `calls` [INFERRED]
-- [[dot-run()_4]] - `calls` [INFERRED]
 - [[dot-simulate()_1]] - `calls` [INFERRED]
 - [[JobContext]] - `references` [EXTRACTED]
 - [[SimulationResult]] - `references` [EXTRACTED]
 - [[Simulator]] - `method` [EXTRACTED]
 - [[Stands]] - `references` [EXTRACTED]
 - [[simulator.cpp]] - `contains` [EXTRACTED]
-- [[string_81]] - `references` [EXTRACTED]
-- [[vector_81]] - `references` [EXTRACTED]
+- [[string_86]] - `references` [EXTRACTED]
+- [[vector_98]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_309

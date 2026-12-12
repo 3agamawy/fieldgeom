@@ -1,12 +1,12 @@
 ---
 source_file: "tests/seam_free_test.cpp"
 type: "code"
-community: "Community 293"
+community: "Community 246"
 location: "L400"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_293
+  - community/Community_246
 ---
 
 # in_box()
@@ -27,9 +27,9 @@ Vec3 in_box(const fg::Box3& box, std::mt19937_64& rng) {
 
 ## Connections
 - [[Box3]] - `references` [EXTRACTED]
-- [[TEST()_23]] - `calls` [EXTRACTED]
+- [[TEST()_21]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[mt19937_64_9]] - `references` [EXTRACTED]
 - [[seam_free_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_293
+#graphify/code #graphify/EXTRACTED #community/Community_246

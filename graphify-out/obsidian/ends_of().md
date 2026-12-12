@@ -32,7 +32,7 @@ Ends ends_of(const Stretch& st, const IVec3& p) {
 - [[Ends]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
-- [[end_of()]] - `calls` [EXTRACTED]
+- [[end_of()_1]] - `calls` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
 - [[nearest_on_circle()]] - `calls` [EXTRACTED]
 - [[nearest_on_ellipse()]] - `calls` [EXTRACTED]

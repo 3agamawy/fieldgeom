@@ -1,12 +1,12 @@
 ---
 source_file: "python/test_shapes.py"
 type: "code"
-community: "Community 32"
+community: "Community 109"
 location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_32
+  - community/Community_109
 ---
 
 # rebuilt()
@@ -52,7 +52,7 @@ def rebuilt(text):
 - [[Json]] - `calls` [EXTRACTED]
 - [[The file once more, node by node through the functions of the module. None and…]] - `rationale_for` [EXTRACTED]
 - [[test_shapes.py]] - `contains` [EXTRACTED]
-- [[text_of()_3]] - `calls` [EXTRACTED]
+- [[text_of()]] - `calls` [EXTRACTED]
 - [[whole()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_32
+#graphify/code #graphify/EXTRACTED #community/Community_109

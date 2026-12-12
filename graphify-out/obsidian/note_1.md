@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/view.h"
+source_file: "include/fieldgeom/view/witness.h"
 type: "code"
-community: "Community 144"
-location: "L48"
+community: "Community 138"
+location: "L102"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_144
+  - community/Community_138
 ---
 
 # note
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[view.h]] · [apps/fg/view.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/view.h:48)
+in [[witness.h]] · [include/fieldgeom/view/witness.h:102](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/witness.h:102)
 
 ```cpp
-  std::string note;  // when there are none: why
+  double tolerance = 0.0;       // the one that was used
+  std::uint64_t asked = 0;      // points the field was asked about, the cells' included
+  std::string note;             // no cache: why
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Slices]] - `defines` [EXTRACTED]
+- [[WitnessCache]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_144
+#graphify/code #graphify/EXTRACTED #community/Community_138

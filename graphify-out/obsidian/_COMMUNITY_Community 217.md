@@ -20,17 +20,17 @@ Where its members come from:
 - [[EveryGoodCaseIsRead]] - code
 - [[ReadingAFileAndWritingItGivesTheSameBytes]] - code
 - [[ShapeV1]] - code
-- [[TEST()_15]] - code - tests/shape_v1_test.cpp
+- [[TEST()_14]] - code - tests/shape_v1_test.cpp
 - [[TheEarlierSpellingReadsAsTheSameShape]] - code
 - [[TheVersionIsTheFirstMemberAndItIsOne]] - code
+- [[all()]] - code - tests/shape_v1_test.cpp
 - [[data()_1]] - code - tests/shape_v1_test.cpp
-- [[path_4]] - code
+- [[path_5]] - code
 - [[read()_3]] - code - tests/shape_v1_test.cpp
-- [[said()]] - code - tests/shape_v1_test.cpp
 - [[set_to_rewrite()]] - code - tests/shape_v1_test.cpp
 - [[shapes_in()]] - code - tests/shape_v1_test.cpp
-- [[string_52]] - code
-- [[vector_54]] - code
+- [[string_55]] - code
+- [[vector_59]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -40,12 +40,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 6 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 129]]
+- 6 edges to [[_COMMUNITY_Community 344]]
+- 3 edges to [[_COMMUNITY_Community 59]]
+- 1 edge to [[_COMMUNITY_Community 129]]
 
 ## Top bridge nodes
-- [[said()]] - degree 5, connects to 2 communities
-- [[TEST()_15]] - degree 14, connects to 1 community
+- [[all()]] - degree 4, connects to 3 communities
+- [[TEST()_14]] - degree 14, connects to 2 communities
 - [[data()_1]] - degree 4, connects to 1 community
 - [[read()_3]] - degree 4, connects to 1 community
 - [[shapes_in()]] - degree 4, connects to 1 community

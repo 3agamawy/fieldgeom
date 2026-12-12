@@ -34,11 +34,10 @@ const char* add_spline(const BSplineCurve& c, double t0, double t1, PieceCurve& 
 <!-- context:end -->
 
 ## Connections
-- [[dot-undo()]] - `calls` [INFERRED]
 - [[BSplineCurve]] - `references` [EXTRACTED]
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[append()]] - `calls` [EXTRACTED]
 - [[bezier.cpp]] - `contains` [EXTRACTED]
-- [[refuse()]] - `calls` [EXTRACTED]
+- [[refuse()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_6

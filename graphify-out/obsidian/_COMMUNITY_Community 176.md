@@ -15,13 +15,13 @@ Where its members come from:
 
 ## Members
 - [[Kind]] - code - bench/census.cpp
-- [[count_4]] - code - bench/census.cpp
+- [[count_6]] - code - bench/census.cpp
 - [[files]] - code - bench/census.cpp
 - [[ignored_1]] - code - bench/census.cpp
 - [[reported]] - code - bench/census.cpp
-- [[string_36]] - code
+- [[string_39]] - code
 - [[treatment_1]] - code - bench/census.cpp
-- [[uint64_t_18]] - code
+- [[uint64_t_20]] - code
 - [[used_1]] - code - bench/census.cpp
 
 ## Live Query (requires Dataview plugin)

@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/faces.cpp"
+source_file: "src/step/reader_impl.h"
 type: "code"
-community: "Community 145"
-location: "L141"
+community: "Community 7"
+location: "L130"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_145
+  - community/Community_7
 ---
 
 # .label()
@@ -14,29 +14,44 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[faces.cpp]] · [src/mesh/faces.cpp:141](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/faces.cpp:141)
+`fg::step::Reader::label` · in [[reader_impl.h]] · [src/step/reader_impl.h:130](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader_impl.h:130)
 
 ```cpp
-  // The face a sample names, for a triangle: its own, unless the other one runs smoothly into it.
-  std::uint32_t label(const eval::Sample& s, std::uint32_t t) {
-    const auto it = index_.find(key(s.patch));
-    if (it == index_.end() || it->second == own(t)) return own(t);
-    const double length = norm(s.gradient);
-    double alike = -1.0;
-    for (std::uint32_t k = 0; k < 3; ++k) {
-      alike = std::max(alike, dot(s_.normals[s_.triangles[3 * t + k]], s.gradient));
-    }
-    return alike > kSmooth * length && length > 0.0 ? it->second : own(t);
-  }
+  std::string type_text(Inst i) const;  // "ADVANCED_FACE", or "A+B+C" for several type names
+  std::string label(Inst i) const;      // "ADVANCED_FACE #12"
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-key()_2]] - `calls` [EXTRACTED]
-- [[dot-own()]] - `calls` [EXTRACTED]
-- [[dot-run()_8]] - `calls` [EXTRACTED]
-- [[Cutter]] - `method` [EXTRACTED]
-- [[Sample_10]] - `references` [EXTRACTED]
-- [[uint32_t_16]] - `references` [EXTRACTED]
+- [[dot-read_structure()]] - `calls` [EXTRACTED]
+- [[Reader]] - `method` [EXTRACTED]
+- [[Readerbound()]] - `calls` [EXTRACTED]
+- [[Readerbuild_part()]] - `calls` [EXTRACTED]
+- [[Readercontext_of()]] - `calls` [EXTRACTED]
+- [[Readercurve_at()]] - `calls` [EXTRACTED]
+- [[Readerdirection3()]] - `calls` [EXTRACTED]
+- [[Readeredge()]] - `calls` [EXTRACTED]
+- [[Readerface()]] - `calls` [EXTRACTED]
+- [[Readerfollow()]] - `calls` [EXTRACTED]
+- [[Readerfollow_item()]] - `calls` [EXTRACTED]
+- [[Readerfollow_optional()]] - `calls` [EXTRACTED]
+- [[Readerframe()]] - `calls` [EXTRACTED]
+- [[Readerknots_of()]] - `calls` [EXTRACTED]
+- [[Readerloose_solids()]] - `calls` [EXTRACTED]
+- [[Readernot_a_representation()]] - `calls` [EXTRACTED]
+- [[Readerplacement_frame()]] - `calls` [EXTRACTED]
+- [[Readerplacement_from_relationship()]] - `calls` [EXTRACTED]
+- [[Readerpoint3()]] - `calls` [EXTRACTED]
+- [[Readerresolve_usage()]] - `calls` [EXTRACTED]
+- [[Readerscan_items()]] - `calls` [EXTRACTED]
+- [[Readerset_range()]] - `calls` [EXTRACTED]
+- [[Readershell()]] - `calls` [EXTRACTED]
+- [[Readerspline()]] - `calls` [EXTRACTED]
+- [[Readersurface()]] - `calls` [EXTRACTED]
+- [[Readersurface_box()]] - `calls` [EXTRACTED]
+- [[Readerswept()]] - `calls` [EXTRACTED]
+- [[Readerunit_factor()]] - `calls` [EXTRACTED]
+- [[Readerunusable()]] - `calls` [EXTRACTED]
+- [[Readervertex()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_145
+#graphify/code #graphify/EXTRACTED #community/Community_7

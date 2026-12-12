@@ -787,7 +787,7 @@ Opening comment:
 ## Connections
 - [[Anchors]] - `contains` [EXTRACTED]
 - [[Axial]] - `contains` [EXTRACTED]
-- [[Corners]] - `contains` [EXTRACTED]
+- [[Corners_1]] - `contains` [EXTRACTED]
 - [[CurveT]] - `contains` [EXTRACTED]
 - [[FaceT]] - `contains` [EXTRACTED]
 - [[FootT]] - `contains` [EXTRACTED]

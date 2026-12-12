@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/schema.h"
 type: "code"
-community: "Community 64"
+community: "Community 10"
 location: "L42"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_10
 ---
 
 # Attr
@@ -35,9 +35,9 @@ struct Attr {
 - [[Readerget()]] - `references` [EXTRACTED]
 - [[Readerknots_of()]] - `references` [EXTRACTED]
 - [[Readerunusable()]] - `references` [EXTRACTED]
-- [[index_1]] - `defines` [EXTRACTED]
-- [[owner_3]] - `defines` [EXTRACTED]
+- [[index]] - `defines` [EXTRACTED]
+- [[owner_1]] - `defines` [EXTRACTED]
 - [[schema.h]] - `contains` [EXTRACTED]
-- [[uint16_t_2]] - `references` [EXTRACTED]
+- [[uint16_t]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_10

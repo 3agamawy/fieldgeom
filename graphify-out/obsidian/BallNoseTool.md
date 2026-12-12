@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/simulate.h"
 type: "code"
-community: "Community 362"
+community: "Community 28"
 location: "L81"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_362
+  - community/Community_28
 ---
 
 # BallNoseTool
@@ -36,7 +36,7 @@ struct BallNoseTool {
 - [[holder_miss]] - `defines` [EXTRACTED]
 - [[holder_radius]] - `defines` [EXTRACTED]
 - [[length_1]] - `defines` [EXTRACTED]
-- [[miss_1]] - `defines` [EXTRACTED]
+- [[miss]] - `defines` [EXTRACTED]
 - [[radius_6]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_362
+#graphify/code #graphify/EXTRACTED #community/Community_28

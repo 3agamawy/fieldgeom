@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/compile/program.h"
 type: "code"
-community: "Community 322"
-location: "L137"
+community: "Community 27"
+location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_322
+  - community/Community_27
 ---
 
 # upper_ok
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[program.h]] · [include/fieldgeom/compile/program.h:137](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:137)
+in [[program.h]] · [include/fieldgeom/compile/program.h:138](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/compile/program.h:138)
 
 ```cpp
   bool upper_ok = true;
@@ -24,4 +24,4 @@ in [[program.h]] · [include/fieldgeom/compile/program.h:137](vscode://file/C:/U
 ## Connections
 - [[LeafRange]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_322
+#graphify/code #graphify/EXTRACTED #community/Community_27

@@ -19,7 +19,7 @@ tags:
 > |---|---|---|---|
 > | L5 | **"Not checked" is a state of its own and is never reported as ok**: a ring asked of an imported or a flat face, a face that lies exactly in another face, a required face that has no name, a pattern that does not say what it repeats | Never fail silently: what was not looked at is said | Cheap |
 
-Open in VS Code: [docs/DECISIONS.md:213](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:213)
+Open in VS Code: [docs/DECISIONS.md:220](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:220)
 <!-- context:end -->
 
 ## Connections

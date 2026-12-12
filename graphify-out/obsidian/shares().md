@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/test/gpu.test.ts"
 type: "code"
-community: "Community 248"
+community: "Community 240"
 location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_248
+  - community/Community_240
 ---
 
 # shares()
@@ -24,4 +24,4 @@ const shares = (line: string) => /^GPU: ([0-9.]+)% of the points, processor: ([0
 ## Connections
 - [[gpu.test.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_248
+#graphify/code #graphify/EXTRACTED #community/Community_240

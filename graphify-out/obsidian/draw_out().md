@@ -102,13 +102,13 @@ std::uint32_t draw_out(Model& m, const Profile& profile, double z0, double z1) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_17]] - `references` [EXTRACTED]
+- [[Model_14]] - `references` [EXTRACTED]
 - [[Profile]] - `references` [EXTRACTED]
 - [[TEST()_12]] - `calls` [EXTRACTED]
 - [[along()_1]] - `calls` [EXTRACTED]
 - [[arc_frame()]] - `calls` [EXTRACTED]
 - [[shell_test.cpp]] - `contains` [EXTRACTED]
 - [[sweep_of()]] - `calls` [EXTRACTED]
-- [[uint32_t_25]] - `references` [EXTRACTED]
+- [[uint32_t_29]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_177

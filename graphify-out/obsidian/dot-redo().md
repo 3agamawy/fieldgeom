@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/graph/history.h"
+source_file: "include/fieldgeom/api/document.h"
 type: "code"
-community: "Community 102"
-location: "L82"
+community: "Community 190"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_102
+  - community/Community_190
 ---
 
 # .redo()
@@ -14,15 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::graph::History::redo` · in [[history.h]] · [include/fieldgeom/graph/history.h:82](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/graph/history.h:82)
+`fg::api::Document::redo` · in [[document.h]] · [include/fieldgeom/api/document.h:86](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/document.h:86)
 
 ```cpp
-  bool undo();  // false when there is nothing before
-  bool redo();  // false when there is nothing after
+  bool undo();  // false: nothing before
+  bool redo();  // false: nothing after
 ```
 <!-- context:end -->
 
 ## Connections
-- [[History]] - `method` [EXTRACTED]
+- [[Document]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_102
+#graphify/code #graphify/EXTRACTED #community/Community_190

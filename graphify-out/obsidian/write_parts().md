@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 23"
-location: "L1465"
+community: "Community 307"
+location: "L1599"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_307
 ---
 
 # write_parts()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1465](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1465)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1599](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1599)
 
 ```python
 def write_parts(out):
@@ -98,12 +98,12 @@ def write_parts(out):
                ('brep.boundary_edge', 0, 0, 3),
                ('brep.shell_not_closed', sh.solids[0][1]['ids']['shell'][0], 0, 1)])
 ```
-*… 229 more lines: [tools/gen_step_fixtures.py:1465-1773](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1465)*
+*… 233 more lines: [tools/gen_step_fixtures.py:1599-1911](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1599)*
 <!-- context:end -->
 
 ## Connections
 - [[Units_1]] - `calls` [EXTRACTED]
-- [[add()_1]] - `calls` [EXTRACTED]
+- [[add()_3]] - `calls` [EXTRACTED]
 - [[box_solid()]] - `calls` [EXTRACTED]
 - [[box_void_solid()]] - `calls` [EXTRACTED]
 - [[bracket_solid()]] - `calls` [EXTRACTED]
@@ -112,7 +112,7 @@ def write_parts(out):
 - [[circle_as_spline()]] - `calls` [EXTRACTED]
 - [[cone_apex_solid()]] - `calls` [EXTRACTED]
 - [[cone_bare_apex_solid()]] - `calls` [EXTRACTED]
-- [[cross()_3]] - `calls` [EXTRACTED]
+- [[cross()_6]] - `calls` [EXTRACTED]
 - [[cross_hole_solid()]] - `calls` [EXTRACTED]
 - [[cut_cone_solid()]] - `calls` [EXTRACTED]
 - [[cut_cylinder_solid()]] - `calls` [EXTRACTED]
@@ -123,11 +123,12 @@ def write_parts(out):
 - [[extrusion()]] - `indirect_call` [INFERRED]
 - [[frustum_solid()]] - `calls` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
-- [[main()_8]] - `calls` [EXTRACTED]
+- [[main()_6]] - `calls` [EXTRACTED]
 - [[math]] - `calls` [EXTRACTED]
 - [[no_part()]] - `contains` [EXTRACTED]
 - [[open_shell()]] - `indirect_call` [INFERRED]
 - [[overlapping_boxes_solid()]] - `calls` [EXTRACTED]
+- [[plate_features_solid()]] - `calls` [EXTRACTED]
 - [[point_line_distance()]] - `calls` [EXTRACTED]
 - [[rational_curve()]] - `indirect_call` [INFERRED]
 - [[revolution()]] - `indirect_call` [INFERRED]
@@ -139,15 +140,15 @@ def write_parts(out):
 - [[sphere_bands_solid()]] - `calls` [EXTRACTED]
 - [[sphere_cap_solid()]] - `calls` [EXTRACTED]
 - [[sphere_solid()]] - `calls` [EXTRACTED]
-- [[sub()]] - `calls` [EXTRACTED]
+- [[sub()_1]] - `calls` [EXTRACTED]
 - [[torus_piece_solid()]] - `calls` [EXTRACTED]
 - [[torus_solid()]] - `calls` [EXTRACTED]
 - [[truncate()]] - `indirect_call` [INFERRED]
 - [[unbalance()]] - `contains` [EXTRACTED]
 - [[unbalanced_diags()]] - `contains` [EXTRACTED]
-- [[unit()_3]] - `calls` [EXTRACTED]
+- [[unit()_13]] - `calls` [EXTRACTED]
 - [[unknown()]] - `indirect_call` [INFERRED]
 - [[wedge_solid()]] - `calls` [EXTRACTED]
 - [[write_spline()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_307

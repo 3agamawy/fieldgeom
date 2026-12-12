@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/api/engine.h"
 type: "code"
 community: "Community 212"
-location: "L214"
+location: "L313"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Engine` · in [[engine.h]] · [include/fieldgeom/api/engine.h:214](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:214)
+`fg::api::Engine` · in [[engine.h]] · [include/fieldgeom/api/engine.h:313](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:313)
 
 ```cpp
 class Engine {
@@ -48,6 +48,16 @@ class Engine {
   std::unique_ptr<SurfaceJob> surface(std::shared_ptr<const Scene> scene,
                                       const mesh::SurfaceOptions& options = {});
 
+  // The other two ways to a picture (SurfacePath). Each starts and returns at once, and asks the
+  // same field as surface() does, on the GPU when options.within_mm allows it.
+  std::unique_ptr<DirectJob> view_direct(std::shared_ptr<const Scene> scene, DirectRequest request);
+  std::unique_ptr<WitnessJob> witnesses(std::shared_ptr<const Scene> scene,
+                                        WitnessRequest request = {});
+
+  // The checks of fieldgeom/api/checks.h as jobs. Each starts and returns at once.
+  std::unique_ptr<ScanJob> scan(std::shared_ptr<const Scene> scene, ScanRequest request);
+  std::unique_ptr<DfmJob> dfm(std::shared_ptr<const Scene> scene, DfmRequest request);
+
   // Starts scoring simulated motions and returns at once. Jobs of one engine take turns, and what
   // stands around the part stays ready from one to the next. Processor and graphics card give the
   // same scores.
@@ -71,6 +81,7 @@ class Engine {
 
 ## Connections
 - [[dot-create()]] - `method` [EXTRACTED]
+- [[dot-dfm()]] - `method` [EXTRACTED]
 - [[dot-evaluate()]] - `method` [EXTRACTED]
 - [[dot-forget()]] - `method` [EXTRACTED]
 - [[dot-import()]] - `method` [EXTRACTED]
@@ -79,10 +90,14 @@ class Engine {
 - [[dot-load()]] - `method` [EXTRACTED]
 - [[dot-load_file()]] - `method` [EXTRACTED]
 - [[dot-memory()]] - `method` [EXTRACTED]
+- [[dot-scan()]] - `method` [EXTRACTED]
 - [[dot-simulate()]] - `method` [EXTRACTED]
 - [[dot-surface()]] - `method` [EXTRACTED]
 - [[dot-version()]] - `method` [EXTRACTED]
+- [[dot-view_direct()]] - `method` [EXTRACTED]
+- [[dot-witnesses()]] - `method` [EXTRACTED]
 - [[Enginecreate()]] - `method` [EXTRACTED]
+- [[Enginedfm()]] - `method` [EXTRACTED]
 - [[Engineevaluate()]] - `method` [EXTRACTED]
 - [[Engineforget()]] - `method` [EXTRACTED]
 - [[Engineimport()]] - `method` [EXTRACTED]
@@ -90,8 +105,11 @@ class Engine {
 - [[Engineload()]] - `method` [EXTRACTED]
 - [[Engineload_file()]] - `method` [EXTRACTED]
 - [[Enginememory()]] - `method` [EXTRACTED]
+- [[Enginescan()]] - `method` [EXTRACTED]
 - [[Enginesimulate()]] - `method` [EXTRACTED]
 - [[Enginesurface()]] - `method` [EXTRACTED]
+- [[Engineview_direct()]] - `method` [EXTRACTED]
+- [[Enginewitnesses()]] - `method` [EXTRACTED]
 - [[EngineConfig]] - `references` [EXTRACTED]
 - [[GpuKeeper_1]] - `references` [EXTRACTED]
 - [[Hook P1 and P2 engine facade, job context and command log exist from the first import; the project file has a schema version]] - `implements` [INFERRED]
@@ -112,7 +130,7 @@ class Engine {
 - [[loaded()_3]] - `references` [INFERRED]
 - [[loaded()]] - `references` [INFERRED]
 - [[loaded()_2]] - `references` [INFERRED]
-- [[shared_ptr_20]] - `references` [EXTRACTED]
+- [[shared_ptr_23]] - `references` [EXTRACTED]
 - [[simulator_]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_212

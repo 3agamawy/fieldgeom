@@ -1,12 +1,12 @@
 ---
 source_file: "tests/service_test.cpp"
 type: "code"
-community: "Community 225"
+community: "Community 344"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_225
+  - community/Community_344
 ---
 
 # service_test.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/service_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp) · 767 lines
+File [tests/service_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/service_test.cpp) · 1,560 lines
 
 Recent commits:
 
+- 2026-12-11 · `e7fd5d6b8` · Phase 1.5: three surface paths, scan read-outs, curvature, making checks, round features and their edits
 - 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 - 2026-12-09 · `20a7aac99` · Engine, fg and the service take --overlap-check all|freeform
 - 2026-12-09 · `bc8ab78ba` · service test: keep the answer a pointer points into
@@ -35,12 +36,13 @@ Opening comment:
 // 43 and 45 to 48).
 ```
 
-> [!abstract]- Full source (767 lines)
+> [!abstract]- Full source (1,560 lines)
 > ```cpp
 > // The service behind the web viewer, asked over HTTP as the page asks it (docs/specs/P4.md, marks
 > // 43 and 45 to 48).
 > #include <gtest/gtest.h>
 >
+> #include <algorithm>
 > #include <bit>
 > #include <chrono>
 > #include <cmath>
@@ -59,10 +61,18 @@ Opening comment:
 > #include <thread>
 > #include <vector>
 >
+> #include "cli.h"
+> #include "features_command.h"
+> #include "fieldgeom/api/checks.h"
+> #include "fieldgeom/api/document.h"
 > #include "fieldgeom/api/engine.h"
+> #include "fieldgeom/core/job.h"
 > #include "fieldgeom/core/json.h"
 > #include "fieldgeom/core/json_value.h"
 > #include "fieldgeom/eval/evaluator.h"
+> #include "fieldgeom/io/stl.h"
+> #include "fieldgeom/view/camera.h"
+> #include "fingerprint.h"
 > #include "http.h"
 > #include "service.h"
 >
@@ -803,6 +813,790 @@ Opening comment:
 >   EXPECT_EQ(fg::service::listen_problem("127.0.0.2"), "");
 > }
 >
+> // ------------------------------------------------------------------------------------------
+> // Phase 1.5 through the service (docs/specs/PHASE_1_5.md): the model as a document, a change in
+> // place, results that an edit made stale, the scan read-out, the checks and the three ways to a
+> // picture. The page asks exactly these requests.
+>
+> class ServiceDocumentTest : public ServiceTest {
+>  protected:
+>   static std::string shape_path(const std::string& name) {
+>     return std::string(FG_TEST_DATA_DIR) + "/shape/" + name;
+>   }
+>   static std::string step_path(const std::string& name) {
+>     return std::string(FG_TEST_DATA_DIR) + "/step/" + name;
+>   }
+>   std::string load_text(const std::string& name, const std::string& text) {
+>     const std::string id = id_of(post("/models?name=" + name, text));
+>     EXPECT_EQ(ended("models", id), "succeeded") << name;
+>     return id;
+>   }
+>   std::string load_shape(const std::string& name) {
+>     return load_text(name, slurp(shape_path(name)));
+>   }
+>   // A model or a job as the state lists it.
+>   JsonValue listed(const char* list, const std::string& id) {
+>     const JsonValue state = parse(get("/state"));
+>     for (const JsonValue& x : state.get(list)->items) {
+>       if (std::to_string(x.get("id")->count) == id) return x;
+>     }
+>     ADD_FAILURE() << list << " " << id << " is not listed";
+>     return {};
+>   }
+>   std::uint64_t change(const std::string& model) {
+>     return listed("models", model).get("change")->count;
+>   }
+>   // The service's answers at these points.
+>   std::vector<JsonValue> probe(const std::string& model, const std::vector<Vec3>& points) {
+>     fg::JsonWriter w;
+>     w.begin_object().key("points").begin_array();
+>     for (const Vec3& p : points) w.begin_array(true).exact(p.x).exact(p.y).exact(p.z).end_array();
+>     w.end_array().end_object();
+>     return parse(post("/models/" + model + "/probe", w.take())).get("points")->items;
+>   }
+>   static bool same(const JsonValue& got, const fg::eval::Sample& s) {
+>     return bits(number(*got.get("value"))) == bits(s.value) &&
+>            bits(number(*got.get("error_bound"))) == bits(s.error_bound) &&
+>            got.get("status")->text == fg::eval::to_string(s.status);
+>   }
+>   static std::vector<Vec3> scattered(const fg::Box3& box, int count, std::uint64_t seed) {
+>     std::mt19937_64 rng(seed);
+>     std::uniform_real_distribution<double> u(-0.1, 1.1);
+>     const Vec3 size = box.hi - box.lo;
+>     std::vector<Vec3> out;
+>     for (int i = 0; i < count; ++i) {
+>       out.push_back(box.lo + Vec3{u(rng) * size.x, u(rng) * size.y, u(rng) * size.z});
+>     }
+>     return out;
+>   }
+>   // The index of the round feature of this kind at (x, y) in the document's list.
+>   static const JsonValue* round_at(const JsonValue& document, const char* kind, double x,
+>                                    double y) {
+>     for (const JsonValue& f : document.get("features")->get("round")->get("features")->items) {
+>       const std::vector<JsonValue>& from = f.get("from")->items;
+>       if (f.get("kind")->text == kind && std::abs(from[0].number - x) < 1e-9 &&
+>           std::abs(from[1].number - y) < 1e-9) {
+>         return &f;
+>       }
+>     }
+>     return nullptr;
+>   }
+>   std::string edit(const std::string& model, const JsonValue& feature, const std::string& what,
+>                    int expect = 200) {
+>     return post("/models/" + model + "/edit",
+>                 "{\"solid\":" + std::to_string(feature.get("solid")->count) +
+>                     ",\"index\":" + std::to_string(feature.get("index")->count) + "," + what + "}",
+>                 expect);
+>   }
+> };
+>
+> // Marks 125 and 131: the page's numbers are the engine's and the command line's.
+> TEST_F(ServiceDocumentTest, TheDocumentIsWhatTheEngineAndTheCommandLineGive) {
+>   const auto engine = fg::api::Engine::create();
+>   {
+>     // An imported part: its round features, each with what it is now.
+>     const std::string id = load("plate_features.stp");
+>     const std::string answer = get("/models/" + id + "/document");
+>     const auto job = engine->load_file(step_path("plate_features.stp"));
+>     ASSERT_EQ(job->wait(), fg::api::JobState::Succeeded);
+>     const auto doc = fg::api::Document::open(job->scene());
+>     std::string features;
+>     fg::cli::features_json(doc->scene(), doc, features);
+>     const std::string key = ",\"features\":";
+>     const std::size_t at = answer.find(key);
+>     ASSERT_NE(at, std::string::npos);
+>     // The engine's own text, inside the answer.
+>     EXPECT_EQ(answer.substr(at + key.size(), answer.size() - at - key.size() - 1), features);
+>     // And what `fg features --json` prints.
+>     std::string out;
+>     std::string err;
+>     EXPECT_EQ(fg::cli::run({"features", step_path("plate_features.stp"), "--json"}, out, err), 0)
+>         << err;
+>     EXPECT_EQ(out, features);
+>     const JsonValue v = parse(answer);
+>     EXPECT_EQ(v.get("history")->get("state")->count, 0U);
+>     EXPECT_EQ(v.get("history")->get("at")->count, 0U);
+>     EXPECT_EQ(v.get("history")->get("size")->count, 1U);
+>     EXPECT_FALSE(v.get("history")->get("design")->flag);
+>     const JsonValue* round = v.get("features")->get("round");
+>     ASSERT_NE(round, nullptr);
+>     const JsonValue api_list = parse(doc->round_features_json());
+>     EXPECT_EQ(round->get("features")->items.size(), doc->round_features().size());
+>     EXPECT_EQ(round->get("features")->items.size(), api_list.get("features")->items.size());
+>     for (const char* count : {"recognized", "ambiguous", "unsupported"}) {
+>       EXPECT_EQ(round->get(count)->count, api_list.get(count)->count) << count;
+>     }
+>     EXPECT_GE(round->get("recognized")->count, 6U);
+>     std::cout << "[ measured ] plate_features.stp through the service: "
+>               << round->get("features")->items.size() << " round features, "
+>               << round->get("recognized")->count << " recognized, "
+>               << round->get("ambiguous")->count << " ambiguous, "
+>               << round->get("unsupported")->count
+>               << " unsupported: the text of fg features --json\n";
+>   }
+>   {
+>     // A design: its parameter, its features with state, reason and remedy, its datum and note.
+>     const std::string name = "block_with_hole_feature.shape.json";
+>     const std::string id = load_shape(name);
+>     const JsonValue v = parse(get("/models/" + id + "/document"));
+>     EXPECT_TRUE(v.get("history")->get("design")->flag);
+>     const JsonValue* f = v.get("features");
+>     ASSERT_EQ(f->get("parameters")->items.size(), 1U);
+>     EXPECT_EQ(f->get("parameters")->items[0].get("name")->text, "hole_diameter");
+>     EXPECT_EQ(f->get("parameters")->items[0].get("value")->number, 10.0);
+>     bool hole = false;
+>     for (const JsonValue& x : f->get("features")->items) {
+>       EXPECT_EQ(x.get("state")->text, "ok") << x.get("name")->text;
+>       for (const char* member : {"what", "where", "remedy", "note"}) {
+>         EXPECT_NE(x.get(member), nullptr) << member;
+>       }
+>       if (x.get("name")->text == "H1") {
+>         hole = true;
+>         EXPECT_EQ(x.get("note")->text, "clearance hole for a pin");
+>       }
+>     }
+>     EXPECT_TRUE(hole);
+>     ASSERT_EQ(f->get("datums")->items.size(), 1U);
+>     EXPECT_EQ(f->get("datums")->items[0].get("name")->text, "hole axis");
+>     EXPECT_EQ(f->get("round"), nullptr) << "round features are recognised on imports only";
+>
+>     // The fingerprint and its check: the lines of `fg fingerprint --check`.
+>     const auto job = engine->load_file(shape_path(name));
+>     ASSERT_EQ(job->wait(), fg::api::JobState::Succeeded);
+>     std::string lines;
+>     const int code = fg::cli::fingerprint_lines(*job->scene(), false, true, lines);
+>     const JsonValue print = parse(post("/models/" + id + "/fingerprint", "{}"));
+>     EXPECT_EQ(print.get("lines")->text, lines);
+>     EXPECT_EQ(print.get("holds")->flag, code != 1);
+>     EXPECT_EQ(print.get("complete")->flag, code == 0);
+>     EXPECT_FALSE(print.get("edits_left_out")->flag);
+>     EXPECT_EQ(print.get("state")->count, 0U);
+>
+>     // The record of a face: all 64 bits, taken apart, with the feature that owns the face.
+>     const JsonValue hit =
+>         parse(post("/models/" + id + "/pick", R"({"origin":[0,0,0],"direction":[1,0,0]})"));
+>     ASSERT_TRUE(hit.get("hit")->flag);
+>     const std::string patch = std::to_string(hit.get("patch")->count);
+>     const JsonValue record = parse(get("/models/" + id + "/record?patch=" + patch));
+>     const fg::eval::Sample there =
+>         fg::eval::evaluate(*job->scene()->program, Vec3{5.0, 0.0, 0.0}).sample;
+>     EXPECT_EQ(record.get("record")->text, to_text(there.patch));
+>     EXPECT_EQ(record.get("record")->text.size(), 16U);
+>     EXPECT_EQ(record.get("node")->count, there.patch.node());
+>     EXPECT_EQ(record.get("face")->count, there.patch.face());
+>     EXPECT_EQ(record.get("placement")->count, there.patch.instance());
+>     ASSERT_NE(record.get("feature"), nullptr);
+>     ASSERT_EQ(record.get("feature")->type, JsonValue::Type::Object);
+>     EXPECT_EQ(record.get("feature")->get("name")->text, "H1");
+>     EXPECT_EQ(record.get("feature")->get("role")->text, "wall");
+>     get("/models/" + id + "/record?patch=0", 400);
+>     get("/models/" + id + "/record?patch=99999", 404);
+>   }
+> }
+>
+> // Marks 135 to 137: a change in place answers as the same file read cold with that value, the
+> // model keeps its number, and the time of both is measured.
+> TEST_F(ServiceDocumentTest, AChangeInPlaceAnswersAsAColdReloadAndKeepsTheModel) {
+>   const std::string name = "milled_part.shape.json";
+>   const std::string id = load_shape(name);
+>   EXPECT_EQ(change(id), 0U);
+>   const std::size_t models_before = parse(get("/state")).get("models")->items.size();
+>
+>   const auto start = std::chrono::steady_clock::now();
+>   const JsonValue step =
+>       parse(post("/models/" + id + "/set", R"({"sizes":{"bore":23.5,"hole":7}})"));
+>   const double warm =
+>       std::chrono::duration<double>(std::chrono::steady_clock::now() - start).count();
+>   EXPECT_EQ(step.get("state")->count, 1U);
+>   EXPECT_EQ(step.get("at")->count, 1U);
+>   EXPECT_EQ(step.get("size")->count, 2U);
+>   EXPECT_EQ(change(id), 1U);
+>   // The same model, and no other: nothing was opened again.
+>   EXPECT_EQ(parse(get("/state")).get("models")->items.size(), models_before);
+>   EXPECT_EQ(listed("models", id).get("name")->text, name);
+>   const JsonValue document = parse(get("/models/" + id + "/document"));
+>   for (const JsonValue& p : document.get("features")->get("parameters")->items) {
+>     if (p.get("name")->text == "bore") EXPECT_EQ(p.get("value")->number, 23.5);
+>     if (p.get("name")->text == "hole") EXPECT_EQ(p.get("value")->number, 7.0);
+>   }
+>
+>   // The same file with the two values written into it, opened as a new file.
+>   std::string text = slurp(shape_path(name));
+>   const auto put = [&](const std::string& from, const std::string& to) {
+>     const std::size_t at = text.find(from);
+>     ASSERT_NE(at, std::string::npos) << from;
+>     text.replace(at, from.size(), to);
+>   };
+>   put("\"name\": \"bore\", \"value\": 20", "\"name\": \"bore\", \"value\": 23.5");
+>   put("\"name\": \"hole\", \"value\": 6.6", "\"name\": \"hole\", \"value\": 7");
+>   const auto cold_start = std::chrono::steady_clock::now();
+>   const std::string cold = load_text("cold.shape.json", text);
+>   const double cold_seconds =
+>       std::chrono::duration<double>(std::chrono::steady_clock::now() - cold_start).count();
+>
+>   const JsonValue view = parse(get("/models/" + cold + "/view"));
+>   const std::vector<JsonValue>& box = view.get("field")->get("box")->items;
+>   const fg::Box3 bounds{{box[0].items[0].number, box[0].items[1].number, box[0].items[2].number},
+>                         {box[1].items[0].number, box[1].items[1].number, box[1].items[2].number}};
+>   const std::vector<Vec3> points = scattered(bounds, 2000, 135);
+>   const std::vector<JsonValue> a = probe(id, points);
+>   const std::vector<JsonValue> b = probe(cold, points);
+>   ASSERT_EQ(a.size(), points.size());
+>   ASSERT_EQ(b.size(), points.size());
+>   std::uint64_t differ = 0;
+>   for (std::size_t i = 0; i < points.size(); ++i) {
+>     const bool equal =
+>         bits(number(*a[i].get("value"))) == bits(number(*b[i].get("value"))) &&
+>         bits(number(*a[i].get("error_bound"))) == bits(number(*b[i].get("error_bound"))) &&
+>         a[i].get("status")->text == b[i].get("status")->text;
+>     differ += equal ? 0 : 1;
+>   }
+>   EXPECT_EQ(differ, 0U);
+>   // A value that the design cannot take is refused, and the model stays as it is.
+>   post("/models/" + id + "/set", R"({"sizes":{"no_such_size":1}})", 409);
+>   post("/models/" + id + "/set", R"({"sizes":{}})", 400);
+>   EXPECT_EQ(change(id), 1U);
+>   std::cout << "[ measured ] a change of two sizes in place: " << warm << " s for the request ("
+>             << step.get("seconds")->number
+>             << " s in the engine); the same file opened cold: " << cold_seconds << " s; "
+>             << points.size() << " points, " << differ << " differ bit for bit\n";
+> }
+>
+> // Mark 132: after a row of edits, undoing all of them gives the part back. And redo the edits.
+> TEST_F(ServiceDocumentTest, UndoThroughTheServiceGivesThePartBack) {
+>   const std::string id = load("plate_features.stp");
+>   const auto engine = fg::api::Engine::create();
+>   const auto job = engine->load_file(step_path("plate_features.stp"));
+>   ASSERT_EQ(job->wait(), fg::api::JobState::Succeeded);
+>   const std::vector<Vec3> points = scattered(job->scene()->field()->bounds, 600, 132);
+>   const auto answers = [&] {
+>     std::vector<std::string> out;
+>     for (const JsonValue& s : probe(id, points)) {
+>       out.push_back(std::to_string(bits(number(*s.get("value")))) + " " +
+>                     std::to_string(bits(number(*s.get("error_bound")))) + " " +
+>                     s.get("status")->text);
+>     }
+>     return out;
+>   };
+>   const std::string print_before =
+>       parse(post("/models/" + id + "/fingerprint", "{}")).get("lines")->text;
+>   const std::vector<std::string> before = answers();
+>   const JsonValue document = parse(get("/models/" + id + "/document"));
+>   const JsonValue* hole = round_at(document, "hole", 12.0, 12.0);
+>   const JsonValue* second = round_at(document, "hole", 30.0, 12.0);
+>   const JsonValue* boss = round_at(document, "boss", 48.0, 34.0);
+>   ASSERT_NE(hole, nullptr);
+>   ASSERT_NE(second, nullptr);
+>   ASSERT_NE(boss, nullptr);
+>
+>   std::vector<std::vector<std::string>> after;
+>   edit(id, *hole, R"("op":"resize","radius":4.5)");
+>   after.push_back(answers());
+>   edit(id, *second, R"("op":"move","by":[2,3,0])");
+>   after.push_back(answers());
+>   edit(id, *boss, R"("op":"remove")");
+>   after.push_back(answers());
+>   EXPECT_NE(after[0], before);
+>   EXPECT_NE(after[1], after[0]);
+>   EXPECT_NE(after[2], after[1]);
+>   const JsonValue edited = parse(get("/models/" + id + "/document"));
+>   EXPECT_EQ(edited.get("history")->get("at")->count, 3U);
+>   EXPECT_EQ(edited.get("history")->get("labels")->items.size(), 4U);
+>   EXPECT_EQ(round_at(edited, "hole", 12.0, 12.0)->get("now")->get("radius")->number, 4.5);
+>   EXPECT_TRUE(round_at(edited, "boss", 48.0, 34.0)->get("now")->get("removed")->flag);
+>   EXPECT_TRUE(parse(post("/models/" + id + "/fingerprint", "{}")).get("edits_left_out")->flag);
+>
+>   // Back, step by step, then forward again.
+>   post("/models/" + id + "/undo", "{}");
+>   EXPECT_EQ(answers(), after[1]);
+>   post("/models/" + id + "/undo", "{}");
+>   EXPECT_EQ(answers(), after[0]);
+>   const JsonValue last = parse(post("/models/" + id + "/undo", "{}"));
+>   EXPECT_EQ(last.get("at")->count, 0U);
+>   EXPECT_EQ(answers(), before);
+>   const JsonValue print = parse(post("/models/" + id + "/fingerprint", "{}"));
+>   EXPECT_EQ(print.get("lines")->text, print_before);
+>   EXPECT_FALSE(print.get("edits_left_out")->flag);
+>   const JsonValue back = parse(get("/models/" + id + "/document"));
+>   EXPECT_FALSE(round_at(back, "hole", 12.0, 12.0)->get("now")->get("edited")->flag);
+>   post("/models/" + id + "/undo", "{}", 409);  // nothing before
+>   for (std::size_t i = 0; i < after.size(); ++i) {
+>     post("/models/" + id + "/redo", "{}");
+>     EXPECT_EQ(answers(), after[i]) << i;
+>   }
+>   post("/models/" + id + "/redo", "{}", 409);  // nothing after
+>   // The number of the state never comes back: three edits, three undos, three redos.
+>   EXPECT_EQ(change(id), 9U);
+>
+>   // What cannot be edited is refused with the reason, and what is asked wrongly too.
+>   bool refused = false;
+>   for (const JsonValue& f : document.get("features")->get("round")->get("features")->items) {
+>     if (f.get("state")->text == "recognized") continue;
+>     const JsonValue why = parse(edit(id, f, R"("op":"remove")", 409));
+>     EXPECT_FALSE(why.get("error")->text.empty());
+>     refused = true;
+>     break;
+>   }
+>   EXPECT_TRUE(refused) << "the plate has a feature that is not recognized for sure";
+>   edit(id, *hole, R"("op":"enlarge")", 400);
+>   edit(id, *hole, R"("op":"resize")", 400);
+>   EXPECT_EQ(change(id), 9U);
+>   std::cout << "[ measured ] three edits, undone and redone through the service: " << points.size()
+>             << " points give the same bits at every step back and forward\n";
+> }
+>
+> // Marks 138 to 141: after an edit every earlier result is marked, none is hidden, none is run
+> // again by itself, a new run is current, and an undo clears no mark.
+> TEST_F(ServiceDocumentTest, ResultsMadeBeforeAnEditAreMarkedUntilTheyAreRunAgain) {
+>   const std::string id = load("plate_features.stp");
+>   const std::string other = load("box.stp");
+>   const auto run = [&] {
+>     std::vector<std::string> jobs;
+>     jobs.push_back(id_of(post("/models/" + id + "/deviation?name=scan.stl", stl(0.0))));
+>     jobs.push_back(
+>         id_of(post("/models/" + id + "/dfm", "{\"check\":\"clearance\",\"other\":" + other + "}")));
+>     jobs.push_back(
+>         id_of(post("/models/" + id + "/dfm", R"({"check":"walls","under":2.5,"spacing":2})")));
+>     for (const std::string& j : jobs) EXPECT_EQ(ended("jobs", j), "succeeded") << j;
+>     return jobs;
+>   };
+>   const auto marks = [&](const std::vector<std::string>& jobs) {
+>     std::vector<bool> out;
+>     for (const std::string& j : jobs) out.push_back(listed("jobs", j).get("stale")->flag);
+>     return out;
+>   };
+>   const std::vector<bool> none{false, false, false};
+>   const std::vector<bool> all{true, true, true};
+>
+>   const std::vector<std::string> first = run();
+>   EXPECT_EQ(marks(first), none);
+>   const JsonValue document = parse(get("/models/" + id + "/document"));
+>   const JsonValue* hole = round_at(document, "hole", 12.0, 12.0);
+>   ASSERT_NE(hole, nullptr);
+>   const std::size_t jobs_before = parse(get("/state")).get("jobs")->items.size();
+>   edit(id, *hole, R"("op":"resize","radius":4.5)");
+>
+>   // Mark 138: all three are marked. Mark 141: they are still there, with their results, and
+>   // nothing was run in their place.
+>   EXPECT_EQ(marks(first), all);
+>   EXPECT_EQ(parse(get("/state")).get("jobs")->items.size(), jobs_before);
+>   for (const std::string& j : first) {
+>     EXPECT_EQ(listed("jobs", j).get("made_on")->count, 0U);
+>     const Unpacked still = unpack(get("/jobs/" + j + "/result"));
+>     EXPECT_EQ(still.meta("made_on").count, 0U);
+>   }
+>   // The feature check of the page is the document: it says which state it is of.
+>   EXPECT_EQ(document.get("history")->get("state")->count, 0U);
+>   EXPECT_EQ(parse(get("/models/" + id + "/document")).get("history")->get("state")->count, 1U);
+>
+>   // Mark 139: run again, each is current. The old ones stay marked.
+>   const std::vector<std::string> second = run();
+>   EXPECT_EQ(marks(second), none);
+>   EXPECT_EQ(marks(first), all);
+>   for (const std::string& j : second) EXPECT_EQ(listed("jobs", j).get("made_on")->count, 1U);
+>
+>   // Mark 140: back on the part the first results were made of, they are still marked. So are
+>   // the ones made on the edit.
+>   post("/models/" + id + "/undo", "{}");
+>   EXPECT_EQ(change(id), 2U);
+>   EXPECT_EQ(marks(first), all);
+>   EXPECT_EQ(marks(second), all);
+>   const std::vector<std::string> third = run();
+>   EXPECT_EQ(marks(third), none);
+>   std::cout
+>       << "[ measured ] a scan overlay, a clearance check and a wall check: after an edit 3 of "
+>          "3 marked, 0 shown as current; after a new run 0 of 3 marked; after an undo the "
+>          "earlier 6 of 6 still marked\n";
+> }
+>
+> // Mark 106: the read-out of a scan is the engine's, with certified apart from bound-only, and
+> // the coverage of every face.
+> TEST_F(ServiceDocumentTest, TheScanReadOutIsTheEnginesOwn) {
+>   const std::string id = load("box.stp");
+>   const Unpacked map = result(id_of(post("/models/" + id + "/deviation?name=a.stl", stl(0.1))));
+>   const JsonValue& scan = map.meta("scan");
+>   const std::uint64_t samples = scan.get("samples")->count;
+>   EXPECT_EQ(samples, map.array<double>("value").size());
+>   EXPECT_EQ(scan.get("certified")->get("count")->count +
+>                 scan.get("bound_only")->get("count")->count + scan.get("unknown")->count,
+>             samples);
+>   EXPECT_NEAR(scan.get("certified")->get("most_out")->number, 0.1, 0.001);
+>
+>   // The engine, asked the same.
+>   const auto engine = fg::api::Engine::create();
+>   const auto job = engine->load_file(step_path("box.stp"));
+>   ASSERT_EQ(job->wait(), fg::api::JobState::Succeeded);
+>   fg::api::ScanRequest asked;
+>   std::string why;
+>   ASSERT_TRUE(fg::io::read_stl(stl(0.1), asked.mesh, why)) << why;
+>   Vec3 lo = asked.mesh.points.front();
+>   Vec3 hi = lo;
+>   for (const Vec3& p : asked.mesh.points) {
+>     lo = {std::min(lo.x, p.x), std::min(lo.y, p.y), std::min(lo.z, p.z)};
+>     hi = {std::max(hi.x, p.x), std::max(hi.y, p.y), std::max(hi.z, p.z)};
+>   }
+>   fg::io::refine(asked.mesh, norm(hi - lo) / 100.0, 400'000);
+>   asked.options.within_mm = 0.001;
+>   asked.report.spacing = norm(hi - lo) / 100.0;
+>   const auto scanned = engine->scan(job->scene(), std::move(asked));
+>   ASSERT_EQ(scanned->wait(), fg::api::JobState::Succeeded) << scanned->failure();
+>   fg::JsonWriter w;
+>   fg::api::write_json(scanned->report(), w);
+>   const JsonValue own = parse(w.take());
+>   for (const char* part : {"certified", "bound_only"}) {
+>     for (const fg::JsonMember& member : own.get(part)->members) {
+>       const JsonValue* got = scan.get(part)->get(member.first);
+>       ASSERT_NE(got, nullptr) << member.first;
+>       EXPECT_EQ(bits(number(*got)), bits(number(member.second))) << part << " " << member.first;
+>     }
+>   }
+>   EXPECT_EQ(scan.get("unknown")->count, own.get("unknown")->count);
+>   const JsonValue* cover = scan.get("coverage");
+>   const JsonValue* own_cover = own.get("coverage");
+>   for (const char* count : {"points", "covered", "flagged"}) {
+>     EXPECT_EQ(cover->get(count)->count, own_cover->get(count)->count) << count;
+>   }
+>   ASSERT_EQ(cover->get("faces")->items.size(), own_cover->get("faces")->items.size());
+>   ASSERT_EQ(cover->get("faces")->items.size(), 6U);
+>   // The page's number for each face of the list.
+>   ASSERT_EQ(map.meta("scan_faces").items.size(), 6U);
+>   std::uint64_t flagged = 0;
+>   for (std::size_t i = 0; i < 6; ++i) {
+>     const JsonValue& f = cover->get("faces")->items[i];
+>     EXPECT_EQ(f.get("face")->text, own_cover->get("faces")->items[i].get("face")->text);
+>     EXPECT_EQ(f.get("covered")->count, own_cover->get("faces")->items[i].get("covered")->count);
+>     EXPECT_GE(map.meta("scan_faces").items[i].count, 1U);
+>     flagged += f.get("flagged")->flag ? 1 : 0;
+>   }
+>   // The STL of the test has no side at y = 0 and none at y = 30.5: two faces are never seen.
+>   EXPECT_EQ(flagged, 2U);
+>   EXPECT_EQ(cover->get("flagged")->count, 2U);
+>   std::cout << "[ measured ] scan of the box with a step of 0.1 mm: " << samples << " samples, "
+>             << scan.get("certified")->get("count")->count << " certified, "
+>             << scan.get("bound_only")->get("count")->count << " bound only, "
+>             << scan.get("unknown")->count << " unknown; coverage " << cover->get("covered")->count
+>             << " of " << cover->get("points")->count << " points, " << flagged
+>             << " of 6 faces not seen\n";
+> }
+>
+> // Marks 111 and 117: curvature and the checks are the engine's own answers, and every number
+> // of a check has its status.
+> TEST_F(ServiceDocumentTest, CurvatureAndTheChecksAreTheEnginesOwnAnswers) {
+>   const auto engine = fg::api::Engine::create();
+>   {
+>     // On the wall of the hole of radius 3 at (12, 12): from its axis to the wall.
+>     const std::string id = load("plate_features.stp");
+>     const auto job = engine->load_file(step_path("plate_features.stp"));
+>     ASSERT_EQ(job->wait(), fg::api::JobState::Succeeded);
+>     const JsonValue hit =
+>         parse(post("/models/" + id + "/pick", R"({"origin":[12,12,5],"direction":[1,0,0]})"));
+>     ASSERT_TRUE(hit.get("hit")->flag);
+>     const std::vector<JsonValue>& at = hit.get("sample")->get("point")->items;
+>     const Vec3 p{at[0].number, at[1].number, at[2].number};
+>     EXPECT_NEAR(p.x, 15.0, 1e-6);
+>     fg::JsonWriter body;
+>     body.begin_object().key("point").begin_array(true).exact(p.x).exact(p.y).exact(p.z);
+>     body.end_array().end_object();
+>     const std::string got = post("/models/" + id + "/curvature", body.take());
+>     fg::JsonWriter w;
+>     fg::api::write_json(fg::api::curvature(*job->scene(), p), w);
+>     EXPECT_EQ(got, w.take());
+>     const JsonValue c = parse(got);
+>     EXPECT_TRUE(c.get("found")->flag);
+>     EXPECT_EQ(c.get("by")->text, "closed form");
+>     // One radius is that of the hole, and along the hole the wall is flat.
+>     const double k1 = std::abs(c.get("k1")->number);
+>     const double k2 = std::abs(c.get("k2")->number);
+>     EXPECT_NEAR(std::max(k1, k2), 1.0 / 3.0, 1e-12);
+>     EXPECT_EQ(std::min(k1, k2), 0.0);
+>     std::cout << "[ measured ] curvature on the wall of the hole of radius 3: " << k1 << " and "
+>               << k2 << " per mm, " << c.get("by")->text << ", the engine's own text\n";
+>     post("/models/" + id + "/curvature", "{}", 400);
+>   }
+>   {
+>     const std::string id = load("plate_features.stp");
+>     const std::string other = load("box.stp");
+>     const auto job = engine->load_file(step_path("plate_features.stp"));
+>     const auto other_job = engine->load_file(step_path("box.stp"));
+>     ASSERT_EQ(job->wait(), fg::api::JobState::Succeeded);
+>     ASSERT_EQ(other_job->wait(), fg::api::JobState::Succeeded);
+>     struct Case {
+>       std::string body;
+>       fg::api::DfmRequest asked;
+>       const char* list;  // the list of the answer whose items each carry a status
+>     };
+>     std::vector<Case> cases(4);
+>     cases[0].body = R"({"check":"walls","under":4.5,"spacing":1.5})";
+>     cases[0].asked.check = fg::api::DfmCheck::Walls;
+>     cases[0].asked.under = 4.5;
+>     cases[0].list = "thin";
+>     cases[1].body = R"({"check":"corners","tool_radius":3,"spacing":1.5})";
+>     cases[1].asked.check = fg::api::DfmCheck::Corners;
+>     cases[1].asked.tool_radius = 3.0;
+>     cases[1].list = "corners";
+>     cases[2].body = R"({"check":"reach","way":[0,0,1],"spacing":1.5})";
+>     cases[2].asked.check = fg::api::DfmCheck::Reach;
+>     cases[2].list = "faces";
+>     cases[3].body = "{\"check\":\"clearance\",\"other\":" + other + "}";
+>     for (std::size_t i = 0; i < 3; ++i) cases[i].asked.spacing = 1.5;
+>     cases[3].asked.check = fg::api::DfmCheck::Clearance;
+>     cases[3].asked.other = other_job->scene();
+>     cases[3].list = nullptr;
+>     for (const Case& c : cases) {
+>       const std::string job_id = id_of(post("/models/" + id + "/dfm", c.body));
+>       ASSERT_EQ(ended("jobs", job_id), "succeeded") << c.body;
+>       const std::string bytes = get("/jobs/" + job_id + "/result");
+>       fg::JsonWriter w;
+>       fg::api::write_json(fg::api::dfm(*job->scene(), c.asked, 2, fg::null_job_context()), w);
+>       const std::string own = w.take();
+>       // The engine's text is in the result as it is.
+>       EXPECT_NE(bytes.find("\"dfm\":" + own), std::string::npos) << c.body << "\n"
+>                                                                  << own.substr(0, 400);
+>       const Unpacked answer = unpack(bytes);
+>       const JsonValue& dfm = answer.meta("dfm");
+>       EXPECT_EQ(listed("jobs", job_id).get("kind")->text, "dfm");
+>       std::uint64_t numbers = 0;
+>       if (c.list == nullptr) {
+>         EXPECT_TRUE(dfm.get("status")->text == "certified" ||
+>                     dfm.get("status")->text == "bound_only" ||
+>                     dfm.get("status")->text == "unknown");
+>         numbers = 1;
+>       } else {
+>         ASSERT_NE(dfm.get(c.list), nullptr) << c.body;
+>         for (const JsonValue& item : dfm.get(c.list)->items) {
+>           ASSERT_NE(item.get("status"), nullptr) << c.body;
+>           EXPECT_FALSE(item.get("status")->text.empty());
+>           ++numbers;
+>         }
+>       }
+>       // The faces the answer names, as the page numbers them.
+>       const std::vector<std::uint32_t> patch = answer.array<std::uint32_t>("patch");
+>       for (const std::uint32_t p : patch) EXPECT_GE(p, 1U);
+>       std::cout << "[ measured ] " << c.body << ": the engine's own text, " << numbers
+>                 << " numbers each with a status, " << patch.size() << " faces named\n";
+>     }
+>     post("/models/" + id + "/dfm", R"({"check":"strength"})", 400);
+>     post("/models/" + id + "/dfm", R"({"check":"clearance","other":999})", 404);
+>   }
+> }
+>
+> // Step #8 through the service: the three ways to a picture of the same part, each asked for by
+> // its own request, each with its labels.
+> TEST_F(ServiceDocumentTest, TheThreeWaysToAPictureComeFromOneService) {
+>   const JsonValue info = parse(get("/info"));
+>   ASSERT_EQ(info.get("surface_paths")->items.size(), 3U);
+>   EXPECT_EQ(info.get("surface_paths")->items[0].text, "mesh");
+>   EXPECT_EQ(info.get("surface_paths")->items[1].text, "direct");
+>   EXPECT_EQ(info.get("surface_paths")->items[2].text, "witnesses");
+>
+>   const std::string id = load("plate_features.stp");
+>   const auto engine = fg::api::Engine::create();
+>   const auto job = engine->load_file(step_path("plate_features.stp"));
+>   ASSERT_EQ(job->wait(), fg::api::JobState::Succeeded);
+>   const auto field = job->scene()->field();
+>
+>   // Today's path: the triangles.
+>   const Unpacked mesh = result(id_of(post("/models/" + id + "/surface", "{}")));
+>   EXPECT_GT(mesh.array<std::uint32_t>("triangles").size(), 100U);
+>
+>   // Plan A: one view. Every pixel labelled certified is on the surface within what it states.
+>   const char* camera = R"({"camera":{"eye":[140,-90,120],"target":[39,23,5],"up":[0,0,1],
+>                                        "height":110,"width":96,"rows":72}})";
+>   const Unpacked direct = result(id_of(post("/models/" + id + "/direct", camera)));
+>   EXPECT_EQ(direct.meta("path").text, "direct");
+>   const std::vector<std::uint8_t> hit = direct.array<std::uint8_t>("hit");
+>   const std::vector<float> t = direct.array<float>("t");
+>   const std::vector<float> within = direct.array<float>("within");
+>   const std::vector<std::uint32_t> patch = direct.array<std::uint32_t>("patch");
+>   ASSERT_EQ(hit.size(), 96U * 72U);
+>   ASSERT_EQ(t.size(), hit.size());
+>   ASSERT_EQ(direct.array<std::int8_t>("normals").size(), 4 * hit.size());
+>   fg::view::Camera eye;
+>   eye.eye = {140, -90, 120};
+>   eye.target = {39, 23, 5};
+>   eye.height = 110;
+>   eye.width = 96;
+>   eye.rows = 72;
+>   std::uint64_t certified = 0;
+>   std::uint64_t off = 0;
+>   for (std::size_t i = 0; i < hit.size(); ++i) {
+>     if (hit[i] != 1) continue;
+>     ++certified;
+>     EXPECT_GE(patch[i], 1U);
+>     const fg::view::Ray ray =
+>         fg::view::ray(eye, static_cast<double>(i % 96) + 0.5, static_cast<double>(i / 96) + 0.5);
+>     const fg::eval::Sample s =
+>         fg::eval::evaluate(*field, ray.origin + static_cast<double>(t[i]) * ray.way).sample;
+>     // `t` came as a single-precision number: that rounding is allowed for on top.
+>     const double rounding = 1e-6 * (1.0 + std::abs(static_cast<double>(t[i])));
+>     if (!(std::abs(s.value) <= static_cast<double>(within[i]) + s.error_bound + rounding)) ++off;
+>   }
+>   EXPECT_GT(certified, 500U);
+>   EXPECT_EQ(off, 0U);
+>   EXPECT_EQ(direct.meta("certified").count, certified);
+>   // A turn of the camera: the coarse cells are not made again.
+>   const char* turned = R"({"camera":{"eye":[-60,-90,120],"target":[39,23,5],"up":[0,0,1],
+>                                        "height":110,"width":96,"rows":72}})";
+>   const Unpacked second = result(id_of(post("/models/" + id + "/direct", turned)));
+>   EXPECT_EQ(second.meta("seconds_cells").number, 0.0);
+>   post("/models/" + id + "/direct", R"({"camera":{"eye":[1,1,1],"target":[1,1,1],"height":1,
+>                                                    "width":4,"rows":4}})",
+>        400);
+>   post("/models/" + id + "/direct", R"({"camera":{"eye":[9,9,9],"target":[1,1,1],"height":1,
+>                                                    "width":4000,"rows":4000}})",
+>        400);
+>
+>   // With a cut only the side that is kept is in the picture, and a ray that comes in through the
+>   // material ends on the cut (hit 4).
+>   const char* halved = R"({"camera":{"eye":[140,-90,120],"target":[39,23,5],"up":[0,0,1],
+>                                        "height":110,"width":96,"rows":72},
+>                            "cut":{"normal":[1,0,0],"offset":39}})";
+>   const Unpacked cut = result(id_of(post("/models/" + id + "/direct", halved)));
+>   const std::vector<std::uint8_t> cut_hit = cut.array<std::uint8_t>("hit");
+>   const std::vector<float> cut_t = cut.array<float>("t");
+>   ASSERT_EQ(cut_hit.size(), hit.size());
+>   std::uint64_t on_cut = 0;
+>   std::uint64_t off_the_cut = 0;
+>   std::uint64_t cut_away = 0;
+>   for (std::size_t i = 0; i < cut_hit.size(); ++i) {
+>     if (cut_hit[i] != 1 && cut_hit[i] != 4) continue;
+>     const fg::view::Ray ray =
+>         fg::view::ray(eye, static_cast<double>(i % 96) + 0.5, static_cast<double>(i / 96) + 0.5);
+>     const Vec3 at = ray.origin + static_cast<double>(cut_t[i]) * ray.way;
+>     if (cut_hit[i] == 4) {
+>       ++on_cut;
+>       if (std::abs(at.x - 39.0) > 1e-3) ++off_the_cut;
+>     } else if (at.x > 39.0 + 1e-3) {
+>       ++cut_away;
+>     }
+>   }
+>   EXPECT_GT(on_cut, 50U);
+>   EXPECT_EQ(off_the_cut, 0U);
+>   EXPECT_EQ(cut_away, 0U);
+>   EXPECT_EQ(cut.meta("on_cut").count, on_cut);
+>   EXPECT_EQ(direct.meta("on_cut").count, 0U);
+>   post("/models/" + id + "/direct",
+>        R"({"camera":{"eye":[140,-90,120],"target":[39,23,5],"height":110,
+>                                                    "width":96,"rows":72},
+>                                         "cut":{"normal":[0,0,0],"offset":1}})",
+>        400);
+>
+>   // Plan B: the points, each on the surface within its bound.
+>   const Unpacked points =
+>       result(id_of(post("/models/" + id + "/witnesses", R"({"spacing":0.75})")));
+>   EXPECT_EQ(points.meta("path").text, "witnesses");
+>   EXPECT_FALSE(points.meta("refilled").flag);
+>   const std::vector<float> place = points.array<float>("points");
+>   const std::vector<float> bound = points.array<float>("bound");
+>   const std::vector<std::uint8_t> status = points.array<std::uint8_t>("status");
+>   ASSERT_GT(bound.size(), 500U);
+>   ASSERT_EQ(place.size(), 3 * bound.size());
+>   ASSERT_EQ(points.array<float>("footprint").size(), bound.size());
+>   ASSERT_EQ(points.array<std::uint32_t>("patch").size(), bound.size());
+>   std::uint64_t astray = 0;
+>   for (std::size_t i = 0; i < bound.size(); ++i) {
+>     if (status[i] != 0) continue;
+>     const Vec3 p{place[3 * i], place[3 * i + 1], place[3 * i + 2]};
+>     const fg::eval::Sample s = fg::eval::evaluate(*field, p).sample;
+>     // The place came as three single-precision numbers.
+>     const double rounding = 2e-5;
+>     if (!(std::abs(s.value) <= static_cast<double>(bound[i]) + s.error_bound + rounding)) ++astray;
+>   }
+>   EXPECT_EQ(astray, 0U);
+>   // The piece of each point: two ends to a point, and an end that is not in use is all zeros.
+>   const std::vector<std::int8_t> ends = points.array<std::int8_t>("ends");
+>   const std::vector<float> ends_at = points.array<float>("ends_at");
+>   const std::vector<float> footprint = points.array<float>("footprint");
+>   ASSERT_EQ(ends.size(), 8 * bound.size());
+>   ASSERT_EQ(ends_at.size(), 2 * bound.size());
+>   std::uint64_t ended = 0;
+>   std::uint64_t odd_ends = 0;
+>   for (std::size_t i = 0; i < bound.size(); ++i) {
+>     bool any = false;
+>     for (std::size_t n = 0; n < 2; ++n) {
+>       const std::int8_t* e = &ends[8 * i + 4 * n];
+>       const double length = std::hypot(e[0], e[1], e[2]) / 127.0;
+>       const float at = ends_at[2 * i + n];
+>       if (length == 0.0) {
+>         if (at != 0.0F) ++odd_ends;
+>         continue;
+>       }
+>       any = true;
+>       if (std::abs(length - 1.0) > 0.02 || !(at > 0.0F) || !(at <= footprint[i])) ++odd_ends;
+>     }
+>     ended += any;
+>   }
+>   EXPECT_GT(ended, 0U);
+>   EXPECT_EQ(odd_ends, 0U);
+>   EXPECT_EQ(points.meta("ended").count, ended);
+>
+>   // After an edit the points are filled again only where the edit changed something.
+>   const JsonValue document = parse(get("/models/" + id + "/document"));
+>   const JsonValue* hole = round_at(document, "hole", 12.0, 12.0);
+>   ASSERT_NE(hole, nullptr);
+>   edit(id, *hole, R"("op":"resize","radius":4.5)");
+>   const Unpacked again = result(id_of(post("/models/" + id + "/witnesses", R"({"spacing":0.75})")));
+>   EXPECT_TRUE(again.meta("refilled").flag);
+>   EXPECT_GT(again.meta("refilled_cells").count, 0U);
+>   EXPECT_LT(again.meta("refilled_cells").count, again.meta("cells").count / 4);
+>   EXPECT_GE(again.meta("dirty").items.size(), 1U);
+>   EXPECT_EQ(again.meta("made_on").count, 1U);
+>   std::cout << "[ measured ] plate_features.stp through the service: triangles "
+>             << mesh.array<std::uint32_t>("triangles").size() / 3 << "; direct 96 x 72 pixels, "
+>             << certified << " certified hits, " << off << " off their bound, cells "
+>             << direct.meta("seconds_cells").number << " s, rays "
+>             << direct.meta("seconds_rays").number << " s, after a turn cells "
+>             << second.meta("seconds_cells").number << " s, rays "
+>             << second.meta("seconds_rays").number << " s; with a cut " << on_cut
+>             << " pixels on the cut; points " << bound.size() << ", " << ended
+>             << " of them end at an edge of their face, " << astray << " off their bound, made in "
+>             << points.meta("seconds").number << " s; after a resize of one hole "
+>             << again.meta("refilled_cells").count << " of " << again.meta("cells").count
+>             << " cells filled again in " << again.meta("seconds").number << " s\n";
+> }
+>
+> // Mark 133: what the service can be asked. Sweeps over many versions, tool sweeps of a fixture
+> // and bulk batches of points stay with the command line, Python and background jobs.
+> TEST_F(ServiceDocumentTest, TheRequestsAreListedAndNoneIsASweepOrABatch) {
+>   const std::vector<std::string> expected = {
+>       "GET /api/v1/info",
+>       "GET /api/v1/state",
+>       "POST /api/v1/models",
+>       "DELETE /api/v1/models/ID",
+>       "GET /api/v1/models/ID/view",
+>       "GET /api/v1/models/ID/patches",
+>       "GET /api/v1/models/ID/face",
+>       "GET /api/v1/models/ID/record",
+>       "GET /api/v1/models/ID/document",
+>       "POST /api/v1/models/ID/set",
+>       "POST /api/v1/models/ID/edit",
+>       "POST /api/v1/models/ID/undo",
+>       "POST /api/v1/models/ID/redo",
+>       "POST /api/v1/models/ID/fingerprint",
+>       "POST /api/v1/models/ID/probe",
+>       "POST /api/v1/models/ID/pick",
+>       "POST /api/v1/models/ID/curvature",
+>       "POST /api/v1/models/ID/surface",
+>       "POST /api/v1/models/ID/direct",
+>       "POST /api/v1/models/ID/witnesses",
+>       "POST /api/v1/models/ID/slice",
+>       "POST /api/v1/models/ID/deviation",
+>       "POST /api/v1/models/ID/dfm",
+>       "GET /api/v1/jobs/ID/result",
+>       "GET /api/v1/jobs/ID/picture",
+>       "DELETE /api/v1/jobs/ID",
+>   };
+>   EXPECT_EQ(service_->requests(), expected);
+>   for (const std::string& request : service_->requests()) {
+>     for (const char* kept_out : {"sweep", "batch", "versions", "bulk"}) {
+>       EXPECT_EQ(request.find(kept_out), std::string::npos) << request;
+>     }
+>   }
+>   // One request sets the sizes of one model once: a list of versions is refused.
+>   const std::string id = load_shape("block_with_hole_feature.shape.json");
+>   post("/models/" + id + "/set", R"({"sizes":[{"hole_diameter":8},{"hole_diameter":9}]})", 400);
+> }
+>
 > }  // namespace
 > ```
 <!-- context:end -->
@@ -810,42 +1604,52 @@ Opening comment:
 ## Connections
 - [[Memory_5]] - `imports` [EXTRACTED]
 - [[ServiceCardTest]] - `contains` [EXTRACTED]
+- [[ServiceDocumentTest]] - `contains` [EXTRACTED]
 - [[ServiceFreeformCheckTest]] - `contains` [EXTRACTED]
 - [[ServiceTest]] - `contains` [EXTRACTED]
-- [[TEST()_27]] - `contains` [EXTRACTED]
+- [[TEST()_26]] - `contains` [EXTRACTED]
 - [[TEST_F()]] - `contains` [EXTRACTED]
 - [[Unpacked]] - `contains` [EXTRACTED]
+- [[algorithm]] - `imports` [EXTRACTED]
 - [[bit]] - `imports` [EXTRACTED]
 - [[bits()]] - `contains` [EXTRACTED]
 - [[bricks_of()]] - `contains` [EXTRACTED]
+- [[camera.h]] - `imports` [EXTRACTED]
+- [[checks.h]] - `imports` [EXTRACTED]
 - [[chrono]] - `imports` [EXTRACTED]
+- [[cli.h]] - `imports` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
-- [[crossings()]] - `contains` [EXTRACTED]
+- [[crossings()_1]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
+- [[document.h]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[evaluator.h]] - `imports` [EXTRACTED]
+- [[features_command.h]] - `imports` [EXTRACTED]
+- [[fgfingerprint.h]] - `imports` [EXTRACTED]
 - [[fstream]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
 - [[http.h]] - `imports` [EXTRACTED]
 - [[iostream]] - `imports` [EXTRACTED]
 - [[iterator]] - `imports` [EXTRACTED]
+- [[job.h]] - `imports` [EXTRACTED]
 - [[json.h]] - `imports` [EXTRACTED]
 - [[json_value.h]] - `imports` [EXTRACTED]
 - [[limits_1]] - `imports` [EXTRACTED]
-- [[map_16]] - `imports` [EXTRACTED]
-- [[number()_8]] - `contains` [EXTRACTED]
+- [[map_20]] - `imports` [EXTRACTED]
+- [[number()_9]] - `contains` [EXTRACTED]
 - [[parse()]] - `contains` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[service.h]] - `imports` [EXTRACTED]
-- [[set_10]] - `imports` [EXTRACTED]
+- [[set_12]] - `imports` [EXTRACTED]
 - [[slurp()]] - `contains` [EXTRACTED]
 - [[sstream]] - `imports` [EXTRACTED]
-- [[step()]] - `contains` [EXTRACTED]
+- [[step()_1]] - `contains` [EXTRACTED]
 - [[stl()]] - `contains` [EXTRACTED]
-- [[string_122]] - `imports` [EXTRACTED]
-- [[thread_4]] - `imports` [EXTRACTED]
+- [[stl.h]] - `imports` [EXTRACTED]
+- [[string_141]] - `imports` [EXTRACTED]
+- [[thread_5]] - `imports` [EXTRACTED]
 - [[unpack()_1]] - `contains` [EXTRACTED]
-- [[vector_129]] - `imports` [EXTRACTED]
+- [[vector_155]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_225
+#graphify/code #graphify/EXTRACTED #community/Community_344

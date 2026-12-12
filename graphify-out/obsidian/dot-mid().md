@@ -22,6 +22,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
+- [[dot-Own()_1]] - `calls` [INFERRED]
 - [[dot-add_leaf()]] - `calls` [INFERRED]
 - [[dot-corners()_3]] - `calls` [INFERRED]
 - [[dot-edge_entries()]] - `calls` [INFERRED]
@@ -34,18 +35,22 @@ tags:
 - [[Vec3]] - `references` [EXTRACTED]
 - [[capsule_foot()]] - `calls` [INFERRED]
 - [[closest_point()]] - `calls` [INFERRED]
+- [[curvature()_2]] - `calls` [INFERRED]
 - [[eval()]] - `calls` [INFERRED]
 - [[expect_foot()]] - `calls` [INFERRED]
 - [[expect_nearest()]] - `calls` [INFERRED]
 - [[face_normal()]] - `calls` [INFERRED]
 - [[follow_ray()]] - `calls` [INFERRED]
+- [[foot_on()_1]] - `calls` [INFERRED]
 - [[leaf_eval()]] - `calls` [INFERRED]
 - [[leaf_range()]] - `calls` [INFERRED]
 - [[left_of()]] - `calls` [INFERRED]
+- [[nearest()_2]] - `calls` [INFERRED]
 - [[plane_foot()]] - `calls` [INFERRED]
 - [[prepare_torus_rings()]] - `calls` [INFERRED]
 - [[sample_leaf()]] - `calls` [INFERRED]
 - [[short_arc()]] - `calls` [INFERRED]
 - [[sphere_foot()]] - `calls` [INFERRED]
+- [[wall_at()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_22

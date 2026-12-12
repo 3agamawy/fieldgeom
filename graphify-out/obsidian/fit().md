@@ -1,12 +1,12 @@
 ---
 source_file: "src/boundary/curves.cpp"
 type: "code"
-community: "Community 74"
+community: "Community 20"
 location: "L314"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_74
+  - community/Community_20
 ---
 
 # fit()
@@ -46,14 +46,16 @@ bool fit(const Carrier& a, const Carrier& b, const Walk& w, Curve& k) {
 <!-- context:end -->
 
 ## Connections
-- [[dot-at()]] - `calls` [INFERRED]
+- [[dot-at()_1]] - `calls` [INFERRED]
 - [[Carrier]] - `references` [EXTRACTED]
-- [[Curve_19]] - `references` [EXTRACTED]
+- [[Curve_10]] - `references` [EXTRACTED]
 - [[Walk]] - `references` [EXTRACTED]
 - [[curves.cpp]] - `contains` [EXTRACTED]
+- [[dot()_5]] - `calls` [INFERRED]
 - [[followed()]] - `calls` [EXTRACTED]
+- [[norm()_2]] - `calls` [INFERRED]
 - [[pipe_and_bend()]] - `calls` [EXTRACTED]
 - [[roundness()]] - `calls` [EXTRACTED]
-- [[value()_1]] - `calls` [EXTRACTED]
+- [[value()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_74
+#graphify/code #graphify/EXTRACTED #community/Community_20

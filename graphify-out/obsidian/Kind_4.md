@@ -51,7 +51,7 @@ enum class Kind : std::uint8_t {
 - [[Intersection]] - `case_of` [EXTRACTED]
 - [[Node]] - `references` [EXTRACTED]
 - [[Offset]] - `case_of` [EXTRACTED]
-- [[Plane]] - `case_of` [EXTRACTED]
+- [[Plane_2]] - `case_of` [EXTRACTED]
 - [[Profile2D]] - `case_of` [EXTRACTED]
 - [[Revolve]] - `case_of` [EXTRACTED]
 - [[Scale]] - `case_of` [EXTRACTED]

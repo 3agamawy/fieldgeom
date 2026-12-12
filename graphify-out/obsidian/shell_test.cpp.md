@@ -605,11 +605,11 @@ Opening comment:
 - [[limits_1]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
 - [[same()_1]] - `contains` [EXTRACTED]
-- [[string_122]] - `imports` [EXTRACTED]
+- [[string_141]] - `imports` [EXTRACTED]
 - [[sweep_of()]] - `contains` [EXTRACTED]
 - [[touching()]] - `contains` [EXTRACTED]
 - [[turn()]] - `contains` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
-- [[vector_129]] - `imports` [EXTRACTED]
+- [[vector_155]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_177

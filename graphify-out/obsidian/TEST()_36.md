@@ -1,12 +1,12 @@
 ---
-source_file: "tests/part21_test.cpp"
+source_file: "tests/solid_leaf_test.cpp"
 type: "code"
-community: "Community 59"
-location: "L77"
+community: "Diagnostics Counts"
+location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_59
+  - community/Diagnostics_Counts
 ---
 
 # TEST()
@@ -14,74 +14,47 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[part21_test.cpp]] · [tests/part21_test.cpp:77](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:77)
+in [[solid_leaf_test.cpp]] · [tests/solid_leaf_test.cpp:160](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:160)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`Part21.MinimalFileAndHeader`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:77)
-- [`Part21.EveryParameterKind`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:117)
-- [`Part21.Strings`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:162)
-- [`Part21.ComplexInstances`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:210)
-- [`Part21.ReferencesForwardBackwardAndUndefined`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:234)
-- [`Part21.CommentsAnywhereBetweenTokens`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:252)
-- [`Part21.LineBreaksAreNotSignificantEvenInsideTokens`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:265)
-- [`Part21.LineNumbersWithEveryLineEnding`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:278)
-- [`Part21.SeveralDataSectionsAndTheParameterForm`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:298)
-- [`Part21.SectionsOfTheThirdEditionAreSkippedAndReported`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:307)
-- [`Part21.SignatureSections`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:327)
-- [`Part21.UserDefinedKeyword`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:358)
-- [`Part21.NonStandardFormsAreAcceptedAndCounted`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:364)
-- [`Part21.ByteOrderMark`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:378)
-- [`Part21.Numbers`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:385)
-- [`Part21.TextFormIsAFixedPoint`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:430)
-- [`Part21.DamagedInstancesAreReportedAndTheRestIsRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:456)
-- [`Part21.TheEffectNamesTheLinesThatWereSkipped`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:515)
-- [`Part21.TruncatedFiles`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:522)
-- [`Part21.NotAStepFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:554)
-- [`Part21.DuplicateInstanceNames`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:566)
-- [`Part21.NestingIsLimited`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:582)
-- [`Part21.DamagedStructure`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:615)
-- [`Part21.ManyErrorsAreCountedAndCapped`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:681)
-- [`Part21.ProgressIsReportedAndCancellationStopsTheWork`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:720)
-- [`Part21.LargeFile`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/part21_test.cpp:747)
+- [`SolidLeaf.AloneItAnswersAsItsFaceSet`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:160): ------------------------------------------------------------------------------- alone A graph that is one imported solid gives the face set's own answer, with its status.
+- [`SolidLeaf.PlacedAndScaledItAnswersLikeItsTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:204): ------------------------------------------------------------------------------ placed Turned, moved and scaled, the solid answers in world coordinates like its twin.
+- [`SolidLeaf.AShearedPlacementIsRefused`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:268): A placement that is not a rotation with a uniform scale is refused, as for a primitive.
+- [`SolidLeaf.InsideBooleansItBehavesLikeItsTwin`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:283): ------------------------------------------------------------------------- in Booleans The imported box with a hole drilled by a primitive cylinder and a primitive ball added at a corner: the solid takes part in min, max and the witness check like any other leaf.
+- [`SolidLeaf.ASolidUsedTwiceIsSharedAndKeepsItsPlacements`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:330): One solid used twice is one resource, two leaves and two placements.
+- [`SolidLeaf.CompileSaysWhatIsWrongWithAResource`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:357): ------------------------------------------------------------------- what is refused
+- [`SolidLeaf.ASolidThatIsNotExactMustSaySo`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:383): A node may not claim more than its solid can give: "exact" needs every face evaluated and a closed shell. Stated as not exact, the same solid compiles and never certifies a wrong answer.
+- [`SolidLeaf.AWitnessDoesNotCertifyAPointWhoseSideIsNotKnown`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:440): The witness check completes a result only on the side the point is known to be on (ARCHITECTURE 6.2). Next to a face that is not evaluated the side is not known, and a surface point found elsewhere then says only how far the surface is at most. Calling that certified gave answers like "0, give or take 39.5 mm, certified" on a public propeller file (found after part 2d).
+- [`SolidLeaf.AnOpenOrUnboundedSolidPromisesNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/solid_leaf_test.cpp:488): An open shell and a solid with a face that has no box compile when they say what they are, and then promise nothing anywhere.
 <!-- context:end -->
 
 ## Connections
-- [[dot-items()]] - `calls` [INFERRED]
-- [[ByteOrderMark]] - `references` [EXTRACTED]
-- [[CommentsAnywhereBetweenTokens]] - `references` [EXTRACTED]
-- [[ComplexInstances]] - `references` [EXTRACTED]
-- [[DamagedInstancesAreReportedAndTheRestIsRead]] - `references` [EXTRACTED]
-- [[DamagedStructure]] - `references` [EXTRACTED]
-- [[DuplicateInstanceNames]] - `references` [EXTRACTED]
-- [[EveryParameterKind]] - `references` [EXTRACTED]
-- [[LargeFile]] - `references` [EXTRACTED]
-- [[LineBreaksAreNotSignificantEvenInsideTokens]] - `references` [EXTRACTED]
-- [[LineNumbersWithEveryLineEnding]] - `references` [EXTRACTED]
-- [[ManyErrorsAreCountedAndCapped]] - `references` [EXTRACTED]
-- [[MinimalFileAndHeader]] - `references` [EXTRACTED]
-- [[NestingIsLimited]] - `references` [EXTRACTED]
-- [[NonStandardFormsAreAcceptedAndCounted]] - `references` [EXTRACTED]
-- [[NotAStepFile]] - `references` [EXTRACTED]
-- [[Numbers_2]] - `references` [EXTRACTED]
-- [[Part21]] - `references` [EXTRACTED]
-- [[ProgressIsReportedAndCancellationStopsTheWork]] - `references` [EXTRACTED]
-- [[ReferencesForwardBackwardAndUndefined]] - `references` [EXTRACTED]
-- [[SectionsOfTheThirdEditionAreSkippedAndReported]] - `references` [EXTRACTED]
-- [[SeveralDataSectionsAndTheParameterForm]] - `references` [EXTRACTED]
-- [[SignatureSections]] - `references` [EXTRACTED]
-- [[Strings]] - `references` [EXTRACTED]
-- [[TextFormIsAFixedPoint]] - `references` [EXTRACTED]
-- [[TheEffectNamesTheLinesThatWereSkipped]] - `references` [EXTRACTED]
-- [[TruncatedFiles]] - `references` [EXTRACTED]
-- [[UserDefinedKeyword]] - `references` [EXTRACTED]
-- [[all_messages()]] - `calls` [EXTRACTED]
-- [[codes()_1]] - `calls` [EXTRACTED]
-- [[dump()_1]] - `calls` [EXTRACTED]
-- [[first()]] - `calls` [EXTRACTED]
-- [[many_instances()]] - `calls` [EXTRACTED]
-- [[parse()_1]] - `calls` [EXTRACTED]
-- [[part21_test.cpp]] - `contains` [EXTRACTED]
-- [[wrap()]] - `calls` [EXTRACTED]
+- [[AShearedPlacementIsRefused]] - `references` [EXTRACTED]
+- [[ASolidThatIsNotExactMustSaySo]] - `references` [EXTRACTED]
+- [[ASolidUsedTwiceIsSharedAndKeepsItsPlacements]] - `references` [EXTRACTED]
+- [[AWitnessDoesNotCertifyAPointWhoseSideIsNotKnown]] - `references` [EXTRACTED]
+- [[AloneItAnswersAsItsFaceSet]] - `references` [EXTRACTED]
+- [[AnOpenOrUnboundedSolidPromisesNothing]] - `references` [EXTRACTED]
+- [[CompileSaysWhatIsWrongWithAResource]] - `references` [EXTRACTED]
+- [[InsideBooleansItBehavesLikeItsTwin]] - `references` [EXTRACTED]
+- [[PlacedAndScaledItAnswersLikeItsTwin]] - `references` [EXTRACTED]
+- [[SolidLeaf]] - `references` [EXTRACTED]
+- [[between()]] - `calls` [INFERRED]
+- [[both()_1]] - `calls` [EXTRACTED]
+- [[code_of()]] - `calls` [INFERRED]
+- [[compare()_2]] - `calls` [EXTRACTED]
+- [[cylinder_at()]] - `calls` [INFERRED]
+- [[full_tier()]] - `calls` [INFERRED]
+- [[import_step()]] - `calls` [INFERRED]
+- [[load()_2]] - `calls` [EXTRACTED]
+- [[moved()_2]] - `calls` [INFERRED]
+- [[only()]] - `calls` [EXTRACTED]
+- [[place()_1]] - `calls` [EXTRACTED]
+- [[placed()_4]] - `calls` [EXTRACTED]
+- [[random_point()]] - `calls` [INFERRED]
+- [[solid_leaf_test.cpp]] - `contains` [EXTRACTED]
+- [[solid_points()]] - `calls` [INFERRED]
+- [[with_unevaluated_splines()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_59
+#graphify/code #graphify/EXTRACTED #community/Diagnostics_Counts

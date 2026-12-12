@@ -43,7 +43,7 @@ Exact<R> exact_high(IntervalOp op, const B<R>& a, const B<R>& b) {
 <!-- context:end -->
 
 ## Connections
-- [[B_10]] - `references` [EXTRACTED]
+- [[B_16]] - `references` [EXTRACTED]
 - [[Exact]] - `references` [EXTRACTED]
 - [[IntervalOp]] - `references` [EXTRACTED]
 - [[exact()]] - `calls` [EXTRACTED]

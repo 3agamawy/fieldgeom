@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/core/distance_class.h"
+source_file: "include/fieldgeom/eval/evaluator.h"
 type: "code"
-community: "Community 79"
-location: "L30"
+community: "Diagnostics Counts"
+location: "L28"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_79
+  - graphify/INFERRED
+  - community/Diagnostics_Counts
 ---
 
 # to_string()
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[distance_class.h]] · [include/fieldgeom/core/distance_class.h:30](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/distance_class.h:30)
+in [[evaluator.h]] · [include/fieldgeom/eval/evaluator.h:28](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/eval/evaluator.h:28)
 
 ```cpp
-constexpr const char* to_string(DistanceKind k) {
-  switch (k) {
-    case DistanceKind::Exact:
-      return "exact";
-    case DistanceKind::LowerBound:
-      return "lower bound";
-    case DistanceKind::Unknown:
+constexpr const char* to_string(Status s) {
+  switch (s) {
+    case Status::Certified:
+      return "certified";
+    case Status::BoundOnly:
+      return "bound-only";
+    case Status::Unknown:
       return "unknown";
   }
   return "?";
@@ -32,7 +32,13 @@ constexpr const char* to_string(DistanceKind k) {
 <!-- context:end -->
 
 ## Connections
-- [[DistanceKind]] - `references` [EXTRACTED]
-- [[distance_class.h]] - `contains` [EXTRACTED]
+- [[Graphvalidate()]] - `calls` [INFERRED]
+- [[Status_1]] - `references` [EXTRACTED]
+- [[TEST()_48]] - `calls` [INFERRED]
+- [[compare()_2]] - `calls` [INFERRED]
+- [[evaluator.h]] - `contains` [EXTRACTED]
+- [[main()_12]] - `calls` [INFERRED]
+- [[surface_text()]] - `calls` [INFERRED]
+- [[view_slices_json()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_79
+#graphify/code #graphify/INFERRED #community/Diagnostics_Counts

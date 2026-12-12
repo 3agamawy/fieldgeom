@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_parts.h"
+source_file: "src/compile/formula_edges.cpp"
 type: "code"
-community: "Community 106"
-location: "L563"
+community: "Community 28"
+location: "L423"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_106
+  - community/Community_28
 ---
 
 # .set()
@@ -14,20 +14,19 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::brick::Sink::set` · in [[brick_parts.h]] · [include/fieldgeom/brep/brick_parts.h:563](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_parts.h:563)
+in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:423](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula_edges.cpp:423)
 
 ```cpp
-  FG_HD void set(std::uint32_t at, std::uint32_t w) {
-    if (to != nullptr) {
-      std::memcpy(to + at, &w, 4);
-    }
+  static void set(float* out, Vec3 v) {
+    out[0] = static_cast<float>(v.x);
+    out[1] = static_cast<float>(v.y);
+    out[2] = static_cast<float>(v.z);
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FG_HD]] - `references` [EXTRACTED]
-- [[Sink]] - `method` [EXTRACTED]
-- [[uint32_t_3]] - `references` [EXTRACTED]
+- [[Finder]] - `method` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_106
+#graphify/code #graphify/EXTRACTED #community/Community_28

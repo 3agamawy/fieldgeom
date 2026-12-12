@@ -1,11 +1,11 @@
 ---
 type: community
-members: 25
+members: 41
 ---
 
 # Community 90
 
-**Members:** 25 nodes
+**Members:** 41 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,31 +14,47 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Finder()]] - code - src/compile/formula_edges.cpp
-- [[Compiled]] - code - include/fieldgeom/compile/program.h
-- [[F11 closest_point gives a point only where the witness check certifies it]] - rationale - docs/DECISIONS.md
-- [[FaceSet]] - code - include/fieldgeom/compile/program.h
-- [[Formula_17]] - code
-- [[InstanceInfo]] - code - include/fieldgeom/compile/program.h
-- [[Op_8]] - code
-- [[Program]] - code - include/fieldgeom/compile/program.h
-- [[bounds_2]] - code - include/fieldgeom/compile/program.h
-- [[closest_point()]] - code - src/query/query.cpp
-- [[codes()_2]] - code - tests/compile_test.cpp
-- [[diagnostics_6]] - code - include/fieldgeom/compile/program.h
-- [[face_sets]] - code - include/fieldgeom/compile/program.h
-- [[instances_4]] - code - include/fieldgeom/compile/program.h
-- [[leaves]] - code - include/fieldgeom/compile/program.h
-- [[make_edges()]] - code - src/compile/formula_edges.cpp
-- [[ops()]] - code - tests/compile_test.cpp
-- [[path_11]] - code - include/fieldgeom/compile/program.h
-- [[program_10]] - code - include/fieldgeom/compile/program.h
-- [[root_class]] - code - include/fieldgeom/compile/program.h
-- [[shared_ptr_38]] - code
-- [[string_116]] - code
-- [[tape]] - code - include/fieldgeom/compile/program.h
-- [[vector_124]] - code
-- [[vector_125]] - code
+- [[dot-__init__()_14]] - code - tools/gen_step_fixtures.py
+- [[A ball in three faces of one sphere below a level circle, between two, and…]] - rationale - tools/gen_step_fixtures.py
+- [[A closed cubic B-spline curve through n points of a closed curve, with the…]] - rationale - tools/gen_step_fixtures.py
+- [[A plate from (0, 0, 0) to `size` with round features on its top, each about an…]] - rationale - tools/gen_step_fixtures.py
+- [[An implicit function of the solid negative inside. Not a distance.]] - rationale - tools/gen_step_fixtures.py
+- [[Asserts that the model is a valid, outward-oriented boundary of its twin.]] - rationale - tools/gen_step_fixtures.py
+- [[By the conventions of brepmodel.h. A hyperbola has the parameter tanh(u  2).]] - rationale - tools/gen_step_fixtures.py
+- [[De Boor's scheme. A parameter beyond the range continues from the curve's other…]] - rationale - tools/gen_step_fixtures.py
+- [[The circle of radius r about c, level, as a closed B-spline curve with weights…]] - rationale - tools/gen_step_fixtures.py
+- [[The parameter of the curve point nearest to p, by the conventions of…]] - rationale - tools/gen_step_fixtures.py
+- [[The same arithmetic, in the same order, as fgmake_frame (origin, x, y, z).]] - rationale - tools/gen_step_fixtures.py
+- [[The surface point nearest to p and the surface normal there (away from the…]] - rationale - tools/gen_step_fixtures.py
+- [[add()_3]] - code - tools/gen_step_fixtures.py
+- [[box_void_solid()]] - code - tools/gen_step_fixtures.py
+- [[bspline_surface()]] - code - tools/gen_step_fixtures.py
+- [[check_solid()]] - code - tools/gen_step_fixtures.py
+- [[circle_as_spline()]] - code - tools/gen_step_fixtures.py
+- [[cross()_6]] - code - tools/gen_step_fixtures.py
+- [[curve_param()]] - code - tools/gen_step_fixtures.py
+- [[curve_point()]] - code - tools/gen_step_fixtures.py
+- [[curve_tangent()]] - code - tools/gen_step_fixtures.py
+- [[div()]] - code - tools/gen_step_fixtures.py
+- [[dot()_7]] - code - tools/gen_step_fixtures.py
+- [[fitted_closed_spline()]] - code - tools/gen_step_fixtures.py
+- [[frame_of()_3]] - code - tools/gen_step_fixtures.py
+- [[halves()]] - code - tools/gen_step_fixtures.py
+- [[make_frame()_1]] - code - tools/gen_step_fixtures.py
+- [[math]] - concept
+- [[mul()]] - code - tools/gen_step_fixtures.py
+- [[norm()_4]] - code - tools/gen_step_fixtures.py
+- [[plate_features_solid()]] - code - tools/gen_step_fixtures.py
+- [[point_line_distance()]] - code - tools/gen_step_fixtures.py
+- [[ring()_2]] - code - tools/gen_step_fixtures.py
+- [[slope()]] - code - tools/gen_step_fixtures.py
+- [[sphere_bands_solid()]] - code - tools/gen_step_fixtures.py
+- [[spline_point()]] - code - tools/gen_step_fixtures.py
+- [[sub()_1]] - code - tools/gen_step_fixtures.py
+- [[surf_project()]] - code - tools/gen_step_fixtures.py
+- [[tw()]] - code - tools/gen_step_fixtures.py
+- [[unit()_13]] - code - tools/gen_step_fixtures.py
+- [[wall()]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -48,51 +64,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 7 edges to [[_COMMUNITY_Community 51]]
-- 5 edges to [[_COMMUNITY_Community 183]]
-- 5 edges to [[_COMMUNITY_Community 294]]
-- 4 edges to [[_COMMUNITY_Community 35]]
-- 4 edges to [[_COMMUNITY_Community 22]]
-- 4 edges to [[_COMMUNITY_Community 225]]
-- 3 edges to [[_COMMUNITY_Community 99]]
-- 3 edges to [[_COMMUNITY_Community 25]]
-- 3 edges to [[_COMMUNITY_Community 334]]
-- 3 edges to [[_COMMUNITY_Community 207]]
-- 3 edges to [[_COMMUNITY_Community 313]]
-- 3 edges to [[_COMMUNITY_Community 172]]
-- 2 edges to [[_COMMUNITY_Community 246]]
-- 2 edges to [[_COMMUNITY_Community 20]]
-- 2 edges to [[_COMMUNITY_Community 27]]
-- 2 edges to [[_COMMUNITY_Community 139]]
-- 2 edges to [[_COMMUNITY_Community 195]]
-- 2 edges to [[_COMMUNITY_Community 54]]
-- 2 edges to [[_COMMUNITY_Community 250]]
-- 2 edges to [[_COMMUNITY_Community 119]]
-- 2 edges to [[_COMMUNITY_Community 28]]
-- 2 edges to [[_COMMUNITY_Community 222]]
-- 1 edge to [[_COMMUNITY_Community 247]]
-- 1 edge to [[_COMMUNITY_Diagnostics Counts]]
-- 1 edge to [[_COMMUNITY_Community 79]]
-- 1 edge to [[_COMMUNITY_Community 103]]
-- 1 edge to [[_COMMUNITY_Community 325]]
-- 1 edge to [[_COMMUNITY_Community 169]]
-- 1 edge to [[_COMMUNITY_Community 137]]
-- 1 edge to [[_COMMUNITY_Community 309]]
-- 1 edge to [[_COMMUNITY_Community 75]]
-- 1 edge to [[_COMMUNITY_Community 34]]
-- 1 edge to [[_COMMUNITY_Community 175]]
-- 1 edge to [[_COMMUNITY_Community 13]]
-- 1 edge to [[_COMMUNITY_Community 142]]
-- 1 edge to [[_COMMUNITY_Community 332]]
-- 1 edge to [[_COMMUNITY_Community 12]]
-- 1 edge to [[_COMMUNITY_Community 46]]
-- 1 edge to [[_COMMUNITY_Community 293]]
-- 1 edge to [[_COMMUNITY_Community 129]]
-- 1 edge to [[_COMMUNITY_Community 130]]
+- 49 edges to [[_COMMUNITY_Community 23]]
+- 27 edges to [[_COMMUNITY_Community 317]]
+- 13 edges to [[_COMMUNITY_Community 307]]
+- 6 edges to [[_COMMUNITY_Community 81]]
+- 2 edges to [[_COMMUNITY_Community 377]]
+- 1 edge to [[_COMMUNITY_Community 47]]
+- 1 edge to [[_COMMUNITY_Community 109]]
 
 ## Top bridge nodes
-- [[Program]] - degree 82, connects to 36 communities
-- [[closest_point()]] - degree 6, connects to 4 communities
-- [[Compiled]] - degree 9, connects to 3 communities
-- [[InstanceInfo]] - degree 5, connects to 2 communities
-- [[codes()_2]] - degree 5, connects to 2 communities
+- [[math]] - degree 24, connects to 6 communities
+- [[check_solid()]] - degree 16, connects to 4 communities
+- [[add()_3]] - degree 24, connects to 3 communities
+- [[sub()_1]] - degree 17, connects to 3 communities
+- [[sphere_bands_solid()]] - degree 15, connects to 3 communities

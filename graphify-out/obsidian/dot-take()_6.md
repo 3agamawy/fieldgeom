@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/pack.h"
+source_file: "src/gpu/brick_engine.cu"
 type: "code"
-community: "Community 171"
-location: "L48"
+community: "Community 89"
+location: "L255"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/Community_171
+  - graphify/EXTRACTED
+  - community/Community_89
 ---
 
 # .take()
@@ -14,33 +14,53 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Pack::take` · in [[pack.h]] · [apps/service/pack.h:48](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/pack.h:48)
+`fg::gpu::OnCard::take` · in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:255](vscode://file/C:/Users/3agamawy/fieldgeom/src/gpu/brick_engine.cu:255)
 
-```cpp
-  // `meta` is a JSON value. The pack is empty afterwards.
-  std::string take(std::string_view meta) {
-    arrays_.end_object();
-    std::string header = "{\"meta\":" + std::string(meta) + ",\"arrays\":" + arrays_.take() + "}";
-    header.resize((header.size() + 7) / 8 * 8, ' ');
-    const auto length = static_cast<std::uint32_t>(header.size());
-    std::string out = "FGB1";
-    out.append(reinterpret_cast<const char*>(&length), 4);
-    out += header;
-    out += data_;
-    data_.clear();
-    arrays_.begin_object();
-    return out;
+```text
+  // Taking memory from the card is slow, so small pieces are kept for the next one who asks.
+  // `bytes`: what is wanted, and then what was given. `least`: what will do. Never more in all than
+  // the limit: the pieces that are kept count too.
+  void* take(std::size_t& bytes, std::size_t least) {
+    if (!ok()) {
+      return nullptr;
+    }
+    bytes = rounded(bytes);
+    const auto kept = kept_.find(bytes);
+    if (kept != kept_.end()) {
+      void* p = kept->second;
+      kept_.erase(kept);
+      return p;
+    }
+    void* p = nullptr;
+    if (bytes <= room() && cudaMalloc(&p, bytes) == cudaSuccess) {
+      live_ += bytes;
+      return p;
+    }
+    empty();
+    bytes = rounded(least);
+    if (bytes > room()) {
+      fail(kUsedUp);
+      return nullptr;
+    }
+    check(cudaMalloc(&p, bytes));
+    if (!ok()) {
+      return nullptr;
+    }
+    live_ += bytes;
+    return p;
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[JsonWriter]] - `references` [INFERRED]
-- [[Pack]] - `method` [EXTRACTED]
-- [[map_pack()]] - `calls` [INFERRED]
-- [[slice_pack()]] - `calls` [INFERRED]
-- [[string_34]] - `references` [EXTRACTED]
-- [[string_view_8]] - `references` [EXTRACTED]
-- [[surface_pack()]] - `calls` [INFERRED]
+- [[dot-check()]] - `calls` [EXTRACTED]
+- [[dot-empty()_1]] - `calls` [EXTRACTED]
+- [[dot-fail()_6]] - `calls` [EXTRACTED]
+- [[dot-ok()_1]] - `calls` [EXTRACTED]
+- [[dot-room()_4]] - `calls` [EXTRACTED]
+- [[dot-rounded()_1]] - `calls` [EXTRACTED]
+- [[dot-take()_5]] - `calls` [INFERRED]
+- [[OnCard]] - `method` [EXTRACTED]
+- [[size_t_65]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_171
+#graphify/code #graphify/EXTRACTED #community/Community_89

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/api/scene.h"
 type: "code"
-community: "Community 183"
+community: "Community 232"
 location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_183
+  - community/Community_232
 ---
 
 # .exact()
@@ -32,6 +32,6 @@ tags:
 - [[dot-get()_2]] - `calls` [EXTRACTED]
 - [[Program]] - `references` [EXTRACTED]
 - [[Scene]] - `method` [EXTRACTED]
-- [[shared_ptr_13]] - `references` [EXTRACTED]
+- [[shared_ptr_20]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_183
+#graphify/code #graphify/EXTRACTED #community/Community_232

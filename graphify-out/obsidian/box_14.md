@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/engine.h"
+source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 241"
-location: "L84"
+community: "Community 27"
+location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_241
+  - community/Community_27
 ---
 
 # box
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[engine.h]] · [include/fieldgeom/api/engine.h:84](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:84)
+in [[compile.cpp]] · [src/compile/compile.cpp:138](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:138)
 
 ```cpp
-    // Something float32 cannot answer is near: a piece of a freeform face that is not proven, or
-    // a face known only by its box.
-    std::uint64_t box = 0;
+  Box3 box = Box3::everything();
 ```
 <!-- context:end -->
 
 ## Connections
-- [[LeftBy]] - `defines` [EXTRACTED]
+- [[Slot_1]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_241
+#graphify/code #graphify/EXTRACTED #community/Community_27

@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "rationale"
-community: "Community 23"
-location: "L792"
+community: "Community 90"
+location: "L926"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_90
 ---
 
 # A closed cubic B-spline curve through n points of a closed curve, with the…
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:792-802](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:792)
+From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:926-936](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:926)
 
 ```python
     """A closed cubic B-spline curve through n points of a closed curve, with the curve's own
@@ -34,4 +34,4 @@ From [[gen_step_fixtures.py|tools/gen_step_fixtures.py]] · [tools/gen_step_fixt
 ## Connections
 - [[fitted_closed_spline()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Community_23
+#graphify/rationale #graphify/EXTRACTED #community/Community_90

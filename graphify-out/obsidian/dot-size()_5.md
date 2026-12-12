@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/elements.h"
+source_file: "include/fieldgeom/io/source.h"
 type: "code"
-community: "Community 103"
-location: "L49"
+community: "Community 320"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_103
+  - community/Community_320
 ---
 
 # .size()
@@ -14,16 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::mesh::Elements::size` · in [[elements.h]] · [src/mesh/elements.h:49](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/elements.h:49)
+`fg::io::MemorySource::size` · in [[source.h]] · [include/fieldgeom/io/source.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/io/source.h:33)
 
 ```cpp
-  std::size_t size() const { return list_.size(); }
+  std::uint64_t size() const override { return bytes_.size(); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-size()_5]] - `calls` [EXTRACTED]
-- [[Elements]] - `method` [EXTRACTED]
-- [[size_t_2]] - `references` [EXTRACTED]
+- [[dot-size()_4]] - `calls` [EXTRACTED]
+- [[MemorySource]] - `method` [EXTRACTED]
+- [[uint64_t_40]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_103
+#graphify/code #graphify/EXTRACTED #community/Community_320

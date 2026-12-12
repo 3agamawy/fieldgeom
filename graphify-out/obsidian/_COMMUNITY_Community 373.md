@@ -16,9 +16,9 @@ Where its members come from:
 ## Members
 - [[Seen]] - code - src/mesh/elements.h
 - [[distance_6]] - code - src/mesh/elements.h
-- [[normal_6]] - code - src/mesh/elements.h
-- [[point_11]] - code - src/mesh/elements.h
-- [[radius_7]] - code - src/mesh/elements.h
+- [[normal_10]] - code - src/mesh/elements.h
+- [[point_14]] - code - src/mesh/elements.h
+- [[radius_9]] - code - src/mesh/elements.h
 - [[toward]] - code - src/mesh/elements.h
 
 ## Live Query (requires Dataview plugin)
@@ -29,7 +29,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 246]]
+- 1 edge to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 185]]
 
 ## Top bridge nodes

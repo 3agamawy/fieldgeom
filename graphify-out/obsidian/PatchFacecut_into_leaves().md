@@ -70,7 +70,7 @@ void PatchFace::cut_into_leaves() {
 <!-- context:end -->
 
 ## Connections
-- [[dot-size()_1]] - `calls` [INFERRED]
+- [[dot-size()_2]] - `calls` [INFERRED]
 - [[PatchFace]] - `method` [EXTRACTED]
 - [[patch_trim.cpp]] - `contains` [EXTRACTED]
 - [[uneven()]] - `calls` [EXTRACTED]

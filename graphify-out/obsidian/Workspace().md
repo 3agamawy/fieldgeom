@@ -2,7 +2,7 @@
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
 community: "Community 252"
-location: "L129"
+location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:129](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:129)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:179](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:179)
 
 ```text
 export function Workspace({ model, addMap, fail }: {
@@ -37,12 +37,28 @@ export function Workspace({ model, addMap, fail }: {
   const [showEdges, setShowEdges] = useState(was?.showEdges ?? true);
   const [off, setOff] = useState<Off>(was?.off ?? new Set());  // parts and faces that are hidden
   const [axis, setAxis] = useState<number | null>(was?.axis ?? null);
-  const [share, setShare] = useState(was?.share ?? 0.5);  // where the cut is, from 0 to 1 along its axis
+  const [share_, setShare] = useState(was?.share ?? 0.5);  // where the cut is, from 0 to 1 along its axis
   const [flip, setFlip] = useState(was?.flip ?? 1);
   const [layer, setLayer] = useState<Layer | 'none'>(was?.layer ?? 'distance');
   const [outside, setOutside] = useState(was?.outside ?? false);
   const now = useRef<Kept>(null);
-  now.current = { axis, share, flip, layer, outside, byFace, showSolid, showEdges, off };
+  // The three ways to a picture (doc.ts), and what the other two have for the model.
+  // A tab that was left keeps its way. A new one takes the way of the link, if the link names one.
+  const [path, setPath] = useState<SurfacePath>(was?.path ?? pathOfAddress(location.hash) ?? FIRST_PATH);
+  const [pointsOf, setPointsOf] = useState<Unpacked | null>(null);
+  const [directOf, setDirectOf] = useState<Unpacked | null>(null);
+  const [forming, setForming] = useState('');
+  const [moves, setMoves] = useState(0);
+  now.current = { axis, share: share_, flip, layer, outside, byFace, showSolid, showEdges, off, path };
+  // The model as a document. `state` goes up with every step and never comes back: a result made
+  // on another number is of the model as it was.
+  const [doc, setDoc] = useState<Doc | null>(null);
+  const [state, setState] = useState<number | undefined>(undefined);
+  const [stepping, setStepping] = useState(false);
+  const [last, setLast] = useState('');
+  const [check, setCheck] = useState<Check | null>(null);
+  const [checking, setChecking] = useState<Progress | null>(null);
+  const stopCheck = useRef<AbortController>(null);
   const [cutting, setCutting] = useState(false);
   const [map, setMap] = useState<Unpacked | null>(null);
   const [mapping, setMapping] = useState<Progress | null>(null);
@@ -63,8 +79,8 @@ export function Workspace({ model, addMap, fail }: {
   };
   const wrong = (e: unknown) => fail((e as Error).message);
 
-  const draw = async () => {
-    const d = drawingOf(model);
+  const draw = async (on: number) => {
+    const d = drawingOf(model, on);
     d.watch = setDrawing;
     // The triangles so far, while the drawing goes on.
     d.show = (r) => {
@@ -77,58 +93,57 @@ export function Workspace({ model, addMap, fail }: {
     if (!d.done) setDrawing(d.progress);
     try {
       const r = await d.solid;
-      if (r && port.current) {
+      if (r && port.current && drawings.get(model) === d) {
         port.current.setSolid(r);
         setSolid(r);
         setTimes(timings.mark(model, 'solid', d.done!));
-        await learn();
-      }
-    } catch (e) {
-      if (port.current && !d.stop.signal.aborted) wrong(e);
-    } finally {
-      if (port.current) setDrawing(null);
-    }
-  };
-
-  useEffect(() => {
-    let gone = false;
-    let framed = false;
-    try {
-      port.current = new Viewport(canvas.current!, cross.current!);
-    } catch (e) {
-      fail('This browser cannot draw in 3D (WebGL 2): ' + (e as Error).message);
 ```
-*… 301 more lines: [apps/web/src/workspace.tsx:129-509](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:129)*
+*… 320 more lines: [apps/web/src/workspace.tsx:179-578](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:179)*
 <!-- context:end -->
 
 ## Connections
 - [[dot-setMap()]] - `calls` [EXTRACTED]
+- [[dot-setPath()]] - `calls` [EXTRACTED]
 - [[dot-setRange()]] - `calls` [EXTRACTED]
 - [[App()]] - `calls` [EXTRACTED]
+- [[ChecksPanel()]] - `calls` [EXTRACTED]
+- [[DocumentPanel()]] - `calls` [EXTRACTED]
+- [[Prints()]] - `calls` [EXTRACTED]
 - [[Readout()_1]] - `calls` [EXTRACTED]
 - [[Report()]] - `calls` [EXTRACTED]
 - [[Scale()]] - `calls` [EXTRACTED]
 - [[Swatch()]] - `calls` [EXTRACTED]
 - [[Tree()_1]] - `calls` [EXTRACTED]
 - [[Viewport]] - `calls` [EXTRACTED]
+- [[act()]] - `contains` [EXTRACTED]
 - [[app.tsx]] - `imports` [EXTRACTED]
 - [[click()_1]] - `contains` [EXTRACTED]
 - [[css()]] - `calls` [EXTRACTED]
+- [[directCut()]] - `calls` [EXTRACTED]
+- [[directLine()]] - `calls` [EXTRACTED]
 - [[draw()]] - `contains` [EXTRACTED]
 - [[dropMap()]] - `contains` [EXTRACTED]
 - [[finished()]] - `calls` [EXTRACTED]
 - [[gpuLine()]] - `calls` [EXTRACTED]
 - [[groupsOf()]] - `calls` [EXTRACTED]
 - [[hidden()]] - `calls` [EXTRACTED]
+- [[isStale()]] - `calls` [EXTRACTED]
 - [[learn()]] - `contains` [EXTRACTED]
 - [[mm()_1]] - `calls` [EXTRACTED]
+- [[more()]] - `contains` [EXTRACTED]
 - [[niceStep()]] - `calls` [EXTRACTED]
+- [[pathOfAddress()]] - `calls` [EXTRACTED]
 - [[plane()]] - `calls` [EXTRACTED]
 - [[point()_2]] - `calls` [EXTRACTED]
+- [[pointsLine()]] - `calls` [EXTRACTED]
+- [[readOutLines()]] - `calls` [EXTRACTED]
 - [[readPoint()]] - `calls` [EXTRACTED]
 - [[reason()]] - `calls` [EXTRACTED]
+- [[runCheck()]] - `contains` [EXTRACTED]
 - [[say()]] - `contains` [EXTRACTED]
 - [[seconds()]] - `contains` [EXTRACTED]
+- [[share()]] - `calls` [EXTRACTED]
+- [[show()]] - `contains` [EXTRACTED]
 - [[switchGroup()]] - `calls` [EXTRACTED]
 - [[switchMember()]] - `calls` [EXTRACTED]
 - [[turnCut()]] - `contains` [EXTRACTED]

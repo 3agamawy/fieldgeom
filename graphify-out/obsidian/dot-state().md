@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/service.cpp"
+source_file: "include/fieldgeom/api/document.h"
 type: "code"
-community: "Community 122"
-location: "L418"
+community: "Community 190"
+location: "L68"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_122
+  - community/Community_190
 ---
 
 # .state()
@@ -14,62 +14,15 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::state` · in [[service.cpp]] · [apps/service/service.cpp:418](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:418)
+`fg::api::Document::state` · in [[document.h]] · [include/fieldgeom/api/document.h:68](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/document.h:68)
 
 ```cpp
-  std::string state() {
-    const std::lock_guard<std::mutex> lock(mutex);
-    JsonWriter w;
-    const auto progress = [&](const api::Job& job) {
-      const api::JobProgress p = job.progress();
-      w.key("state").text(api::to_string(p.state));
-      w.key("stage").text(p.stage);
-      w.key("fraction").number(p.fraction);
-      w.key("failure").text(p.state == api::JobState::Failed ? job.failure() : "");
-      w.end_object();
-    };
-    w.begin_object();
-    w.key("models").begin_array();
-    for (const auto& [id, m] : models) {
-      w.begin_object(true);
-      w.key("id").count(id);
-      w.key("name").text(m->name);
-      w.key("bytes").count(m->bytes);
-      progress(*m->load);
-    }
-    w.end_array();
-    w.key("jobs").begin_array();
-    for (const auto& [id, work] : works) {
-      w.begin_object(true);
-      w.key("id").count(id);
-      w.key("model").count(work->model->id);
-      w.key("kind").text(work->kind);
-      if (work->surface != nullptr) {  // pictures shown while it draws
-        std::uint64_t pictures = 0;
-        work->surface->picture(&pictures);
-        w.key("pictures").count(pictures);
-      }
-      progress(work->job());
-    }
-    w.end_array();
-    // What the bricks of the open files take of what they may.
-    const api::MemoryUse m = engine->memory();
-    w.key("memory").begin_object(true);
-    w.key("used").count(m.used);
-    w.key("allowed").count(m.allowed);
-    w.key("from").text(m.from);
-    w.end_object();
-    w.end_object();
-    return w.take();
-  }
+  std::uint64_t state() const;                    // see above
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-routes()]] - `calls` [EXTRACTED]
-- [[Job]] - `references` [INFERRED]
-- [[JsonWriter]] - `references` [INFERRED]
-- [[impl_]] - `method` [EXTRACTED]
-- [[string_10]] - `references` [EXTRACTED]
+- [[Document]] - `method` [EXTRACTED]
+- [[Documentwrite_round_features()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_122
+#graphify/code #graphify/EXTRACTED #community/Community_190

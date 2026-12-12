@@ -2,7 +2,7 @@
 source_file: "python/fieldgeom/__init__.py"
 type: "code"
 community: "Community 32"
-location: "L109"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[__init__.py]] · [python/fieldgeom/__init__.py:109](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:109)
+in [[__init__.py]] · [python/fieldgeom/__init__.py:110](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:110)
 
 ```python
 class Error(RuntimeError):

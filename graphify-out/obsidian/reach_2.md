@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/face_set.cpp"
+source_file: "include/fieldgeom/core/own_frame.h"
 type: "code"
-community: "Community 17"
-location: "L36"
+community: "Community 154"
+location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_17
+  - community/Community_154
 ---
 
 # reach
@@ -14,15 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_set.cpp]] · [src/brep/face_set.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/face_set.cpp:36)
+in [[own_frame.h]] · [include/fieldgeom/core/own_frame.h:32](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/own_frame.h:32)
 
 ```cpp
-  std::uint32_t face = 0;  // index into Data::faces
-  double reach = 0.0;      // a lower bound of the distance to the face's box
+  double reach = 1.0;             // how far the part goes from there, about
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Hit]] - `defines` [EXTRACTED]
+- [[OwnVectors]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_17
+#graphify/code #graphify/EXTRACTED #community/Community_154

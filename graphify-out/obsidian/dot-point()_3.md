@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "src/brep/fingerprint.cpp"
 type: "code"
-community: "Community 199"
-location: "L1024"
+community: "Community 41"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_199
+  - community/Community_41
 ---
 
 # .point()
@@ -14,20 +14,20 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1024](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1024)
+in [[brepfingerprint.cpp]] · [src/brep/fingerprint.cpp:83](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/fingerprint.cpp:83)
 
-```python
-    # -- small entities
-    def point(self, p, scale=1.0):
-        return self.add("CARTESIAN_POINT('',(%s,%s,%s))" % tuple(real(c / scale) for c in p))
+```cpp
+  void point(Vec3 p) { vector(to_local(*frame_, p)); }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_20]] - `calls` [EXTRACTED]
-- [[dot-placement()]] - `calls` [EXTRACTED]
-- [[Writer_1]] - `method` [EXTRACTED]
-- [[cross_hole_solid()]] - `indirect_call` [INFERRED]
-- [[real()]] - `calls` [EXTRACTED]
+- [[dot-curve()_2]] - `calls` [EXTRACTED]
+- [[dot-edge()_2]] - `calls` [EXTRACTED]
+- [[dot-surface()_4]] - `calls` [EXTRACTED]
+- [[dot-swept()_1]] - `calls` [EXTRACTED]
+- [[dot-vector()_1]] - `calls` [EXTRACTED]
+- [[Counter]] - `method` [EXTRACTED]
+- [[Vec3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_199
+#graphify/code #graphify/EXTRACTED #community/Community_41

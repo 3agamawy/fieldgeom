@@ -50,15 +50,15 @@ struct Scratch {
 - [[met]] - `defines` [EXTRACTED]
 - [[near_5]] - `defines` [EXTRACTED]
 - [[near_stamp]] - `defines` [EXTRACTED]
-- [[ray]] - `defines` [EXTRACTED]
+- [[ray_1]] - `defines` [EXTRACTED]
 - [[scratch_for()]] - `references` [EXTRACTED]
 - [[sign_stamp]] - `defines` [EXTRACTED]
 - [[stack]] - `defines` [EXTRACTED]
 - [[stamp]] - `defines` [EXTRACTED]
 - [[through]] - `defines` [EXTRACTED]
 - [[try_edges()]] - `references` [EXTRACTED]
-- [[uint32_t_22]] - `references` [EXTRACTED]
+- [[uint32_t_27]] - `references` [EXTRACTED]
 - [[uses_3]] - `defines` [EXTRACTED]
-- [[vector_35]] - `references` [EXTRACTED]
+- [[vector_37]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

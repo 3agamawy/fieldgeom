@@ -32,16 +32,16 @@ struct Form {
 
 ## Connections
 - [[Vec3]] - `references` [EXTRACTED]
-- [[degree]] - `defines` [EXTRACTED]
+- [[degree_1]] - `defines` [EXTRACTED]
 - [[knots]] - `defines` [EXTRACTED]
-- [[name_7]] - `defines` [EXTRACTED]
-- [[points_4]] - `defines` [EXTRACTED]
+- [[name_6]] - `defines` [EXTRACTED]
+- [[points_7]] - `defines` [EXTRACTED]
 - [[same_sense]] - `defines` [EXTRACTED]
 - [[spline_test.cpp]] - `contains` [EXTRACTED]
 - [[t0]] - `defines` [EXTRACTED]
 - [[t1]] - `defines` [EXTRACTED]
-- [[uint32_t_9]] - `references` [EXTRACTED]
-- [[vector_12]] - `references` [EXTRACTED]
+- [[uint32_t_11]] - `references` [EXTRACTED]
+- [[vector_11]] - `references` [EXTRACTED]
 - [[weights]] - `defines` [EXTRACTED]
 - [[written]] - `defines` [EXTRACTED]
 

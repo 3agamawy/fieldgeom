@@ -106,7 +106,7 @@ Foot foot(const SurfaceGeom& g, const Vec3& p) {
 - [[aim_radial()]] - `calls` [EXTRACTED]
 - [[from_frame()]] - `calls` [EXTRACTED]
 - [[kernel.cpp]] - `contains` [EXTRACTED]
-- [[local()]] - `calls` [EXTRACTED]
+- [[local()_1]] - `calls` [EXTRACTED]
 - [[sqr()]] - `calls` [INFERRED]
 - [[sqrt()]] - `calls` [INFERRED]
 - [[turned()_2]] - `calls` [EXTRACTED]

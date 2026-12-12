@@ -2,7 +2,7 @@
 source_file: "include/fieldgeom/step/part21.h"
 type: "code"
 community: "Community 64"
-location: "L103"
+location: "L105"
 tags:
   - graphify/code
   - graphify/INFERRED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::step::ExchangeFile::records_of` · in [[part21.h]] · [include/fieldgeom/step/part21.h:103](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:103)
+`fg::step::ExchangeFile::records_of` · in [[part21.h]] · [include/fieldgeom/step/part21.h:105](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:105)
 
 ```cpp
   std::span<const Record> records_of(const Instance& i) const {
@@ -35,7 +35,7 @@ tags:
 - [[Readerrole()]] - `calls` [INFERRED]
 - [[Readertype_text()]] - `calls` [INFERRED]
 - [[Record]] - `references` [EXTRACTED]
-- [[span_17]] - `references` [EXTRACTED]
+- [[span_21]] - `references` [EXTRACTED]
 - [[to_text()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/Community_64

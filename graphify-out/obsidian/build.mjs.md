@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/build.mjs"
 type: "code"
-community: "Community 93"
+community: "Community 437"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_93
+  - community/Community_437
 ---
 
 # build.mjs
@@ -62,4 +62,4 @@ Opening comment:
 - [[ref_node_fs]] - `imports_from` [EXTRACTED]
 - [[texts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_93
+#graphify/code #graphify/EXTRACTED #community/Community_437

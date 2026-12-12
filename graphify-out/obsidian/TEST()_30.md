@@ -1,12 +1,12 @@
 ---
-source_file: "tests/interval_test.cpp"
+source_file: "tests/recognise_test.cpp"
 type: "code"
-community: "Community 37"
+community: "Community 353"
 location: "L99"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_37
+  - community/Community_353
 ---
 
 # TEST()
@@ -14,44 +14,25 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[interval_test.cpp]] · [tests/interval_test.cpp:99](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:99)
+in [[recognise_test.cpp]] · [tests/recognise_test.cpp:99](vscode://file/C:/Users/3agamawy/fieldgeom/tests/recognise_test.cpp:99)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`FloatingPoint.RoundsToNearestWithoutContractionOrReassociation`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:99)
-- [`Interval.PointOperationsEncloseTheExactResultWithinOneStep`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:116)
-- [`Interval.OperationsOnIntervalsEncloseEveryPointResult`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:137)
-- [`Interval.AWiderInputNeverGivesANarrowerResult`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:172)
-- [`Interval.MinMaxAbsNegationAndHullAreExact`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:190)
-- [`Interval.OperationsThatAreExactByNatureAddNoWidth`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:203)
-- [`Interval.ZeroAndInfinity`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:222)
-- [`Interval.ComparisonsAreThreeValued`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/interval_test.cpp:246)
+- [`Recognise.FindsEveryCleanFeatureOfTheGeneratedPlateAndNothingElse`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/recognise_test.cpp:99): Marks 122 and 123 on the generated part: every clean feature is found, nothing is found that is not there, and no boss or half of a wall is a hole.
+- [`Recognise.ARecognizedHoleIsEmptyInsideByRaysAndABossIsFull`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/recognise_test.cpp:164): Mark 123, the second check: a recognized hole is empty along its axis and has material round it, by counting crossings along rays, which uses neither the recogniser nor a face's normal.
+- [`Recognise.WallsThatAreCrossedOrPartOfTheWayRoundAreNotRecognized`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/recognise_test.cpp:183): Mark 124: what is not a clean feature is never `recognized`, and says why.
+- [`Recognise.TheListIsTheSameEveryTimeAndAsJson`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/recognise_test.cpp:238): The list is written the same way for every client, and reading it twice gives the same list.
 <!-- context:end -->
 
 ## Connections
-- [[AWiderInputNeverGivesANarrowerResult]] - `references` [EXTRACTED]
-- [[ComparisonsAreThreeValued]] - `references` [EXTRACTED]
-- [[FloatingPoint]] - `references` [EXTRACTED]
-- [[Interval]] - `references` [EXTRACTED]
-- [[MinMaxAbsNegationAndHullAreExact]] - `references` [EXTRACTED]
-- [[OperationsOnIntervalsEncloseEveryPointResult]] - `references` [EXTRACTED]
-- [[OperationsThatAreExactByNatureAddNoWidth]] - `references` [EXTRACTED]
-- [[PointOperationsEncloseTheExactResultWithinOneStep]] - `references` [EXTRACTED]
-- [[RoundsToNearestWithoutContractionOrReassociation]] - `references` [EXTRACTED]
-- [[ZeroAndInfinity]] - `references` [EXTRACTED]
-- [[certainly_less()]] - `calls` [INFERRED]
-- [[encloses()]] - `calls` [EXTRACTED]
-- [[exact_product()]] - `calls` [EXTRACTED]
-- [[exact_quotient()]] - `calls` [EXTRACTED]
-- [[exact_sqrt()]] - `calls` [EXTRACTED]
-- [[exact_sum()_1]] - `calls` [EXTRACTED]
-- [[interval_test.cpp]] - `contains` [EXTRACTED]
-- [[one_step_wide()]] - `calls` [EXTRACTED]
-- [[pick()]] - `calls` [EXTRACTED]
-- [[possibly_less()]] - `calls` [INFERRED]
-- [[random_interval()]] - `calls` [EXTRACTED]
-- [[random_value()]] - `calls` [EXTRACTED]
-- [[sqr()]] - `calls` [INFERRED]
-- [[sqrt()]] - `calls` [INFERRED]
+- [[ARecognizedHoleIsEmptyInsideByRaysAndABossIsFull]] - `references` [EXTRACTED]
+- [[FindsEveryCleanFeatureOfTheGeneratedPlateAndNothingElse]] - `references` [EXTRACTED]
+- [[JsonWriter]] - `references` [INFERRED]
+- [[Recognise]] - `references` [EXTRACTED]
+- [[TheListIsTheSameEveryTimeAndAsJson]] - `references` [EXTRACTED]
+- [[WallsThatAreCrossedOrPartOfTheWayRoundAreNotRecognized]] - `references` [EXTRACTED]
+- [[is()_1]] - `calls` [EXTRACTED]
+- [[read()_4]] - `calls` [EXTRACTED]
+- [[recognise_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_37
+#graphify/code #graphify/EXTRACTED #community/Community_353

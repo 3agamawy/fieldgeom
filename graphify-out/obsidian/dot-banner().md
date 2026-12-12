@@ -2,7 +2,7 @@
 source_file: "apps/service/service.h"
 type: "code"
 community: "Community 38"
-location: "L67"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::banner` · in [[service.h]] · [apps/service/service.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:67)
+`fg::service::Service::banner` · in [[service.h]] · [apps/service/service.h:100](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.h:100)
 
 ```cpp
   const std::string& key() const;  // what a request must carry, as X-FG-Key or in the cookie
@@ -22,7 +22,7 @@ tags:
   std::string banner() const;      // what to print at the start: the link, and who sees what
 ```
 
-Defined at [apps/service/service.cpp:839](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:839):
+Defined at [apps/service/service.cpp:1422](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:1422):
 
 ```cpp
 std::string Service::banner() const {
@@ -41,6 +41,6 @@ std::string Service::banner() const {
 - [[dot-url()]] - `calls` [EXTRACTED]
 - [[Service]] - `method` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[string_10]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_38

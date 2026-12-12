@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 81"
-location: "L1130"
+community: "Community 90"
+location: "L1264"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_90
 ---
 
 # frame_of()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1130](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1130)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1264](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1264)
 
 ```python
     def frame_of(g):
@@ -28,4 +28,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1130](vscode://file/C
 - [[emit_solid()]] - `contains` [EXTRACTED]
 - [[make_frame()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_90

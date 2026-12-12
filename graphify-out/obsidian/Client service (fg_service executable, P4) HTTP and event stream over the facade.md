@@ -17,9 +17,9 @@ tags:
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 2. Layers and modules
 > | Layer | Module | Namespace | Contents | Depends on |
 > |---|---|---|---|---|
-> | product | api (new) | `fg::api` | engine facade, job system, importer and exporter registry | all of the above |
+> | product | api (new) | `fg::api` | engine facade, job system, importer and exporter registry; since Phase 1.5 `api::Document`, the open model with its history and one state number that goes up with every edit (`document.h`, steps #24 to #27), and the checks of steps #9 to #11 as requests (`checks.h`) | all of the above |
 
-Open in VS Code: [docs/ARCHITECTURE.md:109](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:109)
+Open in VS Code: [docs/ARCHITECTURE.md:112](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:112)
 <!-- context:end -->
 
 ## Connections

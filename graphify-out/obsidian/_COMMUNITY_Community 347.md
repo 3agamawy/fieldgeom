@@ -19,8 +19,8 @@ Where its members come from:
 - [[PieceTangent]] - code - include/fieldgeom/brep/bezier.h
 - [[near_7]] - code - src/brep/face_set_build.cpp
 - [[only]] - code - include/fieldgeom/brep/bezier.h
-- [[way_1]] - code - include/fieldgeom/brep/bezier.h
-- [[ways]] - code - src/brep/face_set_build.cpp
+- [[way_5]] - code - include/fieldgeom/brep/bezier.h
+- [[ways_1]] - code - src/brep/face_set_build.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,12 +30,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 151]]
 - 1 edge to [[_COMMUNITY_Community 22]]
 - 1 edge to [[_COMMUNITY_Community 6]]
 - 1 edge to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 151]]
 - 1 edge to [[_COMMUNITY_Community 12]]
+- 1 edge to [[_COMMUNITY_Community 92]]
 
 ## Top bridge nodes
+- [[NearEdges]] - degree 7, connects to 3 communities
 - [[PieceTangent]] - degree 6, connects to 3 communities
-- [[NearEdges]] - degree 7, connects to 2 communities

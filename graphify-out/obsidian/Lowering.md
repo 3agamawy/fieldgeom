@@ -2,7 +2,7 @@
 source_file: "src/compile/compile.cpp"
 type: "code"
 community: "Community 27"
-location: "L140"
+location: "L141"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:140](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:140)
+in [[compile.cpp]] · [src/compile/compile.cpp:141](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:141)
 
 ```cpp
 class Lowering {
@@ -23,6 +23,11 @@ class Lowering {
       : g_(g), resources_(resources), out_(out), diagnostics_(d) {
     out_.instances.push_back({});
     instance_index_.emplace(std::vector<NodeId>{}, 0U);
+  }
+
+  // The placements of an earlier compile keep their numbers: new ones are numbered after them.
+  void keep(std::span<const InstanceInfo> placements) {
+    for (const InstanceInfo& known : placements) instance_of(known.path);
   }
 
   Slot lower(NodeId id, const Context& ctx) {
@@ -92,13 +97,8 @@ class Lowering {
       case Kind::Profile2D:
       case Kind::Revolve:
       case Kind::Sweep:
-        break;  // validate has rejected these
-    }
-    return {};
-  }
-
 ```
-*… 206 more lines: [src/compile/compile.cpp:140-425](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:140)*
+*… 211 more lines: [src/compile/compile.cpp:141-431](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:141)*
 <!-- context:end -->
 
 ## Connections
@@ -107,10 +107,11 @@ class Lowering {
 - [[dot-error()]] - `method` [EXTRACTED]
 - [[dot-face_set()]] - `method` [EXTRACTED]
 - [[dot-instance_of()]] - `method` [EXTRACTED]
+- [[dot-keep()_1]] - `method` [EXTRACTED]
 - [[dot-lower()]] - `method` [EXTRACTED]
 - [[dot-negate()]] - `method` [EXTRACTED]
 - [[dot-primitive()]] - `method` [EXTRACTED]
-- [[dot-push()_1]] - `method` [EXTRACTED]
+- [[dot-push()_2]] - `method` [EXTRACTED]
 - [[dot-sizes()]] - `method` [EXTRACTED]
 - [[dot-transform_of()]] - `method` [EXTRACTED]
 - [[dot-world_box()]] - `method` [EXTRACTED]
@@ -121,8 +122,8 @@ class Lowering {
 - [[Resources]] - `references` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
 - [[instance_index_]] - `defines` [EXTRACTED]
-- [[map_8]] - `references` [EXTRACTED]
-- [[uint32_t_54]] - `references` [EXTRACTED]
-- [[vector_71]] - `references` [EXTRACTED]
+- [[map_9]] - `references` [EXTRACTED]
+- [[uint32_t_60]] - `references` [EXTRACTED]
+- [[vector_84]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

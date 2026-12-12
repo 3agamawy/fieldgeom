@@ -1,11 +1,11 @@
 ---
 type: community
-members: 7
+members: 6
 ---
 
 # Community 369
 
-**Members:** 7 nodes
+**Members:** 6 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -15,12 +15,11 @@ Where its members come from:
 
 ## Members
 - [[Sheet]] - code - src/mesh/surface.cpp
-- [[count_14]] - code - src/mesh/surface.cpp
+- [[count_15]] - code - src/mesh/surface.cpp
 - [[flat_2]] - code - src/mesh/surface.cpp
-- [[meet()]] - code - src/mesh/surface.cpp
-- [[n_5]] - code - src/mesh/surface.cpp
-- [[p_7]] - code - src/mesh/surface.cpp
-- [[patch_9]] - code - src/mesh/surface.cpp
+- [[n_7]] - code - src/mesh/surface.cpp
+- [[p_9]] - code - src/mesh/surface.cpp
+- [[patch_11]] - code - src/mesh/surface.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -30,12 +29,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_Community 179]]
-- 2 edges to [[_COMMUNITY_Community 246]]
-- 2 edges to [[_COMMUNITY_Community 92]]
+- 2 edges to [[_COMMUNITY_Community 28]]
 - 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 263]]
+- 1 edge to [[_COMMUNITY_Community 179]]
+- 1 edge to [[_COMMUNITY_Community 362]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 
 ## Top bridge nodes
-- [[Sheet]] - degree 11, connects to 4 communities
-- [[meet()]] - degree 5, connects to 4 communities
+- [[Sheet]] - degree 11, connects to 5 communities

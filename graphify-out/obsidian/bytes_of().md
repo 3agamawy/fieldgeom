@@ -26,10 +26,10 @@ std::span<const std::uint8_t> bytes_of(const std::string& s) {
 <!-- context:end -->
 
 ## Connections
-- [[TEST()_40]] - `calls` [EXTRACTED]
+- [[TEST()_47]] - `calls` [EXTRACTED]
 - [[core_test.cpp]] - `contains` [EXTRACTED]
-- [[span_32]] - `references` [EXTRACTED]
-- [[string_91]] - `references` [EXTRACTED]
-- [[uint8_t_11]] - `references` [EXTRACTED]
+- [[span_36]] - `references` [EXTRACTED]
+- [[string_101]] - `references` [EXTRACTED]
+- [[uint8_t_17]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_379

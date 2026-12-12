@@ -1,12 +1,12 @@
 ---
 source_file: "bench/freeform_trial.cu"
 type: "code"
-community: "Community 92"
+community: "Community 450"
 location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_92
+  - community/Community_450
 ---
 
 # kMaybe
@@ -24,4 +24,4 @@ enum In : int { kNo, kMaybe, kYes };
 ## Connections
 - [[In]] - `case_of` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_92
+#graphify/code #graphify/EXTRACTED #community/Community_450

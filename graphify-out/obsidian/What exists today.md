@@ -2,7 +2,7 @@
 source_file: "docs/specs/STEPS_23_24.md"
 type: "document"
 community: "Community 84"
-location: "L97"
+location: "L99"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -29,7 +29,7 @@ tags:
 > state, because a neighbour is judged only by the rules of its own kind. That is the gap the
 > boundary reasons of #24 close.
 
-Open in VS Code: [docs/specs/STEPS_23_24.md:97](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/STEPS_23_24.md:97)
+Open in VS Code: [docs/specs/STEPS_23_24.md:99](vscode://file/C:/Users/3agamawy/fieldgeom/docs/specs/STEPS_23_24.md:99)
 <!-- context:end -->
 
 ## Connections

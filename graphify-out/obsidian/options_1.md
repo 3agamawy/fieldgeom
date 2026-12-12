@@ -1,12 +1,12 @@
 ---
-source_file: "bench/harness.cpp"
+source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 266"
-location: "L92"
+community: "Community 138"
+location: "L233"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_266
+  - community/Community_138
 ---
 
 # options
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[harness.cpp]] · [bench/harness.cpp:92](vscode://file/C:/Users/3agamawy/fieldgeom/bench/harness.cpp:92)
+in [[engine.h]] · [include/fieldgeom/api/engine.h:233](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:233)
 
 ```cpp
-  Options options;
+  view::WitnessOptions options;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[ParseOutcome]] - `defines` [EXTRACTED]
+- [[WitnessRequest]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_266
+#graphify/code #graphify/EXTRACTED #community/Community_138

@@ -2,7 +2,7 @@
 source_file: "apps/fg/features.cpp"
 type: "code"
 community: "Community 53"
-location: "L103"
+location: "L107"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[features.cpp]] · [apps/fg/features.cpp:103](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/features.cpp:103)
+in [[features.cpp]] · [apps/fg/features.cpp:107](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/features.cpp:107)
 
 ```cpp
   bool counted = false;  // the surfaces: only a shape with a field has any to count

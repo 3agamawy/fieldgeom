@@ -1,11 +1,11 @@
 ---
 type: community
-members: 15
+members: 25
 ---
 
 # Community 270
 
-**Members:** 15 nodes
+**Members:** 25 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,21 +14,31 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[dot-Formula()]] - code - tests/shape_fingerprint_test.cpp
-- [[dot-at()_2]] - code - tests/shape_fingerprint_test.cpp
-- [[dot-atom()]] - code - tests/shape_fingerprint_test.cpp
-- [[dot-now()]] - code - tests/shape_fingerprint_test.cpp
-- [[dot-power()]] - code - tests/shape_fingerprint_test.cpp
-- [[dot-product()]] - code - tests/shape_fingerprint_test.cpp
-- [[dot-sum()]] - code - tests/shape_fingerprint_test.cpp
-- [[dot-take()_2]] - code - tests/shape_fingerprint_test.cpp
-- [[dot-word()]] - code - tests/shape_fingerprint_test.cpp
-- [[Formula_1]] - code - tests/shape_fingerprint_test.cpp
-- [[i_]] - code - tests/shape_fingerprint_test.cpp
-- [[p__3]] - code - tests/shape_fingerprint_test.cpp
-- [[size_t_34]] - code
-- [[string_69]] - code
-- [[text__1]] - code - tests/shape_fingerprint_test.cpp
+- [[BOUND_2]] - code - apps/web/src/look.ts
+- [[Branch]] - code - apps/web/src/look.ts
+- [[CAP]] - code - apps/web/src/look.ts
+- [[Cut]] - code - apps/web/src/viewport.ts
+- [[DfmLine]] - code - apps/web/src/doc.ts
+- [[HUE_GLSL]] - code - apps/web/src/look.ts
+- [[Hidden]] - code - apps/web/src/look.ts
+- [[INSIDE_3]] - code - apps/web/src/look.ts
+- [[Instance_1]] - code - apps/web/src/data.ts
+- [[LAYERS]] - code - apps/web/src/viewport.ts
+- [[LESS_1]] - code - apps/web/src/look.ts
+- [[MORE_1]] - code - apps/web/src/look.ts
+- [[OUTSIDE_2]] - code - apps/web/src/look.ts
+- [[PICKED]] - code - apps/web/src/look.ts
+- [[PLAIN_2]] - code - apps/web/src/look.ts
+- [[RIGHT]] - code - apps/web/src/look.ts
+- [[Rgb]] - code - apps/web/src/look.ts
+- [[STATUS_10]] - code - apps/web/src/look.ts
+- [[Seen_3]] - code - apps/web/src/viewport.ts
+- [[Vec]] - code - apps/web/src/data.ts
+- [[f()]] - code - apps/web/src/look.ts
+- [[hex()]] - code - apps/web/src/look.ts
+- [[hue()]] - code - apps/web/src/look.ts
+- [[look.ts]] - code - apps/web/src/look.ts
+- [[viewport.ts]] - code - apps/web/src/viewport.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -38,11 +48,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_Community 246]]
-- 2 edges to [[_COMMUNITY_Community 254]]
-- 1 edge to [[_COMMUNITY_Community 225]]
+- 28 edges to [[_COMMUNITY_Community 4]]
+- 21 edges to [[_COMMUNITY_Community 74]]
+- 15 edges to [[_COMMUNITY_Community 98]]
+- 8 edges to [[_COMMUNITY_Community 248]]
+- 8 edges to [[_COMMUNITY_Community 107]]
+- 5 edges to [[_COMMUNITY_Community 252]]
+- 1 edge to [[_COMMUNITY_Community 438]]
 
 ## Top bridge nodes
-- [[Formula_1]] - degree 16, connects to 2 communities
-- [[string_69]] - degree 5, connects to 1 community
-- [[dot-at()_2]] - degree 2, connects to 1 community
+- [[look.ts]] - degree 48, connects to 6 communities
+- [[viewport.ts]] - degree 38, connects to 5 communities
+- [[Vec]] - degree 15, connects to 4 communities
+- [[hue()]] - degree 7, connects to 3 communities
+- [[Hidden]] - degree 6, connects to 2 communities

@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Community 81"
-location: "L1111"
+location: "L1245"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1111](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1111)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1245](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1245)
 
 ```python
 def emit_solid(w, s, u):
@@ -98,11 +98,11 @@ def emit_solid(w, s, u):
     vert_ids = []
     for p in s.verts:
 ```
-*… 109 more lines: [tools/gen_step_fixtures.py:1111-1299](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1111)*
+*… 109 more lines: [tools/gen_step_fixtures.py:1245-1433](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1245)*
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_14]] - `calls` [EXTRACTED]
+- [[dot-__init__()_6]] - `calls` [EXTRACTED]
 - [[Geo]] - `calls` [EXTRACTED]
 - [[Writes one solid. Returns (its instance, what the tests expect of it).]] - `rationale_for` [EXTRACTED]
 - [[curve_point()]] - `calls` [EXTRACTED]
@@ -113,7 +113,7 @@ def emit_solid(w, s, u):
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]
 - [[grow()_2]] - `contains` [EXTRACTED]
 - [[lengths()]] - `contains` [EXTRACTED]
-- [[norm()_3]] - `calls` [EXTRACTED]
+- [[norm()_4]] - `calls` [EXTRACTED]
 - [[open_shell()]] - `calls` [EXTRACTED]
 - [[pcurve()]] - `contains` [EXTRACTED]
 - [[real()]] - `calls` [EXTRACTED]

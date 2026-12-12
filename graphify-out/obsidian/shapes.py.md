@@ -1,12 +1,12 @@
 ---
 source_file: "python/fieldgeom/shapes.py"
 type: "code"
-community: "Community 47"
+community: "Community 377"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_47
+  - community/Community_377
 ---
 
 # shapes.py
@@ -426,4 +426,4 @@ Not here yet: features, datums and imported solids (the rest of step #20).
 - [[one_of_everything.py]] - `imports_from` [EXTRACTED]
 - [[test_shapes.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_47
+#graphify/code #graphify/EXTRACTED #community/Community_377

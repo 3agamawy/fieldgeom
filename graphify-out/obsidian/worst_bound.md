@@ -24,6 +24,6 @@ in [[bricks_test.cpp]] · [tests/bricks_test.cpp:47](vscode://file/C:/Users/3aga
 <!-- context:end -->
 
 ## Connections
-- [[Tally_3]] - `defines` [EXTRACTED]
+- [[Tally_4]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_123

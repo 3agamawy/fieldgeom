@@ -55,7 +55,7 @@ Design renumbered(const Design& from, int spare, bool turned) {
 
 ## Connections
 - [[Design]] - `references` [EXTRACTED]
-- [[TEST()_1]] - `calls` [EXTRACTED]
+- [[TEST()]] - `calls` [EXTRACTED]
 - [[field_apart_test.cpp]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_105

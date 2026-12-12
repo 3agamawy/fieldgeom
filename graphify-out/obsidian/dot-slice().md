@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 122"
-location: "L647"
+location: "L1168"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::slice` · in [[service.cpp]] · [apps/service/service.cpp:647](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:647)
+`fg::service::Service::Impl::slice` · in [[service.cpp]] · [apps/service/service.cpp:1168](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:1168)
 
 ```cpp
   std::string slice(const std::shared_ptr<Model>& m, const Request& q) {
@@ -44,17 +44,20 @@ tags:
 
 ## Connections
 - [[dot-Refused()]] - `calls` [EXTRACTED]
-- [[dot-add()_19]] - `calls` [EXTRACTED]
+- [[dot-add()_20]] - `calls` [EXTRACTED]
 - [[dot-look()_2]] - `calls` [EXTRACTED]
 - [[dot-routes()]] - `calls` [EXTRACTED]
 - [[JsonValue]] - `references` [INFERRED]
 - [[Model_2]] - `references` [EXTRACTED]
 - [[Request]] - `references` [EXTRACTED]
 - [[body_of()]] - `calls` [EXTRACTED]
+- [[cross()_4]] - `calls` [INFERRED]
+- [[dot()_5]] - `calls` [INFERRED]
 - [[impl_]] - `method` [EXTRACTED]
+- [[norm()_2]] - `calls` [INFERRED]
 - [[number()_2]] - `calls` [EXTRACTED]
 - [[shared_ptr_2]] - `references` [EXTRACTED]
-- [[string_10]] - `references` [EXTRACTED]
+- [[string_8]] - `references` [EXTRACTED]
 - [[vec()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_122

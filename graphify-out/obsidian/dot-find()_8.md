@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 122"
-location: "L398"
+location: "L608"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::service::Service::Impl::find` · in [[service.cpp]] · [apps/service/service.cpp:398](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:398)
+`fg::service::Service::Impl::find` · in [[service.cpp]] · [apps/service/service.cpp:608](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:608)
 
 ```cpp
   // ------------------------------------------------------------------ models and jobs
@@ -33,11 +33,12 @@ tags:
 
 ## Connections
 - [[dot-Refused()]] - `calls` [EXTRACTED]
-- [[dot-add()_19]] - `calls` [EXTRACTED]
+- [[dot-add()_20]] - `calls` [EXTRACTED]
+- [[dot-dfm()_1]] - `calls` [EXTRACTED]
 - [[dot-routes()]] - `calls` [EXTRACTED]
 - [[Request]] - `references` [EXTRACTED]
 - [[impl_]] - `method` [EXTRACTED]
-- [[map_2]] - `references` [EXTRACTED]
+- [[map_1]] - `references` [EXTRACTED]
 - [[shared_ptr_2]] - `references` [EXTRACTED]
 - [[uint64_t_6]] - `references` [EXTRACTED]
 

@@ -32,6 +32,7 @@ def _find() -> c.CDLL:
         ("fg_load", p, (p, s, s, u64, p, i)),
         ("fg_scene_free", None, (p,)),
         ("fg_scene_about", i, (p, p, p, i)),
+        ("fg_round_features", i, (p, p, i)),
         ("fg_changed", p, (p, s, p, p, i)),
         ("fg_distances", i, (p, p, p, u64, d, p, p, p, p, p, i)),
         ("fg_tool", i, (p, p, i, p)),

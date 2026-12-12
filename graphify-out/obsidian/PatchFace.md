@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/brep/patch.h"
 type: "code"
-community: "Community 56"
+community: "Community 155"
 location: "L106"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_155
 ---
 
 # PatchFace
@@ -106,7 +106,7 @@ class PatchFace {
 - [[dot-PatchRay()]] - `references` [EXTRACTED]
 - [[dot-PatchSolver()]] - `references` [EXTRACTED]
 - [[dot-PatchTracer()]] - `references` [EXTRACTED]
-- [[dot-add()_13]] - `references` [EXTRACTED]
+- [[dot-add()_14]] - `references` [EXTRACTED]
 - [[dot-box()_4]] - `method` [EXTRACTED]
 - [[dot-boxes()]] - `method` [EXTRACTED]
 - [[dot-build()_1]] - `method` [EXTRACTED]
@@ -136,6 +136,7 @@ class PatchFace {
 - [[Control]] - `references` [EXTRACTED]
 - [[CrossingSearch]] - `references` [EXTRACTED]
 - [[FaceSetin_trim()]] - `references` [INFERRED]
+- [[FaceSurface]] - `references` [EXTRACTED]
 - [[Leaf_1]] - `contains` [EXTRACTED]
 - [[Node_3]] - `contains` [EXTRACTED]
 - [[Node2]] - `contains` [EXTRACTED]
@@ -160,23 +161,25 @@ class PatchFace {
 - [[PatchTracer]] - `references` [EXTRACTED]
 - [[Side_1]] - `contains` [EXTRACTED]
 - [[check()]] - `references` [INFERRED]
+- [[curvature()_1]] - `references` [INFERRED]
 - [[cut_into_pieces()]] - `references` [EXTRACTED]
 - [[ends_]] - `defines` [EXTRACTED]
 - [[face_normal()]] - `references` [INFERRED]
 - [[follow_ray()]] - `references` [INFERRED]
+- [[foot_on()_1]] - `references` [INFERRED]
 - [[hit_face()]] - `references` [INFERRED]
 - [[measure()]] - `references` [EXTRACTED]
-- [[nearest()_2]] - `references` [EXTRACTED]
+- [[nearest()_3]] - `references` [EXTRACTED]
 - [[nodes_]] - `defines` [EXTRACTED]
 - [[patch.h]] - `contains` [EXTRACTED]
 - [[points__1]] - `defines` [EXTRACTED]
-- [[reach__1]] - `defines` [EXTRACTED]
+- [[reach_]] - `defines` [EXTRACTED]
 - [[scale_]] - `defines` [EXTRACTED]
 - [[side_nodes_]] - `defines` [EXTRACTED]
 - [[side_order_]] - `defines` [EXTRACTED]
 - [[sides_]] - `defines` [EXTRACTED]
-- [[uint32_t_31]] - `references` [EXTRACTED]
-- [[uint8_t_12]] - `references` [EXTRACTED]
-- [[vector_106]] - `references` [EXTRACTED]
+- [[uint32_t_23]] - `references` [EXTRACTED]
+- [[uint8_t_1]] - `references` [EXTRACTED]
+- [[vector_5]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_155

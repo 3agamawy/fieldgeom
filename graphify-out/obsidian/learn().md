@@ -2,7 +2,7 @@
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
 community: "Community 252"
-location: "L166"
+location: "L232"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:166](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:166)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:232](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:232)
 
 ```text
   // Names for the faces that a new result numbers.
@@ -33,5 +33,6 @@ in [[workspace.tsx]] · [apps/web/src/workspace.tsx:166](vscode://file/C:/Users/
 - [[click()_1]] - `calls` [EXTRACTED]
 - [[draw()]] - `calls` [EXTRACTED]
 - [[learn()]] - `calls` [EXTRACTED]
+- [[runCheck()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_252

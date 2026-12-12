@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 171"
-location: "L187"
+location: "L224"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:187](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:187)
+in [[service.cpp]] · [apps/service/service.cpp:224](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:224)
 
 ```cpp
 std::vector<float> singles(std::span<const Vec3> points) {
@@ -32,8 +32,9 @@ std::vector<float> singles(std::span<const Vec3> points) {
 - [[Vec3]] - `references` [EXTRACTED]
 - [[map_pack()]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
-- [[span_6]] - `references` [EXTRACTED]
+- [[span_8]] - `references` [EXTRACTED]
 - [[surface_pack()]] - `calls` [EXTRACTED]
-- [[vector_36]] - `references` [EXTRACTED]
+- [[vector_111]] - `references` [EXTRACTED]
+- [[witness_pack()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_171

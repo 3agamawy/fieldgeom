@@ -2,7 +2,7 @@
 source_file: "apps/web/src/viewport.ts"
 type: "code"
 community: "Community 98"
-location: "L126"
+location: "L138"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[viewport.ts]] · [apps/web/src/viewport.ts:126](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:126)
+in [[viewport.ts]] · [apps/web/src/viewport.ts:138](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:138)
 
 ```text
   setOutline(parts: OutlinePart[], instances: Instance[]) {
@@ -50,7 +50,7 @@ in [[viewport.ts]] · [apps/web/src/viewport.ts:126](vscode://file/C:/Users/3aga
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_21]] - `calls` [EXTRACTED]
+- [[dot-add()_22]] - `calls` [EXTRACTED]
 - [[dot-material()]] - `calls` [EXTRACTED]
 - [[dot-paint()]] - `calls` [EXTRACTED]
 - [[dot-remove()]] - `calls` [EXTRACTED]

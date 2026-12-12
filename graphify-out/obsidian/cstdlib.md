@@ -40,5 +40,6 @@ tags:
 - [[shape_test.cpp]] - `imports` [EXTRACTED]
 - [[shape_v1_test.cpp]] - `imports` [EXTRACTED]
 - [[speed_check.cpp]] - `imports` [EXTRACTED]
+- [[surface_paths.cpp]] - `imports` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/Community_92

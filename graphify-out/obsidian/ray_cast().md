@@ -1,12 +1,12 @@
 ---
 source_file: "src/query/query.cpp"
 type: "code"
-community: "Community 12"
+community: "Community 322"
 location: "L30"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_12
+  - community/Community_322
 ---
 
 # ray_cast()
@@ -93,11 +93,13 @@ RayHit ray_cast(const compile::Program& program, const Vec3& origin, const Vec3&
 <!-- context:end -->
 
 ## Connections
+- [[8. Three ways to form the surface, side by side]] - `references` [INFERRED]
 - [[dot-hi()]] - `calls` [INFERRED]
 - [[dot-lo()]] - `calls` [INFERRED]
+- [[Marks 101 and 102 the three paths on the same parts]] - `references` [INFERRED]
 - [[Program]] - `references` [EXTRACTED]
 - [[RayHit]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[query.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_12
+#graphify/code #graphify/EXTRACTED #community/Community_322

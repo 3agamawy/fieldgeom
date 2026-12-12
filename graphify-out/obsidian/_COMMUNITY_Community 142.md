@@ -17,7 +17,7 @@ Where its members come from:
 - [[dot-GpuKeeper()]] - code - src/api/gpu_evaluator.h
 - [[dot-forget()_1]] - code - src/api/gpu_evaluator.h
 - [[dot-give_back()]] - code - src/api/gpu_evaluator.h
-- [[dot-memory()_2]] - code - src/api/gpu_evaluator.h
+- [[dot-memory()_3]] - code - src/api/gpu_evaluator.h
 - [[dot-use()]] - code - src/api/gpu_evaluator.h
 - [[CardBudget]] - code - src/api/gpu_evaluator.h
 - [[FormulaCard]] - code - src/api/gpu_evaluator.h
@@ -31,14 +31,14 @@ Where its members come from:
 - [[engine_6]] - code - src/api/gpu_evaluator.h
 - [[from_]] - code - src/api/gpu_evaluator.h
 - [[loaded_2]] - code - src/api/gpu_evaluator.h
-- [[mutex_2]] - code
+- [[mutex_1]] - code
 - [[mutex_12]] - code - src/api/gpu_evaluator.h
 - [[mutex__1]] - code - src/api/gpu_evaluator.h
 - [[mutex__2]] - code - src/api/gpu_evaluator.h
 - [[next_1]] - code - src/api/gpu_evaluator.h
 - [[pair_2]] - code
 - [[taken_]] - code - src/api/gpu_evaluator.h
-- [[uint64_t_11]] - code
+- [[uint64_t_13]] - code
 - [[vector_21]] - code
 
 ## Live Query (requires Dataview plugin)
@@ -50,13 +50,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 9 edges to [[_COMMUNITY_Community 169]]
-- 3 edges to [[_COMMUNITY_Community 294]]
-- 3 edges to [[_COMMUNITY_Community 184]]
+- 6 edges to [[_COMMUNITY_Community 294]]
 - 2 edges to [[_COMMUNITY_Community 207]]
-- 1 edge to [[_COMMUNITY_Community 90]]
-- 1 edge to [[_COMMUNITY_Community 149]]
+- 2 edges to [[_COMMUNITY_Community 200]]
+- 1 edge to [[_COMMUNITY_Community 51]]
 - 1 edge to [[_COMMUNITY_Community 148]]
-- 1 edge to [[_COMMUNITY_Community 200]]
 - 1 edge to [[_COMMUNITY_Community 69]]
 - 1 edge to [[_COMMUNITY_Community 88]]
 - 1 edge to [[_COMMUNITY_Community 212]]

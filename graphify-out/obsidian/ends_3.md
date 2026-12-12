@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "include/fieldgeom/view/witness.h"
 type: "code"
-community: "Community 235"
-location: "L1061"
+community: "Community 138"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_235
+  - community/Community_138
 ---
 
 # ends
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:1061](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:1061)
+in [[witness.h]] · [include/fieldgeom/view/witness.h:67](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/witness.h:67)
 
 ```cpp
-  std::vector<u32> ends;
+  std::array<End, 2> ends;  // of its piece, the nearest first
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tables]] - `defines` [EXTRACTED]
+- [[Witness]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_235
+#graphify/code #graphify/EXTRACTED #community/Community_138

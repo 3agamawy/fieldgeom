@@ -41,7 +41,7 @@ void feature_json(const api::Scene& scene, const eval::PatchId& patch, JsonWrite
 - [[dot-node()_1]] - `calls` [INFERRED]
 - [[JsonWriter]] - `references` [EXTRACTED]
 - [[PatchId]] - `references` [EXTRACTED]
-- [[Scene_23]] - `references` [EXTRACTED]
+- [[Scene_35]] - `references` [EXTRACTED]
 - [[design_face_json()]] - `calls` [EXTRACTED]
 - [[face.cpp]] - `contains` [EXTRACTED]
 

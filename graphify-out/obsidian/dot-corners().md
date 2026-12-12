@@ -30,6 +30,6 @@ in [[faces.cpp]] · [src/mesh/faces.cpp:115](vscode://file/C:/Users/3agamawy/fie
 - [[dot-write()]] - `calls` [EXTRACTED]
 - [[Cutter]] - `method` [EXTRACTED]
 - [[Triangle_2]] - `references` [EXTRACTED]
-- [[uint32_t_16]] - `references` [EXTRACTED]
+- [[uint32_t_20]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_145

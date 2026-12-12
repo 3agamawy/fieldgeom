@@ -2,7 +2,7 @@
 source_file: "src/compile/compile.cpp"
 type: "code"
 community: "Community 27"
-location: "L232"
+location: "L238"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:232](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:232)
+in [[compile.cpp]] · [src/compile/compile.cpp:238](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:238)
 
 ```cpp
   Slot emit(Op op, const Slot& a, const Slot& b, const Box3& box) {

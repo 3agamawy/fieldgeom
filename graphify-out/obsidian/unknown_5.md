@@ -1,12 +1,12 @@
 ---
-source_file: "src/feature/check.cpp"
+source_file: "include/fieldgeom/api/engine.h"
 type: "code"
-community: "Community 258"
-location: "L65"
+community: "Community 241"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_258
+  - community/Community_241
 ---
 
 # unknown
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[featurecheck.cpp]] · [src/feature/check.cpp:65](vscode://file/C:/Users/3agamawy/fieldgeom/src/feature/check.cpp:65)
+in [[engine.h]] · [include/fieldgeom/api/engine.h:86](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:86)
 
 ```cpp
-  std::uint32_t unknown = 0;
+    std::uint64_t nothing = 0;  // nothing in their brick's list answers
+    std::uint64_t dark = 0;     // a face that is not evaluated is about as near as the nearest one
+    std::uint64_t unknown = 0;  // a face that is not evaluated may be the nearest
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Tally_1]] - `defines` [EXTRACTED]
+- [[LeftBy]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_258
+#graphify/code #graphify/EXTRACTED #community/Community_241

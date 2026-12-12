@@ -2,7 +2,7 @@
 source_file: "apps/web/src/panels.tsx"
 type: "code"
 community: "Community 107"
-location: "L93"
+location: "L109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[panels.tsx]] · [apps/web/src/panels.tsx:93](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/panels.tsx:93)
+in [[panels.tsx]] · [apps/web/src/panels.tsx:109](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/panels.tsx:109)
 
 ```text
 function Tick({ shown, what, name, turn }: { shown: Shown; what: 'place' | 'face' | 'branch'; name: string; turn: () => void }) {

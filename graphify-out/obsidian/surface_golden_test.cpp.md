@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [tests/surface_golden_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/surface_golden_test.cpp) · 95 lines
+File [tests/surface_golden_test.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/tests/surface_golden_test.cpp) · 111 lines
 
 Recent commits:
 
+- 2026-12-11 · `0749edafe` · Linux: the build runs on GitHub and passes, with the engine's own length of (x, y)
 - 2026-12-11 · `1777200ea` · Phase 1 up to Gate 1: steps 1 to 7, shapes in Python, viewer sizes, five planned steps
 
 Opening comment:
@@ -30,7 +31,7 @@ Opening comment:
 // normal or face shows here.
 ```
 
-> [!abstract]- Full source (95 lines)
+> [!abstract]- Full source (111 lines)
 > ```cpp
 > // The drawn surface of every example shape, pinned as a hash (docs/specs/STEPS_1_TO_7.md,
 > // mark 64). The hashes were taken on 2026-12-10 from the code as it was before step #1 changed the
@@ -41,6 +42,8 @@ Opening comment:
 >
 > #include <cstdint>
 > #include <cstring>
+> #include <iostream>
+> #include <iterator>
 > #include <memory>
 > #include <string>
 > #include <vector>
@@ -104,6 +107,11 @@ Opening comment:
 > struct Golden {
 >   const char* file;
 >   const char* hash;
+>   // With glibc, where that differs. The field takes sin and atan from the C library. Measured on
+>   // 2026-12-11: for the slope of the cone in milled_part the Windows library's sin(atan(-1)) is
+>   // one bit off the correctly rounded value, and the Linux build gives another surface for that
+>   // one example. It is stored here, so that the Linux build still sees every change.
+>   const char* glibc_hash = nullptr;
 > };
 > const Golden kGolden[] = {
 >     {"block_with_hole.shape.json",
@@ -111,7 +119,8 @@ Opening comment:
 >     {"block_with_hole_feature.shape.json",
 >      "74abbfee036b56930980add09b9302e4821e3adbaefe4afb893ba311e8222b42"},
 >     {"demo_block.shape.json", "7e129c23a5534274c25a1075dd1ccfd382163261e1c4515e17af52c83125ff7c"},
->     {"milled_part.shape.json", "625bd08dded5b3112db7957e090b74e7ab0f9670cdbf60cdb5eec33bf9a32606"},
+>     {"milled_part.shape.json", "625bd08dded5b3112db7957e090b74e7ab0f9670cdbf60cdb5eec33bf9a32606",
+>      "cddb5d31c4d358260e0a13fe979d0dbd2cef75d0144d6e3a12c5e2e0d3e04e55"},
 >     {"one_of_everything.shape.json",
 >      "36541853a689fbc44f09d8e6ae5b44eb5a0688fa40e4868de536b3a6f8863254"},
 >     {"rc_chassis.shape.json", "19af092b0ddcbe647b4d74db7f538a3b45de9c23813c96774e6b04072cdfc47b"},
@@ -120,10 +129,18 @@ Opening comment:
 > };
 >
 > TEST(SurfaceGolden, TheSurfaceOfEveryExampleIsWhatItWasBeforeStepOne) {
+>   int as_on_windows = 0;
 >   for (const Golden& g : kGolden) {
 >     const std::string hash = surface_hash(g.file);
->     EXPECT_EQ(hash, g.hash) << g.file;
+>     const char* expected = g.hash;
+> #if defined(__GLIBC__)
+>     if (g.glibc_hash != nullptr) expected = g.glibc_hash;
+> #endif
+>     EXPECT_EQ(hash, expected) << g.file;
+>     as_on_windows += expected == g.hash ? 1 : 0;
 >   }
+>   std::cout << "[ measured ] " << as_on_windows << " of " << std::size(kGolden)
+>             << " surfaces are held to the bits of the Windows build here\n";
 > }
 >
 > }  // namespace
@@ -134,16 +151,18 @@ Opening comment:
 - [[Golden]] - `contains` [EXTRACTED]
 - [[Hasher]] - `contains` [EXTRACTED]
 - [[Memory_5]] - `imports` [EXTRACTED]
-- [[TEST()_31]] - `contains` [EXTRACTED]
+- [[TEST()_41]] - `contains` [EXTRACTED]
 - [[cstdint]] - `imports` [EXTRACTED]
 - [[cstring]] - `imports` [EXTRACTED]
 - [[engine.h]] - `imports` [EXTRACTED]
 - [[gtest]] - `imports` [EXTRACTED]
+- [[iostream]] - `imports` [EXTRACTED]
+- [[iterator]] - `imports` [EXTRACTED]
 - [[put_face()]] - `contains` [EXTRACTED]
 - [[sha256.h]] - `imports` [EXTRACTED]
-- [[string_122]] - `imports` [EXTRACTED]
+- [[string_141]] - `imports` [EXTRACTED]
 - [[surface.h]] - `imports` [EXTRACTED]
 - [[surface_hash()]] - `contains` [EXTRACTED]
-- [[vector_129]] - `imports` [EXTRACTED]
+- [[vector_155]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_294

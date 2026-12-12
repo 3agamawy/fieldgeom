@@ -1,12 +1,12 @@
 ---
 source_file: "src/core/json_value.cpp"
 type: "code"
-community: "Community 184"
+community: "Community 327"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_184
+  - community/Community_327
 ---
 
 # json_value.cpp
@@ -18,6 +18,7 @@ File [src/core/json_value.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/cor
 
 Recent commits:
 
+- 2026-12-11 · `0749edafe` · Linux: the build runs on GitHub and passes, with the engine's own length of (x, y)
 - 2026-12-05 · `bd78b524d` · graph: the shape file, a graph saved as JSON and read back strictly
 
 Opening comment:
@@ -176,7 +177,7 @@ Opening comment:
 >       if (!value(member, depth + 1)) {
 >         return false;
 >       }
->       out.members.emplace_back(std::move(name), std::move(member));
+>       out.members.push_back(JsonMember{std::move(name), std::move(member)});
 >       skip_space();
 >       if (more() && peek() == ',') {
 >         ++at_;
@@ -476,4 +477,4 @@ Opening comment:
 - [[parse_json()]] - `contains` [EXTRACTED]
 - [[system_error]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_184
+#graphify/code #graphify/EXTRACTED #community/Community_327

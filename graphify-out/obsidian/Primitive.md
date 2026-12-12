@@ -1,12 +1,12 @@
 ---
 source_file: "tests/seam_free_test.cpp"
 type: "code"
-community: "Community 314"
+community: "Community 279"
 location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_314
+  - community/Community_279
 ---
 
 # Primitive
@@ -28,16 +28,16 @@ struct Primitive {
 <!-- context:end -->
 
 ## Connections
-- [[Kind_22]] - `references` [EXTRACTED]
+- [[Kind_28]] - `references` [EXTRACTED]
 - [[Onto]] - `references` [EXTRACTED]
-- [[kind_23]] - `defines` [EXTRACTED]
+- [[kind_29]] - `defines` [EXTRACTED]
 - [[name_30]] - `defines` [EXTRACTED]
 - [[onto_1]] - `defines` [EXTRACTED]
 - [[onto_itself()]] - `references` [EXTRACTED]
 - [[primitives()]] - `references` [EXTRACTED]
-- [[reach_4]] - `defines` [EXTRACTED]
+- [[reach_5]] - `defines` [EXTRACTED]
 - [[seam_free_test.cpp]] - `contains` [EXTRACTED]
-- [[sizes_1]] - `defines` [EXTRACTED]
-- [[vector_82]] - `references` [EXTRACTED]
+- [[sizes]] - `defines` [EXTRACTED]
+- [[vector_87]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_314
+#graphify/code #graphify/EXTRACTED #community/Community_279

@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/json_value.h"
 type: "code"
-community: "Community 141"
-location: "L34"
+community: "Community 110"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_141
+  - community/Community_110
 ---
 
 # JsonError
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::JsonError` · in [[json_value.h]] · [include/fieldgeom/core/json_value.h:34](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:34)
+`fg::JsonError` · in [[json_value.h]] · [include/fieldgeom/core/json_value.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/json_value.h:43)
 
 ```cpp
 struct JsonError {
@@ -31,9 +31,9 @@ struct JsonError {
 - [[column]] - `defines` [EXTRACTED]
 - [[json_value.h]] - `contains` [EXTRACTED]
 - [[line_2]] - `defines` [EXTRACTED]
-- [[message_1]] - `defines` [EXTRACTED]
+- [[message]] - `defines` [EXTRACTED]
 - [[parse_json()]] - `references` [EXTRACTED]
-- [[string_21]] - `references` [EXTRACTED]
-- [[uint32_t_14]] - `references` [EXTRACTED]
+- [[string_138]] - `references` [EXTRACTED]
+- [[uint32_t_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_141
+#graphify/code #graphify/EXTRACTED #community/Community_110

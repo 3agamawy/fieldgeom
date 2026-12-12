@@ -1,12 +1,12 @@
 ---
 source_file: "src/mesh/surface.cpp"
 type: "code"
-community: "Community 179"
+community: "Community 362"
 location: "L481"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_179
+  - community/Community_362
 ---
 
 # .locate()
@@ -37,7 +37,7 @@ in [[surface.cpp]] · [src/mesh/surface.cpp:481](vscode://file/C:/Users/3agamawy
 ## Connections
 - [[dot-find_crossings()]] - `calls` [EXTRACTED]
 - [[Builder]] - `method` [EXTRACTED]
-- [[int64_t_2]] - `references` [EXTRACTED]
-- [[uint32_t_26]] - `references` [EXTRACTED]
+- [[int64_t_5]] - `references` [EXTRACTED]
+- [[uint32_t_76]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_179
+#graphify/code #graphify/EXTRACTED #community/Community_362

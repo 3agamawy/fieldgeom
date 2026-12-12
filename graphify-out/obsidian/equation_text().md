@@ -53,12 +53,12 @@ std::string equation_text(const Model& m, const Fingerprint& print) {
 
 ## Connections
 - [[Fingerprint_3]] - `references` [EXTRACTED]
-- [[Model_23]] - `references` [EXTRACTED]
+- [[Model_22]] - `references` [EXTRACTED]
 - [[edge_text()]] - `calls` [EXTRACTED]
-- [[fingerprint()_1]] - `calls` [INFERRED]
+- [[fingerprint()_2]] - `calls` [INFERRED]
 - [[fingerprint_text.cpp]] - `contains` [EXTRACTED]
-- [[place()_1]] - `calls` [EXTRACTED]
-- [[string_63]] - `references` [EXTRACTED]
+- [[place()_3]] - `calls` [EXTRACTED]
+- [[string_65]] - `references` [EXTRACTED]
 - [[surface_text()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_243

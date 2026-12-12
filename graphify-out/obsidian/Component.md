@@ -28,17 +28,17 @@ struct Component {
 <!-- context:end -->
 
 ## Connections
-- [[dot-at()_1]] - `references` [EXTRACTED]
+- [[dot-at()_2]] - `references` [EXTRACTED]
 - [[Assembly]] - `references` [EXTRACTED]
 - [[Occurrence]] - `references` [EXTRACTED]
 - [[SourceRef]] - `references` [EXTRACTED]
 - [[children]] - `defines` [EXTRACTED]
 - [[importer.h]] - `contains` [EXTRACTED]
-- [[int32_t_1]] - `references` [EXTRACTED]
-- [[name_8]] - `defines` [EXTRACTED]
-- [[part_5]] - `defines` [EXTRACTED]
-- [[source_1]] - `defines` [EXTRACTED]
-- [[string_18]] - `references` [EXTRACTED]
-- [[vector_17]] - `references` [EXTRACTED]
+- [[int32_t]] - `references` [EXTRACTED]
+- [[name_7]] - `defines` [EXTRACTED]
+- [[part_9]] - `defines` [EXTRACTED]
+- [[source]] - `defines` [EXTRACTED]
+- [[string_17]] - `references` [EXTRACTED]
+- [[vector_15]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_135

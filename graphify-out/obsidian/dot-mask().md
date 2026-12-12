@@ -2,7 +2,7 @@
 source_file: "apps/web/src/viewport.ts"
 type: "code"
 community: "Community 98"
-location: "L361"
+location: "L535"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[viewport.ts]] · [apps/web/src/viewport.ts:361](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:361)
+in [[viewport.ts]] · [apps/web/src/viewport.ts:535](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:535)
 
 ```text
   private mask(data: Float32Array) {

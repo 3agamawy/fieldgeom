@@ -25,7 +25,7 @@ struct NoVote {
 <!-- context:end -->
 
 ## Connections
-- [[dot-operator()()_7]] - `method` [EXTRACTED]
+- [[dot-operator()()_8]] - `method` [EXTRACTED]
 - [[brick_kernel.h]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_86

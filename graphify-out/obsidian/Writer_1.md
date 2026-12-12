@@ -2,7 +2,7 @@
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
 community: "Community 199"
-location: "L975"
+location: "L1109"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:975](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:975)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1109](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1109)
 
 ```python
 class Writer:
@@ -98,21 +98,21 @@ class Writer:
             m = self.add("PLANE_ANGLE_MEASURE_WITH_UNIT(PLANE_ANGLE_MEASURE(%s),#%d)" %
                          (real(u.ang), base))
 ```
-*… 23 more lines: [tools/gen_step_fixtures.py:975-1077](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:975)*
+*… 23 more lines: [tools/gen_step_fixtures.py:1109-1211](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1109)*
 <!-- context:end -->
 
 ## Connections
-- [[dot-__init__()_2]] - `method` [EXTRACTED]
-- [[dot-add()_20]] - `method` [EXTRACTED]
+- [[dot-__init__()_4]] - `method` [EXTRACTED]
+- [[dot-add()_21]] - `method` [EXTRACTED]
 - [[dot-context()]] - `method` [EXTRACTED]
 - [[dot-data_lines()]] - `method` [EXTRACTED]
 - [[dot-direction()_1]] - `method` [EXTRACTED]
 - [[dot-line_of()]] - `method` [EXTRACTED]
 - [[dot-placement()]] - `method` [EXTRACTED]
-- [[dot-point()_3]] - `method` [EXTRACTED]
+- [[dot-point()_4]] - `method` [EXTRACTED]
 - [[dot-product()_4]] - `method` [EXTRACTED]
 - [[dot-reserve()]] - `method` [EXTRACTED]
-- [[dot-set()_2]] - `method` [EXTRACTED]
+- [[dot-set()_4]] - `method` [EXTRACTED]
 - [[dot-text()_2]] - `method` [EXTRACTED]
 - [[Collects the instances of one file. One instance per line, so lines are known.]] - `rationale_for` [EXTRACTED]
 - [[gen_step_fixtures.py]] - `contains` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
-source_file: "apps/service/face.cpp"
+source_file: "apps/web/src/workspace.tsx"
 type: "code"
-community: "Community 290"
-location: "L88"
+community: "Community 252"
+location: "L499"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_290
+  - community/Community_252
 ---
 
 # put()
@@ -14,20 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face.cpp]] · [apps/service/face.cpp:88](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/face.cpp:88)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:499](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:499)
 
-```cpp
-void put(JsonWriter& w, const Vec3& v) {
-  w.begin_array(true).exact(v.x).exact(v.y).exact(v.z).end_array();
-}
+```text
+    const put = (extra: Partial<Spot>) => setSpot((now) => (now?.sample === s ? { ...now, ...extra } : now));
 ```
 <!-- context:end -->
 
 ## Connections
-- [[JsonWriter]] - `references` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
-- [[axis_json()]] - `calls` [EXTRACTED]
-- [[face.cpp]] - `contains` [EXTRACTED]
-- [[surface_json()]] - `calls` [EXTRACTED]
+- [[more()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_290
+#graphify/code #graphify/EXTRACTED #community/Community_252

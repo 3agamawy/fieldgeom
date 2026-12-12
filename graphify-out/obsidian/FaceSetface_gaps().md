@@ -31,7 +31,7 @@ std::vector<std::pair<std::uint32_t, double>> FaceSet::face_gaps() const {
 - [[FaceSet_1]] - `method` [EXTRACTED]
 - [[face_set.cpp]] - `contains` [EXTRACTED]
 - [[pair_4]] - `references` [EXTRACTED]
-- [[uint32_t_22]] - `references` [EXTRACTED]
-- [[vector_35]] - `references` [EXTRACTED]
+- [[uint32_t_27]] - `references` [EXTRACTED]
+- [[vector_37]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_17

@@ -108,7 +108,7 @@ tags:
 - [[dot-fit()_1]] - `calls` [EXTRACTED]
 - [[dot-flat()]] - `calls` [EXTRACTED]
 - [[dot-product()_3]] - `calls` [EXTRACTED]
-- [[dot-run()_12]] - `calls` [EXTRACTED]
+- [[dot-run()_16]] - `calls` [EXTRACTED]
 - [[dot-spread()_2]] - `calls` [EXTRACTED]
 - [[dot-uneven_at()]] - `calls` [EXTRACTED]
 - [[dot-up()_1]] - `calls` [EXTRACTED]
@@ -116,6 +116,8 @@ tags:
 - [[PatchExport]] - `method` [EXTRACTED]
 - [[PatchFace]] - `references` [INFERRED]
 - [[Stretch2]] - `references` [EXTRACTED]
-- [[vector_67]] - `references` [EXTRACTED]
+- [[hypot2()]] - `calls` [INFERRED]
+- [[norm()_2]] - `calls` [INFERRED]
+- [[vector_80]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_26

@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/brick_tree.h"
+source_file: "include/fieldgeom/feature/edit.h"
 type: "code"
-community: "Community 160"
-location: "L139"
+community: "Community 141"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_160
+  - community/Community_141
 ---
 
 # ok
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[brick_tree.h]] · [include/fieldgeom/brep/brick_tree.h:139](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/brick_tree.h:139)
+in [[edit.h]] · [include/fieldgeom/feature/edit.h:83](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/edit.h:83)
 
 ```cpp
-  float limit;   // no piece of the boundary farther from q than this counts
-  float lowest;  // the boundary is at least this far from q
-  u32 ok;        // q is the one foot of the centre
+  bool ok = false;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[FaceSum]] - `defines` [EXTRACTED]
+- [[EditPlan]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_160
+#graphify/code #graphify/EXTRACTED #community/Community_141

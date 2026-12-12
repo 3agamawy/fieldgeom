@@ -65,7 +65,7 @@ class Shape:
 - [[dot-__or__()]] - `method` [EXTRACTED]
 - [[dot-__repr__()_1]] - `method` [EXTRACTED]
 - [[dot-__sub__()]] - `method` [EXTRACTED]
-- [[dot-box()_5]] - `references` [EXTRACTED]
+- [[dot-box()_6]] - `references` [EXTRACTED]
 - [[dot-capsule()]] - `references` [EXTRACTED]
 - [[dot-complement()]] - `references` [EXTRACTED]
 - [[dot-cone()]] - `references` [EXTRACTED]

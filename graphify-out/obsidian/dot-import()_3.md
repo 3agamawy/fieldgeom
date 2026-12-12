@@ -1,12 +1,12 @@
 ---
 source_file: "src/step/reader.cpp"
 type: "code"
-community: "Community 138"
+community: "Community 212"
 location: "L633"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_138
+  - community/Community_212
 ---
 
 # .import()
@@ -40,13 +40,13 @@ in [[reader.cpp]] · [src/step/reader.cpp:633](vscode://file/C:/Users/3agamawy/f
 
 ## Connections
 - [[dot-name()]] - `calls` [INFERRED]
-- [[dot-size()]] - `calls` [INFERRED]
+- [[dot-size()_1]] - `calls` [INFERRED]
 - [[ByteSource]] - `references` [EXTRACTED]
 - [[Diagnostics]] - `references` [INFERRED]
 - [[ImportOptions]] - `references` [EXTRACTED]
 - [[ImportResult]] - `references` [EXTRACTED]
 - [[JobContext]] - `references` [EXTRACTED]
 - [[StepImporter]] - `method` [EXTRACTED]
-- [[read()_4]] - `calls` [EXTRACTED]
+- [[read()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_138
+#graphify/code #graphify/EXTRACTED #community/Community_212

@@ -2,7 +2,7 @@
 source_file: "apps/web/src/data.ts"
 type: "code"
 community: "Community 248"
-location: "L150"
+location: "L230"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[data.ts]] · [apps/web/src/data.ts:150](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:150)
+in [[data.ts]] · [apps/web/src/data.ts:230](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:230)
 
 ```text
 const post = <T>(path: string, body: BodyInit | object) =>

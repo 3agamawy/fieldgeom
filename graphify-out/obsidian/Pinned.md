@@ -30,7 +30,7 @@ struct Pinned {
 - [[name_2]] - `defines` [EXTRACTED]
 - [[patch_id_test.cpp]] - `contains` [EXTRACTED]
 - [[role_4]] - `defines` [EXTRACTED]
-- [[uint8_t_1]] - `references` [EXTRACTED]
+- [[uint8_t]] - `references` [EXTRACTED]
 - [[value_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_100

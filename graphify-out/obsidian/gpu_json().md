@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 171"
-location: "L142"
+location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:142](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:142)
+in [[service.cpp]] · [apps/service/service.cpp:179](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:179)
 
 ```cpp
 void gpu_json(JsonWriter& w, const api::GpuUse& use) {
@@ -47,9 +47,11 @@ void gpu_json(JsonWriter& w, const api::GpuUse& use) {
 - [[3 (A). The page says what the GPU did]] - `references` [INFERRED]
 - [[GpuUse_4]] - `references` [EXTRACTED]
 - [[JsonWriter]] - `references` [EXTRACTED]
+- [[direct_pack()]] - `calls` [EXTRACTED]
 - [[map_pack()]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[slice_pack()]] - `calls` [EXTRACTED]
 - [[surface_pack()]] - `calls` [EXTRACTED]
+- [[witness_pack()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_171

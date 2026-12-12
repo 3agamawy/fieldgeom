@@ -59,8 +59,8 @@ Model two_boxes(const Vec3& by) {
 <!-- context:end -->
 
 ## Connections
-- [[Model_30]] - `references` [EXTRACTED]
-- [[TEST()_29]] - `calls` [EXTRACTED]
+- [[Model_28]] - `references` [EXTRACTED]
+- [[TEST()_31]] - `calls` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[import_step()]] - `calls` [INFERRED]
 - [[patch_test.cpp]] - `contains` [EXTRACTED]

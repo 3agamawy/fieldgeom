@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch_trim.cpp"
 type: "code"
-community: "Community 56"
+community: "Community 155"
 location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_155
 ---
 
 # .PatchTracer()
@@ -50,5 +50,6 @@ tags:
 - [[PatchFace]] - `references` [EXTRACTED]
 - [[PatchFacebuild()]] - `calls` [EXTRACTED]
 - [[PatchTracer]] - `method` [EXTRACTED]
+- [[norm()_2]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_155

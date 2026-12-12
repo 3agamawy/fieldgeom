@@ -210,9 +210,9 @@ Opening comment:
 <!-- context:end -->
 
 ## Connections
-- [[Formula_10]] - `contains` [EXTRACTED]
+- [[Formula_9]] - `contains` [EXTRACTED]
 - [[Known]] - `contains` [EXTRACTED]
-- [[TEST()_26]] - `contains` [EXTRACTED]
+- [[TEST()_25]] - `contains` [EXTRACTED]
 - [[algorithm]] - `imports` [EXTRACTED]
 - [[box()_1]] - `contains` [EXTRACTED]
 - [[cmath]] - `imports` [EXTRACTED]
@@ -224,8 +224,8 @@ Opening comment:
 - [[load()_1]] - `contains` [EXTRACTED]
 - [[query.h]] - `imports` [EXTRACTED]
 - [[random]] - `imports` [EXTRACTED]
-- [[string_122]] - `imports` [EXTRACTED]
-- [[vector_129]] - `imports` [EXTRACTED]
+- [[string_141]] - `imports` [EXTRACTED]
+- [[vector_155]] - `imports` [EXTRACTED]
 - [[walk()_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_225

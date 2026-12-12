@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/prim/formula.h"
+source_file: "include/fieldgeom/mesh/surface.h"
 type: "code"
-community: "Community 214"
-location: "L76"
+community: "Community 121"
+location: "L75"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_214
+  - community/Community_121
 ---
 
 # open
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[primformula.h]] · [include/fieldgeom/prim/formula.h:76](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/prim/formula.h:76)
+in [[surface.h]] · [include/fieldgeom/mesh/surface.h:75](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/mesh/surface.h:75)
 
 ```cpp
-  // Faces of a cut that are beyond the whole part, a bit for each: there the cut goes on without
-  // end.
-  std::uint32_t open;
+  std::uint64_t open = 0;  // places left out because the side of a point is not known
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Step]] - `defines` [EXTRACTED]
+- [[Surface_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_214
+#graphify/code #graphify/EXTRACTED #community/Community_121

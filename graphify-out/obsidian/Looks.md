@@ -27,8 +27,8 @@ struct Looks {
 ## Connections
 - [[Saved]] - `references` [EXTRACTED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
-- [[count_17]] - `defines` [EXTRACTED]
-- [[list_5]] - `defines` [EXTRACTED]
+- [[count_18]] - `defines` [EXTRACTED]
+- [[list_6]] - `defines` [EXTRACTED]
 - [[look_at_designs()]] - `references` [EXTRACTED]
 - [[score_poses()]] - `references` [EXTRACTED]
 

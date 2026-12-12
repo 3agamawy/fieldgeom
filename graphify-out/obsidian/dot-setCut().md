@@ -2,7 +2,7 @@
 source_file: "apps/web/src/viewport.ts"
 type: "code"
 community: "Community 98"
-location: "L218"
+location: "L378"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[viewport.ts]] · [apps/web/src/viewport.ts:218](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:218)
+in [[viewport.ts]] · [apps/web/src/viewport.ts:378](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:378)
 
 ```text
   // The cut itself, and the field on it.
@@ -35,7 +35,7 @@ in [[viewport.ts]] · [apps/web/src/viewport.ts:218](vscode://file/C:/Users/3aga
 
 ## Connections
 - [[dot-draw()_1]] - `calls` [EXTRACTED]
-- [[dot-radius()_1]] - `calls` [EXTRACTED]
+- [[dot-radius()_3]] - `calls` [EXTRACTED]
 - [[dot-remove()]] - `calls` [EXTRACTED]
 - [[Viewport]] - `method` [EXTRACTED]
 

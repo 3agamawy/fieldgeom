@@ -25,7 +25,7 @@ in [[brick_engine.cu]] · [src/gpu/brick_engine.cu:199](vscode://file/C:/Users/3
 - [[dot-check()]] - `calls` [EXTRACTED]
 - [[dot-ok()_1]] - `calls` [EXTRACTED]
 - [[OnCard]] - `method` [EXTRACTED]
-- [[follow()]] - `calls` [EXTRACTED]
-- [[since()_6]] - `calls` [EXTRACTED]
+- [[follow()_3]] - `calls` [EXTRACTED]
+- [[since()_7]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_65

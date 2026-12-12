@@ -1,12 +1,12 @@
 ---
-source_file: "tests/mesh_test.cpp"
+source_file: "src/mesh/export.cpp"
 type: "code"
-community: "Community 46"
-location: "L158"
+community: "Community 404"
+location: "L574"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_46
+  - community/Community_404
 ---
 
 # open_sides()
@@ -14,38 +14,34 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[mesh_test.cpp]] · [tests/mesh_test.cpp:158](vscode://file/C:/Users/3agamawy/fieldgeom/tests/mesh_test.cpp:158)
+in [[export.cpp]] · [src/mesh/export.cpp:574](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/export.cpp:574)
 
 ```cpp
-// Every side of a triangle is used once in each direction: the surface is closed. Corners that
-// stand in one place count as one.
-std::size_t open_sides(const Surface& s) {
-  std::map<std::array<double, 3>, std::uint32_t> places;
-  std::vector<std::uint32_t> at(s.points.size());
-  for (std::size_t i = 0; i < s.points.size(); ++i) {
-    const Vec3& p = s.points[i];
-    at[i] = places.try_emplace({p.x, p.y, p.z}, static_cast<std::uint32_t>(places.size()))
-                .first->second;
-  }
-  std::map<std::pair<std::uint32_t, std::uint32_t>, int> sides;
-  for (std::size_t t = 0; t + 2 < s.triangles.size(); t += 3) {
-    for (int k = 0; k < 3; ++k) {
-      const std::uint32_t a = at[s.triangles[t + k]];
-      const std::uint32_t b = at[s.triangles[t + (k + 1) % 3]];
-      if (a == b) continue;
-      sides[{std::min(a, b), std::max(a, b)}] += a < b ? 1 : -1;
+std::uint64_t open_sides(const ExportMesh& mesh) {
+  std::unordered_map<std::uint64_t, std::int32_t> uses;
+  uses.reserve(mesh.triangles.size());
+  for (std::size_t t = 0; t + 2 < mesh.triangles.size(); t += 3) {
+    for (int s = 0; s < 3; ++s) {
+      const std::uint64_t a = mesh.triangles[t + s];
+      const std::uint64_t b = mesh.triangles[t + (s + 1) % 3];
+      // A side run one way counts +1 and the other way -1: a closed mesh ends at 0 everywhere.
+      if (a < b) {
+        ++uses[(a << 32) | b];
+      } else {
+        --uses[(b << 32) | a];
+      }
     }
   }
-  return static_cast<std::size_t>(
-      std::count_if(sides.begin(), sides.end(), [](const auto& e) { return e.second != 0; }));
+  std::uint64_t open = 0;
+  for (const auto& [side, count] : uses) open += count != 0 ? 1 : 0;
+  return open;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Surface_22]] - `references` [EXTRACTED]
-- [[TEST()_33]] - `calls` [EXTRACTED]
-- [[mesh_test.cpp]] - `contains` [EXTRACTED]
-- [[size_t_46]] - `references` [EXTRACTED]
+- [[ExportMesh]] - `references` [EXTRACTED]
+- [[export.cpp]] - `contains` [EXTRACTED]
+- [[uint64_t_53]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_46
+#graphify/code #graphify/EXTRACTED #community/Community_404

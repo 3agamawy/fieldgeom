@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/features.cpp"
+source_file: "apps/fg/checks.cpp"
 type: "code"
-community: "Community 53"
-location: "L108"
+community: "Community 405"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_405
 ---
 
 # write_text()
@@ -14,102 +14,78 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[features.cpp]] · [apps/fg/features.cpp:108](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/features.cpp:108)
+in [[fgchecks.cpp]] · [apps/fg/checks.cpp:61](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/checks.cpp:61)
 
 ```cpp
-void write_text(const Report& r, std::string& out) {
-  const graph::Graph& g = r.shape.graph;
-  const graph::Features& all = r.shape.features;
-  out += r.scene.import.file.name + ": " + count_of(all.list.size(), "feature") + ", " +
-         count_of(all.datums.size(), "datum") + ", " + count_of(g.params().size(), "parameter") +
-         "\n";
-  for (const std::string& edit : r.edits) out += edit + "\n";
-  if (!g.params().empty()) out += "parameters\n";
-  for (const graph::Param& p : g.params()) {
-    out += "  #" + std::to_string(p.id.v) + " \"" + p.name + "\" = " + text_of(p.value) + "\n";
+void write_text(const api::DfmReport& r, std::string& out) {
+  if (!r.note.empty()) {
+    out += "no answer: " + r.note + "\n";
+    return;
   }
-  if (!all.list.empty()) out += "features\n";
-  for (std::size_t i = 0; i < all.list.size(); ++i) {
-    const graph::Feature& f = all.list[i];
-    const feature::Status& s = r.states[i];
-    out += "  " + feature_text(all, f.id) + ", " + f.kind + ": " +
-           std::string(feature::state_name(s.state)) + "\n";
-    if (s.state != feature::State::Ok) {
-      out += label("what") + s.what + "\n";
-      out += label("where") + s.where + "\n";
-      out += label("remedy") + s.remedy + "\n";
-    }
-    if (!f.note.empty()) out += label("note") + f.note + "\n";
-    for (const feature::FaceCheck& c : s.faces) {
-      out += label(c.name.role + (c.name.number == 1 ? "" : " " + std::to_string(c.name.number))) +
-             face_text(g, c.name.origin) + ": " + finding(c) + "\n";
-    }
-    for (const graph::FaceRef& ref : f.inputs) {
-      const graph::Resolved found = graph::resolve(all, g, ref);
-      out += "      placed on " + std::string(ref.number == 0 ? "every " : "") + "\"" + ref.role +
-             "\"" + (ref.number > 1 ? " " + std::to_string(ref.number) : "") + " of " +
-             feature_text(all, ref.feature) + ": " +
-             (found.how == graph::Found::ByName ? "found " : "") +
-             std::string(graph::found_name(found.how)) + "\n";
-    }
-    for (const graph::Relation& rel : f.relations) {
-      out += "      " + spaced(graph::relation_name(rel.kind)) + " " + feature_text(all, rel.to) +
-             "\n";
-    }
-  }
-  if (!all.datums.empty()) out += "datums\n";
-  for (const graph::Datum& d : all.datums) {
-    out += "  #" + std::to_string(d.id.v) + (d.name.empty() ? "" : " \"" + d.name + "\"") + ", " +
-           std::string(graph::datum_name(d.kind)) + ":";
-    for (const graph::Scalar& s : d.args) out += " " + text_of(g.value(s));
-    out += "\n";
-  }
-  if (r.counted) {
-    const std::size_t in = r.coverage.in_features.size();
-    const std::size_t not_in = r.coverage.unrecognised.size();
-    out += "surfaces: " + std::to_string(in + not_in) + ", " + std::to_string(in) +
-           " in a feature, " + std::to_string(not_in) + " unrecognised\n";
-    // The unrecognised ones by node, in the order of the nodes.
-    std::map<std::uint64_t, std::vector<std::uint32_t>> by_node;
-    for (const auto& f : r.coverage.unrecognised) by_node[f.face.node.v].push_back(f.face.face);
-    for (const auto& [node, faces] : by_node) {
-      out += "  unrecognised: " + count_of(faces.size(), "face") + " of " +
-             node_text(g, graph::NodeId{node});
-      if (faces.size() <= 12) {
-        out += " (";
-        for (std::size_t k = 0; k < faces.size(); ++k) {
-          out += (k == 0 ? "" : " ") + std::to_string(faces[k]);
-        }
-        out += ")";
+  switch (r.check) {
+    case api::DfmCheck::Clearance: {
+      const dfm::Clearance& c = r.clearance;
+      out += std::string("the bodies are ") + dfm::to_string(c.relation) + "\n";
+      if (c.relation == dfm::Relation::Apart) {
+        out += "least distance: between " + text_of(c.least) + " and " + text_of(c.most) +
+               " mm (certified)" + (c.reached ? "" : ", wider than the tolerance asked") + "\n";
+      } else if (c.relation == dfm::Relation::Touching) {
+        out += "least distance: at most " + text_of(c.most) +
+               " mm, and 0 is not excluded (a bound only)\n";
+      } else if (c.relation == dfm::Relation::Cutting) {
+        out += "a point inside both: " + point_text(c.inside_both) + "\n";
       }
-      out += "\n";
+      if (!c.note.empty()) out += c.note + "\n";
+      break;
     }
-  } else {
-    out += "surfaces: not counted, the shape has no field\n";
+    case api::DfmCheck::Walls: {
+      const dfm::Walls& w = r.walls;
+      out += std::to_string(w.thin.size()) + " face(s) with a wall under " + text_of(w.under) +
+             " mm, " + std::to_string(w.points) + " points looked at, " +
+             std::to_string(w.skipped) + " not measured\n";
+      for (const dfm::ThinWall& t : w.thin) {
+        out += "  " + text_of(t.least) + " mm, within " + text_of(t.bound) + ", at " +
+               point_text(t.at) + ", face " + to_text(t.face) + " to " + to_text(t.opposite) + "\n";
+      }
+      if (!w.note.empty()) out += w.note + "\n";
+      break;
+    }
+    case api::DfmCheck::Corners: {
+      const dfm::Corners& c = r.corners;
+      out += std::to_string(c.corners.size()) + " inside corner(s), a tool of radius " +
+             text_of(c.tool_radius) + " mm is refused at " + std::to_string(c.refused) + "\n";
+      for (const dfm::Corner& k : c.corners) {
+        out += std::string("  ") + (k.fits ? "fits   " : "refused") + " " +
+               (k.sharp ? std::string("a sharp edge")
+                        : "a round of radius " + text_of(k.radius) + " mm") +
+               " at " + point_text(k.at) + ", face " + to_text(k.a) +
+               (k.b.none() ? "" : " and " + to_text(k.b)) + "\n";
+      }
+      break;
+    }
+    case api::DfmCheck::Reach: {
+      const dfm::Reach& reach = r.reach;
+      out += std::to_string(reach.faces.size()) + " face(s), " + std::to_string(reach.unreached) +
+             " not reached at all, " + std::to_string(reach.rays) + " lines followed\n";
+      for (const dfm::FaceReach& f : reach.faces) {
+        out += "  " + percent(f.share()) + " of " + std::to_string(f.points) + " points, face " +
+               to_text(f.face) + "\n";
+      }
+      if (!reach.note.empty()) out += reach.note + "\n";
+      break;
+    }
   }
-  const graph::ReferenceCount& n = r.references;
-  out += "references: " + std::to_string(n.total()) + ", " + std::to_string(n.by_name) +
-         " by name, " + std::to_string(n.waiting) + " waiting, " + std::to_string(n.missing) +
-         " missing, " + std::to_string(n.not_found) + " not found\n";
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-params()]] - `calls` [INFERRED]
-- [[dot-total()_1]] - `calls` [INFERRED]
-- [[Graph]] - `references` [INFERRED]
-- [[Report]] - `references` [EXTRACTED]
-- [[count_of()]] - `calls` [EXTRACTED]
-- [[face_text()_1]] - `calls` [EXTRACTED]
-- [[feature_text()]] - `calls` [EXTRACTED]
-- [[features()]] - `calls` [EXTRACTED]
-- [[features.cpp]] - `contains` [EXTRACTED]
-- [[finding()]] - `calls` [EXTRACTED]
-- [[label()_1]] - `calls` [EXTRACTED]
-- [[node_text()_1]] - `calls` [EXTRACTED]
-- [[spaced()]] - `calls` [EXTRACTED]
-- [[string_99]] - `references` [EXTRACTED]
+- [[DfmReport]] - `references` [EXTRACTED]
+- [[dfm()_1]] - `calls` [EXTRACTED]
+- [[fgchecks.cpp]] - `contains` [EXTRACTED]
+- [[percent()]] - `calls` [EXTRACTED]
+- [[point_text()]] - `calls` [EXTRACTED]
+- [[string_107]] - `references` [EXTRACTED]
 - [[text_of()_4]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_405

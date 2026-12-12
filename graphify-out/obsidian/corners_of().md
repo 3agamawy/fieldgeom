@@ -41,7 +41,7 @@ std::vector<Corner> corners_of(const FaceSet::Data& d, const PFace& f) {
         grows = travel_at(d.curves[e.pieces], end == 1);
       } else {
         const Dir2 at = end == 0 ? e.st.d0 : e.st.d1;
-        const double len = std::hypot(at.c, at.s);
+        const double len = hypot2(at.c, at.s);
         grows = unit((-e.st.a * at.s / len) * e.st.frame.x + (e.st.b * at.c / len) * e.st.frame.y);
       }
       ends.push_back({end == 0 ? e.v0 : e.v1, i, end, left_of(f, f.trim[i].along, x, grows),
@@ -77,16 +77,18 @@ std::vector<Corner> corners_of(const FaceSet::Data& d, const PFace& f) {
 
 ## Connections
 - [[dot-face()_3]] - `calls` [EXTRACTED]
-- [[Corner_1]] - `references` [EXTRACTED]
+- [[Corner_2]] - `references` [EXTRACTED]
 - [[Data_1]] - `references` [EXTRACTED]
 - [[PFace]] - `references` [EXTRACTED]
 - [[bricks_build.cpp]] - `contains` [EXTRACTED]
 - [[cusp_side()]] - `calls` [EXTRACTED]
 - [[grows_at()]] - `calls` [EXTRACTED]
+- [[hypot2()]] - `calls` [INFERRED]
 - [[left_of()]] - `calls` [EXTRACTED]
+- [[norm()_2]] - `calls` [INFERRED]
 - [[plain()]] - `calls` [EXTRACTED]
 - [[travel_at()]] - `calls` [INFERRED]
-- [[unit()]] - `calls` [EXTRACTED]
-- [[vector_60]] - `references` [EXTRACTED]
+- [[unit()_1]] - `calls` [EXTRACTED]
+- [[vector_69]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_157

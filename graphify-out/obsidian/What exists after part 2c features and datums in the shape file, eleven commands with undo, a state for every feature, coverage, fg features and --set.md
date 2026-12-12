@@ -38,6 +38,5 @@ Open in VS Code: [docs/reports/P2.md:184](vscode://file/C:/Users/3agamawy/fieldg
 
 ## Connections
 - [[Part 2c the feature layer; 335 of 335 tests pass on both compilers at the quick tier]] - `references` [EXTRACTED]
-- [[features.cpp]] - `references` [INFERRED]
 
 #graphify/concept #graphify/EXTRACTED #community/Community_31

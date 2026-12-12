@@ -2,7 +2,7 @@
 source_file: "apps/web/test/browser.mjs"
 type: "code"
 community: "Community 112"
-location: "L81"
+location: "L84"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[browser.mjs]] · [apps/web/test/browser.mjs:81](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs:81)
+in [[browser.mjs]] · [apps/web/test/browser.mjs:84](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs:84)
 
 ```text
 const open = async (file) => {

@@ -2,10 +2,10 @@
 source_file: "apps/fg/cli.cpp"
 type: "code"
 community: "Community 280"
-location: "L353"
+location: "L362"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
+  - graphify/INFERRED
   - community/Community_280
 ---
 
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[cli.cpp]] · [apps/fg/cli.cpp:353](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:353)
+in [[cli.cpp]] · [apps/fg/cli.cpp:362](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/cli.cpp:362)
 
 ```cpp
 int run(const std::vector<std::string>& args, std::string& out, std::string& err) {
@@ -35,6 +35,8 @@ int run(const std::vector<std::string>& args, std::string& out, std::string& err
   if (args[0] == "simulate") return simulate(args, out, err);
   if (args[0] == "features") return features(args, out, err);
   if (args[0] == "fingerprint") return fingerprint(args, out, err);
+  if (args[0] == "dfm") return dfm(args, out, err);
+  if (args[0] == "mesh") return mesh(args, out, err);
   err += "fg: unknown command \"" + args[0] + "\"\n" + kUsage;
   return 1;
 }
@@ -43,12 +45,15 @@ int run(const std::vector<std::string>& args, std::string& out, std::string& err
 
 ## Connections
 - [[cli.cpp]] - `contains` [EXTRACTED]
-- [[features_3]] - `calls` [INFERRED]
+- [[dfm()_1]] - `calls` [INFERRED]
+- [[features()]] - `calls` [INFERRED]
+- [[fingerprint()_1]] - `calls` [INFERRED]
 - [[inspect()]] - `calls` [EXTRACTED]
+- [[mesh()]] - `calls` [INFERRED]
 - [[probe()_1]] - `calls` [INFERRED]
-- [[string_73]] - `references` [EXTRACTED]
-- [[vector_74]] - `references` [EXTRACTED]
+- [[string_79]] - `references` [EXTRACTED]
+- [[vector_90]] - `references` [EXTRACTED]
 - [[version_string()]] - `calls` [INFERRED]
 - [[view()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_280
+#graphify/code #graphify/INFERRED #community/Community_280

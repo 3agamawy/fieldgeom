@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 35"
-location: "L479"
+community: "Community 51"
+location: "L485"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_51
 ---
 
 # compile()
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:479](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:479)
+in [[compile.cpp]] · [src/compile/compile.cpp:485](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:485)
 
 ```cpp
-Compiled compile(const Graph& graph, NodeId root, const Resources& resources) {
+Compiled compile(const Graph& graph, NodeId root, const Resources& resources,
+                 std::span<const InstanceInfo> placements) {
   Compiled result;
   result.diagnostics = graph.validate(root);
   if (!result.diagnostics.empty()) {
@@ -25,6 +26,7 @@ Compiled compile(const Graph& graph, NodeId root, const Resources& resources) {
   }
   auto program = std::make_shared<Program>();
   Lowering lowering(graph, resources, *program, result.diagnostics);
+  lowering.keep(placements);
   const Slot top = lowering.lower(root, Context{});
   if (!result.diagnostics.empty()) {
     return result;
@@ -44,11 +46,13 @@ Compiled compile(const Graph& graph, NodeId root, const Resources& resources) {
 ## Connections
 - [[Compiled]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
+- [[InstanceInfo]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Resources]] - `references` [EXTRACTED]
-- [[TEST()_17]] - `calls` [INFERRED]
-- [[build()_1]] - `calls` [INFERRED]
+- [[TEST()_16]] - `calls` [INFERRED]
+- [[build()]] - `calls` [INFERRED]
 - [[check_identity()]] - `calls` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
+- [[span_27]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_51

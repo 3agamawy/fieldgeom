@@ -1,12 +1,12 @@
 ---
-source_file: "tests/api_test.cpp"
+source_file: "src/io/stl.cpp"
 type: "code"
-community: "Community 262"
-location: "L80"
+community: "Community 435"
+location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_262
+  - community/Community_435
 ---
 
 # seen_
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[api_test.cpp]] · [tests/api_test.cpp:80](vscode://file/C:/Users/3agamawy/fieldgeom/tests/api_test.cpp:80)
+in [[stl.cpp]] · [src/io/stl.cpp:26](vscode://file/C:/Users/3agamawy/fieldgeom/src/io/stl.cpp:26)
 
 ```cpp
-  std::shared_ptr<Seen> seen_;
+  std::map<std::array<double, 3>, std::uint32_t> seen_;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[TestImporter]] - `defines` [EXTRACTED]
+- [[Corners_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_262
+#graphify/code #graphify/EXTRACTED #community/Community_435

@@ -17,13 +17,12 @@ tags:
 **Why:** STEP states which faces share each edge and vertex, so nothing has to be searched for or inferred
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.3 Is a surface point inside the face?
-> **Why small errors here are harmless (my own argument).** Suppose the test can be wrong only for
-> points within a distance `delta` of the face's boundary. A foot point wrongly accepted is then
-> within `delta` of a real boundary point, so the result is at most `delta` too small. A foot point
-> wrongly rejected is within `delta` of a boundary point that the boundary term does find, so the
-> result is at most `delta` too large. So `delta` is added to the error bound, and no decision near
-> the boundary has to be exact. `delta` is the computed width of the undecided band, plus the file's
-> tolerance where the boundary itself is uncertain (section 4.5).
+> - The position of a vertex on the surface is computed once and shared by the edges that meet
+>   there, and spans are half-open. The two edges at a vertex therefore can never both claim a
+>   crossing, or both miss it.
+> - An edge that lies along the path is not a crossing.
+> - A path that touches the boundary without crossing it changes the count by two or by zero. Either
+>   leaves the answer unchanged.
 
 Open in VS Code: [docs/ARCHITECTURE.md:371](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:371)
 

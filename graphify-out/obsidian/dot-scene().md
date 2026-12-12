@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/engine.h"
+source_file: "include/fieldgeom/api/document.h"
 type: "code"
-community: "Community 167"
-location: "L153"
+community: "Community 190"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_167
+  - community/Community_190
 ---
 
 # .scene()
@@ -14,16 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::LoadJob::scene` · in [[engine.h]] · [include/fieldgeom/api/engine.h:153](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/engine.h:153)
+`fg::api::Document::scene` · in [[document.h]] · [include/fieldgeom/api/document.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/document.h:61)
 
 ```cpp
-  // After wait(): the scene. Null unless the job succeeded. A scene whose file holds nothing
-  // that can be evaluated is still a scene: its diagnostics say why it has no program.
-  std::shared_ptr<const Scene> scene() const;
+  std::shared_ptr<const Scene> scene() const;  // where the user is now
 ```
 <!-- context:end -->
 
 ## Connections
-- [[LoadJob]] - `method` [EXTRACTED]
+- [[Document]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_167
+#graphify/code #graphify/EXTRACTED #community/Community_190

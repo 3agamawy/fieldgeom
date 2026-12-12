@@ -1,12 +1,12 @@
 ---
-source_file: "bench/face_work.cpp"
+source_file: "tests/edit_test.cpp"
 type: "code"
-community: "Community 211"
-location: "L37"
+community: "Community 173"
+location: "L116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_211
+  - community/Community_173
 ---
 
 # points
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[face_work.cpp]] · [bench/face_work.cpp:37](vscode://file/C:/Users/3agamawy/fieldgeom/bench/face_work.cpp:37)
+in [[edit_test.cpp]] · [tests/edit_test.cpp:116](vscode://file/C:/Users/3agamawy/fieldgeom/tests/edit_test.cpp:116)
 
 ```cpp
-  mutable std::vector<fg::Vec3> points;
+  std::uint64_t points = 0;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Watch]] - `defines` [EXTRACTED]
+- [[Held]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_211
+#graphify/code #graphify/EXTRACTED #community/Community_173

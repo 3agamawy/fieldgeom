@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-> [!quote] [[REFERENCES_1|docs/REFERENCES.md]] › References: prior art, what fieldgeom takes from it, and where it differs
+> [!quote] `docs/REFERENCES.md` › References: prior art, what fieldgeom takes from it, and where it differs
 > **Citations corrected**
 >
 > Against the citations as the owner first gave them on 2026-12-10:

@@ -103,7 +103,7 @@ struct IntervalMath {
 
 ## Connections
 - [[3. Directed rounding behind a trait, and Linux CI]] - `references` [INFERRED]
-- [[dot-add()_11]] - `method` [EXTRACTED]
+- [[dot-add()_12]] - `method` [EXTRACTED]
 - [[dot-div()]] - `method` [EXTRACTED]
 - [[dot-down()]] - `method` [EXTRACTED]
 - [[dot-entire()_1]] - `method` [EXTRACTED]
@@ -119,7 +119,7 @@ struct IntervalMath {
 - [[dot-sqrt()]] - `method` [EXTRACTED]
 - [[dot-sub()]] - `method` [EXTRACTED]
 - [[dot-up()]] - `method` [EXTRACTED]
-- [[TEST()_42]] - `references` [EXTRACTED]
+- [[TEST()_49]] - `references` [EXTRACTED]
 - [[interval_math.h]] - `contains` [EXTRACTED]
 - [[kInfinity]] - `defines` [EXTRACTED]
 - [[kNoNumber]] - `defines` [EXTRACTED]

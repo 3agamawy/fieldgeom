@@ -1,12 +1,12 @@
 ---
-source_file: "src/step/reader.cpp"
+source_file: "tests/recognise_test.cpp"
 type: "code"
-community: "Community 64"
-location: "L600"
+community: "Community 353"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_64
+  - community/Community_353
 ---
 
 # read()
@@ -14,32 +14,33 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[reader.cpp]] · [src/step/reader.cpp:600](vscode://file/C:/Users/3agamawy/fieldgeom/src/step/reader.cpp:600)
+in [[recognise_test.cpp]] · [tests/recognise_test.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/tests/recognise_test.cpp:35)
 
 ```cpp
-io::ImportResult read(std::string_view bytes, std::string_view name, JobContext& job) {
-  io::ImportResult out;
-  out.file.name = std::string(io::base_name(name));
-  out.file.format = "STEP";
-  out.file.bytes = bytes.size();
-  const ExchangeFile file = parse_exchange_file(bytes, out.diagnostics, job);
-  if (file.cancelled) {
-    out.cancelled = true;
+Read read(const std::string& file) {
+  Read out;
+  const auto engine = fg::api::Engine::create();
+  const auto job = engine->load_file(std::string(FG_TEST_DATA_DIR) + "/step/" + file);
+  EXPECT_EQ(job->wait(), fg::api::JobState::Succeeded) << file << ": " << job->failure();
+  out.scene = job->scene();
+  if (out.scene == nullptr || out.scene->solids.empty()) {
+    ADD_FAILURE() << file << " holds no solid";
     return out;
   }
-  Reader reader(file, out, job);
-  reader.run();
+  const fg::api::SceneSolid& solid = out.scene->solids[0];
+  out.set = solid.set.get();
+  out.found =
+      fg::feature::recognise(out.scene->import.parts[solid.part].model, solid.solid, *solid.set);
   return out;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-import()_3]] - `calls` [EXTRACTED]
-- [[ImportResult]] - `references` [EXTRACTED]
-- [[JobContext]] - `references` [EXTRACTED]
-- [[parse_exchange_file()]] - `calls` [INFERRED]
-- [[reader.cpp]] - `contains` [EXTRACTED]
-- [[string_view_34]] - `references` [EXTRACTED]
+- [[Read]] - `references` [EXTRACTED]
+- [[TEST()_30]] - `calls` [EXTRACTED]
+- [[recognise_test.cpp]] - `contains` [EXTRACTED]
+- [[scene_26]] - `calls` [EXTRACTED]
+- [[string_98]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_64
+#graphify/code #graphify/EXTRACTED #community/Community_353

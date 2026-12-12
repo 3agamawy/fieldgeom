@@ -1,12 +1,12 @@
 ---
 source_file: "src/graph/feature.cpp"
 type: "code"
-community: "Fixture Part Writers"
+community: "Community 225"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Fixture_Part_Writers
+  - community/Community_225
 ---
 
 # feature.cpp
@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [src/graph/feature.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/feature.cpp) · 434 lines
+File [src/graph/feature.cpp](vscode://file/C:/Users/3agamawy/fieldgeom/src/graph/feature.cpp) · 435 lines
 
 Recent commits:
 
+- 2026-12-11 · `0749edafe` · Linux: the build runs on GitHub and passes, with the engine's own length of (x, y)
 - 2026-12-05 · `b303582da` · feature layer: features over the graph, edits as commands, a state for every feature
 
 Opening comment:
@@ -26,7 +27,7 @@ Opening comment:
 // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 ```
 
-> [!abstract]- Full source (434 lines)
+> [!abstract]- Full source (435 lines)
 > ```cpp
 > // Sign convention: NEGATIVE inside (union = min). Units: millimetres.
 > #include "fieldgeom/graph/feature.h"
@@ -352,13 +353,14 @@ Opening comment:
 >       continue;
 >     }
 >     // A direction must have a length: an axis, a normal, the three axes of a frame.
->     const auto length = [&](std::size_t at) {
->       return std::hypot(graph.value(d.args[at]), graph.value(d.args[at + 1]),
->                         graph.value(d.args[at + 2]));
+>     // The numbers are finite here, so it has one when a number of the three is not zero.
+>     const auto has_length = [&](std::size_t at) {
+>       return graph.value(d.args[at]) != 0.0 || graph.value(d.args[at + 1]) != 0.0 ||
+>              graph.value(d.args[at + 2]) != 0.0;
 >     };
 >     bool directed = true;
 >     for (std::size_t at = 3; at + 2 < d.args.size(); at += 3) {
->       directed = directed && length(at) > 0.0;
+>       directed = directed && has_length(at);
 >     }
 >     if (!directed) {
 >       out.push_back(
@@ -487,8 +489,8 @@ Opening comment:
 - [[reaches()]] - `contains` [EXTRACTED]
 - [[relation_name()]] - `contains` [EXTRACTED]
 - [[resolve()]] - `contains` [EXTRACTED]
-- [[set_10]] - `imports` [EXTRACTED]
+- [[set_12]] - `imports` [EXTRACTED]
 - [[utility]] - `imports` [EXTRACTED]
 - [[validate()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Fixture_Part_Writers
+#graphify/code #graphify/EXTRACTED #community/Community_225

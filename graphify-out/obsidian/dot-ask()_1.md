@@ -50,10 +50,10 @@ in [[boundary_test.cpp]] · [tests/boundary_test.cpp:71](vscode://file/C:/Users/
 <!-- context:end -->
 
 ## Connections
-- [[dot-view()_1]] - `calls` [INFERRED]
+- [[dot-view()_2]] - `calls` [INFERRED]
 - [[Quick]] - `method` [EXTRACTED]
 - [[Sample_14]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
-- [[string_45]] - `references` [EXTRACTED]
+- [[string_20]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_195

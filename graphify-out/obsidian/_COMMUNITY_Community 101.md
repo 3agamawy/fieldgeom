@@ -24,7 +24,7 @@ Where its members come from:
 - [[Intersection]] - code - include/fieldgeom/graph/graph.h
 - [[Kind_4]] - code - include/fieldgeom/graph/graph.h
 - [[Offset]] - code - include/fieldgeom/graph/graph.h
-- [[Plane]] - code - include/fieldgeom/graph/graph.h
+- [[Plane_2]] - code - include/fieldgeom/graph/graph.h
 - [[Profile2D]] - code - include/fieldgeom/graph/graph.h
 - [[Revolve]] - code - include/fieldgeom/graph/graph.h
 - [[Scale]] - code - include/fieldgeom/graph/graph.h
@@ -42,8 +42,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 35]]
-- 1 edge to [[_COMMUNITY_Community 344]]
+- 1 edge to [[_COMMUNITY_Community 278]]
+- 1 edge to [[_COMMUNITY_Community 185]]
 
 ## Top bridge nodes
 - [[Kind_4]] - degree 20, connects to 2 communities

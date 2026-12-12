@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 16
 ---
 
 # Community 359
 
-**Members:** 6 nodes
+**Members:** 16 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,22 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FREEFORM_GPU]] - document - docs/specs/FREEFORM_GPU.md
-- [[Freeform faces on the GPU]] - document - docs/specs/FREEFORM_GPU.md
-- [[Result, 2026-12-08]] - document - docs/specs/FREEFORM_GPU.md
-- [[Result, 2026-12-09 (viewer fixes, item 9)]] - document - docs/specs/FREEFORM_GPU.md
-- [[The search in the engine]] - document - docs/specs/FREEFORM_GPU.md
-- [[The trial]] - document - docs/specs/FREEFORM_GPU.md
+- [[dot-flagged()]] - code - include/fieldgeom/scan/compare.h
+- [[dot-share()_3]] - code - include/fieldgeom/scan/compare.h
+- [[Coverage]] - code - include/fieldgeom/scan/compare.h
+- [[FaceCover]] - code - include/fieldgeom/scan/compare.h
+- [[covered_3]] - code - include/fieldgeom/scan/compare.h
+- [[covered_4]] - code - include/fieldgeom/scan/compare.h
+- [[face_28]] - code - include/fieldgeom/scan/compare.h
+- [[faces_16]] - code - include/fieldgeom/scan/compare.h
+- [[flagged]] - code - include/fieldgeom/scan/compare.h
+- [[note_6]] - code - include/fieldgeom/scan/compare.h
+- [[points_22]] - code - include/fieldgeom/scan/compare.h
+- [[points_23]] - code - include/fieldgeom/scan/compare.h
+- [[reach_8]] - code - include/fieldgeom/scan/compare.h
+- [[string_100]] - code
+- [[uint64_t_43]] - code
+- [[vector_106]] - code
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,7 +39,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 84]]
+- 2 edges to [[_COMMUNITY_Community 185]]
+- 1 edge to [[_COMMUNITY_Community 395]]
+- 1 edge to [[_COMMUNITY_Community 57]]
 
 ## Top bridge nodes
-- [[FREEFORM_GPU]] - degree 2, connects to 1 community
+- [[FaceCover]] - degree 9, connects to 2 communities
+- [[Coverage]] - degree 11, connects to 1 community
+- [[uint64_t_43]] - degree 3, connects to 1 community

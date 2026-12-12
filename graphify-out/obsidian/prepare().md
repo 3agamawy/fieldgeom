@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/kernel.cpp"
+source_file: "src/view/spans.cpp"
 type: "code"
-community: "Community 30"
-location: "L381"
+community: "Community 249"
+location: "L229"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_30
+  - community/Community_249
 ---
 
 # prepare()
@@ -14,42 +14,35 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[kernel.cpp]] · [src/brep/kernel.cpp:381](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/kernel.cpp:381)
+in [[spans.cpp]] · [src/view/spans.cpp:229](vscode://file/C:/Users/3agamawy/fieldgeom/src/view/spans.cpp:229)
 
 ```cpp
-bool prepare(const Surface& s, SurfaceGeom& out) {
-  out.kind = s.kind;
-  out.frame = s.frame;
-  out.r = out.big = out.k = 0.0;
-  const auto positive = [](double v) { return v > 0.0 && std::isfinite(v); };
-  switch (s.kind) {
-    case SurfaceKind::Plane:
-      return true;
-    case SurfaceKind::Sphere:
-    case SurfaceKind::Cylinder:
-      out.r = s.params[0];
-      return positive(out.r);
-    case SurfaceKind::Cone:
-      out.r = s.params[0];
-      // The one place a tangent is taken: once, when the solid is prepared. From here on the
-      // cone is the surface whose radius at height v is r + k v.
-      out.k = std::tan(s.params[1]);
-      return out.r >= 0.0 && std::isfinite(out.r) && s.params[1] > 0.0 && positive(out.k);
-    case SurfaceKind::Torus:
-      out.big = s.params[0];
-      out.r = s.params[1];
-      return positive(out.r) && std::isfinite(out.big) && out.big > out.r;
-    default:
-      return false;
+Tape prepare(const compile::Program& program) {
+  Tape out;
+  out.tape = program.tape;
+  out.pieces.reserve(program.leaves.size());
+  for (const compile::Leaf& leaf : program.leaves) {
+    Piece p;
+    p.kind = leaf.kind;
+    p.params = leaf.params;
+    if (!leaf.place.identity) {
+      for (int i = 0; i < 3; ++i) {
+        for (int j = 0; j < 3; ++j) p.m[i][j] = leaf.place.to_local.m[i][j].mid();
+      }
+      p.c[0] = leaf.place.to_local.c.x.mid();
+      p.c[1] = leaf.place.to_local.c.y.mid();
+      p.c[2] = leaf.place.to_local.c.z.mid();
+    }
+    out.pieces.push_back(p);
   }
+  return out;
 }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Surface_18]] - `references` [EXTRACTED]
-- [[SurfaceGeom]] - `references` [EXTRACTED]
-- [[TEST()_25]] - `calls` [INFERRED]
-- [[kernel.cpp]] - `contains` [EXTRACTED]
+- [[Program]] - `references` [EXTRACTED]
+- [[Tape]] - `references` [EXTRACTED]
+- [[spans.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_30
+#graphify/code #graphify/EXTRACTED #community/Community_249

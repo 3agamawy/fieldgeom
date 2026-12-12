@@ -2,7 +2,7 @@
 source_file: "apps/web/src/data.ts"
 type: "code"
 community: "Community 248"
-location: "L25"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[data.ts]] · [apps/web/src/data.ts:25](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:25)
+in [[data.ts]] · [apps/web/src/data.ts:29](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/data.ts:29)
 
 ```text
 export interface Fingerprint { code: string; complete: boolean; missing: string; equation: string }

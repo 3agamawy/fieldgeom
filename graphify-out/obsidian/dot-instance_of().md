@@ -2,7 +2,7 @@
 source_file: "src/compile/compile.cpp"
 type: "code"
 community: "Community 27"
-location: "L270"
+location: "L276"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:270](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:270)
+in [[compile.cpp]] · [src/compile/compile.cpp:276](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:276)
 
 ```cpp
   // The same numbers as a search of the list from its start would give, without the search: an
@@ -32,10 +32,11 @@ in [[compile.cpp]] · [src/compile/compile.cpp:270](vscode://file/C:/Users/3agam
 
 ## Connections
 - [[dot-face_set()]] - `calls` [EXTRACTED]
+- [[dot-keep()_1]] - `calls` [EXTRACTED]
 - [[dot-primitive()]] - `calls` [EXTRACTED]
 - [[Lowering]] - `method` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[uint32_t_54]] - `references` [EXTRACTED]
-- [[vector_71]] - `references` [EXTRACTED]
+- [[uint32_t_60]] - `references` [EXTRACTED]
+- [[vector_84]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_27

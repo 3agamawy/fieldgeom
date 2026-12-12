@@ -1,12 +1,12 @@
 ---
 source_file: "src/api/formula_evaluator.h"
 type: "code"
-community: "Community 200"
+community: "Community 352"
 location: "L30"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/Community_200
+  - community/Community_352
 ---
 
 # .eval()
@@ -118,10 +118,10 @@ void FormulaEvaluator::eval(std::span<const Vec3> points, const eval::EvalOption
 - [[EvalOptions]] - `references` [EXTRACTED]
 - [[FormulaEvaluator]] - `method` [EXTRACTED]
 - [[GpuEvaluator]] - `references` [INFERRED]
-- [[Sample_15]] - `references` [EXTRACTED]
+- [[Sample_26]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[formula_evaluator.cpp]] - `contains` [EXTRACTED]
 - [[since()_1]] - `calls` [EXTRACTED]
-- [[span_8]] - `references` [EXTRACTED]
+- [[span_15]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/Community_200
+#graphify/code #graphify/INFERRED #community/Community_352

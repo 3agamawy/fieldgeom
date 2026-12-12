@@ -27,7 +27,7 @@ constexpr Bounds<double> ends(const Interval& a) { return {a.lo(), a.hi()}; }
 - [[Bounds]] - `references` [EXTRACTED]
 - [[Interval]] - `references` [EXTRACTED]
 - [[interval.h]] - `contains` [EXTRACTED]
-- [[operator-()]] - `calls` [EXTRACTED]
+- [[operator-()_1]] - `calls` [EXTRACTED]
 - [[sqrt()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_322

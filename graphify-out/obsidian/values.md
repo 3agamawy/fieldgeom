@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/api/simulate.h"
+source_file: "include/fieldgeom/step/part21.h"
 type: "code"
-community: "Community 194"
-location: "L43"
+community: "Community 239"
+location: "L96"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_194
+  - community/Community_239
 ---
 
 # values
@@ -14,14 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[apisimulate.h]] · [include/fieldgeom/api/simulate.h:43](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/simulate.h:43)
+in [[part21.h]] · [include/fieldgeom/step/part21.h:96](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/step/part21.h:96)
 
 ```cpp
-  std::vector<double> values;
+  std::vector<Value> values;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Simulation]] - `defines` [EXTRACTED]
+- [[ExchangeFile]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_194
+#graphify/code #graphify/EXTRACTED #community/Community_239

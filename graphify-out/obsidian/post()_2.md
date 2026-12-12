@@ -49,7 +49,7 @@ __device__ inline void post(const PoseScore& o, unsigned i, unsigned pose, unsig
 - [[Score]] - `references` [EXTRACTED]
 - [[add_pose()]] - `calls` [INFERRED]
 - [[brick_engine.cu]] - `contains` [EXTRACTED]
-- [[key()_1]] - `calls` [EXTRACTED]
+- [[key()_2]] - `calls` [EXTRACTED]
 - [[look_at_designs()]] - `calls` [EXTRACTED]
 - [[ordered()]] - `calls` [EXTRACTED]
 - [[score_poses()]] - `calls` [EXTRACTED]

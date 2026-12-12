@@ -2,7 +2,7 @@
 source_file: "apps/service/service.cpp"
 type: "code"
 community: "Community 171"
-location: "L167"
+location: "L204"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[service.cpp]] · [apps/service/service.cpp:167](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:167)
+in [[service.cpp]] · [apps/service/service.cpp:204](vscode://file/C:/Users/3agamawy/fieldgeom/apps/service/service.cpp:204)
 
 ```cpp
 // The samples of a cut or a map.
@@ -41,13 +41,13 @@ void add_samples(Pack& pack, std::span<const eval::Sample> samples, Model& model
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_18]] - `calls` [INFERRED]
+- [[dot-add()_19]] - `calls` [INFERRED]
 - [[Model_2]] - `references` [EXTRACTED]
 - [[Pack]] - `references` [EXTRACTED]
 - [[Sample_11]] - `references` [EXTRACTED]
 - [[map_pack()]] - `calls` [EXTRACTED]
 - [[service.cpp]] - `contains` [EXTRACTED]
 - [[slice_pack()]] - `calls` [EXTRACTED]
-- [[span_6]] - `references` [EXTRACTED]
+- [[span_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_171

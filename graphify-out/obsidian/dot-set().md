@@ -1,12 +1,12 @@
 ---
-source_file: "src/compile/formula_edges.cpp"
+source_file: "include/fieldgeom/api/document.h"
 type: "code"
-community: "Community 246"
-location: "L423"
+community: "Community 311"
+location: "L75"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/Community_246
+  - graphify/INFERRED
+  - community/Community_311
 ---
 
 # .set()
@@ -14,19 +14,17 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[formula_edges.cpp]] · [src/compile/formula_edges.cpp:423](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/formula_edges.cpp:423)
+`fg::api::Document::set` · in [[document.h]] · [include/fieldgeom/api/document.h:75](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/api/document.h:75)
 
 ```cpp
-  static void set(float* out, Vec3 v) {
-    out[0] = static_cast<float>(v.x);
-    out[1] = static_cast<float>(v.y);
-    out[2] = static_cast<float>(v.z);
-  }
+  // A design: other values for some of its parameters. False, with `why`: nothing changed.
+  bool set(std::span<const NewSize> sizes, std::string& why);
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Finder]] - `method` [EXTRACTED]
-- [[Vec3]] - `references` [EXTRACTED]
+- [[26. Warm re-evaluation in place_1]] - `references` [INFERRED]
+- [[26. Warm re-evaluation in place when a parameter changes]] - `references` [INFERRED]
+- [[Document]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_246
+#graphify/code #graphify/INFERRED #community/Community_311

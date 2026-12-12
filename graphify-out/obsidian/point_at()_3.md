@@ -64,6 +64,6 @@ Vec3 point_at(const BSplineCurve& c, double t) noexcept {
 - [[spline_polyline()]] - `calls` [EXTRACTED]
 - [[stretch()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
-- [[usable()]] - `calls` [EXTRACTED]
+- [[usable()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_55

@@ -22,6 +22,6 @@ in [[featurecheck.h]] · [include/fieldgeom/feature/check.h:83](vscode://file/C:
 <!-- context:end -->
 
 ## Connections
-- [[Coverage]] - `defines` [EXTRACTED]
+- [[Coverage_1]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_115

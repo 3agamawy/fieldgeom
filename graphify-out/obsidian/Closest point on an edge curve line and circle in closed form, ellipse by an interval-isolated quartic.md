@@ -15,13 +15,11 @@ tags:
 ## Context
 
 > [!quote] [[docsARCHITECTURE|docs/ARCHITECTURE.md]] › Architecture › 4. Imported B-rep: the face-set leaf › 4.2 Distance to one trimmed face
-> | Surface | Foot points for a general `p` | Special positions of `p` |
-> |---|---|---|
-> | Plane | 1 | none |
-> | Sphere | 2 (near side and far side) | at the centre: every point |
-> | Cylinder | 2 (near side and far side, at the height of `p`) | on the axis: a whole circle |
-> | Cone | up to 2 (one per straight line of the cone in the plane through `p` and the axis), and the apex | on the axis: whole circles |
-> | Torus (ring) | 4 (two on each circular cross-section in the plane through `p` and the axis) | on the axis: whole circles. On the centre line of the tube: a whole cross-section circle |
+> ```
+> distance(p, F) = the smaller of
+>     |p - q|  for each foot point q of S that lies inside F          (interior term)
+>     distance from p to each boundary edge of F                      (boundary term)
+> ```
 
 Open in VS Code: [docs/ARCHITECTURE.md:313](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:313)
 <!-- context:end -->

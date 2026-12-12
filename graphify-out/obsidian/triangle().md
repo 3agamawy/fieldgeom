@@ -27,7 +27,7 @@ void triangle(TriangleMesh& mesh, Corners& corners, const Vec3 (&p)[3]) {
 <!-- context:end -->
 
 ## Connections
-- [[Corners_1]] - `references` [EXTRACTED]
+- [[Corners_2]] - `references` [EXTRACTED]
 - [[TriangleMesh]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[read_binary()]] - `calls` [EXTRACTED]

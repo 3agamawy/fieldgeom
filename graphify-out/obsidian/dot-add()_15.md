@@ -1,12 +1,12 @@
 ---
-source_file: "src/brep/patch_trim.cpp"
+source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 155"
-location: "L353"
+community: "Community 153"
+location: "L768"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_155
+  - community/Community_153
 ---
 
 # .add()
@@ -14,35 +14,22 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::brep::PatchTracer::add` · in [[patch_trim.cpp]] · [src/brep/patch_trim.cpp:353](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch_trim.cpp:353)
+`fg::brep::PatchSolver::add` · in [[patch.cpp]] · [src/brep/patch.cpp:768](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:768)
 
 ```cpp
-  // Turns the samples of a piece into straight sides, as few as stay within kStray of them.
-  void add(std::vector<Sample>& piece) {
-    if (sense_ < 0.0) {
-      std::reverse(piece.begin(), piece.end());
-      for (std::size_t k = 0; k + 1 < piece.size(); ++k) {
-        piece[k].off = piece[k + 1].off;
-      }
-    }
-    to_its_side(piece);
-    const auto first = static_cast<std::uint32_t>(f_.sides_.size());
-    simplify(piece, 0, piece.size() - 1);
-    const auto last = static_cast<std::uint32_t>(f_.sides_.size());
-    for (std::uint32_t i = first; i + 1 < last; ++i) {
-      f_.sides_[i].after = i + 1;
-      f_.sides_[i + 1].before = i;
+  void add(const Found& f) {
+    if (!(f.lo > best_)) {
+      found().push_back(f);
     }
   }
 ```
 <!-- context:end -->
 
 ## Connections
-- [[dot-run()_15]] - `calls` [EXTRACTED]
-- [[dot-simplify()]] - `calls` [EXTRACTED]
-- [[dot-to_its_side()]] - `calls` [EXTRACTED]
-- [[PatchTracer]] - `method` [EXTRACTED]
-- [[Sample_2]] - `references` [EXTRACTED]
-- [[vector_30]] - `references` [EXTRACTED]
+- [[dot-found()]] - `calls` [INFERRED]
+- [[dot-leaf()_4]] - `calls` [EXTRACTED]
+- [[dot-settle()_1]] - `calls` [EXTRACTED]
+- [[Found]] - `references` [EXTRACTED]
+- [[PatchSolver]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_155
+#graphify/code #graphify/EXTRACTED #community/Community_153

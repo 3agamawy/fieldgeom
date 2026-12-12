@@ -28,12 +28,12 @@ struct Shape {
 
 ## Connections
 - [[As built in step 2b the canonical JSON document is the shape file; diff and the store for imported data are not built yet]] - `implements` [INFERRED]
-- [[Features_5]] - `references` [EXTRACTED]
+- [[Features_6]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
 - [[Part 2b, fields without STEP a shape file that fg probe and fg view accept; it is the graph's own canonical JSON]] - `implements` [INFERRED]
-- [[features_6]] - `defines` [EXTRACTED]
-- [[graph_4]] - `defines` [EXTRACTED]
+- [[features_7]] - `defines` [EXTRACTED]
+- [[graph_3]] - `defines` [EXTRACTED]
 - [[root_8]] - `defines` [EXTRACTED]
 - [[shape.h]] - `contains` [EXTRACTED]
 

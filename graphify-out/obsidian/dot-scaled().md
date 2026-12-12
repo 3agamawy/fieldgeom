@@ -18,7 +18,7 @@ tags:
 
 ```cpp
   double scaled(const double* a, const double* b) const {
-    return std::hypot(f_.scale_[0] * (a[0] - b[0]), f_.scale_[1] * (a[1] - b[1]));
+    return hypot2(f_.scale_[0] * (a[0] - b[0]), f_.scale_[1] * (a[1] - b[1]));
   }
 ```
 <!-- context:end -->
@@ -28,5 +28,6 @@ tags:
 - [[dot-settle()_2]] - `calls` [EXTRACTED]
 - [[dot-simplify()]] - `calls` [EXTRACTED]
 - [[PatchTracer]] - `method` [EXTRACTED]
+- [[hypot2()]] - `calls` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_155

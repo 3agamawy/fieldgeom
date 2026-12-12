@@ -24,8 +24,8 @@ in [[far_from_origin_test.cpp]] · [tests/far_from_origin_test.cpp:135](vscode:/
 <!-- context:end -->
 
 ## Connections
-- [[Found_2]] - `defines` [EXTRACTED]
-- [[TEST()_38]] - `calls` [EXTRACTED]
+- [[Found_3]] - `defines` [EXTRACTED]
+- [[TEST()_45]] - `calls` [EXTRACTED]
 - [[compare()_3]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_67

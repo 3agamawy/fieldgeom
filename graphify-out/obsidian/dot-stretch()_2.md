@@ -41,7 +41,7 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[dot-add()_17]] - `calls` [EXTRACTED]
+- [[dot-add()_18]] - `calls` [EXTRACTED]
 - [[dot-check()]] - `calls` [EXTRACTED]
 - [[dot-empty()_1]] - `calls` [EXTRACTED]
 - [[dot-fail()_6]] - `calls` [EXTRACTED]
@@ -50,6 +50,6 @@ tags:
 - [[dot-stretch()_1]] - `calls` [INFERRED]
 - [[OnCard]] - `method` [EXTRACTED]
 - [[Range_1]] - `references` [EXTRACTED]
-- [[size_t_57]] - `references` [EXTRACTED]
+- [[size_t_65]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_89

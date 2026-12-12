@@ -25,10 +25,10 @@ tags:
 <!-- context:end -->
 
 ## Connections
-- [[Coverage]] - `contains` [EXTRACTED]
+- [[Coverage_1]] - `contains` [EXTRACTED]
 - [[FaceOrigin]] - `references` [EXTRACTED]
 - [[Owner]] - `references` [EXTRACTED]
-- [[face_31]] - `defines` [EXTRACTED]
-- [[owner_2]] - `defines` [EXTRACTED]
+- [[face_37]] - `defines` [EXTRACTED]
+- [[owner_3]] - `defines` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_45

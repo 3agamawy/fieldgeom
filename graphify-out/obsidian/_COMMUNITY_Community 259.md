@@ -18,18 +18,18 @@ Where its members come from:
 - [[err_2]] - code - include/fieldgeom/brep/brick_parts.h
 - [[fat]] - code - include/fieldgeom/brep/brick_parts.h
 - [[flags]] - code - include/fieldgeom/brep/brick_parts.h
-- [[hi_12]] - code - include/fieldgeom/brep/brick_parts.h
-- [[kind_16]] - code - include/fieldgeom/brep/brick_parts.h
+- [[hi_15]] - code - include/fieldgeom/brep/brick_parts.h
+- [[kind_22]] - code - include/fieldgeom/brep/brick_parts.h
 - [[len]] - code - include/fieldgeom/brep/brick_parts.h
-- [[lo_13]] - code - include/fieldgeom/brep/brick_parts.h
+- [[lo_16]] - code - include/fieldgeom/brep/brick_parts.h
 - [[n0]] - code - include/fieldgeom/brep/brick_parts.h
 - [[n1]] - code - include/fieldgeom/brep/brick_parts.h
-- [[o_2]] - code - include/fieldgeom/brep/brick_parts.h
-- [[off_5]] - code - include/fieldgeom/brep/brick_parts.h
-- [[radius_3]] - code - include/fieldgeom/brep/brick_parts.h
+- [[o_1]] - code - include/fieldgeom/brep/brick_parts.h
+- [[off_3]] - code - include/fieldgeom/brep/brick_parts.h
+- [[radius_4]] - code - include/fieldgeom/brep/brick_parts.h
 - [[v0_4]] - code - include/fieldgeom/brep/brick_parts.h
 - [[v1_4]] - code - include/fieldgeom/brep/brick_parts.h
-- [[z_9]] - code - include/fieldgeom/brep/brick_parts.h
+- [[z_10]] - code - include/fieldgeom/brep/brick_parts.h
 
 ## Live Query (requires Dataview plugin)
 

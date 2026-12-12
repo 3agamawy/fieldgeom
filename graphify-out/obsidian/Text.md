@@ -2,7 +2,7 @@
 source_file: "python/native.cpp"
 type: "code"
 community: "Community 85"
-location: "L35"
+location: "L36"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[native.cpp]] · [python/native.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/python/native.cpp:35)
+in [[native.cpp]] · [python/native.cpp:36](vscode://file/C:/Users/3agamawy/fieldgeom/python/native.cpp:36)
 
 ```cpp
 struct Text {
@@ -32,7 +32,7 @@ struct Text {
 
 ## Connections
 - [[dot-say()]] - `method` [EXTRACTED]
-- [[at_30]] - `defines` [EXTRACTED]
+- [[at_35]] - `defines` [EXTRACTED]
 - [[ended_well()]] - `references` [EXTRACTED]
 - [[guarded()]] - `references` [EXTRACTED]
 - [[native.cpp]] - `contains` [EXTRACTED]

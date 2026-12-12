@@ -1,11 +1,11 @@
 ---
 type: community
-members: 11
+members: 22
 ---
 
 # Community 307
 
-**Members:** 11 nodes
+**Members:** 22 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,17 +14,28 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Built]] - code - tests/seam_free_test.cpp
-- [[Edge_17]] - code
-- [[FaceSet_16]] - code
-- [[Model_26]] - code
-- [[built()]] - code - tests/seam_free_test.cpp
-- [[line_of()]] - code - tests/seam_free_test.cpp
-- [[model_25]] - code - tests/seam_free_test.cpp
-- [[refit()]] - code - tests/seam_free_test.cpp
-- [[set_6]] - code - tests/seam_free_test.cpp
-- [[uint32_t_60]] - code
-- [[uint64_t_30]] - code
+- [[dot-__init__()_6]] - code - tools/gen_step_fixtures.py
+- [[dot-__init__()_7]] - code - tools/gen_step_fixtures.py
+- [[dot-close()_3]] - code - tools/gen_step_fixtures.py
+- [[dot-expected_part()]] - code - tools/gen_step_fixtures.py
+- [[A box and a copy of it moved by `by`, in one shell. The shell is closed and…]] - rationale - tools/gen_step_fixtures.py
+- [[A product with a shape its representation and what is placed in it.]] - rationale - tools/gen_step_fixtures.py
+- [[Shape_3]] - code - tools/gen_step_fixtures.py
+- [[Units_1]] - code - tools/gen_step_fixtures.py
+- [[bspline_curve()]] - code - tools/gen_step_fixtures.py
+- [[drop_context()]] - code - tools/gen_step_fixtures.py
+- [[end_patch()]] - code - tools/gen_step_fixtures.py
+- [[no_part()]] - code - tools/gen_step_fixtures.py
+- [[overlapping_boxes_solid()]] - code - tools/gen_step_fixtures.py
+- [[revolution()]] - code - tools/gen_step_fixtures.py
+- [[saved_views()]] - code - tools/gen_step_fixtures.py
+- [[single()]] - code - tools/gen_step_fixtures.py
+- [[single_unbalanced()]] - code - tools/gen_step_fixtures.py
+- [[truncate()]] - code - tools/gen_step_fixtures.py
+- [[unbalance()]] - code - tools/gen_step_fixtures.py
+- [[unbalanced_diags()]] - code - tools/gen_step_fixtures.py
+- [[unknown()]] - code - tools/gen_step_fixtures.py
+- [[write_parts()]] - code - tools/gen_step_fixtures.py
 
 ## Live Query (requires Dataview plugin)
 
@@ -34,15 +45,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 294]]
-- 2 edges to [[_COMMUNITY_Community 301]]
-- 2 edges to [[_COMMUNITY_Community 279]]
-- 2 edges to [[_COMMUNITY_Community 293]]
-- 1 edge to [[_COMMUNITY_Community 374]]
+- 16 edges to [[_COMMUNITY_Community 23]]
+- 13 edges to [[_COMMUNITY_Community 90]]
+- 8 edges to [[_COMMUNITY_Community 317]]
+- 6 edges to [[_COMMUNITY_Community 199]]
+- 5 edges to [[_COMMUNITY_Community 81]]
+- 1 edge to [[_COMMUNITY_Community 47]]
 
 ## Top bridge nodes
-- [[Built]] - degree 8, connects to 3 communities
-- [[Model_26]] - degree 6, connects to 2 communities
-- [[line_of()]] - degree 5, connects to 2 communities
-- [[built()]] - degree 4, connects to 2 communities
-- [[refit()]] - degree 4, connects to 2 communities
+- [[write_parts()]] - degree 48, connects to 5 communities
+- [[single()]] - degree 7, connects to 3 communities
+- [[overlapping_boxes_solid()]] - degree 5, connects to 3 communities
+- [[single_unbalanced()]] - degree 8, connects to 2 communities
+- [[Shape_3]] - degree 8, connects to 1 community

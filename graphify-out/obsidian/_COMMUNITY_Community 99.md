@@ -1,11 +1,11 @@
 ---
 type: community
-members: 16
+members: 40
 ---
 
 # Community 99
 
-**Members:** 16 nodes
+**Members:** 40 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,22 +14,46 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[FaceFrom]] - code - include/fieldgeom/compile/program.h
-- [[Leaf]] - code - include/fieldgeom/compile/program.h
-- [[bounds_3]] - code - include/fieldgeom/compile/program.h
-- [[face_39]] - code - include/fieldgeom/compile/program.h
-- [[from_6]] - code - include/fieldgeom/compile/program.h
-- [[instance_3]] - code - include/fieldgeom/compile/program.h
-- [[instance_4]] - code - include/fieldgeom/compile/program.h
-- [[kind_35]] - code - include/fieldgeom/compile/program.h
-- [[named()]] - code - include/fieldgeom/compile/program.h
-- [[params_4]] - code - include/fieldgeom/compile/program.h
-- [[patch_of()]] - code - include/fieldgeom/compile/program.h
-- [[place_11]] - code - include/fieldgeom/compile/program.h
-- [[resource]] - code - include/fieldgeom/compile/program.h
-- [[source_12]] - code - include/fieldgeom/compile/program.h
-- [[source_13]] - code - include/fieldgeom/compile/program.h
-- [[uint32_t_89]] - code
+- [[dot-Chosen()]] - code - src/api/engine.cpp
+- [[dot-report()_3]] - code - src/api/engine.cpp
+- [[Chosen]] - code - src/api/engine.cpp
+- [[DirectJobImpl]] - code - src/api/engine.cpp
+- [[DirectJobgpu()]] - code - src/api/engine.cpp
+- [[EvalJobImpl]] - code - src/api/engine.cpp
+- [[GpuKeeper_2]] - code
+- [[GpuUse_7]] - code
+- [[ImporterRegistrylist()]] - code - src/api/engine.cpp
+- [[ScanJobImpl]] - code - src/api/engine.cpp
+- [[ScanJobgpu()]] - code - src/api/engine.cpp
+- [[WitnessJobgpu()]] - code - src/api/engine.cpp
+- [[before_5]] - code - src/api/engine.cpp
+- [[card_4]] - code - src/api/engine.cpp
+- [[evaluator_7]] - code - src/api/engine.cpp
+- [[keeper_2]] - code - src/api/engine.cpp
+- [[keeper_3]] - code - src/api/engine.cpp
+- [[keeper_4]] - code - src/api/engine.cpp
+- [[occupancy_3]] - code - src/api/engine.cpp
+- [[options_6]] - code - src/api/engine.cpp
+- [[points_37]] - code - src/api/engine.cpp
+- [[points_38]] - code - src/api/engine.cpp
+- [[request_4]] - code - src/api/engine.cpp
+- [[request_5]] - code - src/api/engine.cpp
+- [[result_9]] - code - src/api/engine.cpp
+- [[samples_7]] - code - src/api/engine.cpp
+- [[samples_8]] - code - src/api/engine.cpp
+- [[scene_43]] - code - src/api/engine.cpp
+- [[scene_44]] - code - src/api/engine.cpp
+- [[scene_45]] - code - src/api/engine.cpp
+- [[seconds_cells]] - code - src/api/engine.cpp
+- [[seconds_rays]] - code - src/api/engine.cpp
+- [[threads_10]] - code - src/api/engine.cpp
+- [[threads_11]] - code - src/api/engine.cpp
+- [[threads_12]] - code - src/api/engine.cpp
+- [[use_7]] - code - src/api/engine.cpp
+- [[use_8]] - code - src/api/engine.cpp
+- [[use_9]] - code - src/api/engine.cpp
+- [[vector_154]] - code
+- [[view_19]] - code - src/api/engine.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -39,22 +63,27 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_Community 294]]
-- 3 edges to [[_COMMUNITY_Community 90]]
-- 2 edges to [[_COMMUNITY_Community 35]]
-- 2 edges to [[_COMMUNITY_Community 143]]
-- 1 edge to [[_COMMUNITY_Community 247]]
-- 1 edge to [[_COMMUNITY_Community 27]]
-- 1 edge to [[_COMMUNITY_Community 57]]
-- 1 edge to [[_COMMUNITY_Community 172]]
-- 1 edge to [[_COMMUNITY_Community 22]]
-- 1 edge to [[_COMMUNITY_Community 246]]
-- 1 edge to [[_COMMUNITY_Community 336]]
-- 1 edge to [[_COMMUNITY_Community 20]]
+- 20 edges to [[_COMMUNITY_Community 88]]
+- 4 edges to [[_COMMUNITY_Community 138]]
+- 4 edges to [[_COMMUNITY_Community 54]]
+- 3 edges to [[_COMMUNITY_Community 295]]
+- 3 edges to [[_COMMUNITY_Community 221]]
+- 3 edges to [[_COMMUNITY_Community 250]]
+- 3 edges to [[_COMMUNITY_Community 403]]
+- 2 edges to [[_COMMUNITY_Community 200]]
+- 1 edge to [[_COMMUNITY_Community 386]]
+- 1 edge to [[_COMMUNITY_Community 324]]
+- 1 edge to [[_COMMUNITY_Community 119]]
+- 1 edge to [[_COMMUNITY_Community 135]]
+- 1 edge to [[_COMMUNITY_Community 212]]
+- 1 edge to [[_COMMUNITY_Community 28]]
+- 1 edge to [[_COMMUNITY_Community 211]]
+- 1 edge to [[_COMMUNITY_Community 384]]
+- 1 edge to [[_COMMUNITY_Community 167]]
 
 ## Top bridge nodes
-- [[Leaf]] - degree 21, connects to 7 communities
-- [[FaceFrom]] - degree 9, connects to 3 communities
-- [[patch_of()]] - degree 7, connects to 3 communities
-- [[uint32_t_89]] - degree 6, connects to 2 communities
-- [[named()]] - degree 5, connects to 1 community
+- [[ScanJobImpl]] - degree 20, connects to 6 communities
+- [[DirectJobImpl]] - degree 19, connects to 6 communities
+- [[EvalJobImpl]] - degree 18, connects to 6 communities
+- [[GpuUse_7]] - degree 13, connects to 4 communities
+- [[Chosen]] - degree 10, connects to 3 communities

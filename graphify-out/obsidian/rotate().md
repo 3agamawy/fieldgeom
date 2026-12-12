@@ -1,12 +1,12 @@
 ---
 source_file: "include/fieldgeom/core/vec.h"
 type: "code"
-community: "Community 178"
-location: "L53"
+community: "Community 28"
+location: "L61"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_178
+  - community/Community_28
 ---
 
 # rotate()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[vec.h]] · [include/fieldgeom/core/vec.h:53](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:53)
+in [[vec.h]] · [include/fieldgeom/core/vec.h:61](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/core/vec.h:61)
 
 ```cpp
 // Rotates a direction, without the translation.
@@ -32,4 +32,4 @@ constexpr Vec3 rotate(const Frame3& f, Vec3 v) { return v.x * f.x + v.y * f.y + 
 - [[surface_cloud()]] - `calls` [INFERRED]
 - [[vec.h]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_178
+#graphify/code #graphify/EXTRACTED #community/Community_28

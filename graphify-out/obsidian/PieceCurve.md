@@ -28,7 +28,7 @@ struct PieceCurve {
 <!-- context:end -->
 
 ## Connections
-- [[dot-Undo()_1]] - `references` [EXTRACTED]
+- [[dot-Undo()_2]] - `references` [EXTRACTED]
 - [[Box3]] - `references` [EXTRACTED]
 - [[FaceSetData]] - `references` [EXTRACTED]
 - [[IVec3]] - `references` [EXTRACTED]
@@ -45,18 +45,18 @@ struct PieceCurve {
 - [[append()]] - `references` [EXTRACTED]
 - [[bezier.h]] - `contains` [EXTRACTED]
 - [[box_20]] - `defines` [EXTRACTED]
-- [[crossings()_1]] - `references` [EXTRACTED]
+- [[crossings()_2]] - `references` [EXTRACTED]
 - [[edge_box()]] - `references` [EXTRACTED]
-- [[end_of()_1]] - `references` [EXTRACTED]
+- [[end_of()_2]] - `references` [EXTRACTED]
 - [[nearest_on()_2]] - `references` [EXTRACTED]
-- [[pieces_7]] - `defines` [EXTRACTED]
+- [[pieces_12]] - `defines` [EXTRACTED]
 - [[pieces_of()]] - `references` [EXTRACTED]
 - [[point_at()_4]] - `references` [EXTRACTED]
 - [[short_arc()]] - `references` [EXTRACTED]
 - [[start_of()_1]] - `references` [EXTRACTED]
 - [[travel_at()]] - `references` [EXTRACTED]
-- [[vector_109]] - `references` [EXTRACTED]
-- [[w_3]] - `defines` [EXTRACTED]
+- [[vector_138]] - `references` [EXTRACTED]
+- [[w_4]] - `defines` [EXTRACTED]
 - [[way_at()]] - `references` [EXTRACTED]
 - [[xyz]] - `defines` [EXTRACTED]
 

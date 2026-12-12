@@ -1,12 +1,12 @@
 ---
 source_file: "src/compile/compile.cpp"
 type: "code"
-community: "Community 35"
-location: "L430"
+community: "Community 51"
+location: "L436"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_35
+  - community/Community_51
 ---
 
 # check_identity()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[compile.cpp]] · [src/compile/compile.cpp:430](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:430)
+in [[compile.cpp]] · [src/compile/compile.cpp:436](vscode://file/C:/Users/3agamawy/fieldgeom/src/compile/compile.cpp:436)
 
 ```cpp
 // Every surface must have a name that fits the provenance record (fieldgeom/core/patch_id.h). A
@@ -70,6 +70,6 @@ void check_identity(const Graph& g, const Program& program, std::vector<Diagnost
 - [[Program]] - `references` [EXTRACTED]
 - [[compile()]] - `calls` [EXTRACTED]
 - [[compile.cpp]] - `contains` [EXTRACTED]
-- [[vector_71]] - `references` [EXTRACTED]
+- [[vector_84]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_35
+#graphify/code #graphify/EXTRACTED #community/Community_51

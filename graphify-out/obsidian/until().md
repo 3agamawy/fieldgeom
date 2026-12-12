@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/test/browser.mjs"
 type: "code"
-community: "Community 112"
-location: "L68"
+community: "Community 444"
+location: "L71"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_112
+  - community/Community_444
 ---
 
 # until()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[browser.mjs]] · [apps/web/test/browser.mjs:68](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs:68)
+in [[browser.mjs]] · [apps/web/test/browser.mjs:71](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/test/browser.mjs:71)
 
 ```text
 const until = async (code, what = code, seconds = 60) => {
@@ -31,8 +31,8 @@ const until = async (code, what = code, seconds = 60) => {
 ## Connections
 - [[browser.mjs]] - `contains` [EXTRACTED]
 - [[cutDone()]] - `calls` [EXTRACTED]
-- [[pause()]] - `calls` [EXTRACTED]
+- [[pause()_1]] - `calls` [EXTRACTED]
 - [[picture()]] - `calls` [EXTRACTED]
 - [[run()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_112
+#graphify/code #graphify/EXTRACTED #community/Community_444

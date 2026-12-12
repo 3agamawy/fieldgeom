@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 88"
-location: "L539"
+location: "L805"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::Engine::evaluate` · in [[engine.cpp]] · [src/api/engine.cpp:539](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:539)
+`fg::api::Engine::evaluate` · in [[engine.cpp]] · [src/api/engine.cpp:805](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:805)
 
 ```cpp
 std::unique_ptr<EvalJob> Engine::evaluate(std::shared_ptr<const Scene> scene,
@@ -37,11 +37,11 @@ std::unique_ptr<EvalJob> Engine::evaluate(std::shared_ptr<const Scene> scene,
 - [[Engine_1]] - `method` [EXTRACTED]
 - [[EvalJob]] - `references` [EXTRACTED]
 - [[EvalOptions]] - `references` [EXTRACTED]
-- [[Scene_28]] - `references` [EXTRACTED]
+- [[Scene_40]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_37]] - `references` [EXTRACTED]
-- [[unique_ptr_19]] - `references` [EXTRACTED]
-- [[vector_123]] - `references` [EXTRACTED]
+- [[shared_ptr_52]] - `references` [EXTRACTED]
+- [[unique_ptr_24]] - `references` [EXTRACTED]
+- [[vector_154]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_88

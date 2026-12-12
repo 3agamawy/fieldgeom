@@ -31,12 +31,12 @@ struct Owner {
 - [[Face_2]] - `references` [EXTRACTED]
 - [[FeatureId]] - `references` [EXTRACTED]
 - [[Named]] - `references` [EXTRACTED]
-- [[feature_6]] - `defines` [EXTRACTED]
+- [[feature_8]] - `defines` [EXTRACTED]
 - [[feature.h]] - `contains` [EXTRACTED]
 - [[number_3]] - `defines` [EXTRACTED]
 - [[owner_of()]] - `references` [EXTRACTED]
 - [[role_8]] - `defines` [EXTRACTED]
-- [[string_95]] - `references` [EXTRACTED]
-- [[uint32_t_69]] - `references` [EXTRACTED]
+- [[string_115]] - `references` [EXTRACTED]
+- [[uint32_t_92]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_45

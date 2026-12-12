@@ -2,7 +2,7 @@
 source_file: "apps/web/src/workspace.tsx"
 type: "code"
 community: "Community 252"
-location: "L352"
+location: "L504"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[workspace.tsx]] · [apps/web/src/workspace.tsx:352](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:352)
+in [[workspace.tsx]] · [apps/web/src/workspace.tsx:504](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/workspace.tsx:504)
 
 ```text
   const click = async (ray: { origin: Vec; direction: Vec }, onMap: Vec | null, seen: Seen | null | undefined) => {
@@ -41,10 +41,7 @@ in [[workspace.tsx]] · [apps/web/src/workspace.tsx:352](vscode://file/C:/Users/
         say({ sample: s, what: 'On the surface', certain: true, within: s.value !== null && s.error_bound !== null ? Math.abs(s.value) + s.error_bound : undefined });
         // The numbers of the face, of a file or of a shape of a design. A face that has none
         // (of a shape that is not a basic one) leaves the panel as it is.
-        if (p?.part_index !== undefined || p?.node !== undefined) {
-          const numbers = await api.face(model, seen.patch).catch(() => undefined);
-          if (numbers) setSpot((now) => (now?.sample === s ? { ...now, numbers } : now));
-        }
+        more(s, seen.patch, p?.part_index !== undefined || p?.node !== undefined);
         return;
       }
       const p: Pick = await api.pick(model, cut ? { ...ray, keep: cut } : ray);
@@ -60,10 +57,7 @@ in [[workspace.tsx]] · [apps/web/src/workspace.tsx:352](vscode://file/C:/Users/
       setChosen({ part: s.part_index, face: s.face?.index, patch: p.patch });
       say({ sample: s, what: p.cut ? 'On the cut, inside the material' : 'On the surface', certain: p.certain, within: p.within });
       // The numbers of the face, when they come, while this spot is still shown.
-      if (!p.cut && (s.face || s.node) && p.patch) {
-        const numbers = await api.face(model, p.patch).catch(() => undefined);
-        if (numbers) setSpot((now) => (now?.sample === s ? { ...now, numbers } : now));
-      }
+      if (!p.cut) more(s, p.patch, Boolean(s.face || s.node));
     } catch (e) {
       wrong(e);
     } finally {
@@ -76,6 +70,7 @@ in [[workspace.tsx]] · [apps/web/src/workspace.tsx:352](vscode://file/C:/Users/
 ## Connections
 - [[Workspace()]] - `contains` [EXTRACTED]
 - [[learn()]] - `calls` [EXTRACTED]
+- [[more()]] - `calls` [EXTRACTED]
 - [[say()]] - `calls` [EXTRACTED]
 - [[wrong()]] - `calls` [EXTRACTED]
 

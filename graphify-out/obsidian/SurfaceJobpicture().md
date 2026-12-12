@@ -2,7 +2,7 @@
 source_file: "src/api/engine.cpp"
 type: "code"
 community: "Community 88"
-location: "L404"
+location: "L405"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-`fg::api::SurfaceJob::picture` · in [[engine.cpp]] · [src/api/engine.cpp:404](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:404)
+`fg::api::SurfaceJob::picture` · in [[engine.cpp]] · [src/api/engine.cpp:405](vscode://file/C:/Users/3agamawy/fieldgeom/src/api/engine.cpp:405)
 
 ```cpp
 std::shared_ptr<const mesh::Surface> SurfaceJob::picture(std::uint64_t* number) const {
@@ -27,10 +27,10 @@ std::shared_ptr<const mesh::Surface> SurfaceJob::picture(std::uint64_t* number) 
 <!-- context:end -->
 
 ## Connections
-- [[Surface_27]] - `references` [EXTRACTED]
+- [[Surface_30]] - `references` [EXTRACTED]
 - [[SurfaceJob]] - `method` [EXTRACTED]
 - [[engine.cpp]] - `contains` [EXTRACTED]
-- [[shared_ptr_37]] - `references` [EXTRACTED]
-- [[uint64_t_43]] - `references` [EXTRACTED]
+- [[shared_ptr_52]] - `references` [EXTRACTED]
+- [[uint64_t_35]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_88

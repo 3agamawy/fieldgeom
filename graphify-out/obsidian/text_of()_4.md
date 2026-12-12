@@ -1,12 +1,12 @@
 ---
-source_file: "apps/fg/features.cpp"
+source_file: "apps/fg/checks.cpp"
 type: "code"
-community: "Community 53"
-location: "L22"
+community: "Community 405"
+location: "L45"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_53
+  - community/Community_405
 ---
 
 # text_of()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[features.cpp]] · [apps/fg/features.cpp:22](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/features.cpp:22)
+in [[fgchecks.cpp]] · [apps/fg/checks.cpp:45](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/checks.cpp:45)
 
 ```cpp
 std::string text_of(double v) {
@@ -26,8 +26,10 @@ std::string text_of(double v) {
 <!-- context:end -->
 
 ## Connections
-- [[features.cpp]] - `contains` [EXTRACTED]
-- [[string_99]] - `references` [EXTRACTED]
+- [[fgchecks.cpp]] - `contains` [EXTRACTED]
+- [[mesh()]] - `calls` [EXTRACTED]
+- [[point_text()]] - `calls` [EXTRACTED]
+- [[string_107]] - `references` [EXTRACTED]
 - [[write_text()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_53
+#graphify/code #graphify/EXTRACTED #community/Community_405

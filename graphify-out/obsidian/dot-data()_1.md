@@ -5,7 +5,7 @@ community: "Community 96"
 location: "L147"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
+  - graphify/INFERRED
   - community/Community_96
 ---
 
@@ -26,5 +26,6 @@ tags:
 - [[FaceSet_1]] - `method` [EXTRACTED]
 - [[brick_tables()]] - `calls` [INFERRED]
 - [[run()_8]] - `calls` [INFERRED]
+- [[surface_of()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_96
+#graphify/code #graphify/INFERRED #community/Community_96

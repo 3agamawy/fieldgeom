@@ -5,7 +5,7 @@ community: "Community 6"
 location: "L556"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/Community_6
 ---
 
@@ -97,7 +97,6 @@ const char* add_ellipse(const Stretch& st, PieceCurve& out) {
 
 ## Connections
 - [[dot-lo()]] - `calls` [INFERRED]
-- [[dot-undo()]] - `calls` [INFERRED]
 - [[PieceCurve]] - `references` [EXTRACTED]
 - [[Stretch]] - `references` [EXTRACTED]
 - [[add_conic()]] - `calls` [EXTRACTED]
@@ -105,6 +104,5 @@ const char* add_ellipse(const Stretch& st, PieceCurve& out) {
 - [[bezier.cpp]] - `contains` [EXTRACTED]
 - [[chain_of()]] - `calls` [INFERRED]
 - [[sqr()]] - `calls` [INFERRED]
-- [[sqrt()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/Community_6
+#graphify/code #graphify/EXTRACTED #community/Community_6

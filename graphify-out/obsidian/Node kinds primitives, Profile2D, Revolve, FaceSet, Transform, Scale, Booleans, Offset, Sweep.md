@@ -1,12 +1,12 @@
 ---
 source_file: "docs/ARCHITECTURE.md"
 type: "concept"
-community: "Community 168"
+community: "Community 5"
 location: "L129"
 tags:
   - graphify/concept
   - graphify/INFERRED
-  - community/Community_168
+  - community/Community_5
 ---
 
 # Node kinds: primitives, Profile2D, Revolve, FaceSet, Transform, Scale, Booleans, Offset, Sweep
@@ -29,6 +29,10 @@ tags:
 >   An answer holds a distance, its bound, a direction, a status and a provenance record, and the
 >   record is never read back by an evaluator: two designs that differ only in their ids give the
 >   same numbers bit for bit (`tests/field_apart_test.cpp`).
+> - Nothing of second order runs through the tree on the GPU (step #10). A curvature is asked of
+>   the one face that wins at a point, on the processor. The build check refuses a Hessian, a
+>   second derivative or a curvature in the GPU's code, and a curvature header outside `query`,
+>   `mesh`, `dfm` and `api` (`tools/check_layering.cmake`).
 
 Open in VS Code: [docs/ARCHITECTURE.md:129](vscode://file/C:/Users/3agamawy/fieldgeom/docs/ARCHITECTURE.md:129)
 <!-- context:end -->
@@ -38,4 +42,4 @@ Open in VS Code: [docs/ARCHITECTURE.md:129](vscode://file/C:/Users/3agamawy/fiel
 - [[Field graph nodes primitives, transforms, Booleans, offsets, revolved profile, imported B-rep face sets]] - `references` [INFERRED]
 - [[In a field a Boolean is one more max() and an edit changes one number; there is no topology to rebuild]] - `conceptually_related_to` [INFERRED]
 
-#graphify/concept #graphify/INFERRED #community/Community_168
+#graphify/concept #graphify/INFERRED #community/Community_5

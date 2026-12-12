@@ -1,12 +1,12 @@
 ---
-source_file: "tests/seam_free_test.cpp"
+source_file: "tests/shape_fingerprint_test.cpp"
 type: "code"
-community: "Community 293"
-location: "L90"
+community: "Community 254"
+location: "L91"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_293
+  - community/Community_254
 ---
 
 # placed()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[seam_free_test.cpp]] · [tests/seam_free_test.cpp:90](vscode://file/C:/Users/3agamawy/fieldgeom/tests/seam_free_test.cpp:90)
+in [[shape_fingerprint_test.cpp]] · [tests/shape_fingerprint_test.cpp:91](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_fingerprint_test.cpp:91)
 
 ```cpp
 NodeId placed(Graph& g, NodeId n, const Frame3& f) {
@@ -29,8 +29,7 @@ NodeId placed(Graph& g, NodeId n, const Frame3& f) {
 - [[Frame3]] - `references` [EXTRACTED]
 - [[Graph]] - `references` [EXTRACTED]
 - [[NodeId]] - `references` [EXTRACTED]
-- [[TEST()_23]] - `calls` [EXTRACTED]
-- [[design()_1]] - `calls` [EXTRACTED]
-- [[seam_free_test.cpp]] - `contains` [EXTRACTED]
+- [[TEST()_19]] - `calls` [EXTRACTED]
+- [[shape_fingerprint_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_293
+#graphify/code #graphify/EXTRACTED #community/Community_254

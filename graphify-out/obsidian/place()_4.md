@@ -1,12 +1,12 @@
 ---
 source_file: "tools/gen_step_fixtures.py"
 type: "code"
-community: "Community 81"
-location: "L1793"
+community: "Community 317"
+location: "L1931"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_81
+  - community/Community_317
 ---
 
 # place()
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1793](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1793)
+in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1931](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:1931)
 
 ```python
     def place(parent, child, name, o, axis, ref, child_frame=None, geometric_only=False):
@@ -69,4 +69,4 @@ in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:1793](vscode://file/C
 - [[scaled()]] - `calls` [EXTRACTED]
 - [[write_assembly()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_81
+#graphify/code #graphify/EXTRACTED #community/Community_317

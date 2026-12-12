@@ -1,12 +1,12 @@
 ---
 source_file: "tests/seam_free_test.cpp"
 type: "code"
-community: "Community 293"
+community: "Community 279"
 location: "L242"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_293
+  - community/Community_279
 ---
 
 # design()
@@ -80,7 +80,7 @@ Design design(int way, std::mt19937_64& rng) {
 
 ## Connections
 - [[Design_1]] - `references` [EXTRACTED]
-- [[TEST()_23]] - `calls` [EXTRACTED]
+- [[TEST()_21]] - `calls` [EXTRACTED]
 - [[about()]] - `calls` [EXTRACTED]
 - [[about_z()]] - `calls` [EXTRACTED]
 - [[any_place()_3]] - `calls` [EXTRACTED]
@@ -88,7 +88,7 @@ Design design(int way, std::mt19937_64& rng) {
 - [[half_turn()]] - `calls` [EXTRACTED]
 - [[leaf()]] - `calls` [EXTRACTED]
 - [[mt19937_64_9]] - `references` [EXTRACTED]
-- [[placed()_2]] - `calls` [EXTRACTED]
+- [[placed()_3]] - `calls` [EXTRACTED]
 - [[seam_free_test.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_293
+#graphify/code #graphify/EXTRACTED #community/Community_279

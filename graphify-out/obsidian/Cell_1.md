@@ -1,12 +1,12 @@
 ---
-source_file: "src/mesh/surface.cpp"
+source_file: "include/fieldgeom/view/cells.h"
 type: "code"
-community: "Community 316"
-location: "L199"
+community: "Community 246"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_316
+  - community/Community_246
 ---
 
 # Cell
@@ -14,30 +14,26 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[surface.cpp]] · [src/mesh/surface.cpp:199](vscode://file/C:/Users/3agamawy/fieldgeom/src/mesh/surface.cpp:199)
+`fg::view::Cell` · in [[cells.h]] · [include/fieldgeom/view/cells.h:33](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/view/cells.h:33)
 
 ```cpp
-// ------------------------------------------------------------------------------------- the octree
 struct Cell {
-  std::uint32_t x = 0, y = 0, z = 0, size = 0;  // in units of the smallest cell
-  std::uint32_t child = kNone;                  // the first of eight
-  std::uint32_t near = 0, near_count = 0;       // the elements that may reach into it
-  bool live = false;                            // the surface may pass through it
+  std::int32_t i = 0;
+  std::int32_t j = 0;
+  std::int32_t k = 0;
+  friend constexpr auto operator<=>(const Cell&, const Cell&) = default;
 };
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Builder]] - `references` [EXTRACTED]
-- [[child_5]] - `defines` [EXTRACTED]
-- [[live]] - `defines` [EXTRACTED]
-- [[near_6]] - `defines` [EXTRACTED]
-- [[near_count]] - `defines` [EXTRACTED]
-- [[size_3]] - `defines` [EXTRACTED]
-- [[surface.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_26]] - `references` [EXTRACTED]
-- [[x_17]] - `defines` [EXTRACTED]
-- [[y_14]] - `defines` [EXTRACTED]
-- [[z_16]] - `defines` [EXTRACTED]
+- [[dot-box()_5]] - `references` [EXTRACTED]
+- [[dot-middle()_2]] - `references` [EXTRACTED]
+- [[SurfaceCells]] - `references` [EXTRACTED]
+- [[cells.h]] - `contains` [EXTRACTED]
+- [[i]] - `defines` [EXTRACTED]
+- [[int32_t_1]] - `references` [EXTRACTED]
+- [[j]] - `defines` [EXTRACTED]
+- [[k_3]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_316
+#graphify/code #graphify/EXTRACTED #community/Community_246

@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/patch_trim.cpp"
 type: "code"
-community: "Community 56"
+community: "Community 155"
 location: "L688"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_56
+  - community/Community_155
 ---
 
 # PatchFace::grow()
@@ -61,10 +61,10 @@ void PatchFace::grow(std::uint32_t first, std::uint32_t count) {
 
 ## Connections
 - [[dot-grow()]] - `calls` [EXTRACTED]
-- [[dot-size()_1]] - `calls` [INFERRED]
+- [[dot-size()_2]] - `calls` [INFERRED]
 - [[PatchFace]] - `method` [EXTRACTED]
-- [[box_of()_1]] - `calls` [EXTRACTED]
+- [[box_of()]] - `calls` [EXTRACTED]
 - [[patch_trim.cpp]] - `contains` [EXTRACTED]
-- [[uint32_t_72]] - `references` [EXTRACTED]
+- [[uint32_t_24]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_56
+#graphify/code #graphify/EXTRACTED #community/Community_155

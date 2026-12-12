@@ -103,7 +103,7 @@ FG_HOT void close_look(const View& v, const Point& p, bool air, Answer& a, V& to
 
 ## Connections
 - [[Answer_1]] - `references` [EXTRACTED]
-- [[FG_HOT]] - `references` [EXTRACTED]
+- [[FG_HOT_1]] - `references` [EXTRACTED]
 - [[Point]] - `references` [EXTRACTED]
 - [[V]] - `references` [EXTRACTED]
 - [[View_1]] - `references` [EXTRACTED]
@@ -122,7 +122,7 @@ FG_HOT void close_look(const View& v, const Point& p, bool air, Answer& a, V& to
 - [[max_of()]] - `calls` [EXTRACTED]
 - [[min_of()]] - `calls` [EXTRACTED]
 - [[most_of()]] - `calls` [EXTRACTED]
-- [[moved()]] - `calls` [EXTRACTED]
+- [[moved()_1]] - `calls` [EXTRACTED]
 - [[off_at()]] - `calls` [EXTRACTED]
 - [[off_surface()]] - `calls` [EXTRACTED]
 - [[out_of()]] - `calls` [EXTRACTED]

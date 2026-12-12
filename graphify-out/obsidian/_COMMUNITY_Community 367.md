@@ -1,11 +1,11 @@
 ---
 type: community
-members: 6
+members: 15
 ---
 
 # Community 367
 
-**Members:** 6 nodes
+**Members:** 15 nodes
 
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
@@ -14,12 +14,21 @@ Where its members come from:
 <!-- context:end -->
 
 ## Members
-- [[Grow_1]] - code - src/graph/fingerprint.cpp
-- [[Leaf_17]] - code - src/graph/fingerprint.cpp
-- [[Max_2]] - code - src/graph/fingerprint.cpp
-- [[Min_2]] - code - src/graph/fingerprint.cpp
-- [[Negate]] - code - src/graph/fingerprint.cpp
-- [[Op]] - code - src/graph/fingerprint.cpp
+- [[Viewed]] - code - apps/fg/cli.cpp
+- [[edges_7]] - code - apps/fg/cli.cpp
+- [[errors]] - code - apps/fg/cli.cpp
+- [[faces_17]] - code - apps/fg/cli.cpp
+- [[faces_not_exact_1]] - code - apps/fg/cli.cpp
+- [[file_3]] - code - apps/fg/cli.cpp
+- [[not_drawn]] - code - apps/fg/cli.cpp
+- [[note_7]] - code - apps/fg/cli.cpp
+- [[page]] - code - apps/fg/cli.cpp
+- [[parts_5]] - code - apps/fg/cli.cpp
+- [[solids_7]] - code - apps/fg/cli.cpp
+- [[spline_edges]] - code - apps/fg/cli.cpp
+- [[status_14]] - code - apps/fg/cli.cpp
+- [[uint64_t_44]] - code
+- [[warnings]] - code - apps/fg/cli.cpp
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,8 +38,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_Community 224]]
-- 1 edge to [[_COMMUNITY_Community 131]]
+- 2 edges to [[_COMMUNITY_Community 280]]
+- 1 edge to [[_COMMUNITY_Community 344]]
 
 ## Top bridge nodes
-- [[Op]] - degree 7, connects to 2 communities
+- [[Viewed]] - degree 17, connects to 2 communities

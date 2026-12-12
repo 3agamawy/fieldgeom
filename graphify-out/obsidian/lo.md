@@ -1,12 +1,12 @@
 ---
-source_file: "include/fieldgeom/brep/patch.h"
+source_file: "src/brep/patch.cpp"
 type: "code"
-community: "Community 153"
-location: "L80"
+community: "Community 116"
+location: "L285"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_153
+  - community/Community_116
 ---
 
 # lo
@@ -14,17 +14,14 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[patch.h]] · [include/fieldgeom/brep/patch.h:80](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/brep/patch.h:80)
+in [[patch.cpp]] · [src/brep/patch.cpp:285](vscode://file/C:/Users/3agamawy/fieldgeom/src/brep/patch.cpp:285)
 
 ```cpp
-  // The distance to the places of the face that are not on its boundary edges, as far as it is
-  // below the limit asked with. `lo` is infinite when there is none. `hi` is infinite when no
-  // such place is certain to be inside the face.
-  double lo = std::numeric_limits<double>::infinity();
+  double lo = kInf;
 ```
 <!-- context:end -->
 
 ## Connections
-- [[PatchFoot]] - `defines` [EXTRACTED]
+- [[Range_2]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_153
+#graphify/code #graphify/EXTRACTED #community/Community_116

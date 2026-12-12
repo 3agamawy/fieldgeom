@@ -1,12 +1,12 @@
 ---
-source_file: "tests/bricks_test.cpp"
+source_file: "include/fieldgeom/feature/edit.h"
 type: "code"
-community: "Community 48"
-location: "L477"
+community: "Community 141"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_48
+  - community/Community_141
 ---
 
 # places
@@ -14,14 +14,16 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[bricks_test.cpp]] · [tests/bricks_test.cpp:477](vscode://file/C:/Users/3agamawy/fieldgeom/tests/bricks_test.cpp:477)
+in [[edit.h]] · [include/fieldgeom/feature/edit.h:105](vscode://file/C:/Users/3agamawy/fieldgeom/include/fieldgeom/feature/edit.h:105)
 
 ```cpp
-  std::vector<fg::gpu::Place> places;
+  std::string reason;            // empty for ok
+  std::vector<PatchId> touched;  // ambiguous: the faces the edit reaches, sorted by their bits
+  std::uint32_t places = 0;      // places looked at on the new wall
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Standing]] - `defines` [EXTRACTED]
+- [[RoundStatus]] - `defines` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_48
+#graphify/code #graphify/EXTRACTED #community/Community_141

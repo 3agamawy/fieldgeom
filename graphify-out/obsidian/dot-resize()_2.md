@@ -2,7 +2,7 @@
 source_file: "apps/web/src/viewport.ts"
 type: "code"
 community: "Community 98"
-location: "L429"
+location: "L614"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[viewport.ts]] · [apps/web/src/viewport.ts:429](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:429)
+in [[viewport.ts]] · [apps/web/src/viewport.ts:614](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/viewport.ts:614)
 
 ```text
   private resize() {
@@ -26,6 +26,7 @@ in [[viewport.ts]] · [apps/web/src/viewport.ts:429](vscode://file/C:/Users/3aga
     Object.assign(this.camera, { left: -x, right: x, top: y, bottom: -y });
     this.camera.updateProjectionMatrix();
     this.controls.update();
+    this.moved();
     this.draw();
   }
 ```
@@ -35,7 +36,8 @@ in [[viewport.ts]] · [apps/web/src/viewport.ts:429](vscode://file/C:/Users/3aga
 - [[dot-constructor()]] - `calls` [EXTRACTED]
 - [[dot-draw()_1]] - `calls` [EXTRACTED]
 - [[dot-look()_3]] - `calls` [EXTRACTED]
-- [[dot-radius()_1]] - `calls` [EXTRACTED]
+- [[dot-moved()]] - `calls` [EXTRACTED]
+- [[dot-radius()_3]] - `calls` [EXTRACTED]
 - [[dot-setCamera()]] - `calls` [EXTRACTED]
 - [[Viewport]] - `method` [EXTRACTED]
 

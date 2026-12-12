@@ -21,7 +21,7 @@ tags:
 > |---|---|---|---|
 > | N9 | **An imported solid is one leaf whose value is the exact distance to its trimmed faces. It is not tessellated and not converted to a Boolean expression** | It is EXACT on both sides, where a Boolean expression is only a bound away from the surface, and every value keeps its face | Expensive after P2 |
 
-Open in VS Code: [docs/DECISIONS.md:132](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:132)
+Open in VS Code: [docs/DECISIONS.md:139](vscode://file/C:/Users/3agamawy/fieldgeom/docs/DECISIONS.md:139)
 <!-- context:end -->
 
 ## Connections

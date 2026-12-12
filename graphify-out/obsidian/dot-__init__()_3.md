@@ -1,12 +1,12 @@
 ---
-source_file: "tools/gen_step_fixtures.py"
+source_file: "python/fieldgeom/__init__.py"
 type: "code"
-community: "Community 23"
-location: "L105"
+community: "Community 188"
+location: "L128"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_23
+  - community/Community_188
 ---
 
 # .__init__()
@@ -14,25 +14,26 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[gen_step_fixtures.py]] · [tools/gen_step_fixtures.py:105](vscode://file/C:/Users/3agamawy/fieldgeom/tools/gen_step_fixtures.py:105)
+in [[__init__.py]] · [python/fieldgeom/__init__.py:128](vscode://file/C:/Users/3agamawy/fieldgeom/python/fieldgeom/__init__.py:128)
 
 ```python
-    def __init__(self, kind, o, axis, ref, params=()):
-        self.kind, self.o, self.axis, self.ref = kind, o, axis, ref
-        self.params = tuple(float(p) for p in params)
-        self.written = None
-        self.omit = ''
-        self.data = None  # a B-spline curve: (degree, points, weights or None, knots)
-        if kind == 'line':
-            self.frame = (o, unit(axis), None, None)
-        else:
-            self.frame = make_frame(o, axis, ref)
+    def __init__(self, handle):
+        self._handle = handle
+        box = np.zeros(6)
+        text = c.create_string_buffer(_ROOM)
+        length = _lib.fg_scene_about(handle, box.ctypes.data, text, _ROOM)
+        if length >= _ROOM:
+            text = c.create_string_buffer(length + 1)
+            _lib.fg_scene_about(handle, box.ctypes.data, text, length + 1)
+        about = json.loads(_said(text))
+        self.box = box.reshape(2, 3)
+        self.is_design = about["design"]
+        self.sizes = about["sizes"]
 ```
 <!-- context:end -->
 
 ## Connections
-- [[Geo]] - `method` [EXTRACTED]
-- [[make_frame()_1]] - `calls` [EXTRACTED]
-- [[unit()_3]] - `calls` [EXTRACTED]
+- [[Scene_2]] - `method` [EXTRACTED]
+- [[_said()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_23
+#graphify/code #graphify/EXTRACTED #community/Community_188

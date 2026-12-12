@@ -1,12 +1,12 @@
 ---
 source_file: "src/brep/check.cpp"
 type: "code"
-community: "Community 246"
+community: "Community 117"
 location: "L420"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_246
+  - community/Community_117
 ---
 
 # point_at()
@@ -43,8 +43,8 @@ Vec3 point_at(const Curve& c, double t) noexcept {
 <!-- context:end -->
 
 ## Connections
-- [[Curve_13]] - `references` [EXTRACTED]
+- [[Curve_6]] - `references` [EXTRACTED]
 - [[Vec3]] - `references` [EXTRACTED]
 - [[brepcheck.cpp]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_246
+#graphify/code #graphify/EXTRACTED #community/Community_117

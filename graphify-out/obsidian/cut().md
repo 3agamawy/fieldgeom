@@ -65,6 +65,6 @@ bool cut(const At& at, bool straight, double s0, double s1, double tol, std::vec
 - [[distance_to_chord()]] - `calls` [EXTRACTED]
 - [[stretch()]] - `calls` [EXTRACTED]
 - [[tessellate.cpp]] - `contains` [EXTRACTED]
-- [[vector_105]] - `references` [EXTRACTED]
+- [[vector_134]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_55

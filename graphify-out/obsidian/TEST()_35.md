@@ -1,12 +1,12 @@
 ---
-source_file: "tests/shape_test.cpp"
+source_file: "tests/view_test.cpp"
 type: "code"
-community: "Community 58"
-location: "L35"
+community: "Community 414"
+location: "L160"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Community_58
+  - community/Community_414
 ---
 
 # TEST()
@@ -14,45 +14,43 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[shape_test.cpp]] · [tests/shape_test.cpp:35](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:35)
+in [[view_test.cpp]] · [tests/view_test.cpp:160](vscode://file/C:/Users/3agamawy/fieldgeom/tests/view_test.cpp:160)
 
 graphify keeps one node for all the test cases of a file. They are:
 
-- [`JsonReader.ReadsEveryKindOfValue`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:35): ------------------------------------------------------------------------------ the JSON reader
-- [`JsonReader.TextReadsBackAsItWasWritten`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:62)
-- [`JsonReader.ANumberReadsBackToTheSameBits`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:80)
-- [`JsonReader.WhatIsNotJsonIsRefusedWithThePlace`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:108)
-- [`Shape.SavedLoadedAndSavedAgainIsTheSameBytes`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:232)
-- [`Shape.TheStoredFilesAreTheShapesBuiltInCode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:253): The two shapes are also files under tests/data/shape, for the tool's tests and for people to read. To store them again after a deliberate change, run the tests once with FG_UPDATE_SHAPES=1 and read the difference before committing it.
-- [`Shape.TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:276)
-- [`Shape.ANumberKeepsEveryBitAndMinusZeroItsSign`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:301)
-- [`Shape.EveryDamagedOrUnknownInputIsRefusedWithItsReason`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:326)
-- [`Shape.WhatIsLeftOutOrOutOfOrderIsStillRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:400)
-- [`Shape.CorruptedCopiesNeverCrashAndAreNeverHalfRead`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/shape_test.cpp:420)
+- [`DirectView.MissesNoWallAndCertifiesOnlyWhatIsProven`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/view_test.cpp:160)
+- [`DirectView.AThinPlateInACoarseCellIsNeverSkipped`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/view_test.cpp:205)
+- [`DirectView.WithACutStartsEveryRayAtThePlaneAndShowsTheCut`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/view_test.cpp:303): Mark 144: plan A with a cut.
+- [`Witnesses.APieceEndsWhereItsFaceEnds`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/view_test.cpp:444)
+- [`Witnesses.LieOnTheSurfaceWithTheReferencesRecordAndCoverIt`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/view_test.cpp:490)
+- [`Witnesses.ARefillAfterADragEqualsACacheMadeFromNothing`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/view_test.cpp:611)
+- [`Witnesses.AChangeOfHowThePiecesAreCombinedMakesEverythingDirty`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/view_test.cpp:649)
+- [`Witnesses.APieceJoinedOnOrCutAwayDirtiesItsOwnBoxOnly`](vscode://file/C:/Users/3agamawy/fieldgeom/tests/view_test.cpp:667): What an edit of an imported part does: a plug is joined on and a cutter taken away. Each can change the shape in its own box only. A piece the shape is cut down to changes it everywhere.
 <!-- context:end -->
 
 ## Connections
-- [[dot-has_errors()]] - `calls` [INFERRED]
-- [[ANumberKeepsEveryBitAndMinusZeroItsSign]] - `references` [EXTRACTED]
-- [[ANumberReadsBackToTheSameBits]] - `references` [EXTRACTED]
-- [[CorruptedCopiesNeverCrashAndAreNeverHalfRead]] - `references` [EXTRACTED]
-- [[EveryDamagedOrUnknownInputIsRefusedWithItsReason]] - `references` [EXTRACTED]
-- [[JsonReader]] - `references` [EXTRACTED]
-- [[ReadsEveryKindOfValue]] - `references` [EXTRACTED]
-- [[SavedLoadedAndSavedAgainIsTheSameBytes]] - `references` [EXTRACTED]
-- [[Shape_25]] - `references` [EXTRACTED]
-- [[TextReadsBackAsItWasWritten]] - `references` [EXTRACTED]
-- [[TheLoadedGraphProbesBitForBitLikeTheOneBuiltInCode]] - `references` [EXTRACTED]
-- [[TheStoredFilesAreTheShapesBuiltInCode]] - `references` [EXTRACTED]
-- [[WhatIsLeftOutOrOutOfOrderIsStillRead]] - `references` [EXTRACTED]
-- [[WhatIsNotJsonIsRefusedWithThePlace]] - `references` [EXTRACTED]
-- [[bits()_1]] - `calls` [EXTRACTED]
-- [[block_with_hole()_2]] - `calls` [EXTRACTED]
-- [[edited()_1]] - `calls` [EXTRACTED]
-- [[one_of_everything()]] - `calls` [EXTRACTED]
-- [[points()]] - `calls` [EXTRACTED]
-- [[same_bits()_2]] - `calls` [EXTRACTED]
-- [[shape_test.cpp]] - `contains` [EXTRACTED]
-- [[stored()_1]] - `calls` [EXTRACTED]
+- [[AChangeOfHowThePiecesAreCombinedMakesEverythingDirty]] - `references` [EXTRACTED]
+- [[APieceEndsWhereItsFaceEnds]] - `references` [EXTRACTED]
+- [[APieceJoinedOnOrCutAwayDirtiesItsOwnBoxOnly]] - `references` [EXTRACTED]
+- [[ARefillAfterADragEqualsACacheMadeFromNothing]] - `references` [EXTRACTED]
+- [[AThinPlateInACoarseCellIsNeverSkipped]] - `references` [EXTRACTED]
+- [[DirectView]] - `references` [EXTRACTED]
+- [[LieOnTheSurfaceWithTheReferencesRecordAndCoverIt]] - `references` [EXTRACTED]
+- [[MissesNoWallAndCertifiesOnlyWhatIsProven]] - `references` [EXTRACTED]
+- [[WithACutStartsEveryRayAtThePlaneAndShowsTheCut]] - `references` [EXTRACTED]
+- [[Witnesses_1]] - `references` [EXTRACTED]
+- [[block()]] - `calls` [EXTRACTED]
+- [[by_cell()]] - `calls` [EXTRACTED]
+- [[cameras()]] - `calls` [EXTRACTED]
+- [[dot()_5]] - `calls` [INFERRED]
+- [[from_file()]] - `calls` [EXTRACTED]
+- [[judge()]] - `calls` [EXTRACTED]
+- [[judge_ends()]] - `calls` [EXTRACTED]
+- [[made()_4]] - `calls` [EXTRACTED]
+- [[norm()_2]] - `calls` [INFERRED]
+- [[plate()]] - `calls` [EXTRACTED]
+- [[ring()_1]] - `calls` [EXTRACTED]
+- [[view_test.cpp]] - `contains` [EXTRACTED]
+- [[witnesses_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Community_58
+#graphify/code #graphify/EXTRACTED #community/Community_414

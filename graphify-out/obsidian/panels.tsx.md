@@ -14,10 +14,11 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-File [apps/web/src/panels.tsx](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/panels.tsx) · 171 lines
+File [apps/web/src/panels.tsx](vscode://file/C:/Users/3agamawy/fieldgeom/apps/web/src/panels.tsx) · 187 lines
 
 Recent commits:
 
+- 2026-12-11 · `e7fd5d6b8` · Phase 1.5: three surface paths, scan read-outs, curvature, making checks, round features and their edits
 - 2026-12-10 · `26946cb1b` · viewer: parts and faces can be switched off and on in the picture
 - 2026-12-09 · `442bf44c0` · Bound each answer by the gaps of the faces near it (viewer fixes, item 5)
 - 2026-12-08 · `640e565a3` · web: the viewer page, its start file and the runbook
@@ -28,13 +29,14 @@ Opening comment:
 // The left side: what was read, what was not, and the tree of parts and faces.
 ```
 
-> [!abstract]- Full source (171 lines)
+> [!abstract]- Full source (187 lines)
 > ```text
 > // The left side: what was read, what was not, and the tree of parts and faces.
 > import { useState } from 'react';
 > import type { ReactNode } from 'react';
 >
 > import type { Fingerprint, Issue, Patch, View } from './data.ts';
+> import { SHOWN } from './doc.ts';
 > import { isOff, mm, partlyOff, seamLine, switchGroup, switchMember, tree } from './look.ts';
 > import type { Branch, Off } from './look.ts';
 >
@@ -66,6 +68,13 @@ Opening comment:
 >   );
 > }
 >
+> // The fingerprints of what is open: of the design, or of each solid of each part.
+> const printsOf = (view: View): { print: Fingerprint; name: string | undefined }[] =>
+>   view.field.fingerprint
+>     ? [{ print: view.field.fingerprint, name: undefined }]
+>     : view.outline.parts.flatMap((p) => p.fingerprints.map((print, i) =>
+>         ({ print, name: view.outline.parts.length > 1 || i > 0 ? `${p.name} ${p.fingerprints.length > 1 ? i + 1 : ''}` : undefined })));
+>
 > export function Report({ view }: { view: View }) {
 >   const { file, summary: s, parts, census, diagnostics } = view.report;
 >   // Everything in the file that did not become part of the field, with the reason.
@@ -74,10 +83,6 @@ Opening comment:
 >   const notes = all.filter((d) => d.severity === 'info');
 >   const left = census.filter((c) => ['deferred', 'unsupported', 'unknown'].includes(c.treatment) || c.reported > 0);
 >   const errors = all.filter((d) => d.severity === 'error' || d.severity === 'fatal').length;
->   const prints = view.field.fingerprint
->     ? [{ print: view.field.fingerprint, name: undefined }]
->     : view.outline.parts.flatMap((p) => p.fingerprints.map((print, i) =>
->         ({ print, name: view.outline.parts.length > 1 || i > 0 ? `${p.name} ${p.fingerprints.length > 1 ? i + 1 : ''}` : undefined })));
 >   return (
 >     <section>
 >       <h1>{file.name}</h1>
@@ -107,7 +112,19 @@ Opening comment:
 >         {serious.length > 0 && <Fold title={plural(serious.length, 'error or warning', 'errors and warnings')} open={serious.length <= 12}>{() => <Issues list={serious} />}</Fold>}
 >         {notes.length > 0 && <Fold title={plural(notes.length, 'note')}>{() => <Issues list={notes} />}</Fold>}
 >       </div>
->       {(view.field.seams?.length ?? 0) > 0 && <><h2>Loosest seams</h2>
+>     </section>
+>   );
+> }
+>
+> // The loosest seams of the file (shown only when SHOWN.seams says so) and the fingerprint. They
+> // stand below the parts and the checks.
+> export function Prints({ view }: { view: View }) {
+>   const prints = printsOf(view);
+>   const seams = SHOWN.seams && (view.field.seams?.length ?? 0) > 0;
+>   if (!seams && prints.length === 0) return null;
+>   return (
+>     <section id="prints">
+>       {seams && <><h2>Loosest seams</h2>
 >         <div id="seams">
 >           <p className="dim">Where the file's edges and faces miss each other most. A distance is trusted to twice the gap of the seams near it.</p>
 >           {view.field.seams!.map((seam, i) => <div key={i} className="mono seam">
@@ -217,19 +234,23 @@ Opening comment:
 - [[Patch_1]] - `imports` [EXTRACTED]
 - [[Places()]] - `contains` [EXTRACTED]
 - [[Print()]] - `contains` [EXTRACTED]
+- [[Prints()]] - `contains` [EXTRACTED]
 - [[Report()]] - `contains` [EXTRACTED]
+- [[SHOWN_6]] - `imports` [EXTRACTED]
 - [[Shown]] - `contains` [EXTRACTED]
 - [[Switches]] - `contains` [EXTRACTED]
 - [[Tick()]] - `contains` [EXTRACTED]
 - [[Tree()_1]] - `contains` [EXTRACTED]
 - [[View_3]] - `imports` [EXTRACTED]
 - [[data.ts]] - `imports_from` [EXTRACTED]
+- [[doc.ts]] - `imports_from` [EXTRACTED]
 - [[isOff()]] - `imports` [EXTRACTED]
 - [[look.ts]] - `imports_from` [EXTRACTED]
 - [[mm()_1]] - `imports` [EXTRACTED]
 - [[partlyOff()]] - `imports` [EXTRACTED]
 - [[placesOf()]] - `contains` [EXTRACTED]
 - [[plural()]] - `contains` [EXTRACTED]
+- [[printsOf()]] - `contains` [EXTRACTED]
 - [[react]] - `imports_from` [EXTRACTED]
 - [[seamLine()]] - `imports` [EXTRACTED]
 - [[shownOf()]] - `contains` [EXTRACTED]

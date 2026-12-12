@@ -2,7 +2,7 @@
 source_file: "apps/fg/features.cpp"
 type: "code"
 community: "Community 53"
-location: "L45"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,7 +14,7 @@ tags:
 <!-- context:start (graphify-out/enrich_vault.py: run it again after an export) -->
 ## Context
 
-in [[features.cpp]] · [apps/fg/features.cpp:45](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/features.cpp:45)
+in [[features.cpp]] · [apps/fg/features.cpp:49](vscode://file/C:/Users/3agamawy/fieldgeom/apps/fg/features.cpp:49)
 
 ```cpp
 std::string face_text(const graph::Graph& g, const graph::FaceOrigin& f) {
@@ -28,7 +28,7 @@ std::string face_text(const graph::Graph& g, const graph::FaceOrigin& f) {
 - [[Graph]] - `references` [EXTRACTED]
 - [[features.cpp]] - `contains` [EXTRACTED]
 - [[node_text()_1]] - `calls` [EXTRACTED]
-- [[string_99]] - `references` [EXTRACTED]
-- [[write_text()_1]] - `calls` [EXTRACTED]
+- [[string_119]] - `references` [EXTRACTED]
+- [[write_text()_2]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Community_53

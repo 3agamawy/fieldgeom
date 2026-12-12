@@ -1,12 +1,12 @@
 ---
 source_file: "docs/reports/STEP5.md"
 type: "document"
-community: "Community 353"
+community: "Community 84"
 location: "L202"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Community_353
+  - community/Community_84
 ---
 
 # Where the time goes
@@ -35,4 +35,4 @@ Open in VS Code: [docs/reports/STEP5.md:202](vscode://file/C:/Users/3agamawy/fie
 ## Connections
 - [[Review of all three stages]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Community_353
+#graphify/document #graphify/EXTRACTED #community/Community_84
